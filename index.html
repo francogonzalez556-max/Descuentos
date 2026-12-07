@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mis Descuentos</title>
+<meta name="theme-color" content="#111214">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Descuentos">
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="icon" href="icon-192.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="fila">
+    <h1>Mis Descuentos</h1>
+    <button class="ico" id="btnAjustes" aria-label="Ajustes">⚙︎</button>
+  </div>
+  <div class="buscar">
+    <input id="q" type="search" placeholder="Buscar comercio o producto…" autocomplete="off">
+  </div>
+  <div class="chips" id="fDias" role="group" aria-label="Día"></div>
+  <div class="chips" id="fCat" role="group" aria-label="Categoría"></div>
+  <div class="fila2">
+    <div class="seg" id="fMod" role="group" aria-label="Modalidad">
+      <button data-v="">Todo</button><button data-v="presencial">En el local</button><button data-v="online">Online</button>
+    </div>
+    <select id="orden" aria-label="Orden">
+      <option value="pct">Mayor %</option>
+      <option value="vence">Vence antes</option>
+      <option value="az">A–Z</option>
+    </select>
+  </div>
+  <div class="chips chico" id="fFuente" role="group" aria-label="Banco o compañía"></div>
+</header>
+
+<main>
+  <p class="resumen" id="resumen"></p>
+  <ul class="lista" id="lista"></ul>
+  <div id="centinela"></div>
+  <p class="vacio" id="vacio" hidden>No hay descuentos con esos filtros.</p>
+</main>
+
+<div class="velo" id="velo" hidden></div>
+<section class="hoja" id="hoja" hidden aria-modal="true" role="dialog"></section>
+
+<script src="app.js"></script>
+</body>
+</html>
