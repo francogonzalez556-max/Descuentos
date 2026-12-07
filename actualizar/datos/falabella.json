@@ -1,8 +1,28 @@
 {
  "fuente": "falabella",
  "nombre": "Falabella CMR",
- "actualizado": "2026-12-07T16:56:09",
+ "actualizado": "2026-12-07T18:56:31",
  "items": [
+  {
+   "id": "concierto-luis-miguel-chile",
+   "comercio": "Preventa Concierto de Luis Miguel en Chile 2027",
+   "titulo": "Preventa Exclusiva de Luis Miguel en Chile: 20% Descuento (Con tu CMR o Débito Banco Falabella)",
+   "pct": 20,
+   "detalle": "Preventa Exclusiva 16 de diciembre, a las 11:00 hrs, exclusivo con tu tarjeta de crédito CMR y Débito Banco Falabella ¿Cuándo es el concierto de Luis Miguel en Chile? La fecha de concierto de Luis Miguel en chile para este 2027 es el próximo 18 de Diciembre en el Estadio Nacional. ¡No te lo pierdas! ¿Cuál es el precio de las entradas para el concierto? En la venta entradas para Luis Miguel, los clientes de Banco Falabella tendrán un 20% de descuento exclusivo pagando con tarjeta de débito o tarjeta de crédito CMR desde el 16 de diciembre de 2026 a las 11:00 hrs en Punto Ticket. ¡Consigue...",
+   "categoria": "entretencion",
+   "subcategoria": "Entretención",
+   "dias": [],
+   "modalidad": [
+    "online"
+   ],
+   "medio": "CMR Mastercard, CMR Mastercard Premium, Tarjeta Débito Banco Falabella, CMR Mastercard Elite",
+   "tope": "",
+   "desde": "2026-12-06",
+   "hasta": "2027-12-18",
+   "url": "https://www.bancofalabella.cl/descuentos/detalle/concierto-luis-miguel-chile",
+   "imagen": "https://images.ctfassets.net/p6eyia4djstu/7iSrd8ylE5dfDG4nVuhluL/33eedbb30d05b424b9c48a209be07343/Luis_miguel_-_152x48.webp",
+   "regiones": []
+  },
   {
    "id": "calendario-adviento",
    "comercio": "Calendario de Adviento",
@@ -6318,6 +6338,26 @@
    "hasta": "2026-12-07",
    "url": "https://www.bancofalabella.cl/descuentos/detalle/calendario-adviento-7",
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/2ZRExV84OX6QbhQtDCVZEc/0a8f1e1978b72011425ccbed31519394/18453611-b685-4e94-a705-b1c6c58ca849.webp",
+   "regiones": []
+  },
+  {
+   "id": "falabella-regalables-fpuntos",
+   "comercio": "Canje Especial Navidad",
+   "titulo": "Canje Especial Navidad: Desde 1.000 Fpuntos (Exclusivo Presencial)",
+   "pct": null,
+   "detalle": "🎄 ¡Esta Navidad, tus Fpuntos se convierten en regalos! 🎁 ¿Todavía te falta el regalo del amigo secreto o un detalle para alguien especial? 💚 En tiendas Falabella puedes canjear productos desde solo 1.000 Fpuntos y ahorrar en tus regalos navideños. ✨ Para quien disfruta un momento de relajo, sorpréndelo con unos parches antiojeras. 🎶 Y para quien siempre tiene una canción para cada ocasión, el pack de audífonos y parlante Blik puede ser el regalo perfecto. ¡Hay muchas más opciones para elegir! 🤩 👉 Visita tu tienda Falabella, elige tu regalo y canjéalo con tus Fpuntos. | Promoción válida...",
+   "categoria": "hogar",
+   "subcategoria": "Entretención",
+   "dias": [],
+   "modalidad": [
+    "presencial"
+   ],
+   "medio": "CMR Mastercard, CMR Mastercard Premium, Tarjeta Débito Banco Falabella, CMR Mastercard Elite",
+   "tope": "",
+   "desde": "2026-12-06",
+   "hasta": "2026-12-24",
+   "url": "https://www.bancofalabella.cl/descuentos/detalle/falabella-regalables-fpuntos",
+   "imagen": "https://images.ctfassets.net/p6eyia4djstu/1jN0IYzJZEHbj3PmtxjriL/92088145a4df6a1dd9df3e77e7e8f419/ultra_rebajado.webp",
    "regiones": []
   }
  ]
