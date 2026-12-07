@@ -1,0 +1,49 @@
+name: Actualizar descuentos
+
+on:
+  schedule:
+    - cron: "0 10 * * *"   # 07:00 en Chile (horario de verano, UTC-3); en invierno queda a las 06:00
+  workflow_dispatch:        # botón "Run workflow" para actualizar cuando quieras
+  push:
+    branches: [main]
+    paths: ["actualizar/**", ".github/workflows/**"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: actualizar
+  cancel-in-progress: false
+
+jobs:
+  actualizar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      TZ: America/Santiago
+      PYTHONUTF8: "1"
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - run: pip install requests
+
+      - name: Descargar descuentos
+        # si una fuente falla se conservan sus datos anteriores; igual se publica el resto
+        run: python actualizar/actualizar.py || echo "::warning::Una o más fuentes fallaron (ver arriba)"
+
+      - name: Publicar si hay cambios
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/data.json actualizar/datos
+          if git diff --cached --quiet; then
+            echo "Sin cambios"
+          else
+            git commit -m "Descuentos actualizados $(date +'%Y-%m-%d %H:%M')"
+            git pull --rebase
+            git push
+          fi

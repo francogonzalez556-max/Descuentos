@@ -1,5 +1,5 @@
 'use strict';
-const VERSION = '1.0';
+const VERSION = '1.1';
 
 const CATS = [
   ['comida', '🍽️', 'Comida'], ['supermercado', '🛒', 'Súper'], ['vestuario', '👕', 'Vestuario'],
@@ -166,6 +166,8 @@ function ajustes() {
       <input type="checkbox" id="optOtros" ${S.verOtros ? 'checked' : ''}></label>
     <p class="sub" style="margin-top:14px">Datos generados el ${DATA.generado ? new Date(DATA.generado).toLocaleString('es-CL') : '—'}. Versión ${VERSION}.<br>
     Revisa siempre las condiciones en el sitio de cada banco antes de pagar.</p>
+    <a class="btn pri" href="https://github.com/francogonzalez556-max/Descuentos/actions/workflows/actualizar.yml" target="_blank" rel="noopener">↻ Actualizar ahora</a>
+    <p class="sub" style="font-size:13px;margin-top:6px">Se actualiza sola todos los días a las 7:00. Para hacerlo ahora: en GitHub toca <b>Run workflow</b> → <b>Run workflow</b>, espera ~3 minutos y vuelve a abrir la app.</p>
     <button class="btn" onclick="cerrarHoja()">Listo</button>`);
 }
 $('#btnAjustes').onclick = ajustes;

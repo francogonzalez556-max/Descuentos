@@ -1,0 +1,996 @@
+{
+ "fuente": "vtr",
+ "nombre": "VTR (Claro Club)",
+ "actualizado": "2026-12-07T16:56:32",
+ "items": [
+  {
+   "id": "6b12e04c62c67a5bbcdf6c4e",
+   "comercio": "Open English",
+   "titulo": "80% Dcto. en Open English",
+   "pct": 80,
+   "detalle": "Aprovecha de un 80% de descuento en todos los cursos de inglés de Open English. ¿Cómo obtener tu beneficio? Ingresa a la landing page de Open English. Completa tus datos en el formulario. Un ejecutivo se pondrá en contacto contigo para formalizar la compra. Activa tu beneficio y comienza a disfrutar tu entrenamiento. Condiciones Vigencia: Descuento válido hasta el 31 de diciembre de 2026. Descuento exclusivo a través de la landing de Open English: https://www.openenglish.com/para-empresas/leadform-empleado/?utm_content=0053r00000AYW3Q-b2b-0013r00002j0DmJ&utm_medium=Alliance&utm_campaign=Landi…",
+   "categoria": "educacion",
+   "subcategoria": "Grandes Beneficios",
+   "dias": [],
+   "modalidad": [
+    "online"
+   ],
+   "medio": "Clientes VTR / Claro (cupón en Claro Club)",
+   "tope": "",
+   "desde": null,
+   "hasta": "2026-12-31",
+   "url": "https://www.clarochile.cl/personas/servicios/claro-club/?beneficio=6b12e04c62c67a5bbcdf6c4e",
+   "imagen": "https://clarofanspromo.clarochile.cl/files/1796399206473L.jpg",
+   "regiones": []
+  },
+  {
+   "id": "6aeb3a45f4d48606a928968e",
+   "comercio": "Clínica Dental Cumbre",
+   "titulo": "Clinica Cumbre: Hasta 60% Dcto.",
+   "pct": 60,
+   "detalle": "¡Disfruta hasta un 60% de descuento en Clínica Dental Cumbre con Claro Club! Obtén un 55% de descuento en tratamientos dentales, más un 5% de descuento adicional durante los primeros 3 meses desde la firma del convenio, incluyendo ortodoncia e implantología. No incluye costos de laboratorio. Además, disfruta de: 100% de cobertura en diagnóstico integral inicial. 100% de cobertura en controles dentales, consultas e interconsultas. 80% de cobertura en radiografías. Diagnóstico de urgencia sin costo. 2 años de garantía en todos los tratamientos, con las exclusiones indicadas en las condiciones.…",
+   "categoria": "belleza_salud",
+   "subcategoria": "Tiendas",
+   "dias": [],
+   "modalidad": [
+    "online",
+    "presencial"
+   ],
+   "medio": "Clientes VTR / Claro (cupón en Claro Club)",
+   "tope": "",
+   "desde": null,
+   "hasta": "2027-10-01",
+   "url": "https://www.clarochile.cl/personas/servicios/claro-club/?beneficio=6aeb3a45f4d48606a928968e",
+   "imagen": "https://clarofanspromo.clarochile.cl/files/1793800813626L.jpg",
+   "regiones": []
+  },
+  {
+   "id": "6a3154c0d5c94393b92efe9e",
+   "comercio": "Mi Coca-Cola",
+   "titulo": "25% Dcto. en Mi Coca-Cola",
+   "pct": 25,
+   "detalle": "Aprovecha un 25% de descuento en tu compra online de productos Coca-Cola Andina en Mi Coca-Cola. Vigencia: Válido hasta el 01 de noviembre de 2027 o hasta agotar stock de cupones. ¿Cómo obtener tu descuento? Ingresa a la App Claro Club. Descarga tu cupón de descuento. Realiza tu compra en el sitio web de Mi Coca-Cola. Ingresa el código del cupón en el carrito de compra antes de finalizar el pago. El descuento se aplicará automáticamente al total de tu compra. Condiciones Beneficio exclusivo para clientes Claro. Válido únicamente para compras realizadas en el sitio web oficial de Mi Coca-Cola.…",
+   "categoria": "comida",
+   "subcategoria": "Tiendas",
+   "dias": [],
+   "modalidad": [
+    "online"
+   ],
+   "medio": "Clientes VTR / Claro (cupón en Claro Club)",
+   "tope": "Tope máximo de descuento: $25.000.",
+   "desde": null,
+   "hasta": "2027-11-01",
+   "url": "https://www.clarochile.cl/personas/servicios/claro-club/?beneficio=6a3154c0d5c94393b92efe9e",
+   "imagen": "https://clarofanspromo.clarochile.cl/files/1788187907570L.jpg",
+   "regiones": []
+  },
+  {
+   "id": "6aeb43e8f4d48606a9289696",
+   "comercio": "Berlitz",
+   "titulo": "30% Dcto. en Berlitz",
+   "pct": 30,
+   "detalle": "¡Disfruta un 30% de descuento en Berlitz con Claro Club! En los aranceles anuales de Berlitz, aplicado sobre el precio de lista. ¿Cómo obtener tu beneficio? Haz clic en “Obtener cupón”. Encuentra tu código en la sección “Mis cupones”. Contacta a un ejecutivo de Berlitz a través de sus canales de atención. Envía el código al ejecutivo y solicita tu beneficio. Canales de atención Teléfono: (562) 2 382 3460 WhatsApp: +56 9 3869 0268 Correo: convenios.chile@berlitz.cl Condiciones Válido hasta el 1 de octubre de 2027. Beneficio exclusivo para clientes Claro. Descuento aplicado sobre precio de list…",
+   "categoria": "educacion",
+   "subcategoria": "Tiendas",
+   "dias": [],
+   "modalidad": [
+    "online"
+   ],
+   "medio": "Clientes VTR / Claro (cupón en Claro Club)",
+   "tope": "",
+   "desde": null,
+   "hasta": "2027-10-01",
+   "url": "https://www.clarochile.cl/personas/servicios/claro-club/?beneficio=6aeb43e8f4d48606a9289696",
+   "imagen": "https://clarofanspromo.clarochile.cl/files/1793803363193L.jpg",
+   "regiones": []
+  },
+  {
+   "id": "6aeb20b6f4d48606a9289680",
+   "comercio": "Caffarena",
+   "titulo": "15% Dcto. en Caffarena",
+   "pct": 15,
+   "detalle": "¡Disfruta un 15% de descuento en Caffarena con Claro Club! En tiendas físicas y online. ¿Cómo obtener tu beneficio? Haz clic en “Obtener cupón”. Encuentra tu código en la sección “Mis cupones”. Realiza tu compra en una tienda Caffarena o en su tienda online. Ingresa o presenta el código y disfruta tu descuento. Condiciones Válido hasta el 20 de enero de 2027. Beneficio exclusivo para clientes Claro. Válido en tiendas físicas y tienda online de Caffarena. Descuento no acumulable con otras promociones o descuentos. Sitio: https://www.caffarena.cl/",
+   "categoria": "vestuario",
+   "subcategoria": "Tiendas",
+   "dias": [],
+   "modalidad": [
+    "online",
+    "presencial"
+   ],
+   "medio": "Clientes VTR / Claro (cupón en Claro Club)",
+   "tope": "",
+   "desde": null,
+   "hasta": "2027-01-20",
+   "url": "https://www.clarochile.cl/personas/servicios/claro-club/?beneficio=6aeb20b6f4d48606a9289680",
+   "imagen": "https://clarofanspromo.clarochile.cl/files/1796066442192L.jpg",
+   "regiones": []
+  },
+  {
+   "id": "6a32c3d87599dc4d28cebaba",
+   "comercio": "Kidzania",
+   "titulo": "40% Dcto. en Kidzania",
+   "pct": 40,
+   "detalle": "¡Tus hijos pueden ser lo que quieran ser! En KidZania podrán explorar profesiones, aprender jugando y vivir experiencias únicas en una ciudad hecha a su medida. Con Claro Club obtén 40% de descuento en entradas para compras online. Válido hasta el 31 de diciembre de 2026, en ventasonline.kidzania.cl. ¿Cómo obtener tu beneficio? Solicita tu código de descuento haciendo clic en \"Obtener Cupón\". Encuentra tu código en la sección Mis Cupones. Ingresa el código al momento de pagar. Condiciones: • Válido en ventasonline.kidzania.cl. • Máximo 6 entradas por compra. • No acumulable con otras promocio…",
+   "categoria": "entretencion",
+   "subcategoria": "Entretención",
+   "dias": [],
+   "modalidad": [
+    "online"
+   ],
+   "medio": "Clientes VTR / Claro (cupón en Claro Club)",
+   "tope": "",
+   "desde": null,
+   "hasta": "2026-12-31",
+   "url": "https://www.clarochile.cl/personas/servicios/claro-club/?beneficio=6a32c3d87599dc4d28cebaba",
+   "imagen": "https://clarofanspromo.clarochile.cl/files/1785448471165L.jpg",
+   "regiones": []
+  },
+  {
+   "id": "67eda12a0002678eb0178bb0",
+   "comercio": "Burger King",
+   "titulo": "Combo por $1.950 en Burger King",
+   "pct": null,
+   "detalle": "Cómo obtener el beneficio: 1. Solicita tu QR de descuento pinchando \"Obtener Cupón\" 2. Encuentra tu QR en el banner MIS CUPONES. 3. Y al momento de pagar en caja presenta el QR solicitado anteriormente. Debes saber: Válido todos viernes, sábados, domingos y lunes presentando tu QR en caja de cualquier local Burger King del país al momento de realizar tu compra 4 cupones mensuales por usuario No acumulable con otros descuentos o promociones Whopper Jr + papas pequeñas, todos los viernes, sábados, domingos y lunes en BK 4347 stock de códigos mensuales. Vigencia de promoción hasta el 31 de dicie…",
+   "categoria": "comida",
+   "subcategoria": "Gastronomía",
+   "dias": [
+    1,
+    5,
+    6,
+    7
+   ],
+   "modalidad": [
+    "presencial"
+   ],
+   "medio": "Clientes VTR / Claro (cupón en Claro Club)",
+   "tope": "",
+   "desde": null,
+   "hasta": "2026-12-31",
+   "url": "https://www.clarochile.cl/personas/servicios/claro-club/?beneficio=67eda12a0002678eb0178bb0",
+   "imagen": "https://clarofanspromo.clarochile.cl/files/1787938586259L.jpg",
+   "regiones": []
+  },
+  {
+   "id": "6ad7bd8539a79206901f42cc",
+   "comercio": "Farmacia Knop",
+   "titulo": "Farmacias Knop: 20% Dcto.",
+   "pct": 20,
+   "detalle": "20% de descuento en todos los productos de Pharma Knop 15% de descuento en productos de Laboratorio Knop. ¿Cómo canjear tu beneficio? Descarga tu cupón desde la App Mi Claro o en claroclub.cl. Presenta el código de tu cupón en la tienda al momento de pagar y disfruta tu descuento. Términos y condiciones Beneficio exclusivo para clientes Claro. Tope de 2 cupones por cliente titular Descuento no acumulable con otras promociones vigentes. Válido exclusivamente en tiendas físicas. Válido hasta el 31 de diciembre de 2026. Sitio: www.farmaciasknop.com",
+   "categoria": "belleza_salud",
+   "subcategoria": "Tiendas",
+   "dias": [],
+   "modalidad": [
+    "online",
+    "presencial"
+   ],
+   "medio": "Clientes VTR / Claro (cupón en Claro Club)",
+   "tope": "",
+   "desde": null,
+   "hasta": "2026-12-31",
+   "url": "https://www.clarochile.cl/personas/servicios/claro-club/?beneficio=6ad7bd8539a79206901f42cc",
+   "imagen": "https://clarofanspromo.clarochile.cl/files/1792523668468L.jpg",
+   "regiones": []
+  },
+  {
+   "id": "6ae9e8a739a79206901f42f4",
+   "comercio": "Thomas",
+   "titulo": "20% Dcto. en Thomas",
+   "pct": 20,
+   "detalle": "Código: CLAROTH. ¡Disfruta un 20% de descuento en Thomas con Claro Club! Obtén un 20% de descuento en tus compras en la tienda online https://www.thomas.cl/ ¿Cómo obtener tu beneficio? Haz clic en \"Obtener cupón\". Encuentra tu código en la sección Mis cupones. Ingresa a la tienda online de Thomas y realiza tu compra. Ingresa el código CLAROTH antes de finalizar tu compra y disfruta tu descuento. Condiciones Válido hasta el 1 de octubre de 2027. Beneficio exclusivo para clientes Claro. Válido únicamente en la tienda online de Thomas. Descuento no acumulable con otras promociones o descuentos.…",
+   "categoria": "hogar",
+   "subcategoria": "Tiendas",
+   "dias": [],
+   "modalidad": [
+    "online"
+   ],
+   "medio": "Clientes VTR / Claro (cupón en Claro Club)",
+   "tope": "",
+   "desde": null,
+   "hasta": "2027-10-01",
+   "url": "https://www.clarochile.cl/personas/servicios/claro-club/?beneficio=6ae9e8a739a79206901f42f4",
+   "imagen": "https://clarofanspromo.clarochile.cl/files/1793714409867L.jpg",
+   "regiones": []
+  },
+  {
+   "id": "6ae3688639a79206901f42e7",
+   "comercio": "Doggo",
+   "titulo": "20% Dcto. en Doggo",
+   "pct": 20,
+   "detalle": "¡Disfruta un 20% de descuento en Doggo y Catgo en la tienda online con Claro Club! ¿Cómo obtener tu beneficio? Haz clic en \"Obtener cupón\". Encuentra tu código en la sección Mis cupones. Ingresa a www.doggochile.cl y realiza tu compra. Ingresa el código antes de finalizar tu compra y disfruta tu descuento. Condiciones Válido hasta el 30 de abril de 2027. Beneficio exclusivo para clientes Claro. Válido únicamente en la tienda online de Doggo y Catgo. No aplica para las marcas Asta P, Asta G y Asta M. Descuento no acumulable con otras promociones o descuentos. Sitio: https://doggochile.cl/",
+   "categoria": "mascotas",
+   "subcategoria": "Tiempo Libre",
+   "dias": [],
+   "modalidad": [
+    "online"
+   ],
+   "medio": "Clientes VTR / Claro (cupón en Claro Club)",
+   "tope": "",
+   "desde": null,
+   "hasta": "2027-04-30",
+   "url": "https://www.clarochile.cl/personas/servicios/claro-club/?beneficio=6ae3688639a79206901f42e7",
+   "imagen": "https://clarofanspromo.clarochile.cl/files/1793288378458L.png",
+   "regiones": []
+  },
+  {
+   "id": "6ae252f486f8ac06833fce23",
+   "comercio": "Dogin",
+   "titulo": "20% Dcto. en Dogin",
+   "pct": 20,
+   "detalle": "¡Disfruta un 20% de descuento en Dogin con Claro Club! Obtén 20% de descuento en tu compra, con un tope de $20.000 de descuento, en la tienda online de Dogin. ¿Cómo obtener tu beneficio? Haz clic en \"Obtener cupón\". Encuentra tu código en la sección Mis cupones. Ingresa a www.dogin.cl y realiza tu compra. Ingresa el código antes de finalizar tu compra y disfruta tu descuento. Condiciones Válido hasta el 30 de abril de 2027. Beneficio exclusivo para clientes Claro. Válido únicamente en la tienda online de Dogin. Tope máximo de descuento: $20.000. Máximo 1 uso por cliente al mes. Descuento no a…",
+   "categoria": "mascotas",
+   "subcategoria": "Tiempo Libre",
+   "dias": [],
+   "modalidad": [
+    "online"
+   ],
+   "medio": "Clientes VTR / Claro (cupón en Claro Club)",
+   "tope": "tope de $20.000 de descuento, en la tienda online de Dogin",
+   "desde": null,
+   "hasta": "2027-04-30",
+   "url": "https://www.clarochile.cl/personas/servicios/claro-club/?beneficio=6ae252f486f8ac06833fce23",
+   "imagen": "https://clarofanspromo.clarochile.cl/files/1793217286906L.png",
+   "regiones": []
+  },
+  {
+   "id": "6aeb24f2f4d48606a9289682",
+   "comercio": "Mota",
+   "titulo": "15% Dcto. en Mota",
+   "pct": 15,
+   "detalle": "¡Disfruta un 15% de descuento en Mota con Claro Club! ¿Cómo obtener tu beneficio? Haz clic en “Obtener cupón”. Encuentra tu código en la sección “Mis cupones”. Realiza tu compra en una tienda Mota o en su tienda online. Ingresa o presenta el código y disfruta tu descuento. Condiciones Válido hasta el 20 de enero de 2027. Beneficio exclusivo para clientes Claro. Válido en tiendas físicas y tienda online de Mota. Descuento no acumulable con otras promociones o descuentos. Sitio: https://www.mota.cl/",
+   "categoria": "vestuario",
+   "subcategoria": "Tiendas",
+   "dias": [],
+   "modalidad": [
+    "online",
+    "presencial"
+   ],
+   "medio": "Clientes VTR / Claro (cupón en Claro Club)",
+   "tope": "",
+   "desde": null,
+   "hasta": "2027-01-20",
+   "url": "https://www.clarochile.cl/personas/servicios/claro-club/?beneficio=6aeb24f2f4d48606a9289682",
+   "imagen": "https://clarofanspromo.clarochile.cl/files/1796066467125L.jpg",
+   "regiones": []
+  },
+  {
+   "id": "6aeb3644f4d48606a928968a",
+   "comercio": "Opticas Schilling",
+   "titulo": "Hasta 20% Dcto. en Opticas Schilling",
+   "pct": 20,
+   "detalle": "¡Disfruta hasta un 20% de descuento en Ópticas Schilling con Claro Club! Obtén: 20% de descuento en la compra de lentes ópticos (armazones y cristales). 12% de descuento en lentes de contacto de laboratorios propios. 20% de descuento en lentes de sol. ¿Cómo obtener tu beneficio? Haz clic en “Obtener cupón”. Encuentra tu código en la sección “Mis cupones”. Acércate a una tienda Ópticas Schilling y realiza tu compra. Presenta el código al momento de pagar y disfruta tu descuento. Condiciones Válido hasta el 31 de diciembre de 2026. Beneficio exclusivo para clientes Claro. Válido únicamente en t…",
+   "categoria": "belleza_salud",
+   "subcategoria": "Tiendas",
+   "dias": [],
+   "modalidad": [
+    "online",
+    "presencial"
+   ],
+   "medio": "Clientes VTR / Claro (cupón en Claro Club)",
+   "tope": "",
+   "desde": null,
+   "hasta": "2026-12-31",
+   "url": "https://www.clarochile.cl/personas/servicios/claro-club/?beneficio=6aeb3644f4d48606a928968a",
+   "imagen": "https://clarofanspromo.clarochile.cl/files/1793799790409L.jpg",
+   "regiones": []
+  },
+  {
+   "id": "645bad5430092b7f7f79612d",
+   "comercio": "Rappi",
+   "titulo": "Rappi Pro: ¡Membresía gratis!",
+   "pct": null,
+   "detalle": "Con Claro Club tienes gratis la membresía Rappi Pro por 1 mes. Debes saber: Válido todos los días en Rappi App. El cupón aplica para nuevos usuarios Pro o aquellos que no han tenido la membresía en los últimos 3 meses. Máximo 1 transacción por usuario. No acumulable con otros descuentos o promociones. Válido hasta el 31 de agosto de 2026.",
+   "categoria": "comida",
+   "subcategoria": "Servicios",
+   "dias": [],
+   "modalidad": [
+    "online"
+   ],
+   "medio": "Clientes VTR / Claro (cupón en Claro Club)",
+   "tope": "",
+   "desde": null,
+   "hasta": "2026-12-31",
+   "url": "https://www.clarochile.cl/personas/servicios/claro-club/?beneficio=645bad5430092b7f7f79612d",
+   "imagen": "https://clarofanspromo.clarochile.cl/files/1787939346311L.jpg",
+   "regiones": []
+  },
+  {
+   "id": "6a569d23072bee2b5beeb0a2",
+   "comercio": "Lipigas",
+   "titulo": "Hasta 6.000 Dcto. en Lipigas",
+   "pct": null,
+   "detalle": "¡Ahorra en tu carga de gas con Claro Club! Con LipiApp MiCilindro accede a descuentos exclusivos en la compra de cilindros Lipigas: $1.000 de descuento en cilindros de 5 kg. $3.000 de descuento en cilindros de 11 kg y 11 kg Plus. $6.000 de descuento en cilindros de 45 kg. Válido hasta el 31 de diciembre de 2027, o hasta agotar el stock de 3.000 cupones para cada mes durante la vigencia de la promoción. ¿Cómo obtener tu beneficio? Haz clic en \"Obtener cupón\". Encuentra tu código en la sección Mis cupones. Descarga o ingresa a LipiApp MiCilindro. Ingresa el código al momento de realizar tu comp…",
+   "categoria": "hogar",
+   "subcategoria": "Servicios",
+   "dias": [],
+   "modalidad": [
+    "online"
+   ],
+   "medio": "Clientes VTR / Claro (cupón en Claro Club)",
+   "tope": "",
+   "desde": null,
+   "hasta": "2026-12-31",
+   "url": "https://www.clarochile.cl/personas/servicios/claro-club/?beneficio=6a569d23072bee2b5beeb0a2",
+   "imagen": "https://clarofanspromo.clarochile.cl/files/1788291605411L.jpg",
+   "regiones": []
+  },
+  {
+   "id": "6aeb332939a79206901f4306",
+   "comercio": "Siegen",
+   "titulo": "20% Dcto. en Siegen",
+   "pct": 20,
+   "detalle": "¡Disfruta un 20% de descuento en Siegen con Claro Club! ¿Cómo obtener tu beneficio? Haz clic en “Obtener cupón”. Encuentra tu código en la sección “Mis cupones”. Ingresa a la tienda online de Siegen y realiza tu compra. Ingresa el código antes de finalizar tu compra y disfruta tu descuento. Condiciones Válido hasta el 1 de octubre de 2027. Beneficio exclusivo para clientes Claro. Válido únicamente en la tienda online de Siegen. Descuento no acumulable con otras promociones o descuentos. Sitio: https://www.siegen.cl/",
+   "categoria": "hogar",
+   "subcategoria": "Tiendas",
+   "dias": [],
+   "modalidad": [
+    "online"
+   ],
+   "medio": "Clientes VTR / Claro (cupón en Claro Club)",
+   "tope": "",
+   "desde": null,
+   "hasta": "2027-10-01",
+   "url": "https://www.clarochile.cl/personas/servicios/claro-club/?beneficio=6aeb332939a79206901f4306",
+   "imagen": "https://clarofanspromo.clarochile.cl/files/1793798980910L.jpg",
+   "regiones": []
+  },
+  {
+   "id": "6aeb873586f8ac06833fce46",
+   "comercio": "Viajes el Corte Inglés",
+   "titulo": "El Corte Inglés: Hasta $350.000",
+   "pct": null,
+   "detalle": "¡Viaja con hasta $350.000 de descuento en Viajes El Corte Inglés con Claro Club! Disfruta descuentos exclusivos en viajes: $350.000 de descuento en Circuitos Europa y Destinos Lejanos, excepto Turquía, para compras superiores a $3.900.000. $100.000 de descuento en Paquetes Caribe de la Campaña Verano, para compras superiores a $2.500.000. ¿Cómo obtener tu beneficio? Haz clic en “Obtener cupón”. Encuentra tu código en la sección “Mis cupones”. Contacta a un ejecutivo de Viajes El Corte Inglés y envíale tu código para solicitar el descuento. Teléfono: 600 6000 100 Condiciones Válido hasta el 31…",
+   "categoria": "viajes",
+   "subcategoria": "Tiendas",
+   "dias": [],
+   "modalidad": [
+    "online"
+   ],
+   "medio": "Clientes VTR / Claro (cupón en Claro Club)",
+   "tope": "",
+   "desde": null,
+   "hasta": "2026-12-31",
+   "url": "https://www.clarochile.cl/personas/servicios/claro-club/?beneficio=6aeb873586f8ac06833fce46",
+   "imagen": "https://clarofanspromo.clarochile.cl/files/1793820553607L.jpg",
+   "regiones": []
+  },
+  {
+   "id": "6b102ec362c67a5bbcdf6c49",
+   "comercio": "Laura Pausini Wolrd Tour",
+   "titulo": "Laura Pausini: 20% Dcto.",
+   "pct": 20,
+   "detalle": "Disfruta de su concierto con un 20% de descuento en tus entradas. ¡Vive esta experiencia y canta tus canciones favoritas! ¿Cómo obtener tu beneficio? Haz clic en “Obtener cupón”. Encuentra tu código en “Mis cupones”. Ingresa a Puntoticket y selecciona tus entradas para Laura Pausini. Ingresa tu código antes de finalizar la compra y disfruta tu descuento. Condiciones: Exclusivo para clientes Claro. Válido para compras en Puntoticket. Máximo 2 códigos por cliente y 2 entradas por código. No acumulable con otras promociones o descuentos. Sujeto a stock disponible. Disponible desde el 4 de diciem…",
+   "categoria": "entretencion",
+   "subcategoria": "Grandes Beneficios",
+   "dias": [],
+   "modalidad": [
+    "online"
+   ],
+   "medio": "Clientes VTR / Claro (cupón en Claro Club)",
+   "tope": "",
+   "desde": null,
+   "hasta": "2026-12-09",
+   "url": "https://www.clarochile.cl/personas/servicios/claro-club/?beneficio=6b102ec362c67a5bbcdf6c49",
+   "imagen": "https://clarofanspromo.clarochile.cl/files/1796236318727L.jpg",
+   "regiones": []
+  },
+  {
+   "id": "631754384e9953fa707998ab",
+   "comercio": "Farmacias Ahumada",
+   "titulo": "20% Dcto. en Farmacias Ahumada",
+   "pct": 20,
+   "detalle": "Con Claro Club tienes un 20% de descuento en Farmacias Ahumada SPA y en compras realizadas a través de www.farmaciasahumada.cl Cómo obtener el beneficio: 1. Solicita tu código de descuento haciendo clic en “Obtener Cupón”. 2. Encuentra tu código en la sección “Mis Cupones”. 3. Presenta o ingresa el código al momento de pagar. Debes saber: • Máximo 1 uso por cliente al mes. • Tope máximo de descuento de $5.000. • No acumulable con otros descuentos ni promociones. • Beneficio válido hasta el 31 de diciembre de 2026 Requisito único: • Estar inscrito en el programa Ahumada Contigo.",
+   "categoria": "belleza_salud",
+   "subcategoria": "Belleza",
+   "dias": [],
+   "modalidad": [
+    "online"
+   ],
+   "medio": "Clientes VTR / Claro (cupón en Claro Club)",
+   "tope": "",
+   "desde": null,
+   "hasta": "2026-12-31",
+   "url": "https://www.clarochile.cl/personas/servicios/claro-club/?beneficio=631754384e9953fa707998ab",
+   "imagen": "https://clarofanspromo.clarochile.cl/files/1787938480803L.jpg",
+   "regiones": []
+  },
+  {
+   "id": "6ae2404586f8ac06833fce19",
+   "comercio": "Super Zoo",
+   "titulo": "Hasta 20% Dcto. en Super Zoo",
+   "pct": 20,
+   "detalle": "Disfruta hasta 20% de descuento en la tienda online de SuperZoo 20% de descuento en tu primera compra 10% de descuento en alimento de marcas exclusivas ¿Cómo obtener tu beneficio? Haz clic en \"Obtener cupón\". Encuentra tu código en la sección Mis cupones. Ingresa a www.superzoo.cl y realiza tu compra. Ingresa tu código antes de finalizar tu compra y disfruta tu descuento. Condiciones Válido hasta el 1 de octubre de 2027. Beneficio exclusivo para clientes Claro. Válido únicamente en la tienda online de SuperZoo. Descuento no acumulable con otras promociones o descuentos. Sitio: https://www.sup…",
+   "categoria": "mascotas",
+   "subcategoria": "Tiempo Libre",
+   "dias": [],
+   "modalidad": [
+    "online"
+   ],
+   "medio": "Clientes VTR / Claro (cupón en Claro Club)",
+   "tope": "",
+   "desde": null,
+   "hasta": "2027-10-01",
+   "url": "https://www.clarochile.cl/personas/servicios/claro-club/?beneficio=6ae2404586f8ac06833fce19",
+   "imagen": "https://clarofanspromo.clarochile.cl/files/1793212522428L.png",
+   "regiones": []
+  },
+  {
+   "id": "610da1fa2a46524b42568934",
+   "comercio": "Cineplanet",
+   "titulo": "Combo por $5.500 en Cineplanet",
+   "pct": null,
+   "detalle": "¡Lleva tu Combo Claro por sólo $5.500! Cómo obtener el beneficio: 1. Solicita tu código de descuento pinchando \"Obtener Cupón\" 2. Encuentra el código en el banner MIS CUPONES. 3. Ingresa el código el comprar en www.cineplanet.cl o preséntalo al momento de pagar en caja presencialmente. Incluye 1 Popcorn Mediano + 1 Botella de Bebida/Agua 600cc. Obtén tu código promocional y preséntalo en confitería al momento de la compra. Debes saber: No acumulable con otras promociones. Promoción exclusiva para clientes Claro. Promoción válida hasta el 31 de diciembre 2026 Sitio: https://www.cineplanet.cl/",
+   "categoria": "entretencion",
+   "subcategoria": "Entretención",
+   "dias": [],
+   "modalidad": [
+    "online",
+    "presencial"
+   ],
+   "medio": "Clientes VTR / Claro (cupón en Claro Club)",
+   "tope": "",
+   "desde": null,
+   "hasta": "2026-12-31",
+   "url": "https://www.clarochile.cl/personas/servicios/claro-club/?beneficio=610da1fa2a46524b42568934",
+   "imagen": "https://clarofanspromo.clarochile.cl/files/1787938422520L.jpg",
+   "regiones": []
+  },
+  {
+   "id": "6aeb416b303fc3068207df0e",
+   "comercio": "Revesderecho",
+   "titulo": "20% Dcto. en Revesderecho",
+   "pct": 20,
+   "detalle": "¡Disfruta hasta un 20% de descuento en Revesderecho con Claro Club! Obtén: 20% de descuento de lunes a miércoles para clientes Claro, en tiendas físicas y en revesderecho.com. ¿Cómo obtener tu beneficio? Haz clic en “Obtener cupón”. Encuentra tu código en la sección “Mis cupones”. Realiza tu compra en una tienda Revesderecho o en revesderecho.com. Ingresa o presenta el código correspondiente y disfruta tu descuento. Condiciones Válido hasta el 30 de abril de 2027. Beneficio exclusivo para clientes Claro. Válido de lunes a miércoles en tiendas físicas y en revesderecho.com. No aplica para comp…",
+   "categoria": "vestuario",
+   "subcategoria": "Tiendas",
+   "dias": [
+    1,
+    2,
+    3
+   ],
+   "modalidad": [
+    "online",
+    "presencial"
+   ],
+   "medio": "Clientes VTR / Claro (cupón en Claro Club)",
+   "tope": "",
+   "desde": null,
+   "hasta": "2027-04-30",
+   "url": "https://www.clarochile.cl/personas/servicios/claro-club/?beneficio=6aeb416b303fc3068207df0e",
+   "imagen": "https://clarofanspromo.clarochile.cl/files/1795636221786L.jpg",
+   "regiones": []
+  },
+  {
+   "id": "651d65628fef3d5b815abfd8",
+   "comercio": "Petrizzio",
+   "titulo": "20% Dcto. en Petrizzio",
+   "pct": 20,
+   "detalle": "Con Claro Club tienes un 20% de descuento en www.petrizzio.cl todos los días ✨ ¿Cómo obtener este beneficio? 1. Solicita tu código de descuento haciendo clic en “Obtener Cupón”. 2. Encuentra tu código en la sección “Mis Cupones”. 3. Ingresa el código al momento de pagar en www.petrizzio.cl Condiciones: Válido únicamente en www.petrizzio.cl No acumulable con otros descuentos, promociones ni Cyber Day. Beneficio válido hasta el 31 de diciembre de 2026.",
+   "categoria": "belleza_salud",
+   "subcategoria": "Belleza",
+   "dias": [],
+   "modalidad": [
+    "online"
+   ],
+   "medio": "Clientes VTR / Claro (cupón en Claro Club)",
+   "tope": "",
+   "desde": null,
+   "hasta": "2026-12-31",
+   "url": "https://www.clarochile.cl/personas/servicios/claro-club/?beneficio=651d65628fef3d5b815abfd8",
+   "imagen": "https://clarofanspromo.clarochile.cl/files/1787939437228L.jpg",
+   "regiones": []
+  },
+  {
+   "id": "6a04d94c62a69fd61c70bd1c",
+   "comercio": "Nowas Cantina",
+   "titulo": "Nowa's Cantina: Hasta 20% Dcto.",
+   "pct": 20,
+   "detalle": "Hasta 20% Dcto. en productos seleccionados 1- Beneficio After Office Disfruta un 20% de descuento en coctelería clásica en Nowa’s Cantina. No aplica para coctelería de autor. 2- Menú Empresa Club Claro a $9.490 Accede a este valor preferencial por persona en menú empresa. Incluye: Entrada Fondo Bebestible (bebida, limonada, pisco sour, copa de vino o schop Heineken) Cafetería El menú cambia semanalmente manteniendo siempre la estructura de menú completo. 3. Beneficio Cumpleaños Club Claro Celebra tu cumpleaños en Nowa’s Cantina y recibe 2 regalos extra a elección: • 2 porciones de Papas Tres…",
+   "categoria": "comida",
+   "subcategoria": "Gastronomía",
+   "dias": [],
+   "modalidad": [
+    "online",
+    "presencial"
+   ],
+   "medio": "Clientes VTR / Claro (cupón en Claro Club)",
+   "tope": "",
+   "desde": null,
+   "hasta": "2026-12-31",
+   "url": "https://www.clarochile.cl/personas/servicios/claro-club/?beneficio=6a04d94c62a69fd61c70bd1c",
+   "imagen": "https://clarofanspromo.clarochile.cl/files/1788195343449L.jpg",
+   "regiones": []
+  },
+  {
+   "id": "69e240d137b1bbd946d4ac3b",
+   "comercio": "Melt Pizzas",
+   "titulo": "$6.000 Dcto. en Melt Pizzas",
+   "pct": null,
+   "detalle": "Con Claro Club tienes $6.000 de descuento en compras sobre $16.000 todos los jueves o hasta agotar stock. Condiciones: -Exclusivo para clientes Club Claro. -Para canjear tu cupón, ingresa a tu App Mi Claro o a claroclub.cl y dirígete a la sección Club Claro / Melt Pizzas. -Válido solo en Melt App o en Meltpizzas.com. - Excluye productos de la categoría Promos, Holy Cheese y precios promocionales. Valido hasta el 31 de Diciembre 2026.",
+   "categoria": "comida",
+   "subcategoria": "Gastronomía",
+   "dias": [
+    4
+   ],
+   "modalidad": [
+    "online"
+   ],
+   "medio": "Clientes VTR / Claro (cupón en Claro Club)",
+   "tope": "",
+   "desde": null,
+   "hasta": "2026-12-31",
+   "url": "https://www.clarochile.cl/personas/servicios/claro-club/?beneficio=69e240d137b1bbd946d4ac3b",
+   "imagen": "https://clarofanspromo.clarochile.cl/files/1787938862928L.jpg",
+   "regiones": []
+  },
+  {
+   "id": "61a4d79903a2cd8de1947f47",
+   "comercio": "Everton",
+   "titulo": "50% Dcto. en Everton",
+   "pct": 50,
+   "detalle": "Con Claro Club apoya a Everton, tu equipo favorito, con un 50% de descuento en entradas para todos los partidos de local. Cómo obtener el beneficio: Solicita tu código promocional haciendo clic en “Obtener cupón”. Encuentra tu código en la sección “Mis Cupones”. Ingresa el código al momento de comprar tu entrada en www.tiendaeverton.cl Ubicación: Estadio Sausalito. Debes saber: Válido para un código de descuento por cliente, por partido. Compra máxima de una entrada por código. Stock limitado de 200 entradas con descuento por partido. Beneficio válido para Sector Andes, Galería Cerro y Galerí…",
+   "categoria": "entretencion",
+   "subcategoria": "Entretención",
+   "dias": [],
+   "modalidad": [
+    "online",
+    "presencial"
+   ],
+   "medio": "Clientes VTR / Claro (cupón en Claro Club)",
+   "tope": "",
+   "desde": null,
+   "hasta": "2026-12-31",
+   "url": "https://www.clarochile.cl/personas/servicios/claro-club/?beneficio=61a4d79903a2cd8de1947f47",
+   "imagen": "https://clarofanspromo.clarochile.cl/files/1791461271768L.jpg",
+   "regiones": []
+  },
+  {
+   "id": "6ae24e20303fc3068207dee0",
+   "comercio": "Pet Home",
+   "titulo": "20% Dcto. en Pet Home",
+   "pct": 20,
+   "detalle": "¡Disfruta un 20% de descuento en accesorios en tienda online de Pet Home con Claro Club! ¿Cómo obtener tu beneficio? Haz clic en \"Obtener cupón\". Encuentra tu código en la sección Mis cupones. Ingresa a www.pethome.cl y realiza tu compra. Condiciones El beneficio aplica en accesorios de paseo, ropa, juguetes y productos de descanso, como arneses, collares, correas, camas, casas, pelotas, peluches y más. Válido hasta el 31 de diciembre de 2026. Beneficio exclusivo para clientes Claro. Válido únicamente en la tienda online de Pet Home. No aplica en productos de remate, packs, rascadores, produc…",
+   "categoria": "mascotas",
+   "subcategoria": "Tiempo Libre",
+   "dias": [],
+   "modalidad": [
+    "online"
+   ],
+   "medio": "Clientes VTR / Claro (cupón en Claro Club)",
+   "tope": "",
+   "desde": null,
+   "hasta": "2026-12-31",
+   "url": "https://www.clarochile.cl/personas/servicios/claro-club/?beneficio=6ae24e20303fc3068207dee0",
+   "imagen": "https://clarofanspromo.clarochile.cl/files/1793216129024L.jpg",
+   "regiones": []
+  },
+  {
+   "id": "6a73b4186fcb125584dc29c3",
+   "comercio": "Incantum",
+   "titulo": "20% Dcto. en Incantum",
+   "pct": 20,
+   "detalle": "Disfruta de 20% de descuento en toda la carta de comidas y coctelería clásica y otras promociones Mecánica de canje: Descarga tu cupón desde la App Mi Claro o en claroclub.cl y preséntalo al momento de pagar en el restaurante. Condiciones: Menú Empresa A: Entrada + Fondo + Bebida + Café por $12.990 (lunes a viernes, horario de almuerzo). Menú Empresa B: Entrada + Fondo + Bebida + Sour, schop o copa de vino + Café por $14.990 (lunes a viernes, horario de almuerzo). 20% de descuento en toda la carta de comidas y coctelería clásica. El descuento sobre la carta no aplica sobre promociones vigente…",
+   "categoria": "comida",
+   "subcategoria": "Gastronomía",
+   "dias": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "modalidad": [
+    "online",
+    "presencial"
+   ],
+   "medio": "Clientes VTR / Claro (cupón en Claro Club)",
+   "tope": "",
+   "desde": null,
+   "hasta": "2026-12-31",
+   "url": "https://www.clarochile.cl/personas/servicios/claro-club/?beneficio=6a73b4186fcb125584dc29c3",
+   "imagen": "https://clarofanspromo.clarochile.cl/files/1788291489411L.jpg",
+   "regiones": []
+  },
+  {
+   "id": "6ae389ef303fc3068207def1",
+   "comercio": "Laika Mascotas",
+   "titulo": "20% Dcto. en Laika Mascotas",
+   "pct": 20,
+   "detalle": "¡Disfruta un 20% de descuento en tiendas físicas Laika Mascotas con Claro Club! ¿Cómo obtener tu beneficio? Haz clic en \"Obtener cupón\". Encuentra tu código en la sección Mis cupones. Acércate a una tienda física de Laika Mascotas y realiza tu compra. Presenta el código al momento de pagar y disfruta tu descuento. Condiciones Válido hasta el 31 de diciembre de 2026. Beneficio exclusivo para clientes Claro. Válido únicamente en tiendas físicas de Laika Mascotas. Descuento no acumulable con otras promociones o descuentos. Sitio: https://laikamascotas.cl/",
+   "categoria": "mascotas",
+   "subcategoria": "Tiempo Libre",
+   "dias": [],
+   "modalidad": [
+    "online",
+    "presencial"
+   ],
+   "medio": "Clientes VTR / Claro (cupón en Claro Club)",
+   "tope": "",
+   "desde": null,
+   "hasta": "2026-12-31",
+   "url": "https://www.clarochile.cl/personas/servicios/claro-club/?beneficio=6ae389ef303fc3068207def1",
+   "imagen": "https://clarofanspromo.clarochile.cl/files/1793296941255L.png",
+   "regiones": []
+  },
+  {
+   "id": "6b086c83bbb43dd7d56945bc",
+   "comercio": "All Pet",
+   "titulo": "20% Dcto. en All Pet",
+   "pct": 20,
+   "detalle": "Disfruta de un 20% de descuento en tu primera compra en la tienda online de All Pet. ¿Cómo obtener tu beneficio? 1. Haz clic en “Obtener cupón”. 2. Encuentra tu código en la sección “Mis cupones”. 3. Ingresa a la tienda online de All Pet y realiza tu compra. 4. Ingresa tu código antes de finalizar la compra y disfruta tu descuento. Condiciones - Beneficio exclusivo para clientes Claro. - Válido únicamente en la tienda online de All Pet. - Descuento exclusivo para la primera compra. - No acumulable con otras promociones o descuentos. - Válido hasta el 31 de diciembre de 2027. Sitio: https://pe…",
+   "categoria": "mascotas",
+   "subcategoria": "Tiempo Libre",
+   "dias": [],
+   "modalidad": [
+    "online"
+   ],
+   "medio": "Clientes VTR / Claro (cupón en Claro Club)",
+   "tope": "",
+   "desde": null,
+   "hasta": "2027-12-31",
+   "url": "https://www.clarochile.cl/personas/servicios/claro-club/?beneficio=6b086c83bbb43dd7d56945bc",
+   "imagen": "https://clarofanspromo.clarochile.cl/files/1795714231345L.jpg",
+   "regiones": []
+  },
+  {
+   "id": "698f52c041ef39e034674291",
+   "comercio": "Rappi",
+   "titulo": "50% Dcto. 1ra compra en Rappi",
+   "pct": 50,
+   "detalle": "Con Claro Club tienes 50% Dcto. En tu primera compra. Debes saber: Válido todos los días en Rappi App. Solo Usuarios nuevos, 1 uso por usuario Mínimo de compra: $12.000 Tope descuento: $6.500 Válido hasta el 31 de diciembre de 2026",
+   "categoria": "comida",
+   "subcategoria": "Servicios",
+   "dias": [],
+   "modalidad": [
+    "online"
+   ],
+   "medio": "Clientes VTR / Claro (cupón en Claro Club)",
+   "tope": "Tope descuento: $6.500",
+   "desde": null,
+   "hasta": "2026-12-31",
+   "url": "https://www.clarochile.cl/personas/servicios/claro-club/?beneficio=698f52c041ef39e034674291",
+   "imagen": "https://clarofanspromo.clarochile.cl/files/1787939992478L.jpg",
+   "regiones": []
+  },
+  {
+   "id": "685ee2b37697edd31e2e12c1",
+   "comercio": "Natura",
+   "titulo": "20% Dcto. en Natura",
+   "pct": 20,
+   "detalle": "Con Claro Club tienes un 20% descuento adicional todos los días en natura.cl y App Natura. Cómo obtener el beneficio: 1. Solicita tu código de descuento pinchando \"Obtener Cupón\" 2. Encuentra el código en el banner MIS CUPONES. 3. Y al momento de pagar ingresa el código solicitado anteriormente. Condiciones: Válido en Natura.cl y App Natura. No aplica a consultor/a de Belleza. Excluye Bothanica, Outlet, Biome, Lanzamientos, línea Creer para Ver y bolsas. Válido para 1 uso mensual Tope $30.000 de descuento Beneficio no incluye costo de despacho Descuento acumulable con otros descuentos o promo…",
+   "categoria": "belleza_salud",
+   "subcategoria": "Belleza",
+   "dias": [],
+   "modalidad": [
+    "online"
+   ],
+   "medio": "Clientes VTR / Claro (cupón en Claro Club)",
+   "tope": "Tope $30.000 de descuento",
+   "desde": null,
+   "hasta": "2026-12-31",
+   "url": "https://www.clarochile.cl/personas/servicios/claro-club/?beneficio=685ee2b37697edd31e2e12c1",
+   "imagen": "https://clarofanspromo.clarochile.cl/files/1787939937013L.jpg",
+   "regiones": []
+  },
+  {
+   "id": "6a739da441e10eb94deb1c0e",
+   "comercio": "Tost",
+   "titulo": "10% Dcto. adicional en Tost",
+   "pct": 10,
+   "detalle": "¡Disfruta de Tost con un beneficio exclusivo de Claro Club! Ahora, por ser cliente Claro, obtén un 10% de descuento en Tost.cl, acumulable a las ofertas vigentes, con un tope de $5.000 por compra. ¿Cómo canjear tu beneficio? Descarga tu cupón desde la App Mi Claro o claroclub.cl. Ingresa el código antes de finalizar tu compra en Tost.cl. ¡Disfruta tu descuento! Condiciones: Exclusivo para clientes Claro. Descuento acumulable con ofertas vigentes. Tope de descuento: $5.000 por compra. No incluye costo de despacho. No válido durante campañas Cyber. Válido hasta el 31 de diciembre de 2026. Sitio…",
+   "categoria": "otros",
+   "subcategoria": "Tiendas",
+   "dias": [],
+   "modalidad": [
+    "online"
+   ],
+   "medio": "Clientes VTR / Claro (cupón en Claro Club)",
+   "tope": "tope de $5.000 por compra",
+   "desde": null,
+   "hasta": "2026-12-31",
+   "url": "https://www.clarochile.cl/personas/servicios/claro-club/?beneficio=6a739da441e10eb94deb1c0e",
+   "imagen": "https://clarofanspromo.clarochile.cl/files/1788293294520L.jpg",
+   "regiones": []
+  },
+  {
+   "id": "6a31c2d641e10eb94deb1bb0",
+   "comercio": "Santa Rita Experiencia",
+   "titulo": "Santa Rita Tours: 15% Dcto.",
+   "pct": 15,
+   "detalle": "15% de descuento en Tours Clásico y Premium. Términos y condiciones: Beneficio exclusivo para clientes de Claro. Promoción válida hasta el 31 de diciembre de 2026 o hasta agotar stock de cupones disponibles. Válido únicamente para compras realizadas en el sitio web oficial de la marca. Descuento del 15% aplicable sobre el valor vigente de los Tours Clásico y Premium. Beneficio no acumulable con otras promociones, descuentos, ofertas, cupones o convenios vigentes. Costos de traslado u otros servicios adicionales no incluidos en la experiencia serán de cargo del cliente. La marca se reserva el…",
+   "categoria": "entretencion",
+   "subcategoria": "Entretención",
+   "dias": [],
+   "modalidad": [
+    "online"
+   ],
+   "medio": "Clientes VTR / Claro (cupón en Claro Club)",
+   "tope": "",
+   "desde": null,
+   "hasta": "2026-12-31",
+   "url": "https://www.clarochile.cl/personas/servicios/claro-club/?beneficio=6a31c2d641e10eb94deb1bb0",
+   "imagen": "https://clarofanspromo.clarochile.cl/files/1791310309060L.jpg",
+   "regiones": []
+  },
+  {
+   "id": "67ffd44f10b8e907e3f04a72",
+   "comercio": "Flixbus",
+   "titulo": "15% Dcto. en Flixbus",
+   "pct": 15,
+   "detalle": "Con Claro Club tienes un 15% Dcto. En pasajes todos los días. Condiciones: Válido solo en compra de pasajes por la App Flixbus Válido para todos los destinos y viajar todos los días para cualquier tramo de la red de FlixBus. Los códigos de descuento no se pueden combinar entre sí, no se pueden dividir, no se pueden reembolsar, no se pueden convertir en otros productos y no se pueden transferir ni vender. Solo se puede introducir un código de descuento durante una sola transacción de compra. Preguntas frecuentes y condiciones generales en https://www.flixbus.cl/ No acumulable con otros descuen…",
+   "categoria": "viajes",
+   "subcategoria": "Servicios",
+   "dias": [],
+   "modalidad": [
+    "online"
+   ],
+   "medio": "Clientes VTR / Claro (cupón en Claro Club)",
+   "tope": "",
+   "desde": null,
+   "hasta": "2026-12-31",
+   "url": "https://www.clarochile.cl/personas/servicios/claro-club/?beneficio=67ffd44f10b8e907e3f04a72",
+   "imagen": "https://clarofanspromo.clarochile.cl/files/1787939889238L.jpg",
+   "regiones": []
+  },
+  {
+   "id": "6a6a5134072bee2b5beeb0bb",
+   "comercio": "Tur.com",
+   "titulo": "15% Dcto. en Tur.com",
+   "pct": 15,
+   "detalle": "15% de descuento en TUR.com Planifica tu próxima aventura con TUR.com y obtén un 15% de descuento, con un tope de $20.000, en una amplia selección de experiencias. ¿Cómo canjear tu beneficio? Descarga tu cupón desde la App Mi Claro o en claroclub.cl. Ingresa al sitio de TUR.com a través del enlace de la promoción. Aplica tu código al momento de la compra y disfruta el descuento. Términos y condiciones Beneficio exclusivo para clientes Claro. Descuento de 15%, con un tope de $20.000 por compra. Válido hasta el 31 de diciembre de 2026. Aplica a todo el marketplace, excepto entradas a Parques Na…",
+   "categoria": "viajes",
+   "subcategoria": "Servicios",
+   "dias": [],
+   "modalidad": [
+    "online"
+   ],
+   "medio": "Clientes VTR / Claro (cupón en Claro Club)",
+   "tope": "tope de $20.000, en una amplia selección de experiencias",
+   "desde": null,
+   "hasta": "2026-12-31",
+   "url": "https://www.clarochile.cl/personas/servicios/claro-club/?beneficio=6a6a5134072bee2b5beeb0bb",
+   "imagen": "https://clarofanspromo.clarochile.cl/files/1785354534849L.jpg",
+   "regiones": []
+  },
+  {
+   "id": "6ad0dc76f4d48606a9289660",
+   "comercio": "Smartfit",
+   "titulo": "Smarfit: Plan Black a $29.990",
+   "pct": null,
+   "detalle": "Obtén inscripción gratis y accede al Plan Black por $29.900 mensuales en Smart Fit. ¿Cómo obtener tu beneficio? Ingresa a la App Claro Club. Descarga tu cupón de beneficio. Acércate a un club Smart Fit y presenta tu cupón al momento de la inscripción. Activa tu beneficio y comienza a disfrutar tu entrenamiento. Condiciones Vigencia: Válido hasta el 31 de diciembre de 2026. Beneficio exclusivo para clientes Claro. Inscripción gratis, valor referencial $29.900. Plan Black por $29.900 mensuales durante 12 meses, precio lista $34.900 mensuales. Valor de matrícula anual: $26.800. Beneficio extensi…",
+   "categoria": "belleza_salud",
+   "subcategoria": "Belleza",
+   "dias": [],
+   "modalidad": [],
+   "medio": "Clientes VTR / Claro (cupón en Claro Club)",
+   "tope": "",
+   "desde": null,
+   "hasta": "2026-12-31",
+   "url": "https://www.clarochile.cl/personas/servicios/claro-club/?beneficio=6ad0dc76f4d48606a9289660",
+   "imagen": "https://clarofanspromo.clarochile.cl/files/1792073019755L.jpg",
+   "regiones": []
+  },
+  {
+   "id": "6aeb73b6303fc3068207df15",
+   "comercio": "Termas Panimavida",
+   "titulo": "15% Dcto. en Termas Panimavida",
+   "pct": 15,
+   "detalle": "Código: PANIMAVIDACLARO. ¡Disfruta hasta un 15% de descuento en Termas Panimávida con Claro Club! Disfruta de descuentos en servicios con estadía y servicios por el día, según temporada y día de la semana. ¿Cómo obtener tu beneficio? Haz clic en “Obtener cupón”. Encuentra tu código en la sección “Mis cupones”. Acércate a Termas Panimávida y presenta el código PANIMAVIDACLARO al momento de pagar. Condiciones Válido hasta el 31 de diciembre de 2026. Beneficio exclusivo para clientes Claro. Servicios con estadía: Temporada baja: 10% de descuento viernes y sábado, y 15% de domingo a jueves. Tempo…",
+   "categoria": "viajes",
+   "subcategoria": "Tiendas",
+   "dias": [],
+   "modalidad": [
+    "online",
+    "presencial"
+   ],
+   "medio": "Clientes VTR / Claro (cupón en Claro Club)",
+   "tope": "",
+   "desde": null,
+   "hasta": "2026-12-31",
+   "url": "https://www.clarochile.cl/personas/servicios/claro-club/?beneficio=6aeb73b6303fc3068207df15",
+   "imagen": "https://clarofanspromo.clarochile.cl/files/1793819930700L.jpg",
+   "regiones": []
+  },
+  {
+   "id": "62cc27c8803e65164d04e153",
+   "comercio": "Yukids",
+   "titulo": "25% Dcto. en Yukids",
+   "pct": 25,
+   "detalle": "Con Claro Club tienes un 25% Dcto. En la entrada de lunes a viernes. Cómo obtener el beneficio: 1. Solicita tu código de descuento pinchando \"Obtener Cupón\" 2. Encuentra el código en el banner MIS CUPONES. 3. Y al momento de pagar en caja presenta el código solicitado anteriormente. Condiciones: Válido en los 40 minutos de juego de Lunes a Viernes No acumulable con otros descuentos o promociones. Descuento exclusivamente de manera presencial. Descuento válido hasta el 31 de diciembre del 2026. Sitio: https://www.yukids.cl/yukids/",
+   "categoria": "entretencion",
+   "subcategoria": "Entretención",
+   "dias": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "modalidad": [
+    "online",
+    "presencial"
+   ],
+   "medio": "Clientes VTR / Claro (cupón en Claro Club)",
+   "tope": "",
+   "desde": null,
+   "hasta": "2026-12-31",
+   "url": "https://www.clarochile.cl/personas/servicios/claro-club/?beneficio=62cc27c8803e65164d04e153",
+   "imagen": "https://clarofanspromo.clarochile.cl/files/1788290134356L.jpg",
+   "regiones": []
+  },
+  {
+   "id": "62cc8132032ce5d2e7ec77ac",
+   "comercio": "Coney Park",
+   "titulo": "¡Carga tu tarjeta! en Coney Park",
+   "pct": null,
+   "detalle": "Con Claro Club, carga tu tarjeta con $15.000 y te regalamos el doble de lunes a viernes. Cómo obtener el beneficio: 1. Solicita tu código de descuento pinchando \"Obtener Cupón\" 2. Encuentra el código en el banner \"Mis cupones\" 3. Y al momento de pagar en caja presenta el código solicitado anteriormente. Condiciones: Válido en los 40 minutos de lunes a viernes. No acumulable con otros descuentos o promociones. Descuento exclusivo para compras presenciales. Descuento válido hasta el 31 de diciembre del 2026. Sitio: https://coneypark.cl/",
+   "categoria": "entretencion",
+   "subcategoria": "Entretención",
+   "dias": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "modalidad": [
+    "online",
+    "presencial"
+   ],
+   "medio": "Clientes VTR / Claro (cupón en Claro Club)",
+   "tope": "",
+   "desde": null,
+   "hasta": "2026-12-31",
+   "url": "https://www.clarochile.cl/personas/servicios/claro-club/?beneficio=62cc8132032ce5d2e7ec77ac",
+   "imagen": "https://clarofanspromo.clarochile.cl/files/1788881126869L.jpg",
+   "regiones": []
+  },
+  {
+   "id": "69fa1917fa586299b11bc0bc",
+   "comercio": "Ok Parking Express",
+   "titulo": "25% Dcto. en Ok Parking Express",
+   "pct": 25,
+   "detalle": "Viaja tranquilo y deja tu auto en buenas manos. Con Claro Club obtén un 25% de descuento en estacionamiento para viajeros en el Aeropuerto de Santiago (Pudahuel) con OK Parking. ¿Cómo usar tu beneficio? 1. Haz clic en “Obtener Cupón” 2. Encuentra tu código en MIS CUPONES 3. Ingresa el código al momento de hacer tu reserva Condiciones 1. Servicio exclusivo para estacionamiento de viajeros en Aeropuerto de Santiago 2. No acumulable con otras promociones o descuentos 3. Sujeto a disponibilidad Válido hasta el 31 de diciembre de 2026 Sitio: https://www.okparking.cl/",
+   "categoria": "auto",
+   "subcategoria": "Servicios",
+   "dias": [],
+   "modalidad": [
+    "online"
+   ],
+   "medio": "Clientes VTR / Claro (cupón en Claro Club)",
+   "tope": "",
+   "desde": null,
+   "hasta": "2026-12-31",
+   "url": "https://www.clarochile.cl/personas/servicios/claro-club/?beneficio=69fa1917fa586299b11bc0bc",
+   "imagen": "https://clarofanspromo.clarochile.cl/files/1788291549290L.jpg",
+   "regiones": []
+  },
+  {
+   "id": "62cc85aa803e65164d04e15a",
+   "comercio": "Coney Jump",
+   "titulo": "20% Dcto. en Coney Jump",
+   "pct": 20,
+   "detalle": "Con Claro Club tienes un 20% de descuento en la compra de entrada de Lunes a Viernes. Cómo obtener el beneficio: 1. Solicita tu código de descuento pinchando \"Obtener Cupón\" 2. Encuentra el código en el banner MIS CUPONES. 3. Y al momento de pagar en caja presenta el código solicitado anteriormente. Condiciones: Válido en los 40 minutos de juego de Lunes a Viernes. No acumulable con otros descuentos o promociones. Descuento exclusivo para compras presenciales. Descuento válido hasta el 31 de diciembre del 2026. Sitio: https://www.yukids.cl/coneyjump/",
+   "categoria": "entretencion",
+   "subcategoria": "Entretención",
+   "dias": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "modalidad": [
+    "online",
+    "presencial"
+   ],
+   "medio": "Clientes VTR / Claro (cupón en Claro Club)",
+   "tope": "",
+   "desde": null,
+   "hasta": "2026-12-31",
+   "url": "https://www.clarochile.cl/personas/servicios/claro-club/?beneficio=62cc85aa803e65164d04e15a",
+   "imagen": "https://clarofanspromo.clarochile.cl/files/1788881186594L.jpg",
+   "regiones": []
+  },
+  {
+   "id": "6aeba2f186f8ac06833fce4a",
+   "comercio": "31 Minutos",
+   "titulo": "15% Dcto. en 31 Minutos",
+   "pct": 15,
+   "detalle": "Disfruta de un 15% de descuento en tus entradas para el concierto 31 Minutos – Radio Guaripolo Tour en Claro Arena. ¿Cómo obtener tu beneficio? Haz clic en “Obtener cupón”. Encuentra tu código en la sección “Mis cupones”. Ingresa a Puntoticket y selecciona tus entradas para 31 Minutos – Radio Guaripolo Tour. Ingresa el código antes de finalizar tu compra y disfruta tu descuento. Condiciones Exclusivo para clientes Claro. Válido para compras realizadas en Puntoticket. Máximo 6 entradas por código. Sujeto a stock disponible. Válido hasta agotar stock de 1.500 entradas. Descuento no acumulable c…",
+   "categoria": "entretencion",
+   "subcategoria": "Grandes Beneficios",
+   "dias": [],
+   "modalidad": [
+    "online"
+   ],
+   "medio": "Clientes VTR / Claro (cupón en Claro Club)",
+   "tope": "",
+   "desde": null,
+   "hasta": "2026-12-20",
+   "url": "https://www.clarochile.cl/personas/servicios/claro-club/?beneficio=6aeba2f186f8ac06833fce4a",
+   "imagen": "https://clarofanspromo.clarochile.cl/files/1793827582180L.jpg",
+   "regiones": []
+  },
+  {
+   "id": "6ad0ed7986f8ac06833fce07",
+   "comercio": "Head",
+   "titulo": "15% Dcto. en Head",
+   "pct": 15,
+   "detalle": "15% de descuento en tus compras online en Head y Calú Bags en tienda online ¿Cómo obtener tu descuento? Ingresa a la App Claro Club. Descarga tu cupón de descuento. Ingresa a headchile.com o calubags.com. Agrega tus productos al carrito de compra. Ingresa el código del cupón antes de finalizar tu compra. El descuento se aplicará al total de tu compra. Condiciones Beneficio exclusivo para clientes Claro. 15% de descuento en compras realizadas en las tiendas online participantes. Válido en headchile.com y calubags.com. Descuento no acumulable con otras promociones vigentes. Válido hasta el 10 d…",
+   "categoria": "vestuario",
+   "subcategoria": "Tiendas",
+   "dias": [],
+   "modalidad": [
+    "online"
+   ],
+   "medio": "Clientes VTR / Claro (cupón en Claro Club)",
+   "tope": "",
+   "desde": null,
+   "hasta": "2027-08-10",
+   "url": "https://www.clarochile.cl/personas/servicios/claro-club/?beneficio=6ad0ed7986f8ac06833fce07",
+   "imagen": "https://clarofanspromo.clarochile.cl/files/1792077218926L.jpg",
+   "regiones": []
+  },
+  {
+   "id": "6a31be237bf92593ea1d839d",
+   "comercio": "Caramel",
+   "titulo": "15% Dcto. en Caramel",
+   "pct": 15,
+   "detalle": "Disfruta de 15% de descuento en el total de compras online en www.caramel.cl Términos y condiciones: Beneficio exclusivo para clientes de Claro. Promoción válida hasta el 31 de diciembre de 2026 o hasta agotar stock de cupones disponibles. Válido únicamente para compras realizadas en el sitio web oficial de la marca. Descuento aplicable sobre el precio vigente de los productos participantes. Excluye la categoría Pide Express. Beneficio no acumulable con otras promociones, descuentos, ofertas, cupones o convenios vigentes. Costos de despacho u otros servicios adicionales, si correspondieran, n…",
+   "categoria": "vestuario",
+   "subcategoria": "Tiendas",
+   "dias": [],
+   "modalidad": [
+    "online"
+   ],
+   "medio": "Clientes VTR / Claro (cupón en Claro Club)",
+   "tope": "",
+   "desde": null,
+   "hasta": "2026-12-31",
+   "url": "https://www.clarochile.cl/personas/servicios/claro-club/?beneficio=6a31be237bf92593ea1d839d",
+   "imagen": "https://clarofanspromo.clarochile.cl/files/1787939491823L.jpg",
+   "regiones": []
+  },
+  {
+   "id": "6a31c09b7bf92593ea1d839f",
+   "comercio": "Santa Rita Online",
+   "titulo": "Santa Rita: $5.000 Dcto.",
+   "pct": null,
+   "detalle": "Aprovecha tu beneficio exclusivo con los mejores vinos de Santa Rita Beneficio: $5.000 de descuento adicional sobre los descuentos vigentes en Santa Rita Online. Términos y condiciones: Beneficio exclusivo para clientes de Claro. Promoción válida hasta el 31 de diciembre de 2026 o hasta agotar stock de cupones disponibles. Válido únicamente para compras realizadas en el sitio web oficial de la marca. Descuento de $5.000 adicional sobre los descuentos vigentes en el sitio web. Beneficio no válido durante eventos organizados por la Cámara de Comercio, incluyendo Cyber y otras campañas similares…",
+   "categoria": "comida",
+   "subcategoria": "Tiendas",
+   "dias": [],
+   "modalidad": [
+    "online"
+   ],
+   "medio": "Clientes VTR / Claro (cupón en Claro Club)",
+   "tope": "",
+   "desde": null,
+   "hasta": "2026-12-31",
+   "url": "https://www.clarochile.cl/personas/servicios/claro-club/?beneficio=6a31c09b7bf92593ea1d839f",
+   "imagen": "https://clarofanspromo.clarochile.cl/files/1788970006530L.jpg",
+   "regiones": []
+  },
+  {
+   "id": "61d4961dacec6bc984d65c2e",
+   "comercio": "Cineplanet",
+   "titulo": "Entradas 2D a $3.300 en Cineplanet",
+   "pct": null,
+   "detalle": "Entradas 2D a $3.300 con Claro Club Cómo obtener el beneficio: 1. Solicita tu código de descuento pinchando \"Obtener Cupón\" 2. Encuentra el código en el banner MIS CUPONES. 3. Ingresa el código el comprar en www.cineplanet.cl o preséntalo al momento de pagar en caja presencialmente. Entradas 2D: $3.300 Beneficio exclusivo para clientes Claro personas naturales, válido hasta el 31 de diciembre del 2026. El beneficio consiste en otorgar un código a través de la App Mi Claro, para obtener un precio exclusivo en entradas 2D. Válido en todos los Cineplanet del país. Sujeto a restricción impuesto p…",
+   "categoria": "entretencion",
+   "subcategoria": "Grandes Beneficios",
+   "dias": [],
+   "modalidad": [
+    "online",
+    "presencial"
+   ],
+   "medio": "Clientes VTR / Claro (cupón en Claro Club)",
+   "tope": "",
+   "desde": null,
+   "hasta": "2026-12-31",
+   "url": "https://www.clarochile.cl/personas/servicios/claro-club/?beneficio=61d4961dacec6bc984d65c2e",
+   "imagen": "https://clarofanspromo.clarochile.cl/files/1787938803876L.jpg",
+   "regiones": []
+  }
+ ]
+}

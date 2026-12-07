@@ -1,5 +1,5 @@
 // Red primero: si hay conexión se usa lo último publicado; sin conexión, la copia guardada.
-const VERSION = 'desc-v1';
+const VERSION = 'desc-v2';
 const ARCHIVOS = ['./', 'index.html', 'style.css', 'app.js', 'data.json', 'manifest.json', 'icon-192.png'];
 
 self.addEventListener('install', e => {

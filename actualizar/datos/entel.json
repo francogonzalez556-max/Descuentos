@@ -1,0 +1,1930 @@
+{
+ "fuente": "entel",
+ "nombre": "Club Entel",
+ "actualizado": "2026-12-07T16:56:29",
+ "items": [
+  {
+   "id": "dunkin",
+   "comercio": "Dunkin",
+   "titulo": "30% descuento Todos los jueves",
+   "pct": 30,
+   "detalle": "30% de dcto. todos los jueves — Descuento Jueves 1. 30% de descuento todos los jueves en el total de la boleta. 2. Descuento válido para compras presenciales indicando código antes de pagar. 3. No acumulable con otras promociones. 4. No válido para promoción de caja 24 Donuts y 24 Donuts más bebida de 1,5 L. 5. No aplica para productos de Merchandising como botellas, tazones, mugs y otros elementos retail; café en grano y bebidas enlatadas y/o embotelladas. 6. Valido hasta el 31-12-2026",
+   "categoria": "comida",
+   "subcategoria": "Comida",
+   "dias": [
+    4
+   ],
+   "modalidad": [
+    "presencial"
+   ],
+   "medio": "Clientes Entel (cupón en App Entel)",
+   "tope": "",
+   "desde": null,
+   "hasta": "2026-12-31",
+   "url": "https://www.entel.cl/beneficios/descuentos/dunkin",
+   "imagen": "https://entel.cdn.modyo.com/uploads/4db6396f-2542-4cb8-8563-ac3451fd1ba6/original/Card_General_12_.png",
+   "regiones": []
+  },
+  {
+   "id": "papa-johns",
+   "comercio": "Papa Johns",
+   "titulo": "25% de dcto. en el total de tu boleta",
+   "pct": 25,
+   "detalle": "Promo 25% dcto 1. Válido de lunes a viernes online, app y tiendas. 2. Compra Mínima $15.000 3. No aplica en combos ni promociones. 4. Válido para opción de delivery o retiro en local. 5. No aplica en Lanzamientos e Innovaciones. 6. Descuento válido desde el 02/01/2026 hasta el 31/12/2026",
+   "categoria": "comida",
+   "subcategoria": "Comida",
+   "dias": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "modalidad": [
+    "online",
+    "presencial"
+   ],
+   "medio": "Clientes Entel (cupón en App Entel)",
+   "tope": "",
+   "desde": "2026-01-02",
+   "hasta": "2026-12-31",
+   "url": "https://www.entel.cl/beneficios/descuentos/papa-johns",
+   "imagen": "https://entel.cdn.modyo.com/uploads/faf67552-c51b-4bf9-9b09-fc4bb1127c61/original/_Card_General.png",
+   "regiones": []
+  },
+  {
+   "id": "castano",
+   "comercio": "Castaño",
+   "titulo": "Berlín a $100 al comprar un café mediano",
+   "pct": 40,
+   "detalle": "Desde 1933 como hecho en casa — Sandwich + Bebida de 350ml a $2.700 : Todos los días. Pagando con Entel Visa $2.200 | Muffin + Café mediano a $2.800 : Todos los días. Pagando con Entel Visa $2.300 | 40% dcto. : En panadería para personas mayores de 70 años | Berlín a $100: por la compra de un café mediano. De lunes a viernes. — Sándwich + Bebida de 350ml: 1. Con tarjeta Entel Visa, descuento adicional de $500. 2. Aplica para un sándwich y una bebida de 350ml 3. Sándwiches: Crocata Aliado, Crocata huevo tocino, Crocata salame queso, Crocata jamón de pavo queso fresco, Crocata mix queso fresco…",
+   "categoria": "comida",
+   "subcategoria": "Comida",
+   "dias": [],
+   "modalidad": [
+    "presencial"
+   ],
+   "medio": "Clientes Entel (cupón en App Entel)",
+   "tope": "",
+   "desde": null,
+   "hasta": "2026-12-31",
+   "url": "https://www.entel.cl/beneficios/descuentos/castano",
+   "imagen": "https://entel.cdn.modyo.com/uploads/4f276556-a28c-4044-9be8-e47744366605/original/Card_General_22_.png",
+   "regiones": []
+  },
+  {
+   "id": "starbucks",
+   "comercio": "Starbucks",
+   "titulo": "30% descuento todos los martes y miércoles",
+   "pct": 30,
+   "detalle": "30% bebidas: 1) Descuento valido para bebidas preparadas en barra, en todas las tiendas starbucks excepto las del aeropuerto. 2) Desuento no apliacará para otros productos como jugos prensados, jugos naturales, aguas minerales o alimentos. 3) El beneficio se hará efectivo siempre y cuando el cliente Entel muestre el mensaje de la mecanica propio del beneficio y entre el codigo que ahí se indica al momento de cancelar la cuenta 4) Máximo 4 bebeidas por cupón 5) Válido hasta el 31/12/2026",
+   "categoria": "comida",
+   "subcategoria": "Comida",
+   "dias": [
+    2,
+    3
+   ],
+   "modalidad": [
+    "presencial"
+   ],
+   "medio": "Clientes Entel (cupón en App Entel)",
+   "tope": "",
+   "desde": null,
+   "hasta": "2026-12-31",
+   "url": "https://www.entel.cl/beneficios/descuentos/starbucks",
+   "imagen": "https://entel.cdn.modyo.com/uploads/71bb34a2-4808-455f-96d5-03ce0c2161f6/original/imagenes_5_.webp",
+   "regiones": []
+  },
+  {
+   "id": "burger-king",
+   "comercio": "Burger King",
+   "titulo": "25% dcto los días miércoles",
+   "pct": 25,
+   "detalle": "1. Descuento válido en el total de tu compra todos los miércoles. 2. Válido presentando el cupón de la app Entel directamente en locales Burger King y Auto King 3. Aplica en compra de productos desde $3.000. 4. Tope máximo de descuento por transacción: $15.000 5. No aplica en compras con delivery. 6. No aplia sobre otras promociones y/o descuentos. 7. No aplica en compras en tótems y app.",
+   "categoria": "comida",
+   "subcategoria": "Comida",
+   "dias": [
+    3
+   ],
+   "modalidad": [
+    "online",
+    "presencial"
+   ],
+   "medio": "Clientes Entel (cupón en App Entel)",
+   "tope": "",
+   "desde": null,
+   "hasta": null,
+   "url": "https://www.entel.cl/beneficios/descuentos/burger-king",
+   "imagen": "https://entel.cdn.modyo.com/uploads/624d5bad-6bb7-4b7d-aa3b-d63d14c4489e/original/Card_General_2_.webp",
+   "regiones": []
+  },
+  {
+   "id": "justburger",
+   "comercio": "Just Burger",
+   "titulo": "25% dcto. lunes, martes, jueves y domingo",
+   "pct": 25,
+   "detalle": "25% dcto. Lunes, martes, jueves y domingo. — 25% de dcto 1. Descuento aplica en locales Just Burger y Compra web https://www.justburger.cl/ 2. 25% Dcto en el total de la compra 3. No aplica con otras promociones. 4. Promoción sujeta a stock de Just Burger. 5. Válido hasta el 31/12/2025",
+   "categoria": "comida",
+   "subcategoria": "Comida",
+   "dias": [
+    1,
+    2,
+    4,
+    7
+   ],
+   "modalidad": [
+    "online",
+    "presencial"
+   ],
+   "medio": "Clientes Entel (cupón en App Entel)",
+   "tope": "",
+   "desde": null,
+   "hasta": "2025-12-31",
+   "url": "https://www.entel.cl/beneficios/descuentos/justburger",
+   "imagen": "https://entel.cdn.modyo.com/uploads/037bd5ef-a61b-44c8-8f65-cf540aae1357/original/Card_General_17_.png",
+   "regiones": []
+  },
+  {
+   "id": "entrelagos",
+   "comercio": "Entrelagos",
+   "titulo": "15% de dcto. en compras realizadas de manera online",
+   "pct": 15,
+   "detalle": "15% descuento Exclusivo Clientes Entel — 1. Promoción válida hasta el 31 de diciembre de 2026. 2. Máximo 1 descarga por día, para todos los clientes Entel. 3. Exclusivo para compras online. 4. No acumulable con otras promociones.",
+   "categoria": "comida",
+   "subcategoria": "Comida",
+   "dias": [],
+   "modalidad": [
+    "online"
+   ],
+   "medio": "Clientes Entel (cupón en App Entel)",
+   "tope": "",
+   "desde": null,
+   "hasta": "2026-12-31",
+   "url": "https://www.entel.cl/beneficios/descuentos/entrelagos",
+   "imagen": "https://entel.cdn.modyo.com/uploads/2a559cdb-359d-41c2-8e94-1e850d5bf42e/original/caluga-entrelagos.png",
+   "regiones": []
+  },
+  {
+   "id": "juanmaestro",
+   "comercio": "Juan Maestro",
+   "titulo": "30% Descuento en todo el menú solo los jueves",
+   "pct": 30,
+   "detalle": "1. Válido sólo los días jueves 2. Descuento aplica para todo menu. 3. Exclusivo presencial. 4. No acumulable con otras ofertas y/o promociones. 5. Beneficio válido hasta el 30/06/2026",
+   "categoria": "comida",
+   "subcategoria": "Comida",
+   "dias": [
+    4
+   ],
+   "modalidad": [
+    "presencial"
+   ],
+   "medio": "Clientes Entel (cupón en App Entel)",
+   "tope": "",
+   "desde": null,
+   "hasta": "2026-06-30",
+   "url": "https://www.entel.cl/beneficios/descuentos/juanmaestro",
+   "imagen": "https://entel.cdn.modyo.com/uploads/1781df84-a876-47e7-ac79-41451f9028a0/original/caluga-juan-maestro.webp",
+   "regiones": []
+  },
+  {
+   "id": "franchute",
+   "comercio": "Franchute",
+   "titulo": "35% de descuento en la barra los días lunes y martes",
+   "pct": 35,
+   "detalle": "35% descuento en la barra El Franchute los lunes y martes — 1. No aplica con otras promociones. 2. Descuento válido para categorías de Mocktails, Cocktails Clásicos, Cocktails de Autor, Spritz, Cervezas Schop y Vinos 3. Descuento NO aplicará para otros productos como Bebidas, Aguas Minerales, Jugos Naturales, Cervezas en botellines, ni Destilados Premium. 4. Descuento no aplica sobre la propina 5. Promoción sujeta a stock del local 6. Descuento exclusivo presencial. 7. El beneficio se hará efectivo para el titular, siempre y cuando el cliente Entel muestre el mensaje de la mecánica propia del…",
+   "categoria": "comida",
+   "subcategoria": "Comida",
+   "dias": [
+    1,
+    2
+   ],
+   "modalidad": [
+    "presencial"
+   ],
+   "medio": "Clientes Entel (cupón en App Entel)",
+   "tope": "",
+   "desde": null,
+   "hasta": "2026-12-31",
+   "url": "https://www.entel.cl/beneficios/descuentos/franchute",
+   "imagen": "https://entel.cdn.modyo.com/uploads/ae00ec46-20ab-450f-b80e-075a13ee0b4c/original/card_ppl_franchute.png",
+   "regiones": []
+  },
+  {
+   "id": "vina-aromo",
+   "comercio": "Viña Aromo",
+   "titulo": "30% dcto. online en aromostore.cl",
+   "pct": 30,
+   "detalle": "30% dcto. en sitio web aromostore.cl — 1. Descuento no acumulable con otras promociones 2. Descuento únicamente válido en la web de Viña Aromo",
+   "categoria": "comida",
+   "subcategoria": "Comida",
+   "dias": [],
+   "modalidad": [
+    "online"
+   ],
+   "medio": "Clientes Entel (cupón en App Entel)",
+   "tope": "",
+   "desde": null,
+   "hasta": null,
+   "url": "https://www.entel.cl/beneficios/descuentos/vina-aromo",
+   "imagen": "https://entel.cdn.modyo.com/uploads/30269bfd-1ca4-48bb-af67-cb8c8d57a216/original/card_general_59_.webp",
+   "regiones": []
+  },
+  {
+   "id": "green-lab",
+   "comercio": "Green Lab",
+   "titulo": "15% dcto de sábado a miércoles",
+   "pct": 15,
+   "detalle": "15% descuento de sábado a miércoles — 1. Promoción válida de sábado a miércoles. 2. Cada cupón permite el descuento para 2 personas, es decir el titular + 1 persona. 3. Descuento válido para compras online y presenciales en los locales adheridos: - Green Lab Viña: 8 Norte 404 - Green Lab Las Condes: Cerro el Plomo 5931 - Green Lab Vitacura: Pio XI 1615 4. No acumulable con otras promociones.",
+   "categoria": "comida",
+   "subcategoria": "Comida",
+   "dias": [
+    1,
+    2,
+    3,
+    6,
+    7
+   ],
+   "modalidad": [
+    "online",
+    "presencial"
+   ],
+   "medio": "Clientes Entel (cupón en App Entel)",
+   "tope": "",
+   "desde": null,
+   "hasta": null,
+   "url": "https://www.entel.cl/beneficios/descuentos/green-lab",
+   "imagen": "https://entel.cdn.modyo.com/uploads/b07889ac-b7d9-4689-8bf1-bb528e00336f/original/caluga-greenlab.png",
+   "regiones": []
+  },
+  {
+   "id": "doggis",
+   "comercio": "Doggis",
+   "titulo": "30% dcto en todo el menú solo los miércoles",
+   "pct": 30,
+   "detalle": "1. Válido sólo los días miércoles 2. Descuento aplica para todo menu. 3. Exclusivo presencial. 4. No acumulable con otras ofertas y/o promociones. 5. Beneficio válido hasta el 30/06/2026",
+   "categoria": "comida",
+   "subcategoria": "Comida",
+   "dias": [
+    3
+   ],
+   "modalidad": [
+    "presencial"
+   ],
+   "medio": "Clientes Entel (cupón en App Entel)",
+   "tope": "",
+   "desde": null,
+   "hasta": "2026-06-30",
+   "url": "https://www.entel.cl/beneficios/descuentos/doggis",
+   "imagen": "https://entel.cdn.modyo.com/uploads/da8d22e5-2c2f-4aeb-a181-3054d2f34985/original/caluga-doggis.png",
+   "regiones": []
+  },
+  {
+   "id": "tommybeans",
+   "comercio": "Tommy Beans",
+   "titulo": "30% descuento en todo el menú solo los martes",
+   "pct": 30,
+   "detalle": "1. Válido sólo los días martes 2. Descuento aplica para todo menu. 3. Exclusivo presencial. 4. No acumulable con otras ofertas y/o promociones. 5. Beneficio válido hasta el 30/06/2026",
+   "categoria": "comida",
+   "subcategoria": "Comida",
+   "dias": [
+    2
+   ],
+   "modalidad": [
+    "presencial"
+   ],
+   "medio": "Clientes Entel (cupón en App Entel)",
+   "tope": "",
+   "desde": null,
+   "hasta": "2026-06-30",
+   "url": "https://www.entel.cl/beneficios/descuentos/tommybeans",
+   "imagen": "https://entel.cdn.modyo.com/uploads/b22539c5-afd5-4b14-ae41-3d15765f2aa1/original/caluga-tommybeans.webp",
+   "regiones": []
+  },
+  {
+   "id": "biancolatte",
+   "comercio": "Biancolatte",
+   "titulo": "20% descuento en tienda",
+   "pct": 20,
+   "detalle": "1) Beneficio válido solo presentando cupón descargable Entel en tienda. 2) Un código único alfanumérico por compra. 3) Aplica únicamente al producto indicado. 4) No acumulable con otras promociones ni descuentos. 5) Promoción válida únicamente para ventas presenciales. 6) Promoción valida solo para los Jueves desde el 1 de febrero hasta el 30 de abril 2026. 7) Beneficio válido únicamente para un20% de descuento en Copa Buonissima Fruta",
+   "categoria": "comida",
+   "subcategoria": "Comida",
+   "dias": [
+    4
+   ],
+   "modalidad": [
+    "presencial"
+   ],
+   "medio": "Clientes Entel (cupón en App Entel)",
+   "tope": "",
+   "desde": "2026-02-01",
+   "hasta": "2026-04-30",
+   "url": "https://www.entel.cl/beneficios/descuentos/biancolatte",
+   "imagen": "https://entel.cdn.modyo.com/uploads/ccf5b0dc-9a5a-4049-9304-45942a135f16/original/card_general_7_.webp",
+   "regiones": []
+  },
+  {
+   "id": "yogen-fruz",
+   "comercio": "Yogen Früz",
+   "titulo": "20% descuento en tienda",
+   "pct": 20,
+   "detalle": "1) Beneficio válido solo presentando cupón descargable Entel en tienda. 2) Un código único alfanumérico por compra. 3) Aplica únicamente al producto indicado. 4) No acumulable con otras promociones ni descuentos. 5) Promoción válida únicamente para ventas presenciales. 6) Promoción valida solo para los Jueves desde el 1 de febrero hasta el 30 de abril 2026. 7) Beneficio válido únicamente para un 20% de descuento en Helado Triple",
+   "categoria": "comida",
+   "subcategoria": "Comida",
+   "dias": [
+    4
+   ],
+   "modalidad": [
+    "presencial"
+   ],
+   "medio": "Clientes Entel (cupón en App Entel)",
+   "tope": "",
+   "desde": "2026-02-01",
+   "hasta": "2026-04-30",
+   "url": "https://www.entel.cl/beneficios/descuentos/yogen-fruz",
+   "imagen": "https://entel.cdn.modyo.com/uploads/0c4137e0-528b-4934-a5a8-ba9ce470960e/original/card_general_8_.webp",
+   "regiones": []
+  },
+  {
+   "id": "barrio-chicken",
+   "comercio": "Barrio Chick en",
+   "titulo": "30% dcto. los lunes en todo el menú",
+   "pct": 30,
+   "detalle": "1. Válido sólo los días lunes. 2. Descuento aplica para todo menú de Barrio Chick’en. 3. Exclusivo presencial. 4. No acumulable con otras ofertas y/o promociones. 5. Beneficio válido hasta el 30/06/2026.",
+   "categoria": "comida",
+   "subcategoria": "Comida",
+   "dias": [
+    1
+   ],
+   "modalidad": [
+    "presencial"
+   ],
+   "medio": "Clientes Entel (cupón en App Entel)",
+   "tope": "",
+   "desde": null,
+   "hasta": "2026-06-30",
+   "url": "https://www.entel.cl/beneficios/descuentos/barrio-chicken",
+   "imagen": "https://entel.cdn.modyo.com/uploads/efc135c9-7e18-4b8c-a0ee-88e1d870191a/original/card_general_14_.webp",
+   "regiones": []
+  },
+  {
+   "id": "dominos-pizza",
+   "comercio": "Dominos Pizza",
+   "titulo": "40% dcto. los domingos con el Club Entel",
+   "pct": 40,
+   "detalle": "1. Promoción válida en Chile todos los días domingo. 2. Beneficio de 40% de descuento sobre el total de la compra en productos del menú. 3. No acumulable con otras promociones, descuentos y/o códigos. 4. Válido en todos los canales propios: presencial, call center, web y app. 5. Para acceder al beneficio, el cliente debe indicar o ingresar el código de descuento al momento de la compra. 6. Sujeto a disponibilidad de productos. 7. No canjeable por dinero ni transferible. 8. La empresa podrá modificar o finalizar la promoción en cualquier momento. 9. Activaciones especiales podrán tener condici…",
+   "categoria": "comida",
+   "subcategoria": "Comida",
+   "dias": [
+    7
+   ],
+   "modalidad": [
+    "online",
+    "presencial"
+   ],
+   "medio": "Clientes Entel (cupón en App Entel)",
+   "tope": "",
+   "desde": null,
+   "hasta": null,
+   "url": "https://www.entel.cl/beneficios/descuentos/dominos-pizza",
+   "imagen": "https://entel.cdn.modyo.com/uploads/ee477e81-7d77-41c6-9182-d637731d4e38/original/card_general_21_.webp",
+   "regiones": []
+  },
+  {
+   "id": "oakberry",
+   "comercio": "OAKBERRY",
+   "titulo": "20% dcto. los martes y miércoles con el Club Entel",
+   "pct": 20,
+   "detalle": "1. La promoción consiste en un 20% de descuento en bowls y smoothies, válido exclusivamente los días martes y miércoles. 2. Beneficio válido únicamente para compras presenciales en todas las tiendas adheridas, presentando un código de descuento único al momento de la compra. 3. Descuento con un tope máximo de $10.000 por transacción. 4. No aplica para productos de merchandising. 5. Promoción no acumulable con otras promociones, descuentos o beneficios vigentes. 6. Vigencia desde el 15 de junio hasta el 30 de septiembre de 2026. 7. Se dispondrá de 10.000 cupones únicos. Promoción válida hasta…",
+   "categoria": "comida",
+   "subcategoria": "Comida",
+   "dias": [
+    2,
+    3
+   ],
+   "modalidad": [
+    "presencial"
+   ],
+   "medio": "Clientes Entel (cupón en App Entel)",
+   "tope": "tope máximo de $10.000 por transacción",
+   "desde": "2026-06-15",
+   "hasta": "2026-09-30",
+   "url": "https://www.entel.cl/beneficios/descuentos/oakberry",
+   "imagen": "https://entel.cdn.modyo.com/uploads/e9635680-24dc-4782-bf8f-6be884a08258/original/card_general_45_.webp",
+   "regiones": []
+  },
+  {
+   "id": "tarragona",
+   "comercio": "Tarragona",
+   "titulo": "30% dcto. los martes en el total de la boleta",
+   "pct": 30,
+   "detalle": "Descuentos no acumulables con otras promociones, ofertas, combos, menús promocionales y/o convenios vigentes, tales como Promos Crack y Días Full Descuentos. El descuento no podrá aplicarse sobre productos o promociones que ya cuenten con un precio promocional o un beneficio asociado. Promoción exclusiva para compras realizadas en forma presencial, presentando el código de descuento en caja al momento de pagar. Beneficio no válido en kioscos de autoatención ni para compras realizadas mediante servicios de delivery. No aplica para compras con factura. Beneficio válido únicamente para compras c…",
+   "categoria": "comida",
+   "subcategoria": "Comida",
+   "dias": [
+    2
+   ],
+   "modalidad": [
+    "online",
+    "presencial"
+   ],
+   "medio": "Clientes Entel (cupón en App Entel)",
+   "tope": "",
+   "desde": null,
+   "hasta": null,
+   "url": "https://www.entel.cl/beneficios/descuentos/tarragona",
+   "imagen": "https://entel.cdn.modyo.com/uploads/fcc53bc0-d6f6-43ae-87a0-115a4865a024/original/Card_General_9_.webp",
+   "regiones": []
+  },
+  {
+   "id": "roof-burger",
+   "comercio": "Roof Burger",
+   "titulo": "25% dcto en el total de tu boleta lunes y jueves",
+   "pct": 25,
+   "detalle": "Disfruta descuentos lunes, jueves y domingos — 20% de dcto 1. Cupón 20% dcto en el total de la cuenta el día domingo 2. No acumulable con otras promociones 3. Solo para consumo o retiro en el local 25% de dcto 1. Cupón 25% dcto en el total de la cuenta los días Lunes y Jueves 2. No acumulable con otras promociones 3. Solo para consumo o retiro en el local",
+   "categoria": "comida",
+   "subcategoria": "Comida",
+   "dias": [
+    1,
+    4
+   ],
+   "modalidad": [
+    "presencial"
+   ],
+   "medio": "Clientes Entel (cupón en App Entel)",
+   "tope": "",
+   "desde": null,
+   "hasta": null,
+   "url": "https://www.entel.cl/beneficios/descuentos/roof-burger",
+   "imagen": "https://entel.cdn.modyo.com/uploads/a74f3181-4a1a-4533-9d84-ada894a76865/original/card_general_48_.webp",
+   "regiones": []
+  },
+  {
+   "id": "cafe-rosa",
+   "comercio": "El Café Rosa",
+   "titulo": "25% dcto en el total de tu boleta lunes, martes y jueves",
+   "pct": 25,
+   "detalle": "Descuentos lunes, martes, jueves y domingos — 25% dcto.: en el total de tu cuenta lunes, martes y jueves | 15% dcto.: en el total de tu cuenta los domingos — 25% de dcto cupón 25% de dscto en total de la cuenta lunes, martes y jueves ambos no acumulable con otras promociones solo para consumo o retiro en local 15% de dcto cupón 15% de dscto en total de la cuenta domingos ambos no acumulable con otras promociones solo para consumo o retiro en local",
+   "categoria": "comida",
+   "subcategoria": "Comida",
+   "dias": [
+    1,
+    2,
+    4
+   ],
+   "modalidad": [
+    "presencial"
+   ],
+   "medio": "Clientes Entel (cupón en App Entel)",
+   "tope": "",
+   "desde": null,
+   "hasta": null,
+   "url": "https://www.entel.cl/beneficios/descuentos/cafe-rosa",
+   "imagen": "https://entel.cdn.modyo.com/uploads/481d5411-24a3-4f5c-b8ec-84471c24d555/original/card_general_49_.webp",
+   "regiones": []
+  },
+  {
+   "id": "central-55",
+   "comercio": "Central 55",
+   "titulo": "20% dcto. en el total de tu boleta martes, miércoles y domingos",
+   "pct": 20,
+   "detalle": "20% dcto 1. 20% dscto lunes, martes y domingo 2. no acumulable con otras promociones 3. solo para consumo en el local",
+   "categoria": "comida",
+   "subcategoria": "Comida",
+   "dias": [
+    2,
+    3,
+    7
+   ],
+   "modalidad": [
+    "presencial"
+   ],
+   "medio": "Clientes Entel (cupón en App Entel)",
+   "tope": "",
+   "desde": null,
+   "hasta": null,
+   "url": "https://www.entel.cl/beneficios/descuentos/central-55",
+   "imagen": "https://entel.cdn.modyo.com/uploads/3667ec03-13d5-4c12-bf63-dc49021db072/original/card_general_50_.webp",
+   "regiones": []
+  },
+  {
+   "id": "yogurt-life",
+   "comercio": "Yogurt Life",
+   "titulo": "25% dcto. en el total de tu boleta lunes, martes y miércoles",
+   "pct": 25,
+   "detalle": "25% dcto. lunes, martes y miércoles — 1. Cada RUT titular (dueño de la línea) podrá descargar dos cupones por beneficio durante la vigencia de la promoción. 2. El beneficio consiste en un 25% de descuento en Yogurt Life. 3. Beneficio válido los días lunes, martes y miércoles. 4. Beneficio válido exclusivamente para compras presenciales en los locales adheridos de Yogurt Life. 5. Beneficio no acumulable con otras promociones, descuentos u ofertas vigentes. 5. Beneficio sujeto a disponibilidad y a los términos y condiciones de Yogurt Life.",
+   "categoria": "comida",
+   "subcategoria": "Comida",
+   "dias": [
+    1,
+    2,
+    3
+   ],
+   "modalidad": [
+    "presencial"
+   ],
+   "medio": "Clientes Entel (cupón en App Entel)",
+   "tope": "",
+   "desde": null,
+   "hasta": null,
+   "url": "https://www.entel.cl/beneficios/descuentos/yogurt-life",
+   "imagen": "https://entel.cdn.modyo.com/uploads/c10f438c-f37a-4922-97ff-3fa16b322409/original/card_general_52_.webp",
+   "regiones": []
+  },
+  {
+   "id": "vina-montgras",
+   "comercio": "Viña MontGras",
+   "titulo": "15% dcto. en enoturimo y 20% dcto. en compras online",
+   "pct": 15,
+   "detalle": "15% dcto. en enoturismo y 20% en tienda online — 20% dcto 1. Beneficio exclusivo para socios Club Entel. 2. Descuento no acumulable con otras promociones, descuentos o convenios vigentes. 3. Sujeto a disponibilidad de stock y cupos, según corresponda. 4. No aplica sobre costos de despacho. 15% dcto 1. Beneficio exclusivo para socios Club Entel. 2. Descuento no acumulable con otras promociones, descuentos o convenios vigentes. 3. Sujeto a disponibilidad de stock y cupos, según corresponda. 4. No aplica sobre costos de despacho.",
+   "categoria": "comida",
+   "subcategoria": "Comida",
+   "dias": [],
+   "modalidad": [
+    "online"
+   ],
+   "medio": "Clientes Entel (cupón en App Entel)",
+   "tope": "",
+   "desde": null,
+   "hasta": null,
+   "url": "https://www.entel.cl/beneficios/descuentos/vina-montgras",
+   "imagen": "https://entel.cdn.modyo.com/uploads/05fe1ebb-0f6f-4167-b8f8-72a6708ee168/original/card_general_56_.webp",
+   "regiones": []
+  },
+  {
+   "id": "majestic",
+   "comercio": "Majestic",
+   "titulo": "25% dcto. en la carta, todos los días.",
+   "pct": 25,
+   "detalle": "1. 25% de descuento en el total de la cuenta en Majestic 2. Válido todos los días de la semana, de lunes a domingo 3. Beneficio válido exclusivamente de forma presencial en el local de Majestic, Vitacura 4. El beneficio se hará efectivo presentando el código descargado desde la App Entel al momento de pagar",
+   "categoria": "comida",
+   "subcategoria": "Comida",
+   "dias": [],
+   "modalidad": [
+    "presencial"
+   ],
+   "medio": "Clientes Entel (cupón en App Entel)",
+   "tope": "",
+   "desde": null,
+   "hasta": null,
+   "url": "https://www.entel.cl/beneficios/descuentos/majestic",
+   "imagen": "https://entel.cdn.modyo.com/uploads/beaa9c93-8ee7-4efa-a8c1-569a01ea4476/original/card_general_63_.webp",
+   "regiones": []
+  },
+  {
+   "id": "la-barra-de-ccu",
+   "comercio": "La Barra de CCU",
+   "titulo": "$7.000 de dcto. En compras desde $35.000",
+   "pct": null,
+   "detalle": "1) Beneficio de $7.000 de descuento en compras realizadas en La Barra de CCU. 2) Válido para compras con un monto mínimo de $35.000. 3) Código de descuento único (quemable) y de un solo uso, descargado desde la App Entel. 4) Consulta la cobertura de despacho en https://labarra.cl/informacion-general/despacho . 5) Envío gratis desde Coquimbo hasta Concepción solo comprando por la App de La Barra, por compras desde $49.990. 6) Envío gratis para clientes nuevos usando el cupón ENVIOGRATIS, tope $4.990 dcto. 7) Válido desde el 20 de octubre de 2026 hasta el 31 de enero de 2027, o hasta agotar sto…",
+   "categoria": "comida",
+   "subcategoria": "Comida",
+   "dias": [],
+   "modalidad": [
+    "online"
+   ],
+   "medio": "Clientes Entel (cupón en App Entel)",
+   "tope": "tope $4.990 dcto",
+   "desde": "2026-10-20",
+   "hasta": "2027-01-31",
+   "url": "https://www.entel.cl/beneficios/descuentos/la-barra-de-ccu",
+   "imagen": "https://entel.cdn.modyo.com/uploads/c843403c-0e81-40bd-aa8c-d644e4e62134/original/card_general_65_.webp",
+   "regiones": []
+  },
+  {
+   "id": "grds",
+   "comercio": "GRDS",
+   "titulo": "20% dcto. durante octubre, noviembre y diciembre.",
+   "pct": 20,
+   "detalle": "1. Beneficio de 20% de descuento en GRDS 2. Válido en sucursales de la Región Metropolitana, Rancagua y Viña del Mar 3. Válido durante octubre, noviembre y diciembre de 2026 4. Válido hasta el 31 de diciembre de 2026",
+   "categoria": "comida",
+   "subcategoria": "Comida",
+   "dias": [
+    5,
+    6
+   ],
+   "modalidad": [
+    "presencial"
+   ],
+   "medio": "Clientes Entel (cupón en App Entel)",
+   "tope": "",
+   "desde": null,
+   "hasta": "2026-12-31",
+   "url": "https://www.entel.cl/beneficios/descuentos/grds",
+   "imagen": "https://entel.cdn.modyo.com/uploads/ba7ba353-2b1d-42be-ac0b-f95139ac3392/original/card_general_66_.webp",
+   "regiones": []
+  },
+  {
+   "id": "easycancha",
+   "comercio": "Easycancha",
+   "titulo": "3 meses de prueba gratis con suscripción PRIME",
+   "pct": null,
+   "detalle": "3 meses de prueba de regalo Contratando suscripción PRIME — 1. La suscripción tiene una duración de 3 meses (Periodo de prueba), luego de ese periodo, si el usuario no desactiva su renovación automática en su perfil de “PRIME”, se le realizará un cobro anual de $29.880 clp (equivalentes a una suscripción anual de Easycancha PRIME). 2. El descuento es solo para usuarios nuevos, es decir, aquellos que no han canjeado antes el descuento. 3. No acumulable con otras promociones 4. Promoción válida hasta el 31 de diciembre de 2027",
+   "categoria": "entretencion",
+   "subcategoria": "Deportes",
+   "dias": [],
+   "modalidad": [],
+   "medio": "Clientes Entel (cupón en App Entel)",
+   "tope": "",
+   "desde": null,
+   "hasta": "2027-12-31",
+   "url": "https://www.entel.cl/beneficios/descuentos/easycancha",
+   "imagen": "https://entel.cdn.modyo.com/uploads/663b47df-16b5-460f-92dd-865abab2c7c9/original/caluga-cancha.png",
+   "regiones": []
+  },
+  {
+   "id": "parques-outlife",
+   "comercio": "Parques Outlife",
+   "titulo": "Dctos. en Parques RKF El Durazno y Outlife Chamisero",
+   "pct": 20,
+   "detalle": "20% descuento En tickets diarios en los Parques RKF El Durazno y Outlife Chamisero — Aplica exclusivamente para los Parques RKF El Durazno y Outlife Chamisero. 20% de descuento en la compra de tickets diarios para los parques Durazno y Chamisero vía página web en www.outlife.cl/ticket-y-socios/ticket/ . Cada cupón descargado permite el descuento para 3 personas (titular Entel + 2 personas). No acumulable con otras promociones.",
+   "categoria": "entretencion",
+   "subcategoria": "Deportes",
+   "dias": [],
+   "modalidad": [
+    "online"
+   ],
+   "medio": "Clientes Entel (cupón en App Entel)",
+   "tope": "",
+   "desde": null,
+   "hasta": null,
+   "url": "https://www.entel.cl/beneficios/descuentos/parques-outlife",
+   "imagen": "https://entel.cdn.modyo.com/uploads/43d9a77f-ba56-490b-8285-63db4a93ab36/original/caluga-parques.png",
+   "regiones": []
+  },
+  {
+   "id": "surf-maitencillo",
+   "comercio": "Escuela de Surf Maintencillo",
+   "titulo": "Dcto. en clases y arriendo de equipo",
+   "pct": null,
+   "detalle": "Exclusivo Clientes Entel — 30% descuento: En arriendo de equipamiento | 20% descuento: En clases de surf grupales e individuales. | 30% descuento: En clases de stand-up paddle. — 30% de descuento en arriendo de equipamiento Tabla de surf principiante, día completo (8 horas). Tabla de surf avanzado todo el día (8 horas). Traje de agua, día completo (8 horas). Tabla de StandUp Paddle todo el día (8 horas). Sujeto a disponibilidad. No acumulable con otras promociones y/o descuentos. Promoción válida hasta el 31 de marzo de 2026. 20% de descuento en clases grupales Incluye equipamiento completo (…",
+   "categoria": "entretencion",
+   "subcategoria": "Deportes",
+   "dias": [],
+   "modalidad": [
+    "online"
+   ],
+   "medio": "Clientes Entel (cupón en App Entel)",
+   "tope": "",
+   "desde": null,
+   "hasta": "2026-03-31",
+   "url": "https://www.entel.cl/beneficios/descuentos/surf-maitencillo",
+   "imagen": "https://entel.cdn.modyo.com/uploads/974a2da6-ada8-4abe-8e78-1d89fe308b18/original/caluga-surf.png",
+   "regiones": []
+  },
+  {
+   "id": "belsport",
+   "comercio": "Belsport",
+   "titulo": "20% de Dcto. en Belsport",
+   "pct": 20,
+   "detalle": "20% dcto. En Belsport web y tienda — 1. 20% de descuento en tienda y web www.belsport.cl. 2. Válido todos los días. 3. No aplica descuento sobre descuentos. 4. En el caso de compras online, no incluye costo de despacho. 5. Exclusivo para registrados (es decir, deben tener una cuenta creada en www.belsport.cl). Para el uso en tienda física, deben presentar el código en caja pero igualmente registrarse en la tienda ( la URL es https://cupones.belsport.cl ). 6. Válido hasta el 31/12/2026",
+   "categoria": "vestuario",
+   "subcategoria": "Deportes",
+   "dias": [],
+   "modalidad": [
+    "online",
+    "presencial"
+   ],
+   "medio": "Clientes Entel (cupón en App Entel)",
+   "tope": "",
+   "desde": null,
+   "hasta": "2026-12-31",
+   "url": "https://www.entel.cl/beneficios/descuentos/belsport",
+   "imagen": "https://entel.cdn.modyo.com/uploads/52b1fb74-3cd5-420d-bc48-1df207b0b636/original/Card_General_6_.png",
+   "regiones": []
+  },
+  {
+   "id": "glampi",
+   "comercio": "Glampi",
+   "titulo": "Hasta 20% dcto. en Glampi y hoteles, todos los días",
+   "pct": 20,
+   "detalle": "Descuentos hasta el 20% dcto. — 20% dcto.: reserva Glampi Longotoma, todos los días | 10% dcto.: en hoteles Glampi, todos los días — 20% de descuento Válido para canjear hasta el 30 de diciembre de 2026 Válido para reservas hasta el 30 de diciembre de 2026 Sujeto a disponibilidad Descuentos sujetos a disponibilidad. No acumulable con otras promociones. 10% de descuento Válido para canjear hasta el 30 de diciembre de 2026 Válido para reservas hasta el 30 de diciembre de 2026 Sujeto a disponibilidad Descuentos sujetos a disponibilidad. No acumulable con otras promociones.",
+   "categoria": "viajes",
+   "subcategoria": "Deportes",
+   "dias": [],
+   "modalidad": [],
+   "medio": "Clientes Entel (cupón en App Entel)",
+   "tope": "",
+   "desde": null,
+   "hasta": "2026-12-30",
+   "url": "https://www.entel.cl/beneficios/descuentos/glampi",
+   "imagen": "https://entel.cdn.modyo.com/uploads/2e555cc0-e28a-474e-8621-dcf50da7547b/original/card_general_51_.webp",
+   "regiones": []
+  },
+  {
+   "id": "club-de-perros-y-gatos",
+   "comercio": "Club Perros y Gatos",
+   "titulo": "Hasta 15% dcto. en productos marca Club P&G",
+   "pct": 15,
+   "detalle": "Hasta 15% dcto. en productos Club P&G — 1. Válido para productos de la marca Club de Perros y Gatos. Para otras marcas aplica un 10% 2. No aplica sobre otros descuentos 3. Válido online y presencial",
+   "categoria": "mascotas",
+   "subcategoria": "Mascotas",
+   "dias": [],
+   "modalidad": [
+    "online",
+    "presencial"
+   ],
+   "medio": "Clientes Entel (cupón en App Entel)",
+   "tope": "",
+   "desde": null,
+   "hasta": null,
+   "url": "https://www.entel.cl/beneficios/descuentos/club-de-perros-y-gatos",
+   "imagen": "https://entel.cdn.modyo.com/uploads/c8c27ea0-5314-4ef0-a39b-d35753abea9a/original/Card_General_14_.webp",
+   "regiones": []
+  },
+  {
+   "id": "dogin",
+   "comercio": "Dogin",
+   "titulo": "20% dcto. en guardería, paseos y alojamiento de mascotas",
+   "pct": 20,
+   "detalle": "20% descuento en guardería, paseos y alojamiento de mascotas — 1.- Descuento no acumulable con otras promociones y/o descuentos. 2.- Tope de descuento: $15.000 por reserva. 3.- Válido para 1 uso mensual por usuario. 4.- Válido solo para reservas a traves de web y app Dogin. 5. Válido hasta el 31-12-2026",
+   "categoria": "mascotas",
+   "subcategoria": "Mascotas",
+   "dias": [],
+   "modalidad": [
+    "online"
+   ],
+   "medio": "Clientes Entel (cupón en App Entel)",
+   "tope": "Tope de descuento: $15.000 por reserva",
+   "desde": null,
+   "hasta": "2026-12-31",
+   "url": "https://www.entel.cl/beneficios/descuentos/dogin",
+   "imagen": "https://entel.cdn.modyo.com/uploads/404076b1-94fd-4c57-95cf-850e08b895cb/original/Card_General_20_.png",
+   "regiones": []
+  },
+  {
+   "id": "super-zoo",
+   "comercio": "Super Zoo",
+   "titulo": "Hasta 20% Dcto. en Tienda Online",
+   "pct": 20,
+   "detalle": "Tienda para mascotas física y online — 20% dcto. en primera compra en SuperZoo.cl: Todos los días | 10% dcto. marcas exclusivas en SuperZoo.cl: (Incluye alimento seco, húmedo y snacks) — 20% de descuento: 1. No acumulable con otras promociones, descuentos o cupones. 2. Descuento no aplica en costos de envíos. 3. Válido para todos los días y registrándose en el sitio superzoo.cl, iniciar sesión y luego en el carrito de compras ingresar el cupón. 4. El tope máximo de descuento de $80.000. 5. Válido del 03/02/2026 al 31/12/2026. 10% de descuento: 1. No acumulable con otras con otras promociones…",
+   "categoria": "mascotas",
+   "subcategoria": "Mascotas",
+   "dias": [],
+   "modalidad": [
+    "online"
+   ],
+   "medio": "Clientes Entel (cupón en App Entel)",
+   "tope": "",
+   "desde": "2026-02-03",
+   "hasta": "2026-12-31",
+   "url": "https://www.entel.cl/beneficios/descuentos/super-zoo",
+   "imagen": "https://entel.cdn.modyo.com/uploads/743c9064-d6bc-41a6-8068-13e3a6d06a56/original/_Card_General_3_.png",
+   "regiones": []
+  },
+  {
+   "id": "farmacia-fraccion",
+   "comercio": "Farmacia Fracción",
+   "titulo": "10% dcto. Compras online en bioequivalentes.",
+   "pct": 10,
+   "detalle": "Exclusivo Clientes Entel, Comprando en fraccion.cl — 10% descuento: En Bioequivalentes para todos los clientes. | 10% descuento: En todos los productos para clientes +70 años. | 20% descuento: En Bioequivalentes para clientes +70 años. — No acumulable con otras promociones. La promoción incluye el costo de despacho en la RM. Para otras regiones se aplica un descuento de $1.990 en el envío. Válido hasta el 31 de marzo de 2026",
+   "categoria": "belleza_salud",
+   "subcategoria": "Bienestar",
+   "dias": [],
+   "modalidad": [
+    "online"
+   ],
+   "medio": "Clientes Entel (cupón en App Entel)",
+   "tope": "",
+   "desde": null,
+   "hasta": "2026-03-31",
+   "url": "https://www.entel.cl/beneficios/descuentos/farmacia-fraccion",
+   "imagen": "https://entel.cdn.modyo.com/uploads/10f91184-2b99-4730-9859-e5f6b275fa0d/original/caluga-fraccion.png",
+   "regiones": []
+  },
+  {
+   "id": "natura",
+   "comercio": "Natura",
+   "titulo": "Descuentos todos los días online y presencial",
+   "pct": null,
+   "detalle": "20% dcto. todos los días: En productos seleccionados | 30% dcto en catálogo seleccionado: Todos los jueves — 20% de descuento Válido en natura.cl, App Natura y Tiendas Presenciales. No acumulable con otras promociones y/o descuentos. No aplica a consultor/a de Belleza. Excluye Bothanica, Outlet, bolsas, lanzamientos, línea Creer para ver y Biome. No incluye costo de despacho. Válido hasta el 31/12/2026. 30% dcto adicional Jueves 1. Válido en http://www.natura.cl/c/alianza-entel y tiendas fisicas 2. No acumulable con otras promociones y/o descuentos. 3. No aplica a consultor/a de Belleza. 4. E…",
+   "categoria": "belleza_salud",
+   "subcategoria": "Bienestar",
+   "dias": [],
+   "modalidad": [
+    "online",
+    "presencial"
+   ],
+   "medio": "Clientes Entel (cupón en App Entel)",
+   "tope": "",
+   "desde": null,
+   "hasta": "2026-12-31",
+   "url": "https://www.entel.cl/beneficios/descuentos/natura",
+   "imagen": "https://entel.cdn.modyo.com/uploads/eebbc99e-bd8f-43f4-b51d-528b167db43c/original/caluga-natura.png",
+   "regiones": []
+  },
+  {
+   "id": "farmacia-ahumada",
+   "comercio": "Farmacia Ahumada",
+   "titulo": "Descuentos en compras presenciales.",
+   "pct": null,
+   "detalle": "Exclusivo Clientes Entel — 50% descuento: Con tope de $5.000 en medicamentos genéricos para mayores de 70 años | 20% descuento: En todo Farmacias Ahumada — 50% de dcto adulto mayor 1. Beneficio de 50% de descuento en medicamentos genéricos válido para clientes vigentes de Entel cuya edad sea igual o mayor a 70 años al momento de la compra. 2. Válido hasta el 31 de diciembre de 2026 3. Cupón personal e intransferible. 4. Cupón de descuento válido para compras presenciales en farmacias de Farmacias Ahumada SpA. 5. Beneficiario deberá dar el número de cupón junto exhibir su cédula de identidad v…",
+   "categoria": "belleza_salud",
+   "subcategoria": "Bienestar",
+   "dias": [],
+   "modalidad": [
+    "online",
+    "presencial"
+   ],
+   "medio": "Clientes Entel (cupón en App Entel)",
+   "tope": "tope de $5.000 en medicamentos genéricos para mayores de 70 años",
+   "desde": null,
+   "hasta": "2026-12-31",
+   "url": "https://www.entel.cl/beneficios/descuentos/farmacia-ahumada",
+   "imagen": "https://entel.cdn.modyo.com/uploads/25948b0d-f87b-4b4d-8175-140af136572a/original/caluga-ahumada.png",
+   "regiones": []
+  },
+  {
+   "id": "beauty-plus",
+   "comercio": "Beauty Plus",
+   "titulo": "30% dcto. en todas las compras online.",
+   "pct": 30,
+   "detalle": "30% descuento Exclusivo Clientes Entel — 30% dcto 1. No acumulable con otras promociones. 2. No aplica en costos de envío. 3. Promoción válida en locales y tienda online. 4. Excluye: Excluye: Ammelie, Beauty Creations, Dr. Althea, Mixsoon, Puluk, Skin1004, Blessed Moon, Milktouch, TIR TIR, Sweet skincare y Calendario de 5. Adviento dermoKoreana.. 6. Excluye tiendas Outlet y Ripley. 7. Beneficio válido por compras sobre los $9.990. 8. Válido hasta el 31-12-2026.",
+   "categoria": "belleza_salud",
+   "subcategoria": "Bienestar",
+   "dias": [],
+   "modalidad": [
+    "online",
+    "presencial"
+   ],
+   "medio": "Clientes Entel (cupón en App Entel)",
+   "tope": "",
+   "desde": null,
+   "hasta": "2026-12-31",
+   "url": "https://www.entel.cl/beneficios/descuentos/beauty-plus",
+   "imagen": "https://entel.cdn.modyo.com/uploads/707d07ee-9585-47d6-aba4-8c2002dac72f/original/caluga-beauty.png",
+   "regiones": []
+  },
+  {
+   "id": "bodyshop",
+   "comercio": "The Body Shop",
+   "titulo": "15% Dcto. en productos The Body Shop",
+   "pct": 15,
+   "detalle": "1) Excluye sets de regalo. 2) No acumulable con otros descuentos y promociones Descuento aplica en www.thebodyshop.cl y tiendas propias (The Body Shop Parque, The Body Shop Costanera Center, The Body Shop Plaza Egaña, The Body Shop Aeropuerto, The Body Shop Plaza Los Domínicos, The Body Shop Independencia, The Body Shop Marina, The Body Shop Puerto Montt, The Body Shop Plaza Vespucio, The Body Shop Plaza El Trébol, The Body Shop Alto Las Condes, The Body Shop Plaza Norte, The Body Shop Casa Costanera, The Body Shop MUT, The Body Shop Plaza Oeste). 3) Promoción válida hasta el 31 de diciembre…",
+   "categoria": "belleza_salud",
+   "subcategoria": "Bienestar",
+   "dias": [],
+   "modalidad": [
+    "online",
+    "presencial"
+   ],
+   "medio": "Clientes Entel (cupón en App Entel)",
+   "tope": "",
+   "desde": null,
+   "hasta": "2026-12-31",
+   "url": "https://www.entel.cl/beneficios/descuentos/bodyshop",
+   "imagen": "https://entel.cdn.modyo.com/uploads/bed12772-2de1-4df7-81d3-ca9623f5f6be/original/thebody-343.png",
+   "regiones": []
+  },
+  {
+   "id": "glamco",
+   "comercio": "Glam ＆ Co",
+   "titulo": "20% de descuento de lunes a jueves en salones.",
+   "pct": 20,
+   "detalle": "20% descuento Lunes a Jueves solo salones — 1. 1 cupón por cliente por día. Válido para el titular de la cuenta. 2. Descuento válido para servicios mayores a $6.000. 3. Descuento será aplicado por servicio individual, no al total de la boleta. 4. Descuento excluye coloración prime: Inoa, Color Perfect, Color Touch, SOW, Redken e lilumina. 5. Excluye servicios uñas acrílicas,baños del gel, gel y polygel. 6. No incluye degrade ni diseños en esmaltado permanente. 7. Descuento no acumulable con otras promociones, ofertas ni convenios. 8. Válido hasta 31-12-2026.",
+   "categoria": "belleza_salud",
+   "subcategoria": "Bienestar",
+   "dias": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "modalidad": [
+    "presencial"
+   ],
+   "medio": "Clientes Entel (cupón en App Entel)",
+   "tope": "",
+   "desde": null,
+   "hasta": "2026-12-31",
+   "url": "https://www.entel.cl/beneficios/descuentos/glamco",
+   "imagen": "https://entel.cdn.modyo.com/uploads/033931c1-78fc-415c-b289-fe13fff69abd/original/caluga-glamco.png",
+   "regiones": []
+  },
+  {
+   "id": "clinica-santa-maria",
+   "comercio": "Clínica Santa María",
+   "titulo": "20% dcto. en el copago de exámenes de laboratorio",
+   "pct": 20,
+   "detalle": "30% de descuento todos los jueves en el total de la boleta. • Descuento válido para compras presenciales indicando código antes de pagar. • No acumulable con otras promociones. • No válido para promoción de caja 24 Donuts y 24 Donuts más bebida de 1,5 L. • No aplica para productos de Merchandising como botellas, tazones, mugs y otros elementos retail; café en grano y bebidas enlatadas y/o embotelladas. • Valido hasta el 31-12-2026",
+   "categoria": "belleza_salud",
+   "subcategoria": "Bienestar",
+   "dias": [],
+   "modalidad": [
+    "presencial"
+   ],
+   "medio": "Clientes Entel (cupón en App Entel)",
+   "tope": "",
+   "desde": null,
+   "hasta": "2026-12-31",
+   "url": "https://www.entel.cl/beneficios/descuentos/clinica-santa-maria",
+   "imagen": "https://entel.cdn.modyo.com/uploads/63b651f4-e8cd-4c39-bae1-b8398c1af073/original/Card_General_31_.png",
+   "regiones": []
+  },
+  {
+   "id": "savemoney",
+   "comercio": "SaveMoney",
+   "titulo": "30% dcto. en membresía SaverPlus",
+   "pct": 30,
+   "detalle": "",
+   "categoria": "belleza_salud",
+   "subcategoria": "Bienestar",
+   "dias": [
+    1
+   ],
+   "modalidad": [],
+   "medio": "Clientes Entel (cupón en App Entel)",
+   "tope": "",
+   "desde": null,
+   "hasta": null,
+   "url": "https://www.entel.cl/beneficios/descuentos/savemoney",
+   "imagen": "https://entel.cdn.modyo.com/uploads/3dc5d994-7d34-4bb7-9272-13e645a763a5/original/card_general_15_.webp",
+   "regiones": []
+  },
+  {
+   "id": "clinica-cumbre",
+   "comercio": "Clínica Cumbre",
+   "titulo": "55% dcto. en odontología, excluye laboratorios",
+   "pct": 55,
+   "detalle": "1. 55% de descuento en todas las especialidades odontológicas adheridas durante los primeros 3 meses. Desde el cuarto mes, 60% de descuento. 2. Incluye: Ortodoncia, Periodoncia, Operatoria, Rehabilitación, Cirugía, Endodoncia, Disfunción, Implantología y Odontopediatría. 3. No incluye laboratorio. 4. Beneficio no acumulable con otras promociones, descuentos o planes dentales de Clínica Dental Cumbre. 5. Descuento válido sobre precios particulares vigentes.",
+   "categoria": "belleza_salud",
+   "subcategoria": "Bienestar",
+   "dias": [],
+   "modalidad": [],
+   "medio": "Clientes Entel (cupón en App Entel)",
+   "tope": "",
+   "desde": null,
+   "hasta": null,
+   "url": "https://www.entel.cl/beneficios/descuentos/clinica-cumbre",
+   "imagen": "https://entel.cdn.modyo.com/uploads/7705faaa-782e-4670-92ac-91132e80436f/original/card_general_41_.webp",
+   "regiones": []
+  },
+  {
+   "id": "skinfit",
+   "comercio": "SkinFit",
+   "titulo": "20% dcto. en gimnasia facial y tratamientos personalizados",
+   "pct": 20,
+   "detalle": "20% de dcto en tratamientos faciales — 1. El beneficio aplica a los tratamientos Experiencia Premium, Experiencia Básica, Exosomas y HIFU. 2. Válido todos los martes en todas las sucursales de SkinFit. 3. La compra y la obtención del beneficio se realizan exclusivamente de forma presencial. 4. El cliente debe mostrar la App Entel con el código de descuento al momento de realizar el pago. 5. No acumulable con otros descuentos ni promociones.",
+   "categoria": "belleza_salud",
+   "subcategoria": "Bienestar",
+   "dias": [
+    2
+   ],
+   "modalidad": [
+    "presencial"
+   ],
+   "medio": "Clientes Entel (cupón en App Entel)",
+   "tope": "",
+   "desde": null,
+   "hasta": null,
+   "url": "https://www.entel.cl/beneficios/descuentos/skinfit",
+   "imagen": "https://entel.cdn.modyo.com/uploads/d0ad1993-e908-4851-8c47-a93deb1082ea/original/card_general_60_.webp",
+   "regiones": []
+  },
+  {
+   "id": "la-tercera-digital",
+   "comercio": "La Tercera Digital",
+   "titulo": "40% dcto. suscripción digital",
+   "pct": 40,
+   "detalle": "1. Beneficio válido para clientes Entel que obtengan un cupón a través de Club Entel. 2. El beneficio consiste en un 40% de descuento en la suscripción digital anual de La Tercera. 3. Precio con descuento: $74.160. Precio normal: $123.600. 4. Promoción válida exclusivamente para nuevos suscriptores de La Tercera. 5. Para hacer efectivo el beneficio, el cliente deberá ingresar el código promocional entregado por Club Entel al momento de contratar la suscripción. 6. Beneficio válido hasta agotar un stock de 800 canjes. 7. Beneficio no acumulable con otras promociones o descuentos. 8. Promoción…",
+   "categoria": "belleza_salud",
+   "subcategoria": "Bienestar",
+   "dias": [],
+   "modalidad": [],
+   "medio": "Clientes Entel (cupón en App Entel)",
+   "tope": "",
+   "desde": null,
+   "hasta": null,
+   "url": "https://www.entel.cl/beneficios/descuentos/la-tercera-digital",
+   "imagen": "https://entel.cdn.modyo.com/uploads/9c4bd693-c33a-48e3-b014-3006d2e590c1/original/card_general_53_.webp",
+   "regiones": []
+  },
+  {
+   "id": "agendapro",
+   "comercio": "AgendaPro",
+   "titulo": "40% dcto. en belleza y bienestar los miércoles",
+   "pct": 40,
+   "detalle": "1. 40% de descuento, con tope de $30.000 por transacción, sobre el precio de servicios de belleza, salud y bienestar realizados un día miércoles en los comercios adheridos publicados en la App AgendaPro. 2. Válido para clientes Entel (planes móviles, Internet Hogar y prepago registrado.. 3. La reserva y el pago deben hacerse en línea en la App AgendaPro (agendapro.online/app., ingresando el código obtenido en la App Entel. La reserva y el pago pueden hacerse cualquier día; el descuento depende de que el servicio se realice un miércoles. 4. Descuento máximo $30.0000 por servicios 5. Cupón pers…",
+   "categoria": "belleza_salud",
+   "subcategoria": "Bienestar",
+   "dias": [
+    3
+   ],
+   "modalidad": [
+    "online",
+    "presencial"
+   ],
+   "medio": "Clientes Entel (cupón en App Entel)",
+   "tope": "tope de $30.000 por transacción, sobre el precio de servicios de",
+   "desde": "2026-12-01",
+   "hasta": "2027-06-30",
+   "url": "https://www.entel.cl/beneficios/descuentos/agendapro",
+   "imagen": "https://entel.cdn.modyo.com/uploads/faa33c07-52dc-4862-bf02-ac19efe550ec/original/card_general_73_.webp",
+   "regiones": []
+  },
+  {
+   "id": "adidas",
+   "comercio": "Adidas",
+   "titulo": "20% dcto. en catálogo seleccionado",
+   "pct": 20,
+   "detalle": "1. Beneficio exclusivo para clientes Entel. 2. 20% de descuento en productos seleccionados disponibles en la URL indicada, válido solo para compras online. 3. Descuento acumulable con productos de outlet. 4. Válido únicamente los días: 8, 9, 15, 16, 22, 23, 29 y 30 de Junio de 2026. 5. Descuento válido con código obtenido en la App Entel. 6. No acumulable con otras promociones, descuentos u ofertas vigentes, excepto outlet. 7. Sujeto a disponibilidad de stock.",
+   "categoria": "vestuario",
+   "subcategoria": "Tiendas",
+   "dias": [
+    1,
+    2
+   ],
+   "modalidad": [
+    "online"
+   ],
+   "medio": "Clientes Entel (cupón en App Entel)",
+   "tope": "",
+   "desde": null,
+   "hasta": "2026-06-30",
+   "url": "https://www.entel.cl/beneficios/descuentos/adidas",
+   "imagen": "https://entel.cdn.modyo.com/uploads/eed6a32a-cd65-4ca2-b6c8-7e3328dce0ca/original/card_general_39_.webp",
+   "regiones": []
+  },
+  {
+   "id": "mallplaza",
+   "comercio": "Mallplaza",
+   "titulo": "Hasta 40% dcto. los jueves en cafeterías seleccionadas",
+   "pct": 40,
+   "detalle": "Descuentos Mallplaza 1. Beneficio válido exclusivamente los días jueves. 2. Válido únicamente en locales adheridos ubicados en Mallplaza . 3. Para acceder al beneficio, el cliente deberá presentar, al momento de la compra, el código vigente disponible en la App Entel y asociado a la promoción correspondiente. 4. El descuento se aplicará sobre el precio normal de venta, salvo que se indique expresamente lo contrario. 5. Beneficio personal e intransferible. 6. No acumulable con otras promociones, descuentos, convenios ni beneficios vigentes. 7. Beneficio sujeto a disponibilidad de stock. 8. El…",
+   "categoria": "comida",
+   "subcategoria": "Tiendas",
+   "dias": [
+    4
+   ],
+   "modalidad": [
+    "presencial"
+   ],
+   "medio": "Clientes Entel (cupón en App Entel)",
+   "tope": "",
+   "desde": null,
+   "hasta": null,
+   "url": "https://www.entel.cl/beneficios/descuentos/mallplaza",
+   "imagen": "https://entel.cdn.modyo.com/uploads/729a7d41-d8de-4668-b805-ee8772faa7a0/original/card_general_57_.webp",
+   "regiones": []
+  },
+  {
+   "id": "late",
+   "comercio": "Late",
+   "titulo": "Dctos. en productos y recargas de botellones",
+   "pct": null,
+   "detalle": "Tenemos nueva promoción Exclusivo Clientes Entel — 15% descuento: Recarga de 10 y 20 lts (sin envase) | 20% descuento: En packs iniciales. Aplica a toda la tienda. — 15% dcto. en Recarga de bidones. Aplica exclusivamente para compras en tienda online www.late.cl . Aplica en formatos de 20 y 10 litros. Aplica para clientes actuales y nuevos. Sin límite de uso. Aplica solo para Región Metropolitana. No acumulable con otras promociones. No aplica en costos de envío. 20% de descuento en packs iniciales. Aplica exclusivamente para compras en tienda online www.late.cl . Incluye 2 bidones con envase…",
+   "categoria": "hogar",
+   "subcategoria": "Tiendas",
+   "dias": [],
+   "modalidad": [
+    "online"
+   ],
+   "medio": "Clientes Entel (cupón en App Entel)",
+   "tope": "",
+   "desde": null,
+   "hasta": null,
+   "url": "https://www.entel.cl/beneficios/descuentos/late",
+   "imagen": "https://entel.cdn.modyo.com/uploads/f62a2c32-8b56-4f23-a0bd-1198894cde90/original/caluga-late.png",
+   "regiones": []
+  },
+  {
+   "id": "cocacola",
+   "comercio": "miCoca-Cola.cl",
+   "titulo": "25% de dcto. en el total de tu boleta, al comprar online",
+   "pct": 25,
+   "detalle": "25% de descuento en tu boleta Exclusivo Clientes Entel — 1)No acumulable con otros descuentos. 2)Promoción excluye pago con gift card. 3)Descuento aplica en compras sobre $25.000. 4)Aplica despacho en todas las regiones. 5) Válido hasta el 31/12/2026",
+   "categoria": "comida",
+   "subcategoria": "Tiendas",
+   "dias": [],
+   "modalidad": [
+    "online"
+   ],
+   "medio": "Clientes Entel (cupón en App Entel)",
+   "tope": "",
+   "desde": null,
+   "hasta": "2026-12-31",
+   "url": "https://www.entel.cl/beneficios/descuentos/cocacola",
+   "imagen": "https://entel.cdn.modyo.com/uploads/9e42ea22-33b3-47fc-8262-c90d3523aee5/original/caluga-cocacola.png",
+   "regiones": []
+  },
+  {
+   "id": "klean-kanteen",
+   "comercio": "Klean Kanteen",
+   "titulo": "Hasta 30% dcto.",
+   "pct": 30,
+   "detalle": "20% de descuento en línea de botellas clásicas marca Klean Kanteen (Classic, Insulated Classic, Insulated Classic Narrow), Steel Pints, Wide, TKPro, Alimentos (Food Box, TK Canister). 30% de descuento en líneas TK Wide, Rise, y Niños (Kid Classic Narrow, Insulated Kid Classic Narrow, Baby Bottles y Kids Cups) marca Klean Kanteen. No acumulable con otras promociones. En caso de que los productos estén con otro descuento, se aplicará el mayor descuento entre dicho descuento y el del Club Entel. Descuento aplica para compras en la web ( https://kleankanteen.cl/ ) con despacho a todo Chile y en l…",
+   "categoria": "otros",
+   "subcategoria": "Tiendas",
+   "dias": [],
+   "modalidad": [
+    "online",
+    "presencial"
+   ],
+   "medio": "Clientes Entel (cupón en App Entel)",
+   "tope": "",
+   "desde": null,
+   "hasta": null,
+   "url": "https://www.entel.cl/beneficios/descuentos/klean-kanteen",
+   "imagen": "https://entel.cdn.modyo.com/uploads/48bb07e9-aeb4-44ab-888c-0d980b19ec2c/original/card_general_47_.webp",
+   "regiones": []
+  },
+  {
+   "id": "marathon",
+   "comercio": "Marathon",
+   "titulo": "10% dcto. adicional los martes",
+   "pct": 10,
+   "detalle": "1. 10% Descuento adicional todos los martes en www.marathon.cl y tiendas físicas. 2. Descuento válido hasta el 31/12/2026 3. Válido solo los días martes",
+   "categoria": "vestuario",
+   "subcategoria": "Tiendas",
+   "dias": [
+    2
+   ],
+   "modalidad": [
+    "online",
+    "presencial"
+   ],
+   "medio": "Clientes Entel (cupón en App Entel)",
+   "tope": "",
+   "desde": null,
+   "hasta": "2026-12-31",
+   "url": "https://www.entel.cl/beneficios/descuentos/marathon",
+   "imagen": "https://entel.cdn.modyo.com/uploads/871bde74-845f-4dda-9dc8-12b1eac45ed0/original/Card_General_8_.png",
+   "regiones": []
+  },
+  {
+   "id": "assist-card",
+   "comercio": "Assist Card",
+   "titulo": "20% dcto. adicional sobre la tarifa vigente",
+   "pct": 20,
+   "detalle": "20% dcto contratando mediante entel — Válido hasta el 31-10-2026 contratando a través de la página web de Entel. Solo para clientes Entel. Con el código se aplicará un 20% sobre la tarifa del plan seleccionado. Código de un solo uso. Se podrá generar máximo 1 código por día, y usar máximo 4 códigos por cliente al mes. Servicio ofrecido y prestado por Assist Card. Más detalles de la asistencia en asistencia.entel.cl",
+   "categoria": "viajes",
+   "subcategoria": "Tiendas",
+   "dias": [],
+   "modalidad": [
+    "online"
+   ],
+   "medio": "Clientes Entel (cupón en App Entel)",
+   "tope": "",
+   "desde": null,
+   "hasta": "2026-10-31",
+   "url": "https://www.entel.cl/beneficios/descuentos/assist-card",
+   "imagen": "https://entel.cdn.modyo.com/uploads/64cdb178-7b8b-452d-b3d0-56ff06e74c5e/original/caluga-assistcard.png",
+   "regiones": []
+  },
+  {
+   "id": "nike",
+   "comercio": "Nike",
+   "titulo": "30% de descuento en colección exclusiva Entel",
+   "pct": 30,
+   "detalle": "30% de descuento en colección exclusiva Entel. — 1. Válido hasta el 31/12/2026 2. Aplica en Colección Nike -Entel en: www.nike.cl/clientes-entel 3. Stock máximo de 1.000 canjes por mes 4. Tope de descuento: $60.000. 5. Máximo 2 canjes por cliente al mes",
+   "categoria": "vestuario",
+   "subcategoria": "Tiendas",
+   "dias": [
+    1,
+    3,
+    5,
+    7
+   ],
+   "modalidad": [
+    "online"
+   ],
+   "medio": "Clientes Entel (cupón en App Entel)",
+   "tope": "Tope de descuento: $60.000.",
+   "desde": null,
+   "hasta": "2026-12-31",
+   "url": "https://www.entel.cl/beneficios/descuentos/nike",
+   "imagen": "https://entel.cdn.modyo.com/uploads/818c949d-4852-413a-ba29-dc8ae314f85b/original/Card_General_5_.webp",
+   "regiones": []
+  },
+  {
+   "id": "libreria-nacional",
+   "comercio": "Librería Nacional",
+   "titulo": "15% de descuento en compras online y presencial",
+   "pct": 15,
+   "detalle": "1. Beneficio válido en compras presenciales y en tienda online https://nacional.cl/ 2. No acumulable con otras promociones y/o descuentos. 3. No válido en fechas Cyber y Black Friday. 4. Descuento no aplica en resmas, tapicería fina, malatería de lujo, tecnología e insumos de impresión. 5. No incluye costo de despacho. 6. Válido hasta el 31/12/2025",
+   "categoria": "educacion",
+   "subcategoria": "Tiendas",
+   "dias": [],
+   "modalidad": [
+    "online",
+    "presencial"
+   ],
+   "medio": "Clientes Entel (cupón en App Entel)",
+   "tope": "",
+   "desde": null,
+   "hasta": "2025-12-31",
+   "url": "https://www.entel.cl/beneficios/descuentos/libreria-nacional",
+   "imagen": "https://entel.cdn.modyo.com/uploads/cae112c5-b7ff-463f-81e9-2c15a7477acb/original/Card_General_1_.webp",
+   "regiones": []
+  },
+  {
+   "id": "blue-express-copec",
+   "comercio": "Blue Express Copec",
+   "titulo": "25% dcto. En envíos prepagados.",
+   "pct": 25,
+   "detalle": "25% descuento. en envíos prepagados — 1. No acumulable con otras ofertas y/o promociones. 2. Tope de descuento máximo para 10 envíos al mes por persona. 3. Beneficio válido hasta el 31/12/2026",
+   "categoria": "otros",
+   "subcategoria": "Tiendas",
+   "dias": [],
+   "modalidad": [],
+   "medio": "Clientes Entel (cupón en App Entel)",
+   "tope": "",
+   "desde": null,
+   "hasta": "2026-12-31",
+   "url": "https://www.entel.cl/beneficios/descuentos/blue-express-copec",
+   "imagen": "https://entel.cdn.modyo.com/uploads/8cb94705-05c1-4f9b-86ef-a52f56ceff47/original/_Card_General_9_.png",
+   "regiones": []
+  },
+  {
+   "id": "lounge",
+   "comercio": "Lounge",
+   "titulo": "20% dcto. los lunes con el Club Entel",
+   "pct": 20,
+   "detalle": "",
+   "categoria": "otros",
+   "subcategoria": "Tiendas",
+   "dias": [
+    1
+   ],
+   "modalidad": [],
+   "medio": "Clientes Entel (cupón en App Entel)",
+   "tope": "",
+   "desde": null,
+   "hasta": null,
+   "url": "https://www.entel.cl/beneficios/descuentos/lounge",
+   "imagen": "https://entel.cdn.modyo.com/uploads/5525968d-d40a-4342-a6c4-b62a75cd1425/original/card_general_22_.webp",
+   "regiones": []
+  },
+  {
+   "id": "mercado-libre",
+   "comercio": "Mercado Libre",
+   "titulo": "$5.000 de dcto. exclusivo para nuevos usuarios de Mercado Libre",
+   "pct": null,
+   "detalle": "1. Beneficio exclusivo para nuevos usuarios de Mercado Libre. 2. Válido en Mercado Libre Chile desde el 14 de octubre de 2026 a las 23:00 horas hasta el 31 de diciembre de 2026 a las 22:59 horas, ambas fechas inclusive, en las aplicaciones de Mercado Libre. 3. El beneficio estará vigente hasta que ocurra primero cualquiera de estas condiciones: el término del período indicado, el agotamiento del stock de cupones o que los descuentos concedidos a los usuarios alcancen un total de $10.000.000. 4. El beneficio consiste en un descuento de $5.000 en productos seleccionados. 5. El descuento máximo…",
+   "categoria": "otros",
+   "subcategoria": "Tiendas",
+   "dias": [],
+   "modalidad": [
+    "online"
+   ],
+   "medio": "Clientes Entel (cupón en App Entel)",
+   "tope": "",
+   "desde": null,
+   "hasta": "2026-10-14",
+   "url": "https://www.entel.cl/beneficios/descuentos/mercado-libre",
+   "imagen": "https://entel.cdn.modyo.com/uploads/59554bb7-d81e-430f-8ed8-53716ee4d5e8/original/card_general_61_.webp",
+   "regiones": []
+  },
+  {
+   "id": "opticas-place-vendome",
+   "comercio": "Ópticas Place Vendôme",
+   "titulo": "Desde 10% de dcto. en anteojos ópticos, de contacto y de sol",
+   "pct": 10,
+   "detalle": "Dctos. en anteojos ópticos, de sol y lentes de contacto — 15% dcto.: en armazón más cristal en anteojos ópticos seleccionados | 10% dcto.: en gafas de sol seleccionadas | 10% dcto.: en lentes de contacto seleccionados — 1. Beneficio mediante cupones quemables. 2. Máximo 2 cupones al mes por beneficiario, por tipo de descuento. 3. Válido únicamente presentando el cupón al momento de la compra. 4. Exclusivo para compras presenciales 5. No acumulable con otras promociones o descuentos 6. No aplica en Place Vendome Ripley ni Place Vendome Paris",
+   "categoria": "belleza_salud",
+   "subcategoria": "Tiendas",
+   "dias": [],
+   "modalidad": [
+    "presencial"
+   ],
+   "medio": "Clientes Entel (cupón en App Entel)",
+   "tope": "",
+   "desde": null,
+   "hasta": null,
+   "url": "https://www.entel.cl/beneficios/descuentos/opticas-place-vendome",
+   "imagen": "https://entel.cdn.modyo.com/uploads/79ddad71-be78-4162-85f7-cbd85d1aeb4c/original/card_general_27_.webp",
+   "regiones": []
+  },
+  {
+   "id": "econopticas",
+   "comercio": "Econópticas",
+   "titulo": "Desde 10% de dcto. en anteojos ópticos, de contacto y de sol",
+   "pct": 10,
+   "detalle": "Dctos. en anteojos ópticos, de sol y lentes de contacto — 15% dcto.: en armazón más cristal en anteojos ópticos seleccionados | 10% dcto.: en gafas de sol seleccionadas | 10% dcto.: en lentes de contacto seleccionados — 1. Beneficio mediante cupones quemables. 2. Máximo 2 cupones al mes por beneficiario, por tipo de descuento. 3. Válido únicamente presentando el cupón al momento de la compra. 4. Exclusivo para compras presenciales 5. No acumulable con otras promociones o descuentos",
+   "categoria": "belleza_salud",
+   "subcategoria": "Tiendas",
+   "dias": [],
+   "modalidad": [
+    "presencial"
+   ],
+   "medio": "Clientes Entel (cupón en App Entel)",
+   "tope": "",
+   "desde": null,
+   "hasta": null,
+   "url": "https://www.entel.cl/beneficios/descuentos/econopticas",
+   "imagen": "https://entel.cdn.modyo.com/uploads/6f850465-b631-435e-9c97-4673102691cc/original/card_general_25_.webp",
+   "regiones": []
+  },
+  {
+   "id": "gmo",
+   "comercio": "GMO",
+   "titulo": "Desde 10% de dcto. en anteojos ópticos, de contacto y de sol",
+   "pct": 10,
+   "detalle": "Dctos. en anteojos ópticos, lentes de contacto y gafas de sol — 15% dcto.: en armazón más cristal en anteojos ópticos seleccionados | 10% dcto.: en gafas de sol seleccionadas | 10% dcto.: en lentes de contacto seleccionados — 1. Beneficio mediante cupones quemables. 2. Máximo 2 cupones al mes por beneficiario, por tipo de descuento. 3. Válido únicamente presentando el cupón al momento de la compra. 4. Exclusivo para compras presenciales 5. No acumulable con otras promociones o descuentos",
+   "categoria": "belleza_salud",
+   "subcategoria": "Tiendas",
+   "dias": [],
+   "modalidad": [
+    "presencial"
+   ],
+   "medio": "Clientes Entel (cupón en App Entel)",
+   "tope": "",
+   "desde": null,
+   "hasta": null,
+   "url": "https://www.entel.cl/beneficios/descuentos/gmo",
+   "imagen": "https://entel.cdn.modyo.com/uploads/2a59015c-d106-412c-8ad1-2d19e34fad6a/original/card_general_26_.webp",
+   "regiones": []
+  },
+  {
+   "id": "penguin",
+   "comercio": "Penguin",
+   "titulo": "20% dcto. los lunes en tiendas",
+   "pct": 20,
+   "detalle": "Disfruta 20% dcto. los lunes en tiendas — 1. Día de vigencia: lunes 2. No acumulable con otras promociones u ofertas. 3. Válido sólo para compras en tiendas físicas",
+   "categoria": "vestuario",
+   "subcategoria": "Tiendas",
+   "dias": [
+    1
+   ],
+   "modalidad": [
+    "presencial"
+   ],
+   "medio": "Clientes Entel (cupón en App Entel)",
+   "tope": "",
+   "desde": null,
+   "hasta": null,
+   "url": "https://www.entel.cl/beneficios/descuentos/penguin",
+   "imagen": "https://entel.cdn.modyo.com/uploads/6398a0dc-aa44-4372-ad81-6cf01fbf1ebf/original/card_general_35_.webp",
+   "regiones": []
+  },
+  {
+   "id": "mercado-pago",
+   "comercio": "Mercado Pago",
+   "titulo": "Paga tu cuenta Entel con Mercado Pago y obtén $3.000 de dcto.",
+   "pct": null,
+   "detalle": "1. Promoción válida en Chile para usuarios de Mercado Pago Emisora S.A. (“Mercado Pago”). 2. Aplica para pagos realizados con dinero en cuenta a través del servicio de pago de cuentas en la app de Mercado Pago. 3. Válida para deudas de Entel Móvil y Entel Hogar. 4. Exclusivo para usuarios que no hayan pagado cuentas a través de la app de Mercado Pago en los últimos 90 días. 5. Vigencia: desde las 00:00 horas del 25 de marzo de 2026 hasta las 23:59 horas del 31 de diciembre de 2026, ambas fechas inclusive, o hasta agotar un fondo total de $20.000.000 en descuentos, lo que ocurra primero. 6. Ap…",
+   "categoria": "otros",
+   "subcategoria": "Tiendas",
+   "dias": [],
+   "modalidad": [
+    "online"
+   ],
+   "medio": "Clientes Entel (cupón en App Entel)",
+   "tope": "",
+   "desde": null,
+   "hasta": "2026-03-25",
+   "url": "https://www.entel.cl/beneficios/descuentos/mercado-pago",
+   "imagen": "https://entel.cdn.modyo.com/uploads/f37a50c3-a6fd-4e66-9655-e63603fde27e/original/card_general_20_.webp",
+   "regiones": []
+  },
+  {
+   "id": "revesderecho",
+   "comercio": "Revesderecho",
+   "titulo": "20% dcto. los días jueves en todos los productos de la tienda",
+   "pct": 20,
+   "detalle": "20% dcto., los días jueves en todos los productos de la tienda — 1. 20% de descuento en todos los productos. 2. Beneficio válido solo los días jueves. 3. Válido en todas las tiendas y en www.revesderecho.com. 4. No acumulable con otros descuentos. 5. Monto máximo de descuento: $20.000. 6. Válido desde el 15 de noviembre de 2026 hasta el 31 de enero de 2027.",
+   "categoria": "vestuario",
+   "subcategoria": "Tiendas",
+   "dias": [
+    4
+   ],
+   "modalidad": [
+    "online",
+    "presencial"
+   ],
+   "medio": "Clientes Entel (cupón en App Entel)",
+   "tope": "",
+   "desde": "2026-11-15",
+   "hasta": "2027-01-31",
+   "url": "https://www.entel.cl/beneficios/descuentos/revesderecho",
+   "imagen": "https://entel.cdn.modyo.com/uploads/e6ba926b-20f6-4369-9d4d-f6d94ad0f397/original/card_general_69_.webp",
+   "regiones": []
+  },
+  {
+   "id": "cine-cinemark-presencial",
+   "comercio": "Cinemark",
+   "titulo": "Descuentos en entradas y confitería todos los días",
+   "pct": null,
+   "detalle": "Entradas lunes a miércoles 1. No acumulable con otras promociones 2. Válido para compras por la web o en boleterías de Cinemark 3. La compra por la web de cinemark tiene un costo por servicio de $600 4. Válido para funciones entre los días lunes y miércoles promo $3.600 5. Sujeto a restricciones del proveedor de la película 6. No aplica para películas en Estreno Entradas jueves a domingo 1. No acumulable con otras promociones 2. Válido para compras por la web o en boleterías de Cinemark 3. La compra por la web de cinemark tiene un costo por servicio de $600 4. Válido para funciones entre los…",
+   "categoria": "entretencion",
+   "subcategoria": "Entretención",
+   "dias": [],
+   "modalidad": [
+    "online",
+    "presencial"
+   ],
+   "medio": "Clientes Entel (cupón en App Entel)",
+   "tope": "",
+   "desde": null,
+   "hasta": null,
+   "url": "https://www.entel.cl/beneficios/descuentos/cine/cinemark-presencial",
+   "imagen": "https://entel.cdn.modyo.com/uploads/2b4a2715-efa5-4f8b-b338-2b9c48b68bbe/original/image_1.webp",
+   "regiones": []
+  },
+  {
+   "id": "buin-zoo",
+   "comercio": "Buin Zoo",
+   "titulo": "20% dcto. en Buin Zoo de Martes a Domingo",
+   "pct": 20,
+   "detalle": "• Descuento del 20% en entradas a Buin Zoo • Aplica de Martes a Domingo • Beneficio aplica solo en visitas diurnas. • Cupo diario de 300 entradas por día. • Vigencia desde el 02 de febrero al 30 de abril de 2025. • No aplica con otras promociones y descuentos.",
+   "categoria": "entretencion",
+   "subcategoria": "Entretención",
+   "dias": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "modalidad": [],
+   "medio": "Clientes Entel (cupón en App Entel)",
+   "tope": "",
+   "desde": "2025-02-02",
+   "hasta": "2025-04-30",
+   "url": "https://www.entel.cl/beneficios/descuentos/buin-zoo",
+   "imagen": "https://entel.cdn.modyo.com/uploads/177c0d24-bb76-4a72-8c2e-634a489088f2/original/Card_General_7_.png",
+   "regiones": []
+  },
+  {
+   "id": "happyland",
+   "comercio": "Happyland",
+   "titulo": "15% dcto. cumpleaños, 1 hora de juegos por $15.000",
+   "pct": 15,
+   "detalle": "Hora de juego a $15.000 1. Válido en los 36 parques Happyland de Chile, de lunes a domingo 2. La hora de juego incluye todos los juegos mecánicos y atracciones, excepto grúas 3. 15% de descuento en celebraciones de cumpleaños 4. Código único (quemable) y de un solo uso, descargado desde la App Entel 5. Válido hasta agotar stock de cupones 15% dcto cumpleaños 1. 15% de descuento en celebraciones de cumpleaños. 2. Válido en los 36 parques Happyland de Chile, de lunes a domingo. 3. Código único (quemable) y de un solo uso, descargado desde la App Entel. 4. Válido hasta agotar stock de cupones.",
+   "categoria": "entretencion",
+   "subcategoria": "Entretención",
+   "dias": [],
+   "modalidad": [],
+   "medio": "Clientes Entel (cupón en App Entel)",
+   "tope": "",
+   "desde": null,
+   "hasta": null,
+   "url": "https://www.entel.cl/beneficios/descuentos/happyland",
+   "imagen": "https://entel.cdn.modyo.com/uploads/3cb84df8-17b2-4f3a-99c8-111b5da9a3f8/original/card_general_67_.webp",
+   "regiones": []
+  },
+  {
+   "id": "vivamar",
+   "comercio": "Acuario Viva Mar",
+   "titulo": "25% dcto. en entradas a Acuario Viva Mar de Ritoque",
+   "pct": 25,
+   "detalle": "Código: VIVAMARENTEL. 1. 25% de descuento sobre el valor de la entrada individual Adulto y Niño de Acuario VivaMar, Ritoque, Quintero. 2. Beneficio exclusivo para clientes Club Entel y para compras online en vivamar.cl, ingresando el código VIVAMARENTEL en la sección de promociones. No válido para compras en boletería. 3. Máximo 5 entradas por cupón. 4. Vigencia: desde el 1 de diciembre de 2026 hasta el 31 de marzo de 2027. 5. No aplica a packs familiares, cumpleaños, visitas de empresas ni visitas de colegios. 6. No acumulable con otras promociones, descuentos ni convenios. 7. No canjeable p…",
+   "categoria": "entretencion",
+   "subcategoria": "Entretención",
+   "dias": [],
+   "modalidad": [
+    "online",
+    "presencial"
+   ],
+   "medio": "Clientes Entel (cupón en App Entel)",
+   "tope": "",
+   "desde": "2026-12-01",
+   "hasta": "2027-03-31",
+   "url": "https://www.entel.cl/beneficios/descuentos/vivamar",
+   "imagen": "https://entel.cdn.modyo.com/uploads/e8594ddc-1588-4134-93ac-6ee246e24735/original/card_general_68_.webp",
+   "regiones": []
+  },
+  {
+   "id": "karun",
+   "comercio": "Karün",
+   "titulo": "25% dcto. en anteojos de sol",
+   "pct": 25,
+   "detalle": "1. Excluye la colección newness 2023 2. No aplica descuento sobre descuento 3. El descuento no se aplica al valor de despacho 4. Descuento válido en e-commerce: (anteojoskarun.cl) y en las siguientes tiendas: - Las Catalpas 1522, Vitacura, Santiago. - Parque Arauco, Av. Pdte. Kennedy 5413, piso 2, tienda 233. Las Condes, Santiago. - Turismo 190, Puerto Varas. - Mall Marina Arauco, Viña del Mar. 5. Promoción válida hasta el 31/12/2026.",
+   "categoria": "belleza_salud",
+   "subcategoria": "Sostenibilidad",
+   "dias": [],
+   "modalidad": [
+    "online",
+    "presencial"
+   ],
+   "medio": "Clientes Entel (cupón en App Entel)",
+   "tope": "",
+   "desde": null,
+   "hasta": "2026-12-31",
+   "url": "https://www.entel.cl/beneficios/descuentos/karun",
+   "imagen": "https://entel.cdn.modyo.com/uploads/db49dcdb-9972-4e85-949c-a395b82e406f/original/Card_General_7_.png",
+   "regiones": []
+  },
+  {
+   "id": "chiletur-copec",
+   "comercio": "Tur.com",
+   "titulo": "15% dcto. en todos los tours y actividades en www.tur.com",
+   "pct": 15,
+   "detalle": "15% dcto. en todos los Tours y Actividades 15% de descuento, aplicable en todos los Tours y Actividades disponibles en https://tur.com/ . El descuento es sobre el total del valor de la compra. Tope de $30.000. Válido todos los días de la semana. No acumulable con otras promociones. Válido hasta el 31/12/2026 No acumulable con otras promociones y/o descuentos.",
+   "categoria": "viajes",
+   "subcategoria": "Sostenibilidad",
+   "dias": [],
+   "modalidad": [
+    "online"
+   ],
+   "medio": "Clientes Entel (cupón en App Entel)",
+   "tope": "Tope de $30.000.",
+   "desde": null,
+   "hasta": "2026-12-31",
+   "url": "https://www.entel.cl/beneficios/descuentos/chiletur-copec",
+   "imagen": "https://entel.cdn.modyo.com/uploads/f9f4e5ff-a345-4f0d-928d-d77da9c805e4/original/Card_General_16_.webp",
+   "regiones": []
+  },
+  {
+   "id": "ecocitex",
+   "comercio": "Ecocitex",
+   "titulo": "25% en el total de la compra",
+   "pct": 25,
+   "detalle": "25% dcto. en el total de la compra — 1. Descuento aplica en Tiendas Ecocitex y web www.ecocitex.cl 2. 25% Dcto en el total de la compra 3. No aplica con otras promociones. 4. Promoción sujeta a stock de Ecocitex 5. Válido hasta el 31/12/2026",
+   "categoria": "otros",
+   "subcategoria": "Sostenibilidad",
+   "dias": [],
+   "modalidad": [
+    "online",
+    "presencial"
+   ],
+   "medio": "Clientes Entel (cupón en App Entel)",
+   "tope": "",
+   "desde": null,
+   "hasta": "2026-12-31",
+   "url": "https://www.entel.cl/beneficios/descuentos/ecocitex",
+   "imagen": "https://entel.cdn.modyo.com/uploads/50342631-c072-4758-bf6b-74a18bc38333/original/_Card_General_3_.png",
+   "regiones": []
+  },
+  {
+   "id": "free-met",
+   "comercio": "Freemet",
+   "titulo": "Descuentos exclusivos en compras online",
+   "pct": 20,
+   "detalle": "20% descuento en el total de la compra online en www.freemet.cl Exclusivo Clientes Entel — 1. Un código por usuario. 2. Válido de Lunes a Domingo. 3. No aplica en fechas Cyber Day o cualquier evento similar a este. 4. Descuento exclusivo solo a través del sitio www.freemet.cl. 5. Válido hasta el 31 de marzo de 2026.",
+   "categoria": "otros",
+   "subcategoria": "Sostenibilidad",
+   "dias": [],
+   "modalidad": [
+    "online"
+   ],
+   "medio": "Clientes Entel (cupón en App Entel)",
+   "tope": "",
+   "desde": null,
+   "hasta": "2026-03-31",
+   "url": "https://www.entel.cl/beneficios/descuentos/free-met",
+   "imagen": "https://entel.cdn.modyo.com/uploads/0f89673e-5d42-466a-873c-bb1ec5de8252/original/caluga-freemet.webp",
+   "regiones": []
+  },
+  {
+   "id": "wildfoods",
+   "comercio": "Wild Foods",
+   "titulo": "Dctos. online en productos seleccionados",
+   "pct": 15,
+   "detalle": "15% descuento Exclusivo Clientes Entel — Aplica exclusivamente para compras en tienda online ( www.thewildfoods.com ). No acumulable con otras promociones. Sin límite de uso ni compra mínima para ser utilizado. No aplica en costos de envío. Promoción válida hasta el 31 de diciembre de 2026. Aplicable solo para productos seleccionados: todas las barritas de proteína, granolas Wild Protein, barritas Soul Bar, barritas Way Bar, barritas Wild Fit, bebidas isotónicas (packs de 12, hasta agotar stock), creatinas, Choco Crunch y pastas de maní (hasta agotar stock). La promoción no aplica sobre produ…",
+   "categoria": "comida",
+   "subcategoria": "Sostenibilidad",
+   "dias": [],
+   "modalidad": [
+    "online"
+   ],
+   "medio": "Clientes Entel (cupón en App Entel)",
+   "tope": "",
+   "desde": null,
+   "hasta": "2026-12-31",
+   "url": "https://www.entel.cl/beneficios/descuentos/wildfoods",
+   "imagen": "https://entel.cdn.modyo.com/uploads/13a5196c-a7b7-4e8c-aa0b-9d1049e2d3bc/original/caluga-wildfood.png",
+   "regiones": []
+  },
+  {
+   "id": "eclass",
+   "comercio": "eClass",
+   "titulo": "40% dcto. en diplomados eClass Academy",
+   "pct": 40,
+   "detalle": "40% dcto. en diplomados de eClass Academy — El beneficio entregado sólo aplica para diplomados online certificados por eClass Academy, ya sean de 3 ó 4 cursos. No es extensible a las alianzas de eClass. El beneficiario tendrá acceso a su material del programa de estudio una vez que haya sido habilitado por parte de eClass como usuario de la plataforma tecnológica al recibir su login y password. Las credenciales de acceso que recibe el alumno para ingresar a su programa de estudio son personales e intransferibles. El material del programa de estudio de cada curso se encuentra activo desde la f…",
+   "categoria": "educacion",
+   "subcategoria": "Sostenibilidad",
+   "dias": [],
+   "modalidad": [
+    "online"
+   ],
+   "medio": "Clientes Entel (cupón en App Entel)",
+   "tope": "",
+   "desde": null,
+   "hasta": "2026-08-30",
+   "url": "https://www.entel.cl/beneficios/descuentos/eclass",
+   "imagen": "https://entel.cdn.modyo.com/uploads/39477ea0-2a89-4dbb-b6fd-8833b116208c/original/_Card_General_7_.png",
+   "regiones": []
+  },
+  {
+   "id": "mut",
+   "comercio": "Mut",
+   "titulo": "Disfruta de los descuentos de BICIHUB MUT",
+   "pct": 30,
+   "detalle": "Primera visita gratis al Bicihub — $3 de dcto : En valor por minuto adicional en Bicihub | 30% dcto: En Membresías Bicihub — 1) Descuento en membresías de Bicihub aplica para las suscripciones básicas y Pro. 2) Válido hasta el 28 de Febrero 2026 3) Descuento de $3 pesos en valor por minuto adicional en Bicihub, primera visita gratis. 4) Direccion, Roger de Flor, Encomenderos &, Las Condes.",
+   "categoria": "otros",
+   "subcategoria": "Sostenibilidad",
+   "dias": [],
+   "modalidad": [],
+   "medio": "Clientes Entel (cupón en App Entel)",
+   "tope": "",
+   "desde": null,
+   "hasta": "2026-02-28",
+   "url": "https://www.entel.cl/beneficios/descuentos/mut",
+   "imagen": "https://entel.cdn.modyo.com/uploads/01ea96e6-e4ec-4ad0-834a-080668bbe3bf/original/_Card_General_3_.png",
+   "regiones": []
+  },
+  {
+   "id": "cabify",
+   "comercio": "Cabify",
+   "titulo": "4 viajes por mes por usuario con 15% dcto. tope $2.000",
+   "pct": 15,
+   "detalle": "Más seguridad, mayor calidad — 5 viajes de $2.000: Para nuevos usuarios | 15% descuento: En 4 viajes al mes para usuarios recurrentes — Usuarios nuevos 1. No acumulable con otras promociones. 2. Beneficio usuarios nuevos solo aplica para aquellos que no hayan tenido una cuenta Cabify creada con anterioridad. 3. Máximo 1 uso por usuario. 4. Válido hasta el 31-12-2025. 5. 5 Viajes con 100% de descuento, Tope 2.000. Usuarios recurrentes 1. No acumulable con otras promociones. 2. Máximo 1 uso por usuario. 3. Válido hasta el 31-12-2025. 4. 1 viaje por 15% dcto. tope $2.000. 5. Válido para viajar d…",
+   "categoria": "viajes",
+   "subcategoria": "Viajes",
+   "dias": [
+    1,
+    2,
+    3
+   ],
+   "modalidad": [],
+   "medio": "Clientes Entel (cupón en App Entel)",
+   "tope": "tope $2.000",
+   "desde": null,
+   "hasta": "2025-12-31",
+   "url": "https://www.entel.cl/beneficios/descuentos/cabify",
+   "imagen": "https://entel.cdn.modyo.com/uploads/340fbac4-7cd1-4d0c-8acd-cc8ba380d2b3/original/_Card_General_4_.png",
+   "regiones": []
+  },
+  {
+   "id": "turbus",
+   "comercio": "Turbus",
+   "titulo": "20% dcto. en compras online www.turbus.cl",
+   "pct": 20,
+   "detalle": "1.- Tope de descuento por transacción: $3.000 2.- Descuento válido solo a través de la web www.turbus.cl 3.- Descuento no acumulable con otras promociones y/o descuentos. 4.- Beneficio para viajes y compras en la línea Tur Bus. 5.- Válido hasta el 31/12/2026",
+   "categoria": "viajes",
+   "subcategoria": "Viajes",
+   "dias": [],
+   "modalidad": [
+    "online"
+   ],
+   "medio": "Clientes Entel (cupón en App Entel)",
+   "tope": "",
+   "desde": null,
+   "hasta": "2026-12-31",
+   "url": "https://www.entel.cl/beneficios/descuentos/turbus",
+   "imagen": "https://entel.cdn.modyo.com/uploads/bbace74c-f377-4a94-9f0a-69d27f8e195f/original/Card_General_3_.webp",
+   "regiones": []
+  },
+  {
+   "id": "condor-bus",
+   "comercio": "Cóndor Bus",
+   "titulo": "20% dcto. en compras online www.condorbus.cl",
+   "pct": 20,
+   "detalle": "1. Tope de descuento por transacción: $4.000 2. Descuento válido solo a través de la web www.condorbus.cl 3. Descuento no acumulable con otras promociones y/o descuentos. 4. Beneficio para viajes y compras en la línea Condor. 5. Válido hasta el 31/12/2026",
+   "categoria": "viajes",
+   "subcategoria": "Viajes",
+   "dias": [],
+   "modalidad": [
+    "online"
+   ],
+   "medio": "Clientes Entel (cupón en App Entel)",
+   "tope": "",
+   "desde": null,
+   "hasta": "2026-12-31",
+   "url": "https://www.entel.cl/beneficios/descuentos/condor-bus",
+   "imagen": "https://entel.cdn.modyo.com/uploads/e573c459-4153-4334-a8be-91050bc2f8d5/original/_Card_General_4_.png",
+   "regiones": []
+  },
+  {
+   "id": "carvuk",
+   "comercio": "CARVUK",
+   "titulo": "25% dcto. en servicios para tu auto",
+   "pct": 25,
+   "detalle": "Código: CARVUKENTEL26. $15.000 de descuento en el servicio de Mantención de Carvuk. Beneficio exclusivo para clientes Entel. Válido agendando a través de la landing exclusiva https://www.carvuk.com/entel e ingresando el código CARVUKENTEL26. No acumulable con otras promociones y/o descuentos. Sujeto a disponibilidad de agenda y cobertura de Carvuk. Válido hasta el 31/12/2026. 25% de descuento en el servicio de Revisión Técnica de Carvuk. Beneficio exclusivo para clientes Entel. Válido agendando a través de la landing exclusiva https://www.carvuk.com/entel e ingresando el código CARVUKENTEL26.…",
+   "categoria": "auto",
+   "subcategoria": "Viajes",
+   "dias": [],
+   "modalidad": [
+    "online"
+   ],
+   "medio": "Clientes Entel (cupón en App Entel)",
+   "tope": "",
+   "desde": null,
+   "hasta": "2026-12-31",
+   "url": "https://www.entel.cl/beneficios/descuentos/carvuk",
+   "imagen": "https://entel.cdn.modyo.com/uploads/9921b980-6525-4842-9fa9-c59add991593/original/card_general_70_.webp",
+   "regiones": []
+  },
+  {
+   "id": "eventos-festival-vina-del-mar-2027",
+   "comercio": "Festival de Viña 2027",
+   "titulo": "Preventa/venta exclusiva clientes Entel: Festival de Viña del Mar. Quinta Vergara, Viña del Mar 22 al 27 de febrero 2027",
+   "pct": null,
+   "detalle": "Preventa exclusiva Entel: Desde el martes 1 de diciembre a las 11.00 hrs, al jueves 3 de diciembre a las 11.00 hrs. Venta general: Desde el jueves 3 de diciembre a las 12.00 hrs.",
+   "categoria": "entretencion",
+   "subcategoria": "Eventos",
+   "dias": [],
+   "modalidad": [
+    "online"
+   ],
+   "medio": "Clientes Entel (cupón en App Entel)",
+   "tope": "",
+   "desde": "2026-12-01",
+   "hasta": "2026-12-03",
+   "url": "https://www.entel.cl/beneficios/eventos/festival-vina-del-mar-2027",
+   "imagen": "https://entel.cdn.modyo.com/uploads/41885a1e-5255-43f5-8435-6303ac06bff9/original/card_general_72_.webp",
+   "regiones": []
+  },
+  {
+   "id": "eventos-foo-fighters-santiago-2027",
+   "comercio": "Foo Fighters",
+   "titulo": "Preventa/venta exclusiva clientes Entel: Parque Estadio Nacional 28 febrero 2027",
+   "pct": 20,
+   "detalle": "20% dcto. 28 febrero 2027 — Preventa exclusiva clientes: Desde el martes 11 de agosto a las 10 am al jueves 13 de agosto a las 10:00 am. Venta general: Desde el jueves 13 de agosto a las 10:01 am.",
+   "categoria": "entretencion",
+   "subcategoria": "Eventos",
+   "dias": [],
+   "modalidad": [
+    "online"
+   ],
+   "medio": "Clientes Entel (cupón en App Entel)",
+   "tope": "",
+   "desde": "2026-08-11",
+   "hasta": "2026-08-13",
+   "url": "https://www.entel.cl/beneficios/eventos/foo-fighters-santiago-2027",
+   "imagen": "https://entel.cdn.modyo.com/uploads/69c5268c-3058-466a-a9c5-ccff074c31d4/original/img_card_principal_5_.webp",
+   "regiones": []
+  },
+  {
+   "id": "eventos-rush-santiago-2027",
+   "comercio": "Rush",
+   "titulo": "Preventa/venta exclusiva clientes Entel: Bicentenario La Florida 17 y 19 Enero 2027",
+   "pct": null,
+   "detalle": "17 de enero Venta General: Desde el jueves 16 de abril a las 11 am 19 de enero Venta General: Desde el miércoles 29 de abril a las 11 am",
+   "categoria": "entretencion",
+   "subcategoria": "Eventos",
+   "dias": [],
+   "modalidad": [
+    "online"
+   ],
+   "medio": "Clientes Entel (cupón en App Entel)",
+   "tope": "",
+   "desde": null,
+   "hasta": "2026-04-16",
+   "url": "https://www.entel.cl/beneficios/eventos/rush-santiago-2027",
+   "imagen": "https://entel.cdn.modyo.com/uploads/d704a59f-cd23-481b-8bb5-cf1bab769a26/original/card_general_24_.webp",
+   "regiones": []
+  },
+  {
+   "id": "eventos-gorillaz-santiago-2026",
+   "comercio": "Gorillaz",
+   "titulo": "Preventa/venta exclusiva clientes Entel: Estadio Bicentenario La Florida 04 diciembre 2026",
+   "pct": 20,
+   "detalle": "20% descuento 04 diciembre 2026 — Máximo 4 entradas por cliente. 20% Descuento hasta agotar stock.",
+   "categoria": "entretencion",
+   "subcategoria": "Eventos",
+   "dias": [],
+   "modalidad": [
+    "online"
+   ],
+   "medio": "Clientes Entel (cupón en App Entel)",
+   "tope": "",
+   "desde": null,
+   "hasta": null,
+   "url": "https://www.entel.cl/beneficios/eventos/gorillaz-santiago-2026",
+   "imagen": "https://entel.cdn.modyo.com/uploads/241f4ddd-c471-4acc-8045-2230af217edc/original/img_card_principal_1_.webp",
+   "regiones": []
+  },
+  {
+   "id": "eventos-slipknot-santiago-2027",
+   "comercio": "Slipknot",
+   "titulo": "Preventa/venta exclusiva clientes Entel: Estadio Nacional 12 septiembre 2027",
+   "pct": 20,
+   "detalle": "20% dcto. 12 septiembre 2027 — Preventa exclusiva Entel: Desde el martes 6 de octubre a las 11.00 hrs, al jueves 8 de octubre 11.00 hrs. Venta general: Desde el al jueves 8 de octubre 11.00 hrs.",
+   "categoria": "entretencion",
+   "subcategoria": "Eventos",
+   "dias": [],
+   "modalidad": [
+    "online"
+   ],
+   "medio": "Clientes Entel (cupón en App Entel)",
+   "tope": "",
+   "desde": "2026-10-06",
+   "hasta": "2026-10-08",
+   "url": "https://www.entel.cl/beneficios/eventos/slipknot-santiago-2027",
+   "imagen": "https://entel.cdn.modyo.com/uploads/abbb6ad2-2980-4761-870d-ea602cf2a425/original/card_general_58_.webp",
+   "regiones": []
+  },
+  {
+   "id": "eventos-louis-tomlinson-santiago-2027",
+   "comercio": "Louis Tomlinson",
+   "titulo": "Preventa/venta exclusiva clientes Entel: Movistar Arena 31 marzo 2027",
+   "pct": null,
+   "detalle": "Preventa exclusiva Entel: Desde el lunes 25 de mayo a las 11.00 hrs, al miércoles 27 de mayo 11.00 hrs. Venta general: Desde el miércoles 27 de mayo 11.00 hrs.",
+   "categoria": "entretencion",
+   "subcategoria": "Eventos",
+   "dias": [],
+   "modalidad": [
+    "online"
+   ],
+   "medio": "Clientes Entel (cupón en App Entel)",
+   "tope": "",
+   "desde": "2026-05-25",
+   "hasta": "2026-05-27",
+   "url": "https://www.entel.cl/beneficios/eventos/louis-tomlinson-santiago-2027",
+   "imagen": "https://entel.cdn.modyo.com/uploads/f17ddd30-0fb1-4239-a976-ff8e8d25e9c6/original/card_general_32_.webp",
+   "regiones": []
+  },
+  {
+   "id": "eventos-piknic-electronik-septiembre-2026",
+   "comercio": "Piknic Électronik",
+   "titulo": "Preventa/venta exclusiva clientes Entel: ¡Fechas disponibles! Revisa acá todos los eventos y lugares.",
+   "pct": 20,
+   "detalle": "20% descuento Temporada 2026 — 1. Venta general y pase de temporadas: martes 21, mièrcoles 22 y jueves 23 de julio, desde las 16.00. 2. Venta de entradas en puntoticket.cl 3. Máximo 4 entradas por cliente, hasta agotar stock.",
+   "categoria": "entretencion",
+   "subcategoria": "Eventos",
+   "dias": [],
+   "modalidad": [
+    "online"
+   ],
+   "medio": "Clientes Entel (cupón en App Entel)",
+   "tope": "",
+   "desde": null,
+   "hasta": "2026-07-23",
+   "url": "https://www.entel.cl/beneficios/eventos/piknic-electronik-septiembre-2026",
+   "imagen": "https://entel.cdn.modyo.com/uploads/49d7ca5f-57b6-4209-a36f-f3a7d6d70552/original/img_card_principal_4_.webp",
+   "regiones": []
+  },
+  {
+   "id": "eventos-sundeck-mathame-santiago-2026",
+   "comercio": "Sundeck - Mathame",
+   "titulo": "Preventa/venta exclusiva clientes Entel: Parque Ciudad Empresarial 23 enero 2027",
+   "pct": 20,
+   "detalle": "20% dcto. 23 enero 2027 — Venta clientes Entel: Desde el martes 15 de Septiembre Venta general: Desde el miércoles 16 de Septiembre",
+   "categoria": "entretencion",
+   "subcategoria": "Eventos",
+   "dias": [],
+   "modalidad": [
+    "online"
+   ],
+   "medio": "Clientes Entel (cupón en App Entel)",
+   "tope": "",
+   "desde": "2026-09-15",
+   "hasta": "2026-09-16",
+   "url": "https://www.entel.cl/beneficios/eventos/sundeck-mathame-santiago-2026",
+   "imagen": "https://entel.cdn.modyo.com/uploads/d5c9c9a3-5c08-4e58-a4a6-d2f9280589c0/original/img_card_principal_6_.webp",
+   "regiones": []
+  },
+  {
+   "id": "eventos-pitbull-santiago-2027",
+   "comercio": "Pitbull",
+   "titulo": "Preventa/venta exclusiva clientes Entel: Santander Arena 11 febrero 2027",
+   "pct": 20,
+   "detalle": "20% dcto. 11 febrero 2027 — Preventa exclusiva Entel: Desde el martes 3 de noviembre a las 12.00 hrs, al jueves 5 de noviembre a las 12.00 hrs. Venta general: Desde el al jueves 5 de noviembre a las 12.00 hrs.",
+   "categoria": "entretencion",
+   "subcategoria": "Eventos",
+   "dias": [],
+   "modalidad": [
+    "online"
+   ],
+   "medio": "Clientes Entel (cupón en App Entel)",
+   "tope": "",
+   "desde": "2026-11-03",
+   "hasta": "2026-11-05",
+   "url": "https://www.entel.cl/beneficios/eventos/pitbull-santiago-2027",
+   "imagen": "https://entel.cdn.modyo.com/uploads/43963bcb-cb71-450f-bfc2-686618c951c6/original/card_general_62_.webp",
+   "regiones": []
+  },
+  {
+   "id": "eventos-dave-matthews-band-santiago-2026",
+   "comercio": "Dave Matthews Band",
+   "titulo": "Preventa/venta exclusiva clientes Entel: Santander Arena 13 mayo 2027",
+   "pct": 20,
+   "detalle": "20% dcto. 13 mayo 2027 — Pre-Venta Clientes : Martes 24 de Noviembre a las 12 pm al Jueves 26 de Noviembre a las 12 pm Venta General : Jueves 26 de Noviembre a las12 pm",
+   "categoria": "entretencion",
+   "subcategoria": "Eventos",
+   "dias": [],
+   "modalidad": [
+    "online"
+   ],
+   "medio": "Clientes Entel (cupón en App Entel)",
+   "tope": "",
+   "desde": null,
+   "hasta": "2026-11-26",
+   "url": "https://www.entel.cl/beneficios/eventos/dave-matthews-band-santiago-2026",
+   "imagen": "https://entel.cdn.modyo.com/uploads/e7d2299c-7f0e-4a1d-92e7-f111c36ec11e/original/card_general_71_.webp",
+   "regiones": []
+  },
+  {
+   "id": "eventos-baby-monster-santiago-2027",
+   "comercio": "Baby Monster",
+   "titulo": "Preventa/venta exclusiva clientes Entel: Santander Arena 16 marzo 2027",
+   "pct": null,
+   "detalle": "16 de marzo 2027 — Preventa exclusiva Entel: Desde el jueves 10 de diciembre a las 12.00 hrs, al viernes 11 de diciembre a las 12.00 hrs. Venta general: Desde el viernes 11 de diciembre a las 12.00 hrs.",
+   "categoria": "entretencion",
+   "subcategoria": "Eventos",
+   "dias": [],
+   "modalidad": [
+    "online"
+   ],
+   "medio": "Clientes Entel (cupón en App Entel)",
+   "tope": "",
+   "desde": "2026-12-10",
+   "hasta": "2026-12-11",
+   "url": "https://www.entel.cl/beneficios/eventos/baby-monster-santiago-2027",
+   "imagen": "https://entel.cdn.modyo.com/uploads/6abd827d-d7d1-4a47-b919-176c0b118346/original/card_general_74_.webp",
+   "regiones": []
+  }
+ ]
+}

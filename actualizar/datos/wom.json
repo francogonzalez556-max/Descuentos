@@ -1,0 +1,322 @@
+{
+ "fuente": "wom",
+ "nombre": "WOM Beneficios",
+ "actualizado": "2026-12-07T16:56:36",
+ "items": [
+  {
+   "id": "cinepolis-entradas",
+   "comercio": "Cinépolis",
+   "titulo": "40% de descuento en entradas 2D y 3D en salas tradicionales y PLUUS",
+   "pct": 40,
+   "detalle": "Esta alianza es CINE. Accede a este y más beneficios en tu App WOM. — 40% de descuento en entradas 2D y 3D en salas tradicionales y PLUUS: Comprando en Cinépolis, www.cinepolis.com/cl y App Cinépolis. Hasta 4 entradas por código y 1 código por cliente al mes. — Vigencia del 16-04-2026 al 31-03-2027. 40% de descuento en entradas 2D y 3D en salas tradicionales y Pluus comprando boleterías, en www.cinepolis.com/cl y en App Cinépolis . Máximo 1 código por cliente al mes y cada código podrá ser utilizado por un máximo de 4 entradas el código. El código estará vigente hasta el último día del mes de…",
+   "categoria": "entretencion",
+   "subcategoria": "Entretenimiento",
+   "dias": [],
+   "modalidad": [
+    "online",
+    "presencial"
+   ],
+   "medio": "Clientes WOM (cupón en App WOM / MiWOM)",
+   "tope": "",
+   "desde": "2026-04-16",
+   "hasta": "2027-03-31",
+   "url": "https://www.wom.cl/beneficios/marcas/cinepolis-entradas/",
+   "imagen": "https://1701336841.rsc.cdn77.org/_assets/img/beneficios/sections/descuentos/cinepolis-entradas/bg.png",
+   "regiones": []
+  },
+  {
+   "id": "cinepolis-combo",
+   "comercio": "Cinépolis",
+   "titulo": "20% de descuento en el Combo WOM (Box Pop + 2 bebidas medianas)",
+   "pct": 20,
+   "detalle": "Esta alianza es CINE. Accede a este y más beneficios en tu App WOM. — 20% de descuento en el Combo WOM (Box Pop + 2 bebidas medianas): Comprando en boleterías de Cinépolis. Máximo 2 combos por código y 1 código por cliente al mes. — Vigencia del 05-08-2026 al 31-03-2027. 20% de descuento en el Combo WOM (Box pop + 2 bebidas medianas) comprando en boleterías cines tradicionales. Máximo 1 código por cliente al mes y cada código podrá ser utilizado por un máximo de 2 combos en una sola compra. El código estará vigente hasta el último día del mes de su obtención. No acumulable con otras promocion…",
+   "categoria": "entretencion",
+   "subcategoria": "Entretenimiento",
+   "dias": [],
+   "modalidad": [
+    "presencial"
+   ],
+   "medio": "Clientes WOM (cupón en App WOM / MiWOM)",
+   "tope": "",
+   "desde": "2026-08-05",
+   "hasta": "2027-03-31",
+   "url": "https://www.wom.cl/beneficios/marcas/cinepolis-combo/",
+   "imagen": "https://1701336841.rsc.cdn77.org/_assets/img/beneficios/sections/descuentos/cinepolis-combo/bg.png",
+   "regiones": []
+  },
+  {
+   "id": "dominospizza",
+   "comercio": "Domino's Pizza",
+   "titulo": "40% de descuento pizzas, acompañamientos, postres y bebidas seleccionadas (Todos los lunes con WOM)",
+   "pct": 40,
+   "detalle": "¡Solo por ser WOM! Hasta 40% de DCTO en Domino's Pizza — Todos los lunes con WOM: 40% de descuento pizzas, acompañamientos, postres y bebidas seleccionadas — Vigencia desde el 16-11-2026 al 31-12-2026. Todos los lunes con 40% de descuento en el total de la compra. Descuento online, presencial y call center. No acumulable con otras promociones, precios aplican sobre precio de lista. El despacho a domicilio tendrá un costo de $1.900 en pedidos sobre $10.000 Canje en: https://www.dominospizza.cl/?utm_source=referral&utm_medium=landing&utm_campaign=womnov",
+   "categoria": "comida",
+   "subcategoria": "Gastronomía",
+   "dias": [
+    1
+   ],
+   "modalidad": [
+    "online",
+    "presencial"
+   ],
+   "medio": "Clientes WOM (cupón en App WOM / MiWOM)",
+   "tope": "",
+   "desde": "2026-11-16",
+   "hasta": "2026-12-31",
+   "url": "https://www.wom.cl/beneficios/marcas/dominospizza/",
+   "imagen": "https://1701336841.rsc.cdn77.org/_assets/img/beneficios/sections/descuentos/dominospizza/bg.png",
+   "regiones": []
+  },
+  {
+   "id": "farmacias-ahumada",
+   "comercio": "Farmacias Ahumada",
+   "titulo": "Todos los días tienes un 20% de dcto en Farmacias Ahumada. Online y presencial. Tope de $5.000 pesos de dcto por compra.",
+   "pct": 20,
+   "detalle": "¡Accede a una gran red de descuentos! Aprovecha oportunidades exclusivas en Farmacias Ahumada — El descuento que te ayuda todo el año: Todos los días tienes un 20% de dcto en Farmacias Ahumada. Online y presencial. Tope de $5.000 pesos de dcto por compra. — Vigencia desde el 01-01-2026 al 31-12-2026. 20% de descuento en el total de la boleta, con un descuento máximo de $5.000 por cupón, en compras realizadas en farmacias de Farmacias Ahumada SpA y por la página web de la farmacia www.farmaciasahumada.cl previamente inscritos en el programa Ahumada Contigo. Descuento no acumulable entre sí ni…",
+   "categoria": "belleza_salud",
+   "subcategoria": "Belleza y salud",
+   "dias": [],
+   "modalidad": [
+    "online",
+    "presencial"
+   ],
+   "medio": "Clientes WOM (cupón en App WOM / MiWOM)",
+   "tope": "máximo de $5.000 por cupón, en compras realizadas en farmacias de",
+   "desde": "2026-01-01",
+   "hasta": "2026-12-31",
+   "url": "https://www.wom.cl/beneficios/marcas/farmacias-ahumada/",
+   "imagen": "https://1701336841.rsc.cdn77.org/_assets/img/beneficios/sections/descuentos/farmacias-ahumada/bg.png",
+   "regiones": []
+  },
+  {
+   "id": "marleycoffee",
+   "comercio": "Marley Coffee",
+   "titulo": "Todos los jueves tienes un 30% de descuento en tus compras en línea en www.marleycoffee.cl.",
+   "pct": 30,
+   "detalle": "¡Hasta 30 de descuento! Descubre todos los beneficios de WOM en la APP — Disfruta el aroma y sabor de un buen café: Todos los jueves en compras online en www.marleycoffee.cl — Vigencia del 01-01-2026 al 31-12-2026. Todos los jueves tienes un 30% de descuento en tus compras en línea en www.marleycoffee.cl. Tope de descuento de $60.000 por compra. No acumulable con otras promociones. Excluye máquinas de café Espresso \"Rise Up\". Canje en: https://www.marleycoffee.cl",
+   "categoria": "comida",
+   "subcategoria": "Tiendas",
+   "dias": [
+    4
+   ],
+   "modalidad": [
+    "online"
+   ],
+   "medio": "Clientes WOM (cupón en App WOM / MiWOM)",
+   "tope": "",
+   "desde": "2026-01-01",
+   "hasta": "2026-12-31",
+   "url": "https://www.wom.cl/beneficios/marcas/marleycoffee/",
+   "imagen": "https://1701336841.rsc.cdn77.org/_assets/img/beneficios/sections/descuentos/marleycoffee/bg.png",
+   "regiones": []
+  },
+  {
+   "id": "coca-cola",
+   "comercio": "Coca-Cola",
+   "titulo": "Todos los días 20% de descuento",
+   "pct": 20,
+   "detalle": "¡Hasta 20% de descuento en Coca-Cola! Descubre todos en la APP — Todos los días 20% de descuento: Comprando en micoca-cola.cl. Compra mínima de $20.000 y máximo descuento aplicado de $20.000. — Vigencia desde el 01.01.2026 al 31.12.2026. 20% de descuento en compras realizadas en el sitio https://www.micoca-cola.cl. Para aplicar el cupón de descuento el monto mínimo de compra es de $20.000 CLP, con un descuento máximo de $20.000 CLP en su compra. Los clientes pueden usar como máximo 4 (cuatro) veces el descuento por mes. Este descuento no es acumulable con otras promociones. Canje en: https://…",
+   "categoria": "comida",
+   "subcategoria": "Convenio",
+   "dias": [],
+   "modalidad": [
+    "online"
+   ],
+   "medio": "Clientes WOM (cupón en App WOM / MiWOM)",
+   "tope": "máximo de $20.000 CLP en su compra",
+   "desde": "2026-01-01",
+   "hasta": "2026-12-31",
+   "url": "https://www.wom.cl/beneficios/marcas/coca-cola/",
+   "imagen": "https://1701336841.rsc.cdn77.org/_assets/img/beneficios/sections/descuentos/coca-cola/bg.png",
+   "regiones": []
+  },
+  {
+   "id": "flixbus-15",
+   "comercio": "Flixbus",
+   "titulo": "15% de descuento en total de tu compra en pasajes. Todos los destinos y todas las fechas. Máximo 3 códigos el mes por cliente y 1 código por compra.",
+   "pct": 15,
+   "detalle": "Viaja más barato hoy con descuento en la App de Flixbus. Accede a una gran red de descuentos en comercios, restaurantes y más. ¡Descubre todo en la app! — ¡Sube a bordo, relájate y disfruta del viaje con Flixbus!: 15% de descuento en total de tu compra en pasajes. Todos los destinos y todas las fechas. Máximo 3 códigos el mes por cliente y 1 código por compra. — Vigencia desde el 01-12-2026 al 30-12-2026. 15% de descuento en el total de la compra, el código de descuento es válido para compras y viajes con salida del 01/12/2026 al 31/12/2026. Descuento no acumulable a otras promociones. Solo s…",
+   "categoria": "viajes",
+   "subcategoria": "Servicios",
+   "dias": [],
+   "modalidad": [
+    "online"
+   ],
+   "medio": "Clientes WOM (cupón en App WOM / MiWOM)",
+   "tope": "",
+   "desde": "2026-12-01",
+   "hasta": "2026-12-30",
+   "url": "https://www.wom.cl/beneficios/marcas/flixbus-15/",
+   "imagen": "https://1701336841.rsc.cdn77.org/_assets/img/beneficios/sections/descuentos/flixbus-15/bg.png",
+   "regiones": []
+  },
+  {
+   "id": "wildfoods",
+   "comercio": "WildFoods",
+   "titulo": "Todos los días 15% de descuento en productos seleccionados.",
+   "pct": 15,
+   "detalle": "Accede a una gran red de descuentos en comercios, restaurantes y más. ¡Descubre todo en la app! — ¡Tu alimento Wild con WOM con un descuento exclusivo!: Todos los días 15% de descuento en productos seleccionados. — Vigencia del 01-01-2026 al 31-07-2026. 15% de descuento en productos seleccionados de Wild foods, a través de https://thewildfoods.com/. Promoción no acumulable con otras promociones ni productos en oferta. No aplica para costos de envío. Canje en: https://thewildfoods.com/",
+   "categoria": "comida",
+   "subcategoria": "Gastronomía",
+   "dias": [],
+   "modalidad": [
+    "online"
+   ],
+   "medio": "Clientes WOM (cupón en App WOM / MiWOM)",
+   "tope": "",
+   "desde": "2026-01-01",
+   "hasta": "2026-12-31",
+   "url": "https://www.wom.cl/beneficios/marcas/wildfoods/",
+   "imagen": "https://1701336841.rsc.cdn77.org/_assets/img/beneficios/sections/descuentos/wildfoods/bg.png",
+   "regiones": []
+  },
+  {
+   "id": "lg",
+   "comercio": "LG",
+   "titulo": "10% de descuento adicional",
+   "pct": 10,
+   "detalle": "Todas las categorías y productos con descuento adicional. Accede a una gran red de descuentos en comercios, restaurantes y más. ¡Descubre todo en la app! — 10% de descuento adicional: Todos los días un descuento adicional en LG — Vigencia del 01-03-2025 al 28-02-2026. 10% de descuento adicional para compras en https://www.lg.com/cl/alianzas. Excluye campañas de CyberMonday, CyberDay y Black Friday. Promoción no acumulable con otros códigos de descuentos. No aplica para costos de envío. Canje en: https://www.lg.com/cl/alianzas",
+   "categoria": "tecnologia",
+   "subcategoria": "Tiendas",
+   "dias": [],
+   "modalidad": [
+    "online"
+   ],
+   "medio": "Clientes WOM (cupón en App WOM / MiWOM)",
+   "tope": "",
+   "desde": "2025-03-01",
+   "hasta": "2026-12-31",
+   "url": "https://www.wom.cl/beneficios/marcas/lg/",
+   "imagen": "https://1701336841.rsc.cdn77.org/_assets/img/beneficios/sections/descuentos/lg/bg.png",
+   "regiones": []
+  },
+  {
+   "id": "kidzania-20",
+   "comercio": "Kidzania",
+   "titulo": "Aprovecha el 20% de dcto en tus entradas",
+   "pct": 20,
+   "detalle": "¡Explora, juega y aprende con Kidzania! Descubre todos tus beneficios en la APP WOM — Descubre la magia y diversión en Kidzania: Aprovecha el 20% de dcto en tus entradas — Vigencia desde 01.11.2026 al 31.12.2026. 20% de descuento en KidZania, solo a través de https://santiago.kidzania.com/es-cl. Excluye \"Parque Cerrado\" y \"Noche con amigos\". Máximo 6 entradas por compra. Promoción no acumulable con otros promociones.",
+   "categoria": "entretencion",
+   "subcategoria": "Entretenimiento",
+   "dias": [],
+   "modalidad": [
+    "online"
+   ],
+   "medio": "Clientes WOM (cupón en App WOM / MiWOM)",
+   "tope": "",
+   "desde": "2026-11-01",
+   "hasta": "2026-12-31",
+   "url": "https://www.wom.cl/beneficios/marcas/kidzania-20/",
+   "imagen": "https://1701336841.rsc.cdn77.org/_assets/img/beneficios/sections/descuentos/kidzania-20/bg.png",
+   "regiones": []
+  },
+  {
+   "id": "app-burger-king",
+   "comercio": "Burger King",
+   "titulo": "Todos los martes tienes un 20% de descuento en el total de boleta. Ingresando el código a través de la App Burger King CL",
+   "pct": 20,
+   "detalle": "Descuento en Burger King en tu hamburguesa favorita. Descubre este y otros beneficios en la APP WOM — ¡El sabor de una hamburguesa King en tu boca!: Todos los martes tienes un 20% de descuento en el total de boleta. Ingresando el código a través de la App Burger King CL — Vigencia del 01.12.2026 al 31.12.2026. Todos los martes tienes un 20% de descuento Burger King a través de la App BK, Compra mínima $3.000 y tope de descuento $15.000. Promoción no acumulable con otros beneficios, descuentos y promociones. Descuento aplica para retiro en el local o pagando en caja mostrando el código ingresa…",
+   "categoria": "comida",
+   "subcategoria": "Gastronomía",
+   "dias": [
+    2
+   ],
+   "modalidad": [
+    "online",
+    "presencial"
+   ],
+   "medio": "Clientes WOM (cupón en App WOM / MiWOM)",
+   "tope": "tope de descuento $15.000. Promoción no acumulable con otros beneficios, des",
+   "desde": "2026-12-01",
+   "hasta": "2026-12-31",
+   "url": "https://www.wom.cl/beneficios/marcas/app-burger-king/",
+   "imagen": "https://1701336841.rsc.cdn77.org/_assets/img/beneficios/sections/descuentos/app-burger-king/bg.png",
+   "regiones": []
+  },
+  {
+   "id": "blue-express",
+   "comercio": "Blue Express",
+   "titulo": "Todos los días tienes un 25% de descuento en 20 envíos al mes",
+   "pct": 25,
+   "detalle": "El descuento en Blue Express que tu negocio necesita. Descubre este y otros beneficios en la APP WOM — ¡Envía con Blue Express y este beneficio de WOM!: Todos los días tienes un 25% de descuento en 20 envíos al mes — Válido del 01.05.2026 al 31.12.2026. 25% de descuento para un máximo de 20 envíos por usuario. Aplica exclusivamente para envíos gestionados en app.bluex.cl o la app Copec. Promoción no acumulable y no válida para servicios por pagar. Canje en: http://app.bluex.cl/",
+   "categoria": "servicios",
+   "subcategoria": "Servicios",
+   "dias": [],
+   "modalidad": [
+    "online",
+    "presencial"
+   ],
+   "medio": "Clientes WOM (cupón en App WOM / MiWOM)",
+   "tope": "",
+   "desde": "2026-05-01",
+   "hasta": "2026-12-31",
+   "url": "https://www.wom.cl/beneficios/marcas/blue-express/",
+   "imagen": "https://1701336841.rsc.cdn77.org/_assets/img/beneficios/sections/descuentos/blue-express/bg.png",
+   "regiones": []
+  },
+  {
+   "id": "lipigas",
+   "comercio": "Lipigas",
+   "titulo": "Hasta $7.000 pesos de dcto",
+   "pct": null,
+   "detalle": "Descuento en Lipigas. Accede a este y más beneficios en tu App WOM. — Hasta $7.000 pesos de dcto: Todos los días, en LipiApp Micilindro de Lipigas. 5 KG: $1.000 de descuento, 11 KG y 11 KG Plus: $3.000 de descuento, 15 KG: $5.000 de descuento, 45 KG: $7.000 de descuento. — Vigencia del 01.07.2026 al 31.12.2026. Descuento válido todos los días para compras solo para clientes logueados en LipiApp Micilindro de Lipigas. El descuento es de $1.000 para cargas de 5KG, de $3.000 para 11KG y 11KG plus, de $5.000 para 15KG y de $7.000 para 45KG. Solo un 1 código al mes, válido para una compra con un m…",
+   "categoria": "hogar",
+   "subcategoria": "Convenio",
+   "dias": [],
+   "modalidad": [
+    "online"
+   ],
+   "medio": "Clientes WOM (cupón en App WOM / MiWOM)",
+   "tope": "",
+   "desde": "2026-07-01",
+   "hasta": "2026-12-31",
+   "url": "https://www.wom.cl/beneficios/marcas/lipigas/",
+   "imagen": "https://1701336841.rsc.cdn77.org/_assets/img/beneficios/sections/descuentos/lipigas/bg.png",
+   "regiones": []
+  },
+  {
+   "id": "labarra",
+   "comercio": "La Barra",
+   "titulo": "Todos los días tienes $5.000 pesos de descuento en Labarra.cl y en la App LaBarra. Válido por compras desde $25.000. Máximo 1 código por cliente al mes.",
+   "pct": null,
+   "detalle": "Por compras sobre $25.000 tienes un descuento en La Barra. Accede a este y más beneficios en tu App WOM. — ¡Eleva tu copa con este descuento en La Barra!: Todos los días tienes $5.000 pesos de descuento en Labarra.cl y en la App LaBarra. Válido por compras desde $25.000. Máximo 1 código por cliente al mes. — Vigencia desde 01.07.2026 al 30.12.2026. $5.000 pesos de descuento para compras sobre $25.000 en www.labarra.cl y en la App La Barra. Máximo un pedido por código descuento, máximo 1 código de descuento al mes. Descuento no aplica en costo de envío. Excluye a clientes Prepago.",
+   "categoria": "comida",
+   "subcategoria": "Tiendas",
+   "dias": [],
+   "modalidad": [
+    "online"
+   ],
+   "medio": "Clientes WOM (cupón en App WOM / MiWOM)",
+   "tope": "",
+   "desde": "2026-07-01",
+   "hasta": "2026-12-30",
+   "url": "https://www.wom.cl/beneficios/marcas/labarra/",
+   "imagen": "https://1701336841.rsc.cdn77.org/_assets/img/beneficios/sections/descuentos/labarra/bg.png",
+   "regiones": []
+  },
+  {
+   "id": "papajohns",
+   "comercio": "Papa Johns",
+   "titulo": "Todos los sábados y domingos con 25% de descuento en Papa Johns. Válido en la App de Papa Johns, en www.papajohns.cl y tiendas. Compra mínima de $15.000 pesos.",
+   "pct": 25,
+   "detalle": "Descuento en exquisitas pizzas del Papa Johns junto al Club WOM. Accede a este y más beneficios en tu App WOM. — ¡Que rico descuento en Papa Johns con el Club WOM!: Todos los sábados y domingos con 25% de descuento en Papa Johns. Válido en la App de Papa Johns, en www.papajohns.cl y tiendas. Compra mínima de $15.000 pesos. — Vigencia desde el 01-03-2026 al 30-12-2026. 25% de descuento en Papa Johns comprando los días sábados y domingos. Válido en la App de Papa Johns, en www.papajohns.cl y tiendas. No acumulable con combos, promociones y lanzamientos. El descuento aplica sobre precio de lista…",
+   "categoria": "comida",
+   "subcategoria": "Gastronomía",
+   "dias": [
+    6,
+    7
+   ],
+   "modalidad": [
+    "online",
+    "presencial"
+   ],
+   "medio": "Clientes WOM (cupón en App WOM / MiWOM)",
+   "tope": "",
+   "desde": "2026-03-01",
+   "hasta": "2026-12-30",
+   "url": "https://www.wom.cl/beneficios/marcas/papajohns/",
+   "imagen": "https://1701336841.rsc.cdn77.org/_assets/img/beneficios/sections/descuentos/papajohns/bg.png",
+   "regiones": []
+  }
+ ]
+}
