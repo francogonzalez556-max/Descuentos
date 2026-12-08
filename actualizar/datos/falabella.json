@@ -1,7 +1,7 @@
 {
  "fuente": "falabella",
  "nombre": "Falabella CMR",
- "actualizado": "2026-12-07T18:56:31",
+ "actualizado": "2026-12-08T18:50:32",
  "items": [
   {
    "id": "concierto-luis-miguel-chile",
@@ -6320,27 +6320,6 @@
    ]
   },
   {
-   "id": "calendario-adviento-7",
-   "comercio": "Calendario de Adviento",
-   "titulo": "40% Retinal Eye y Retinal Intense Isdin: Descubre un Beneficio Cada día (Farmacias Ahumadas)",
-   "pct": 40,
-   "detalle": "Descubre una sorpresa nueva cada día Del 1 al 24 de diciembre encontrarás beneficios y descuentos especiales pensadas para acompañarte en una de las épocas más esperadas del año. ¡Entra cada día y sorpréndete con una nueva experiencia! | Promoción válida el 7 de Diciembre de 2026 con CMR o Débito Banco Falabella. Descuento se realizará al momento de pagar y es de exclusiva responsabilidad del comercio. Términos, condiciones y exclusiones en www. bancofalabella.cl/descuentos. No acumulable con otras promociones u ofertas. El pago con Tarjetas de Crédito puede tener costos asociados....",
-   "categoria": "otros",
-   "subcategoria": "Servicios",
-   "dias": [],
-   "modalidad": [
-    "presencial",
-    "online"
-   ],
-   "medio": "CMR Mastercard, CMR Mastercard Premium, Tarjeta Débito Banco Falabella, CMR Mastercard Elite",
-   "tope": "",
-   "desde": "2026-12-06",
-   "hasta": "2026-12-07",
-   "url": "https://www.bancofalabella.cl/descuentos/detalle/calendario-adviento-7",
-   "imagen": "https://images.ctfassets.net/p6eyia4djstu/2ZRExV84OX6QbhQtDCVZEc/0a8f1e1978b72011425ccbed31519394/18453611-b685-4e94-a705-b1c6c58ca849.webp",
-   "regiones": []
-  },
-  {
    "id": "falabella-regalables-fpuntos",
    "comercio": "Canje Especial Navidad",
    "titulo": "Canje Especial Navidad: Desde 1.000 Fpuntos (Exclusivo Presencial)",
@@ -6358,6 +6337,27 @@
    "hasta": "2026-12-24",
    "url": "https://www.bancofalabella.cl/descuentos/detalle/falabella-regalables-fpuntos",
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/1jN0IYzJZEHbj3PmtxjriL/92088145a4df6a1dd9df3e77e7e8f419/ultra_rebajado.webp",
+   "regiones": []
+  },
+  {
+   "id": "calendario-adviento-8",
+   "comercio": "Calendario de Adviento",
+   "titulo": "120.000 Fpuntos en Súper Avance desde $3.000.000: Descubre un Beneficio Cada día (24 Cuotas o más)",
+   "pct": null,
+   "detalle": "Descubre una sorpresa nueva cada día Del 1 al 24 de diciembre encontrarás beneficios y descuentos especiales pensadas para acompañarte en una de las épocas más esperadas del año. ¡Entra cada día y sorpréndete con una nueva experiencia! | Vigente el 08/12 del 2026. Otorgamiento sujeto a evaluación crediticia. Pago diferido cambia la cuota, CAE y CTC. Exclusivo para destinatario de este correo. Máx. 1 abono. El abono de Fpuntos se realizará a más tardar el 22/12/2026. Fpuntos entregados por Servicios e Inversiones Falabella Ltda. Infórmese sobre la garantía estatal de los depósitos en su...",
+   "categoria": "otros",
+   "subcategoria": "Servicios",
+   "dias": [],
+   "modalidad": [
+    "presencial",
+    "online"
+   ],
+   "medio": "CMR Mastercard, CMR Mastercard Premium, Tarjeta Débito Banco Falabella, CMR Mastercard Elite",
+   "tope": "",
+   "desde": "2026-12-07",
+   "hasta": "2026-12-08",
+   "url": "https://www.bancofalabella.cl/descuentos/detalle/calendario-adviento-8",
+   "imagen": "https://images.ctfassets.net/p6eyia4djstu/2ZRExV84OX6QbhQtDCVZEc/0a8f1e1978b72011425ccbed31519394/18453611-b685-4e94-a705-b1c6c58ca849.webp",
    "regiones": []
   }
  ]
