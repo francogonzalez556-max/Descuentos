@@ -1,7 +1,7 @@
 {
  "fuente": "falabella",
  "nombre": "Falabella CMR",
- "actualizado": "2026-12-08T18:50:32",
+ "actualizado": "2026-12-09T16:58:43",
  "items": [
   {
    "id": "concierto-luis-miguel-chile",
@@ -1263,6 +1263,30 @@
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/w1bGud8Jlu2uGxeZ0tajN/bee10475bf788f65702874168b917363/SUSHIHOME_LOGO_SUSHIHOME.webp",
    "regiones": [
     "Región de Valparaíso"
+   ]
+  },
+  {
+   "id": "lebol-restobar",
+   "comercio": "Lebol Restobar",
+   "titulo": "Dcto en Restaurante: Hasta 40% Sin tope (Presencial en Concepción)",
+   "pct": 40,
+   "detalle": "¡Sin Tope! 40% de descuento pagando con tu CMR y 30% pagando con débito Banco Falabella. | Oferta válida hasta el 31 de Diciembre de 2026 pagando con tarjetas CMR Falabella MasterCard o Débito Banco Falabella. Descuento se realizará al momento de pagar y es de exclusiva responsabilidad del comercio. Términos, condiciones y exclusiones en www. bancofalabella.cl/descuentos. Descuento no acumulable con otras promociones u ofertas. El pago con Tarjetas de Crédito puede tener costos asociados. Consultar al emisor para Noviembrer información. Infórmese sobre la garantía estatal de los depósitos...",
+   "categoria": "comida",
+   "subcategoria": "Restaurantes",
+   "dias": [
+    5
+   ],
+   "modalidad": [
+    "presencial"
+   ],
+   "medio": "CMR Mastercard, CMR Mastercard Premium, Tarjeta Débito Banco Falabella, CMR Mastercard Elite",
+   "tope": "Sin tope",
+   "desde": "2026-01-01",
+   "hasta": "2026-12-31",
+   "url": "https://www.bancofalabella.cl/descuentos/detalle/lebol-restobar",
+   "imagen": "https://images.ctfassets.net/p6eyia4djstu/4Cy2ygngAx8AscHkZCWubx/534c66a739c6f40a65b32c9f8717827f/Cards_4_LOGO_Lebol.webp",
+   "regiones": [
+    "Región del Biobío"
    ]
   },
   {
@@ -3050,6 +3074,38 @@
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/2Zp6BEO1Lb18A8t0FmiFs0/d145f34ba9567f80b17f8a330bc8040d/Logos_Cards_Sitio_Beneficios_Beauty_Plus.png",
    "regiones": [
     "Región Metropolitana de Santiago"
+   ]
+  },
+  {
+   "id": "palumbo",
+   "comercio": "Palumbo",
+   "titulo": "Dcto en Palumbo: 40% Sin Tope (Exclusivo presencial)",
+   "pct": 40,
+   "detalle": "Exclusivo para compras presenciales en Palumbo. 40% dcto sin tope en servicios de manicure, pedicure, pestañas, depilación. Todos los miércoles | Oferta válida sólo para compras presenciales todos los miércoles hasta el 31 de Diciembre de 2026. Descuento válido pagando con tarjetas CMR Falabella Visa, CMR Falabella MasterCard o Tarjeta de Débito Banco Falabella en servicios de manos, pies, pestañas y cejas. No acumulable con otras promociones u ofertas. El pago con Tarjetas de Crédito puede tener costos asociados. Consultar al emisor para Noviembrer información. Infórmese sobre la garantía...",
+   "categoria": "belleza_salud",
+   "subcategoria": "Belleza",
+   "dias": [
+    3
+   ],
+   "modalidad": [
+    "presencial"
+   ],
+   "medio": "Tarjeta Débito Banco Falabella, CMR Mastercard Elite, CMR Mastercard Premium, CMR Mastercard",
+   "tope": "Sin tope",
+   "desde": "2026-01-01",
+   "hasta": "2026-12-31",
+   "url": "https://www.bancofalabella.cl/descuentos/detalle/palumbo",
+   "imagen": "https://images.ctfassets.net/p6eyia4djstu/1g1zIrvIcYQSYigoML80YS/1623d6bf281494b8e89a761064967193/Logos_Cards_Sitio_Beneficios_Palumbo.png",
+   "regiones": [
+    "Región Metropolitana de Santiago",
+    "Región de Antofagasta",
+    "Región de Atacama",
+    "Región de Coquimbo",
+    "Región de La Araucanía",
+    "Región de O'Higgins",
+    "Región de Valparaíso",
+    "Región del Biobío",
+    "Región del Maule"
    ]
   },
   {
@@ -5745,19 +5801,21 @@
   },
   {
    "id": "ahorro-transporte-publico-gran-concepcion-mastercard",
-   "comercio": "Ahorro Transporte Publico Gran Concepción MasterCard",
-   "titulo": "Recibe 50% de Cashback (Con CMR Mastercard)",
+   "comercio": "Transporte Público Gran Concepción MasterCard",
+   "titulo": "Transporte Público Gran Concepción: Recibe 50% De Cashback (Con CMR Mastercard)",
    "pct": 50,
-   "detalle": "",
+   "detalle": "Como Funciona: Acerca y paga con tu MasterCard débito o prepago, sin contacto, sea física, desde tu reloj o desde tu celular. Al pagar se realizará un cargo temporal, al tercer día verás el cobro total de los viajes. A la semana siguiente verás reflejado en tu estado de cuenta la devolución del cashback. Válido en; Penco, Concepción, Chiguayante, Hualqui, Hualpén, San Pedro de La Paz, Talcahuano, Tomé, Lota, Coronel, Santa Juana. Del 1 de diciembre al 15 de diciembre. | La Promoción consiste en otorgar un 50% de devolución del valor del pasaje pagado por concepto de viajes diarios...",
    "categoria": "viajes",
    "subcategoria": "Viajes",
    "dias": [],
-   "modalidad": [],
+   "modalidad": [
+    "presencial"
+   ],
    "medio": "CMR Mastercard, CMR Mastercard Premium, CMR Mastercard Elite, Tarjeta Débito Banco Falabella",
-   "tope": "",
+   "tope": "Tope de reintegro de $4.000",
    "desde": "2026-12-01",
    "hasta": "2026-12-15",
-   "url": "https://www.bancofalabella.cl/descuentos/detalle/ahorro-transporte-publico-gran-concepción-masterCard",
+   "url": "https://www.bancofalabella.cl/descuentos/detalle/ahorro-transporte-publico-gran-concepcion-mastercard",
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/3V9sZ5GeScBWYAwnGzoMP2/5fc2f5a4753c5deb67cd295e10c4a161/Cards_Diciembre_LOGO_Master_Card_Priceless.webp",
    "regiones": [
     "Región de Biobío"
@@ -5842,7 +5900,7 @@
    "comercio": "Arena Maipú",
    "titulo": "Dcto en Arena Maipú: 30% Sin Tope (Exclusivo App easycancha)",
    "pct": 30,
-   "detalle": "¡Juega con 30% de descuento en Arena Maipú! Haz tu reserva a través de easycancha para los días lunes en Arena Maipú y obtén un 30% de descuento sin tope pagando con tu tarjeta CMR o Débito Banco Falabella. ¿Cómo obtener tu beneficio? Ingresa a la app easycancha y selecciona Arena Maipú Al momento de reservar, ingresa como código de descuento los 6 primeros dígitos de tu tarjeta CMR o Débito Banco Falabella. Finaliza la reserva pagando con nuestros medios de pago. Condiciones: Válido exclusivamente para reservas realizadas a través de la app easycancha. Aplica solo para jugar los días...",
+   "detalle": "¡Juega con 30% de descuento en Arena Maipú! Haz tu reserva a través de easycancha para los días lunes en Arena Maipú y obtén un 30% de descuento sin tope pagando con tu tarjeta CMR o Débito Banco Falabella. ¿Cómo obtener tu beneficio? Entra a la app easycancha y elige un club adherido. Reserva pagando con tu tarjeta CMR o Débito Banco Falabella. ¡Listo! El descuento se aplicará de forma automática al pagar. Condiciones: Válido exclusivamente para reservas realizadas a través de la app easycancha. Aplica solo para jugar los días lunes. Válido pagando con tarjetas CMR o Débito Banco...",
    "categoria": "belleza_salud",
    "subcategoria": "Salud",
    "dias": [
@@ -5866,7 +5924,7 @@
    "comercio": "Padel Club Puerto Montt",
    "titulo": "Dcto en Padel Club Puerto Montt: 30% Sin Tope (Exclusivo App easycancha)",
    "pct": 30,
-   "detalle": "¡Juega con 30% de descuento en Padel Club Puerto Montt! Haz tu reserva a través de easycancha para los días lunes en Padel Club Puerto Montt y obtén un 30% de descuento sin tope pagando con tu tarjeta CMR o Débito Banco Falabella. ¿Cómo obtener tu beneficio? Ingresa a la app easycancha y selecciona Padel Club Puerto Montt Al momento de reservar, ingresa como código de descuento los 6 primeros dígitos de tu tarjeta CMR o Débito Banco Falabella. Finaliza la reserva pagando con nuestros medios de pago. Condiciones: Válido exclusivamente para reservas realizadas a través de la app easycancha....",
+   "detalle": "¡Juega con 30% de descuento en Padel Club Puerto Montt! Haz tu reserva a través de easycancha para los días lunes en Padel Club Puerto Montt y obtén un 30% de descuento sin tope pagando con tu tarjeta CMR o Débito Banco Falabella. ¿Cómo obtener tu beneficio? Entra a la app easycancha y elige un club adherido. Reserva pagando con tu tarjeta CMR o Débito Banco Falabella. ¡Listo! El descuento se aplicará de forma automática al pagar. Condiciones: Válido exclusivamente para reservas realizadas a través de la app easycancha. Aplica solo para jugar los días lunes. Válido pagando con tarjetas CMR...",
    "categoria": "belleza_salud",
    "subcategoria": "Salud",
    "dias": [
@@ -5890,7 +5948,7 @@
    "comercio": "Tenis Puerto Varas",
    "titulo": "Dcto en Tenis Puerto Varas: 30% Sin Tope (Exclusivo App easycancha)",
    "pct": 30,
-   "detalle": "¡Juega con 30% de descuento en Tenis Puerto Varas! Haz tu reserva a través de easycancha para los días lunes en Tenis Puerto Varas y obtén un 30% de descuento sin tope pagando con tu tarjeta CMR o Débito Banco Falabella. ¿Cómo obtener tu beneficio? Ingresa a la app easycancha y selecciona Tenis Puerto Varas. Al momento de reservar, ingresa como código de descuento los 6 primeros dígitos de tu tarjeta CMR o Débito Banco Falabella. Finaliza la reserva pagando con nuestros medios de pago. Condiciones: Válido exclusivamente para reservas realizadas a través de la app easycancha. Aplica solo...",
+   "detalle": "¡Juega con 30% de descuento en Tenis Puerto Varas! Haz tu reserva a través de easycancha para los días lunes en Tenis Puerto Varas y obtén un 30% de descuento sin tope pagando con tu tarjeta CMR o Débito Banco Falabella. ¿Cómo obtener tu beneficio? Entra a la app easycancha y elige un club adherido. Reserva pagando con tu tarjeta CMR o Débito Banco Falabella. ¡Listo! El descuento se aplicará de forma automática al pagar. Condiciones: Válido exclusivamente para reservas realizadas a través de la app easycancha. Aplica solo para jugar los días lunes. Válido pagando con tarjetas CMR o Débito...",
    "categoria": "belleza_salud",
    "subcategoria": "Salud",
    "dias": [
@@ -5914,7 +5972,7 @@
    "comercio": "Arena Sport Iquique",
    "titulo": "Arena Sport Iquique: 30% Sin Tope (Exclusivo App easycancha)",
    "pct": 30,
-   "detalle": "¡Juega con 30% de descuento en Arena Sport Iquique! Haz tu reserva a través de easycancha para los días lunes en Arena Sport Iquique y obtén un 30% de descuento sin tope pagando con tu tarjeta CMR o Débito Banco Falabella. ¿Cómo obtener tu beneficio? Ingresa a la app easycancha y selecciona Arena Sport Iquique. Al momento de reservar, ingresa como código de descuento los 6 primeros dígitos de tu tarjeta CMR o Débito Banco Falabella. Finaliza la reserva pagando con nuestros medios de pago. Condiciones: Válido exclusivamente para reservas realizadas a través de la app easycancha. Aplica solo...",
+   "detalle": "¡Juega con 30% de descuento en Arena Sport Iquique! Haz tu reserva a través de easycancha para los días lunes en Arena Sport Iquique y obtén un 30% de descuento sin tope pagando con tu tarjeta CMR o Débito Banco Falabella. ¿Cómo obtener tu beneficio? Entra a la app easycancha y elige un club adherido. Reserva pagando con tu tarjeta CMR o Débito Banco Falabella. ¡Listo! El descuento se aplicará de forma automática al pagar. Condiciones: Válido exclusivamente para reservas realizadas a través de la app easycancha. Aplica solo para jugar los días lunes. Válido pagando con tarjetas CMR o...",
    "categoria": "belleza_salud",
    "subcategoria": "Salud",
    "dias": [
@@ -5962,7 +6020,7 @@
    "comercio": "Centro Deportivo Austral",
    "titulo": "Centro Deportivo Austral: 30% Sin Tope (Exclusivo App easycancha)",
    "pct": 30,
-   "detalle": "¡Juega con 30% de descuento en Centro Deportivo Austral! Haz tu reserva a través de easycancha para los días lunes en Centro Deportivo Austral y obtén un 30% de descuento sin tope pagando con tu tarjeta CMR o Débito Banco Falabella. ¿Cómo obtener tu beneficio? Ingresa a la app easycancha y selecciona Centro Deportivo Austral. Al momento de reservar, ingresa como código de descuento los 6 primeros dígitos de tu tarjeta CMR o Débito Banco Falabella. Finaliza la reserva pagando con nuestros medios de pago. Condiciones: Válido exclusivamente para reservas realizadas a través de la app...",
+   "detalle": "¡Juega con 30% de descuento en Centro Deportivo Austral! Haz tu reserva a través de easycancha para los días lunes en Centro Deportivo Austral y obtén un 30% de descuento sin tope pagando con tu tarjeta CMR o Débito Banco Falabella. ¿Cómo obtener tu beneficio? Entra a la app easycancha y elige un club adherido. Reserva pagando con tu tarjeta CMR o Débito Banco Falabella. ¡Listo! El descuento se aplicará de forma automática al pagar. Condiciones: Válido exclusivamente para reservas realizadas a través de la app easycancha. Aplica solo para jugar los días lunes. Válido pagando con tarjetas...",
    "categoria": "belleza_salud",
    "subcategoria": "Salud",
    "dias": [
@@ -5986,7 +6044,7 @@
    "comercio": "Club El Semillero",
    "titulo": "Club El Semillero: 30% Sin Tope (Exclusivo App easycancha)",
    "pct": 30,
-   "detalle": "¡Juega con 30% de descuento en Club El Semillero! Haz tu reserva a través de easycancha para los días lunes en Club El Semillero y obtén un 30% de descuento sin tope pagando con tu tarjeta CMR o Débito Banco Falabella. ¿Cómo obtener tu beneficio? Ingresa a la app easycancha y selecciona Club El Semillero. Al momento de reservar, ingresa como código de descuento los 6 primeros dígitos de tu tarjeta CMR o Débito Banco Falabella. Finaliza la reserva pagando con nuestros medios de pago. Condiciones: Válido exclusivamente para reservas realizadas a través de la app easycancha. Aplica solo para...",
+   "detalle": "¡Juega con 30% de descuento en Club El Semillero! Haz tu reserva a través de easycancha para los días lunes en Club El Semillero y obtén un 30% de descuento sin tope pagando con tu tarjeta CMR o Débito Banco Falabella. ¿Cómo obtener tu beneficio? Entra a la app easycancha y elige un club adherido. Reserva pagando con tu tarjeta CMR o Débito Banco Falabella. ¡Listo! El descuento se aplicará de forma automática al pagar. Condiciones: Válido exclusivamente para reservas realizadas a través de la app easycancha. Aplica solo para jugar los días lunes. Válido pagando con tarjetas CMR o Débito...",
    "categoria": "belleza_salud",
    "subcategoria": "Salud",
    "dias": [
@@ -6010,7 +6068,7 @@
    "comercio": "Club de Pádel Huayquique",
    "titulo": "Club de Pádel Huayquique: 30% Sin Tope (Exclusivo App easycancha)",
    "pct": 30,
-   "detalle": "¡Juega con 30% de descuento en Club de Pádel Huayquique! Haz tu reserva a través de Easycancha para los días lunes en Club de Pádel Huayquique y obtén un 30% de descuento sin tope pagando con tu tarjeta CMR o Débito Banco Falabella. ¿Cómo obtener tu beneficio? Ingresa a la app easycancha y selecciona Club de Pádel Huayquique · Iquique. Al momento de reservar, ingresa como código de descuento los 6 primeros dígitos de tu tarjeta CMR o Débito Banco Falabella. Finaliza la reserva pagando con nuestros medios de pago. Condiciones: Válido exclusivamente para reservas realizadas a través de la...",
+   "detalle": "¡Juega con 30% de descuento en Club de Pádel Huayquique! Haz tu reserva a través de Easycancha para los días lunes en Club de Pádel Huayquique y obtén un 30% de descuento sin tope pagando con tu tarjeta CMR o Débito Banco Falabella. ¿Cómo obtener tu beneficio? Entra a la app easycancha y elige un club adherido. Reserva pagando con tu tarjeta CMR o Débito Banco Falabella. ¡Listo! El descuento se aplicará de forma automática al pagar. Condiciones: Válido exclusivamente para reservas realizadas a través de la app easycancha. Aplica solo para jugar los días lunes. Válido pagando con tarjetas...",
    "categoria": "belleza_salud",
    "subcategoria": "Salud",
    "dias": [
@@ -6034,7 +6092,7 @@
    "comercio": "Match Padel L.A",
    "titulo": "Dcto en Match Padel L.A: 30% Sin Tope (Exclusivo App easycancha)",
    "pct": 30,
-   "detalle": "¡Juega con 30% de descuento en Match Padel L.A! Haz tu reserva a través de easycancha para los días lunes en Match Padel L.A y obtén un 30% de descuento sin tope pagando con tu tarjeta CMR o Débito Banco Falabella. ¿Cómo obtener tu beneficio? Ingresa a la app easycancha y selecciona Match Padel L.A. Al momento de reservar, ingresa como código de descuento los 6 primeros dígitos de tu tarjeta CMR o Débito Banco Falabella. Finaliza la reserva pagando con nuestros medios de pago. Condiciones: Válido exclusivamente para reservas realizadas a través de la app Easycancha. Aplica solo para jugar...",
+   "detalle": "¡Juega con 30% de descuento en Match Padel L.A! Haz tu reserva a través de easycancha para los días lunes en Match Padel L.A y obtén un 30% de descuento sin tope pagando con tu tarjeta CMR o Débito Banco Falabella. ¿Cómo obtener tu beneficio? Entra a la app easycancha y elige un club adherido. Reserva pagando con tu tarjeta CMR o Débito Banco Falabella. ¡Listo! El descuento se aplicará de forma automática al pagar. Condiciones: Válido exclusivamente para reservas realizadas a través de la app Easycancha. Aplica solo para jugar los días lunes. Válido pagando con tarjetas CMR o Débito Banco...",
    "categoria": "belleza_salud",
    "subcategoria": "Salud",
    "dias": [
@@ -6058,7 +6116,7 @@
    "comercio": "Club de Tenis Concon",
    "titulo": "Dcto en Club de Tenis Concon: 30% Sin Tope (Exclusivo App easycancha)",
    "pct": 30,
-   "detalle": "¡Juega con 30% de descuento en Patagonia Padel Portal! Haz tu reserva a través de easycancha para los días lunes en Club de Tenis Concon y obtén un 30% de descuento sin tope pagando con tu tarjeta CMR o Débito Banco Falabella. ¿Cómo obtener tu beneficio? Ingresa a la app easycancha y selecciona Club de Tenis Concon. Al momento de reservar, ingresa como código de descuento los 6 primeros dígitos de tu tarjeta CMR o Débito Banco Falabella. Finaliza la reserva pagando con nuestros medios de pago. Condiciones: Válido exclusivamente para reservas realizadas a través de la app easycancha. Aplica...",
+   "detalle": "¡Juega con 30% de descuento en Patagonia Padel Portal! Haz tu reserva a través de easycancha para los días lunes en Club de Tenis Concon y obtén un 30% de descuento sin tope pagando con tu tarjeta CMR o Débito Banco Falabella. ¿Cómo obtener tu beneficio? Entra a la app easycancha y elige un club adherido. Reserva pagando con tu tarjeta CMR o Débito Banco Falabella. ¡Listo! El descuento se aplicará de forma automática al pagar. Condiciones: Válido exclusivamente para reservas realizadas a través de la app easycancha. Aplica solo para jugar los días lunes. Válido pagando con tarjetas CMR o...",
    "categoria": "belleza_salud",
    "subcategoria": "Salud",
    "dias": [
@@ -6082,7 +6140,7 @@
    "comercio": "Patagonia Padel Portal",
    "titulo": "Dcto en Patagonia Padel Portal: 30% Sin Tope (Exclusivo App easycancha)",
    "pct": 30,
-   "detalle": "¡Juega con 30% de descuento en Patagonia Padel Portal! Haz tu reserva a través de easycancha para los días lunes en Patagonia Padel Portal y obtén un 30% de descuento sin tope pagando con tu tarjeta CMR o Débito Banco Falabella. ¿Cómo obtener tu beneficio? Ingresa a la app easycancha y selecciona Patagonia Padel Portal. Al momento de reservar, ingresa como código de descuento los 6 primeros dígitos de tu tarjeta CMR o Débito Banco Falabella. Finaliza la reserva pagando con nuestros medios de pago. Condiciones: Válido exclusivamente para reservas realizadas a través de la app Easycancha....",
+   "detalle": "¡Juega con 30% de descuento en Patagonia Padel Portal! Haz tu reserva a través de easycancha para los días lunes en Patagonia Padel Portal y obtén un 30% de descuento sin tope pagando con tu tarjeta CMR o Débito Banco Falabella. ¿Cómo obtener tu beneficio? Entra a la app easycancha y elige un club adherido. Reserva pagando con tu tarjeta CMR o Débito Banco Falabella. ¡Listo! El descuento se aplicará de forma automática al pagar. Condiciones: Válido exclusivamente para reservas realizadas a través de la app Easycancha. Aplica solo para jugar los días lunes. Válido pagando con tarjetas CMR o...",
    "categoria": "belleza_salud",
    "subcategoria": "Salud",
    "dias": [
@@ -6130,7 +6188,7 @@
    "comercio": "Campo Deportivo Recrear",
    "titulo": "Dcto en Campo Deportivo Recrear: 30% Sin Tope (Exclusivo App Easycancha)",
    "pct": 30,
-   "detalle": "¡Juega con 30% de descuento en Campo Deportivo Recrear! Haz tu reserva a través de easycancha para los días lunes en Campo Deportivo Recrear y obtén un 30% de descuento sin tope pagando con tu tarjeta CMR o Débito Banco Falabella. ¿Cómo obtener tu beneficio? Ingresa a la app easycancha y selecciona Campo Deportivo Recrear. Al momento de reservar, ingresa como código de descuento los 6 primeros dígitos de tu tarjeta CMR o Débito Banco Falabella. Finaliza la reserva pagando con nuestros medios de pago. Condiciones: Válido exclusivamente para reservas realizadas a través de la app easycancha....",
+   "detalle": "¡Juega con 30% de descuento en Campo Deportivo Recrear! Haz tu reserva a través de easycancha para los días lunes en Campo Deportivo Recrear y obtén un 30% de descuento sin tope pagando con tu tarjeta CMR o Débito Banco Falabella. ¿Cómo obtener tu beneficio? Entra a la app easycancha y elige un club adherido. Reserva pagando con tu tarjeta CMR o Débito Banco Falabella. ¡Listo! El descuento se aplicará de forma automática al pagar. Condiciones: Válido exclusivamente para reservas realizadas a través de la app easycancha. Aplica solo para jugar los días lunes. Válido pagando con tarjetas CMR...",
    "categoria": "belleza_salud",
    "subcategoria": "Salud",
    "dias": [
@@ -6154,7 +6212,7 @@
    "comercio": "Premier League Chicureo",
    "titulo": "Dcto en Premier League Chicureo: 30% Sin Tope (Exclusivo App easycancha)",
    "pct": 30,
-   "detalle": "¡Juega con 30% de descuento en Premier League Chicureo! Haz tu reserva a través de easycancha para los días lunes en Premier League Chicureo y obtén un 30% de descuento sin tope pagando con tu tarjeta CMR o Débito Banco Falabella. ¿Cómo obtener tu beneficio? Ingresa a la app easycancha y selecciona Premier League Chicureo. Al momento de reservar, ingresa como código de descuento los 6 primeros dígitos de tu tarjeta CMR o Débito Banco Falabella. Finaliza la reserva pagando con nuestros medios de pago. Condiciones: Válido exclusivamente para reservas realizadas a través de la app easycancha....",
+   "detalle": "¡Juega con 30% de descuento en Premier League Chicureo! Haz tu reserva a través de easycancha para los días lunes en Premier League Chicureo y obtén un 30% de descuento sin tope pagando con tu tarjeta CMR o Débito Banco Falabella. ¿Cómo obtener tu beneficio? Entra a la app easycancha y elige un club adherido. Reserva pagando con tu tarjeta CMR o Débito Banco Falabella. ¡Listo! El descuento se aplicará de forma automática al pagar. Condiciones: Válido exclusivamente para reservas realizadas a través de la app easycancha. Aplica solo para jugar los días lunes. Válido pagando con tarjetas CMR...",
    "categoria": "belleza_salud",
    "subcategoria": "Salud",
    "dias": [
@@ -6169,30 +6227,6 @@
    "hasta": "2026-12-31",
    "url": "https://www.bancofalabella.cl/descuentos/detalle/premier-league-chicureo",
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/Wz2SdinUdcvbfIRbCjPMr/1f362e8bc5cd62f9b6e6dcbea5f31cfc/__premier_league_chicureo-logo-web.webp",
-   "regiones": [
-    "Región Metropolitana de Santiago"
-   ]
-  },
-  {
-   "id": "departamental-sport",
-   "comercio": "Departamental Sport",
-   "titulo": "Dcto en Departamental Sport: 30% Sin Tope (Exclusivo App easycancha)",
-   "pct": 30,
-   "detalle": "¡Juega con 30% de descuento en Departamental Sport! Haz tu reserva a través de easycancha para los días lunes en Departamental Sport y obtén un 30% de descuento sin tope pagando con tu tarjeta CMR o Débito Banco Falabella. ¿Cómo obtener tu beneficio? Ingresa a la app easycancha y selecciona Departamental Sport. Al momento de reservar, ingresa como código de descuento los 6 primeros dígitos de tu tarjeta CMR o Débito Banco Falabella. Finaliza la reserva pagando con nuestros medios de pago. Condiciones: Válido exclusivamente para reservas realizadas a través de la app Easycancha. Aplica solo...",
-   "categoria": "belleza_salud",
-   "subcategoria": "Salud",
-   "dias": [
-    1
-   ],
-   "modalidad": [
-    "online"
-   ],
-   "medio": "CMR Mastercard, CMR Mastercard Premium, Tarjeta Débito Banco Falabella, CMR Mastercard Elite",
-   "tope": "Sin tope",
-   "desde": "2026-12-01",
-   "hasta": "2026-12-31",
-   "url": "https://www.bancofalabella.cl/descuentos/detalle/departamental-sport",
-   "imagen": "https://images.ctfassets.net/p6eyia4djstu/6cTbeRKQvpFzn4ekMoGhfI/f2ca585f7ea77d99f27474ce7e02375a/__departamental_sport-logo-web.webp",
    "regiones": [
     "Región Metropolitana de Santiago"
    ]
@@ -6340,12 +6374,12 @@
    "regiones": []
   },
   {
-   "id": "calendario-adviento-8",
+   "id": "calendario-adviento-9",
    "comercio": "Calendario de Adviento",
-   "titulo": "120.000 Fpuntos en Súper Avance desde $3.000.000: Descubre un Beneficio Cada día (24 Cuotas o más)",
+   "titulo": "$$30.000 Cashback por aperura CMR + compras Grupo: Descubre un Beneficio Cada día (Sorteo 2 pasajes Brasil)",
    "pct": null,
-   "detalle": "Descubre una sorpresa nueva cada día Del 1 al 24 de diciembre encontrarás beneficios y descuentos especiales pensadas para acompañarte en una de las épocas más esperadas del año. ¡Entra cada día y sorpréndete con una nueva experiencia! | Vigente el 08/12 del 2026. Otorgamiento sujeto a evaluación crediticia. Pago diferido cambia la cuota, CAE y CTC. Exclusivo para destinatario de este correo. Máx. 1 abono. El abono de Fpuntos se realizará a más tardar el 22/12/2026. Fpuntos entregados por Servicios e Inversiones Falabella Ltda. Infórmese sobre la garantía estatal de los depósitos en su...",
-   "categoria": "otros",
+   "detalle": "Descubre una sorpresa nueva cada día Del 1 al 24 de diciembre encontrarás beneficios y descuentos especiales pensadas para acompañarte en una de las épocas más esperadas del año. ¡Entra cada día y sorpréndete con una nueva experiencia! | Concurso y promoción vigentes desde las 00:00 horas hasta las 23:59 horas del 9 de diciembre de 2026. Participan las personas que abran una tarjeta de crédito CMR y realicen una única compra por un monto igual o superior a $30.000 en Falabella, Sodimac, Tottus o IKEA, utilizando la tarjeta CMR. Los participantes recibirán un (1) cashback de $30.000 y,...",
+   "categoria": "viajes",
    "subcategoria": "Servicios",
    "dias": [],
    "modalidad": [
@@ -6354,9 +6388,9 @@
    ],
    "medio": "CMR Mastercard, CMR Mastercard Premium, Tarjeta Débito Banco Falabella, CMR Mastercard Elite",
    "tope": "",
-   "desde": "2026-12-07",
-   "hasta": "2026-12-08",
-   "url": "https://www.bancofalabella.cl/descuentos/detalle/calendario-adviento-8",
+   "desde": "2026-12-08",
+   "hasta": "2026-12-09",
+   "url": "https://www.bancofalabella.cl/descuentos/detalle/calendario-adviento-9",
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/2ZRExV84OX6QbhQtDCVZEc/0a8f1e1978b72011425ccbed31519394/18453611-b685-4e94-a705-b1c6c58ca849.webp",
    "regiones": []
   }

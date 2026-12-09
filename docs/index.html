@@ -4,48 +4,52 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Mis Descuentos</title>
-<meta name="theme-color" content="#111214">
+<meta name="theme-color" content="#3b4350">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="Descuentos">
 <link rel="manifest" href="manifest.json">
 <link rel="apple-touch-icon" href="icon-180.png">
 <link rel="icon" href="icon-192.png">
+<link rel="stylesheet" href="fonts.css">
 <link rel="stylesheet" href="style.css">
 </head>
-<body>
-<header class="top">
-  <div class="fila">
-    <h1>Mis Descuentos</h1>
-    <button class="ico" id="btnAjustes" aria-label="Ajustes">⚙︎</button>
+<body data-p="pizarra">
+<div class="forma f1"></div><div class="forma f2"></div>
+
+<header class="cab">
+  <div class="top"><span id="fecha"></span>
+    <button class="ic v" id="btnAjustes" aria-label="Ajustes">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h10M18 7h2M4 17h4M12 17h8"/><circle cx="16" cy="7" r="2"/><circle cx="10" cy="17" r="2"/></svg>
+    </button>
   </div>
-  <div class="buscar">
-    <input id="q" type="search" placeholder="Buscar comercio o producto…" autocomplete="off">
-  </div>
-  <div class="chips" id="fDias" role="group" aria-label="Día"></div>
-  <div class="chips" id="fCat" role="group" aria-label="Categoría"></div>
-  <div class="fila2">
-    <div class="seg" id="fMod" role="group" aria-label="Modalidad">
-      <button data-v="">Todo</button><button data-v="presencial">En el local</button><button data-v="online">Online</button>
-    </div>
-    <select id="orden" aria-label="Orden">
-      <option value="pct">Mayor %</option>
-      <option value="vence">Vence antes</option>
-      <option value="az">A–Z</option>
-    </select>
-  </div>
-  <div class="chips chico" id="fFuente" role="group" aria-label="Banco o compañía"></div>
+  <h1 id="titulo"></h1>
+  <label class="busca v">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    <input id="q" type="search" placeholder="Buscar comercio o producto" autocomplete="off">
+  </label>
 </header>
 
-<main>
-  <p class="resumen" id="resumen"></p>
-  <ul class="lista" id="lista"></ul>
+<div class="fila" id="fDias" role="group" aria-label="Día"></div>
+<div id="vistaInicio">
+  <div class="fila" id="fCat" role="group" aria-label="Categoría"></div>
+  <div class="barra">
+    <div class="seg v" id="fMod" role="group" aria-label="Dónde">
+      <button data-mod="">Todo</button><button data-mod="presencial">En el local</button><button data-mod="online">Online</button>
+    </div>
+  </div>
+  <main id="contenido"></main>
   <div id="centinela"></div>
-  <p class="vacio" id="vacio" hidden>No hay descuentos con esos filtros.</p>
-</main>
+</div>
+<main id="vistaSemana" hidden></main>
+<div class="pad"></div>
+
+<nav class="nav v" id="nav">
+  <button data-nav="hoy" class="on">Hoy</button><button data-nav="semana">Semana</button><button data-nav="fav">Favoritos</button><button data-nav="bancos">Bancos</button>
+</nav>
 
 <div class="velo" id="velo" hidden></div>
-<section class="hoja" id="hoja" hidden aria-modal="true" role="dialog"></section>
+<section class="hoja" id="hoja" hidden role="dialog" aria-modal="true"></section>
 
 <script src="app.js"></script>
 </body>

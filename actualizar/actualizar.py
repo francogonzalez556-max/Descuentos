@@ -69,6 +69,58 @@ def limpiar(it, fuente, hoy):
     return {k: v for k, v in x.items() if v not in (None, "", [])} | {"f": fuente, "id": x["id"]}
 
 
+LOCALES = {"bancochile"}  # fuentes cuyas imágenes no se pueden mostrar desde otro sitio (bloqueo anti-robots)
+
+
+def logos_locales(items):
+    """Descarga, achica y guarda en docs/logos/ los logos de LOCALES; cambia 'imagen' a la copia local.
+    Lo ya descargado se reutiliza; si una descarga falla se deja la URL original (la app muestra la inicial)."""
+    import hashlib
+    import io
+    from concurrent.futures import ThreadPoolExecutor
+    try:
+        import requests
+        from PIL import Image
+    except ImportError:
+        print("  (sin Pillow: no se copian logos)")
+        return
+    carpeta = BASE.parent / "docs" / "logos"
+    carpeta.mkdir(exist_ok=True)
+    s = requests.Session()
+    s.headers["User-Agent"] = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131 Safari/537.36"
+
+    def nombre(url):
+        return hashlib.sha1(url.encode()).hexdigest()[:16] + ".webp"
+
+    def bajar(url):
+        p = carpeta / nombre(url)
+        if p.exists():
+            return True
+        try:
+            r = s.get(url, timeout=25)
+            r.raise_for_status()
+            im = Image.open(io.BytesIO(r.content))
+            im = im.convert("RGBA") if im.mode in ("P", "LA", "RGBA") else im.convert("RGB")
+            im.thumbnail((200, 200))
+            im.save(p, "WEBP", quality=82)
+            return True
+        except Exception:
+            return False
+
+    urls = sorted({i["imagen"] for i in items if i["f"] in LOCALES and str(i.get("imagen", "")).startswith("http")})
+    with ThreadPoolExecutor(8) as ex:
+        ok = dict(zip(urls, ex.map(bajar, urls)))
+    for i in items:
+        u = i.get("imagen")
+        if u in ok and ok[u]:
+            i["imagen"] = "logos/" + nombre(u)
+    usados = {nombre(u) for u, v in ok.items() if v}
+    for p in carpeta.glob("*.webp"):  # borrar logos de beneficios que ya no existen
+        if p.name not in usados:
+            p.unlink()
+    print(f"  logos locales: {sum(ok.values())}/{len(urls)}")
+
+
 def main():
     sys.stdout.reconfigure(encoding="utf-8", errors="replace")
     pedidas = [a for a in sys.argv[1:] if a in FUENTES] or FUENTES
@@ -108,6 +160,7 @@ def main():
         fuentes.append({"fuente": f, "nombre": d.get("nombre") or NOMBRES[f], "actualizado": d.get("actualizado"),
                         "total": len(propios), **({"error": errores[f]} if f in errores else {})})
 
+    logos_locales(items)
     salida = {"generado": datetime.now().isoformat(timespec="seconds"), "fuentes": fuentes, "items": items}
     destino = BASE.parent / "docs" / "data.json"
     destino.write_text(json.dumps(salida, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")

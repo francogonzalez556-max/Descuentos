@@ -29,7 +29,7 @@ jobs:
         with:
           python-version: "3.12"
 
-      - run: pip install requests
+      - run: pip install requests pillow
 
       - name: Descargar descuentos
         # si una fuente falla se conservan sus datos anteriores; igual se publica el resto
@@ -39,7 +39,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add docs/data.json actualizar/datos
+          git add -A docs/data.json docs/logos actualizar/datos
           if git diff --cached --quiet; then
             echo "Sin cambios"
           else

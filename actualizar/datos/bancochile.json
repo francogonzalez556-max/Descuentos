@@ -1,7 +1,7 @@
 {
  "fuente": "bancochile",
  "nombre": "Banco de Chile",
- "actualizado": "2026-12-08T18:50:00",
+ "actualizado": "2026-12-09T16:57:32",
  "items": [
   {
    "id": "avis-rent-a-car",
@@ -1838,6 +1838,28 @@
    ]
   },
   {
+   "id": "clinica-pasteur",
+   "comercio": "Clínica Pasteur",
+   "titulo": "Hasta 25% dto. todos los días presencial",
+   "pct": 25,
+   "detalle": "Clínica Oftalmológica Pasteur cuenta con más de 30 años de trayectoria y un equipo de más de 100 oftalmólogos y especialistas. En sus sedes de Vitacura y Providencia, ofrece atención integral en salud visual, desde consultas y exámenes hasta cirugías de cataratas y procedimientos como LASIK. · 25% dto. en copago de consulta oftalmológica. · 25% dto. en exámenes de tecnología médica. · 10% dto. en cirugías oftalmológicas. · Solicita tu descuento al momento de pagar. · No acumulable con otras promociones. · Descuento exclusivo pagando con tus Tarjetas del Chile. · Promoción válida hasta el 30...",
+   "categoria": "belleza_salud",
+   "subcategoria": "Salud",
+   "dias": [],
+   "modalidad": [
+    "presencial"
+   ],
+   "medio": "Tarjetas de crédito y débito Banco de Chile / Edwards",
+   "tope": null,
+   "desde": null,
+   "hasta": "2027-11-30",
+   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/clinica-pasteur",
+   "imagen": "https://assets.bancochile.cl/uploads/000/125/619/68ba23fe-380b-4fec-8cab-f76dbf93afda/original/logo-web-Clinica-Pasteur.jpg",
+   "regiones": [
+    "Metropolitana"
+   ]
+  },
+  {
    "id": "clinica-roma",
    "comercio": "Clínica Roma",
    "titulo": "Hasta 40% dto. lunes a viernes presencial",
@@ -1978,7 +2000,7 @@
    "comercio": "DBS",
    "titulo": "20% dto. miércoles online",
    "pct": 20,
-   "detalle": "20% dto. miércoles en dbs.cl , ingresando los 6 primeros dígitos de tu Tarjeta como cupón de descuento. · No acumulable con otras promociones, descuentos y/o cupones. · Excluye campañas Cyber, Black Friday y Giftcards. · Revisa cobertura de despacho en dbs.cl · Beneficio exclusivo pagando con tus Tarjetas del Chile. · Promoción válida hasta el 31 de diciembre 2026.",
+   "detalle": "20% dto. miércoles en dbs.cl , ingresando los 6 primeros dígitos de tu Tarjeta como cupón de descuento. · No acumulable con otras promociones, descuentos y/o cupones. · Excluye campañas Cyber, Black Friday y Giftcards. · Revisa cobertura de despacho en dbs.cl · Beneficio exclusivo pagando con tus Tarjetas del Chile. · Promoción válida hasta el 31 de diciembre 2027.",
    "categoria": "belleza_salud",
    "subcategoria": "Belleza",
    "dias": [
@@ -1990,7 +2012,7 @@
    "medio": "Tarjetas de crédito y débito Banco de Chile / Edwards",
    "tope": null,
    "desde": null,
-   "hasta": "2026-12-31",
+   "hasta": "2027-12-31",
    "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/dbs",
    "imagen": "https://assets.bancochile.cl/uploads/000/047/635/9efd0d91-df7c-4856-8ba2-9bc09719f032/original/logo-web-DBS-nuevo.jpg",
    "regiones": []
@@ -3198,7 +3220,7 @@
    "comercio": "Pichara",
    "titulo": "Hasta 40% dto. en compra online",
    "pct": 40,
-   "detalle": "Pichara, desde siempre inspirando tu belleza, con más de 100 locales en todo Chile y que ofrece productos de calidad para profesionales de la belleza y uso personal. · 40% dto. los jueves en maquillaje. · 20% dto. los martes en el resto de la tienda online. · Obtén dto. ingresando los 6 primeros dígitos de tu tarjeta al momento de finalizar compra en pichara.cl · No acumulable con otras promociones. · Excluye productos eléctricos y muebles. · Promoción válida hasta el 31 de diciembre de 2026.",
+   "detalle": "Pichara, desde siempre inspirando tu belleza, con más de 100 locales en todo Chile y que ofrece productos de calidad para profesionales de la belleza y uso personal. · 40% dto. los jueves en maquillaje. · 20% dto. los martes en el resto de la tienda online. · Obtén dto. ingresando los 6 primeros dígitos de tu tarjeta al momento de finalizar compra en pichara.cl · No acumulable con otras promociones. · Excluye productos eléctricos y muebles. · Promoción válida hasta el 31 de diciembre de 2027.",
    "categoria": "belleza_salud",
    "subcategoria": "Belleza",
    "dias": [
@@ -3211,7 +3233,7 @@
    "medio": "Tarjetas de crédito y débito Banco de Chile / Edwards",
    "tope": null,
    "desde": null,
-   "hasta": "2026-12-31",
+   "hasta": "2027-12-31",
    "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/pichara",
    "imagen": "https://assets.bancochile.cl/uploads/000/103/036/0d5651e0-d76d-4a71-848e-cdaac0f8caee/original/logo-web-pichara.jpg",
    "regiones": []
@@ -3251,7 +3273,7 @@
    "medio": "Tarjetas de crédito y débito Banco de Chile / Edwards",
    "tope": null,
    "desde": null,
-   "hasta": "2026-12-31",
+   "hasta": "2027-12-31",
    "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/portal-ortodoncia-de-chile",
    "imagen": "https://assets.bancochile.cl/uploads/000/027/408/3023af6e-ce62-4607-b089-9168dad66d24/original/logo-we-portalodontologico.jpg",
    "regiones": [
@@ -8419,6 +8441,30 @@
    ]
   },
   {
+   "id": "la-barra",
+   "comercio": "La Barra",
+   "titulo": "20% dto. adicional del 9 al 11 de diciembre",
+   "pct": 20,
+   "detalle": "¿Cómo obtener tu descuento? · Ingresa a labarra.cl o App La Barra. · Paga a través del Botón de Pago Banco de Chile con tus Tarjetas de Crédito o Débito del Banco de Chile. ¡Recibe tu pedido y disfruta! · 2 transacciones por cliente durante la vigencia de la promoción. · Tope de dto. $60.000 por transacción. · Paga en 3 cuotas sin interés. · Tus compras en esta campaña tienen doble acumulación de Dólares-Premio. · Envío gratis por compras desde $49.990 solo por la App La Barra, desde Coquimbo a Concepción. · Importante: EL CONSUMO DE ALCOHOL EN MENORES DE 18 AÑOS SE ENCUENTRA PROHIBIDO. · P...",
+   "categoria": "comida",
+   "subcategoria": "Restaurantes y bares",
+   "dias": [
+    1,
+    2,
+    3
+   ],
+   "modalidad": [
+    "online"
+   ],
+   "medio": "Tarjetas de crédito y débito Banco de Chile / Edwards",
+   "tope": "Tope de dto. $60.000 por transacción",
+   "desde": "2026-12-09",
+   "hasta": "2026-12-11",
+   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/la-barra",
+   "imagen": "https://assets.bancochile.cl/uploads/000/103/562/be5496e4-7e9e-43c9-b966-305202de2fc4/original/logo-web-labarra.jpg",
+   "regiones": []
+  },
+  {
    "id": "la-barra-dp",
    "comercio": "La Barra",
    "titulo": "Hasta 25% canje DP todos los días",
@@ -8615,6 +8661,30 @@
    "hasta": "2027-04-30",
    "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/la-buena-pizza",
    "imagen": "https://assets.bancochile.cl/uploads/000/027/692/69ee21cf-0212-4329-9c22-05460e8b03f4/original/logo-web-BUENA-PIZZA.jpg",
+   "regiones": [
+    "Los Ríos"
+   ]
+  },
+  {
+   "id": "la-calesa-valdivia",
+   "comercio": "La Calesa Valdivia",
+   "titulo": "20% dto. miércoles presencial",
+   "pct": 20,
+   "detalle": "La Calesa Valdivia es un restaurante con 30 años de tradición en la cocina peruana. Su carta ofrece más de 70 opciones, entre entradas frías y calientes platos principales postres. Por segundo período consecutivo, recibió el reconocimiento Marca Perú, otorgado por PROMPERÚ . · 20% dto . miércoles en compra presencial. · Solicita tu descuento al momento de pagar. · No acumulable con otras promociones. · Descuento exclusivo pagando con tus Tarjetas del Chile. · Promoción válida hasta el 1 de diciembre de 2027.",
+   "categoria": "comida",
+   "subcategoria": "Restaurantes y bares",
+   "dias": [
+    3
+   ],
+   "modalidad": [
+    "presencial"
+   ],
+   "medio": "Tarjetas de crédito y débito Banco de Chile / Edwards",
+   "tope": null,
+   "desde": null,
+   "hasta": "2027-12-01",
+   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/la-calesa-valdivia",
+   "imagen": "https://assets.bancochile.cl/uploads/000/125/775/35c62a51-0237-4be7-84cd-36353b81200d/original/logo-web-La-Calesa-v2.jpg",
    "regiones": [
     "Los Ríos"
    ]
@@ -9105,7 +9175,7 @@
    "comercio": "La Pesca De Los Mekis",
    "titulo": "30% dto. lunes a miércoles presencial",
    "pct": 30,
-   "detalle": "La Pesca De Los Mekis ofrece una gran variedad de mariscos frescos, congelados y platos preparados, destacando por su calidad y frescura. · 30% dto. lunes a miércoles presencial. · Solicita tu descuento de pagar con tus Tarjetas del Chile. · Excluye festivos. · No acumulable con otras promociones. · Excluye días feriados, Semana del día de los enamorados, Semana Santa, Semana Fiestas Patrias, Semana Pascua y Semana Año Nuevo. · Promoción válida hasta el 31 de diciembre 2026.",
+   "detalle": "La Pesca De Los Mekis ofrece una gran variedad de mariscos frescos, congelados y platos preparados, destacando por su calidad y frescura. · 30% dto. lunes a miércoles presencial. · Solicita tu descuento de pagar con tus Tarjetas del Chile. · Excluye festivos. · No acumulable con otras promociones. · Excluye días feriados, Semana del día de los enamorados, Semana Santa, Semana Fiestas Patrias, Semana Pascua y Semana Año Nuevo. · Promoción válida hasta el 31 de diciembre 2027.",
    "categoria": "comida",
    "subcategoria": "Sabores Gourmet",
    "dias": [
@@ -9119,7 +9189,7 @@
    "medio": "Tarjetas de crédito y débito Banco de Chile / Edwards",
    "tope": null,
    "desde": null,
-   "hasta": "2026-12-31",
+   "hasta": "2027-12-31",
    "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/la-pesca",
    "imagen": "https://assets.bancochile.cl/uploads/000/042/622/979ab2f6-1365-41e4-8585-432a603a841c/original/logo-web-La-Pesca.jpg",
    "regiones": [
@@ -12005,7 +12075,7 @@
    "modalidad": [
     "presencial"
    ],
-   "medio": "Visa Infinite crédito, Visa Infinite débito, Visa Signature débito Banco de Chile / Edwards",
+   "medio": "Visa Infinite crédito, Visa Infinite débito Banco de Chile / Edwards",
    "tope": "Tope dto. $65.000 por mesa",
    "desde": "2026-12-01",
    "hasta": "2026-12-31",
@@ -14740,7 +14810,7 @@
    "modalidad": [
     "presencial"
    ],
-   "medio": "Visa Infinite crédito, Visa Infinite débito, Visa Signature débito Banco de Chile / Edwards",
+   "medio": "Visa Infinite crédito, Visa Infinite débito Banco de Chile / Edwards",
    "tope": "Tope dto. $65.000 por mesa",
    "desde": "2026-12-01",
    "hasta": "2026-12-31",
@@ -15517,7 +15587,7 @@
    "comercio": "CONEY JUMP + YUKIDS",
    "titulo": "35% dto. En los 40 minutos de juego todos los días",
    "pct": 35,
-   "detalle": "¡Descubre la magia de Coney Park! Nuestros centros de entretenimiento familiar son el lugar perfecto para disfrutar al máximo con tus seres queridos. Sumérgete en un mundo lleno de diversión, alegría y color. ¡Ven y vive la experiencia Coney Park! · Obtén descuento al momento de pagar con tus tarjetas del Banco. · No acumulable con otras promociones. · Es necesario contar con calcetines antideslizantes. · Solicita descuento al momento de pagar. · Descuento exclusivo pagando con tus Tarjetas del Chile. · Promoción válida hasta el 31 de diciembre de 2026.",
+   "detalle": "¡Descubre la magia de Coney Park! Nuestros centros de entretenimiento familiar son el lugar perfecto para disfrutar al máximo con tus seres queridos. Sumérgete en un mundo lleno de diversión, alegría y color. ¡Ven y vive la experiencia Coney Park! · Obtén descuento al momento de pagar con tus tarjetas del Banco. · No acumulable con otras promociones. · Es necesario contar con calcetines antideslizantes. · Solicita descuento al momento de pagar. · Descuento exclusivo pagando con tus Tarjetas del Chile. · Promoción válida hasta el 31 de diciembre de 2027.",
    "categoria": "entretencion",
    "subcategoria": "Entretención",
    "dias": [],
@@ -15527,7 +15597,7 @@
    "medio": "Tarjetas de crédito y débito Banco de Chile / Edwards",
    "tope": null,
    "desde": null,
-   "hasta": "2026-12-31",
+   "hasta": "2027-12-31",
    "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/coney-jump-yukids",
    "imagen": "https://assets.bancochile.cl/uploads/000/042/544/ec255a86-5802-41d3-a270-157a17941efc/original/logo-Coney_Jump.jpg",
    "regiones": [
@@ -16331,6 +16401,24 @@
    "regiones": []
   },
   {
+   "id": "clearpro",
+   "comercio": "ClearPRO",
+   "titulo": "Paga hasta en 36 cuotas sin interés",
+   "pct": null,
+   "detalle": "Protege tu hogar con una reja transparente de policarbonato con alarma incorporada y paga en hasta 36 cuotas sin interés. · Exclusivo para Tarjetas de Crédito Banco de Chile. · Consideraciones · Válido en clearprochile.cl · Ejemplo referencial · Compra de $1.000.000 · 36 cuotas de $27.778 · CAE de 0,52% · Costo total del crédito de $1.008.000 · Promoción válida hasta el 31 de diciembre de 2026.",
+   "categoria": "hogar",
+   "subcategoria": "Cuotas sin interés",
+   "dias": [],
+   "modalidad": [],
+   "medio": "Tarjetas de crédito Banco de Chile / Edwards (cuotas sin interés)",
+   "tope": null,
+   "desde": null,
+   "hasta": "2026-12-31",
+   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/clearpro",
+   "imagen": "https://assets.bancochile.cl/uploads/000/125/347/a9fff2ab-92d0-4bf2-9632-720af1f275ce/original/logo-web-ClearPRO.jpg",
+   "regiones": []
+  },
+  {
    "id": "creado-en-chile",
    "comercio": "Creado en Chile",
    "titulo": "15% dto. adicional jueves a domingo online",
@@ -16992,11 +17080,29 @@
    ]
   },
   {
+   "id": "no-pago-luz",
+   "comercio": "No Pago Luz",
+   "titulo": "Paga hasta en 36 cuotas sin interés",
+   "pct": null,
+   "detalle": "Genera tu propia electricidad con paneles solares, almacena energía en baterías y reduce tu cuenta de luz. · Exclusivo para Tarjetas de Crédito Banco de Chile. · Consideraciones · Servicio disponible para hogares de la Región Metropolitana. · Incluye evaluación, diseño, instalación de paneles y baterías, conexión a la red bajo el esquema de Net Billing y monitoreo del sistema. · Ejemplo referencial · Compra: $1.500.000 · 36 cuotas de $41.667 · CAE: 0,52% · Costo total del crédito: $1.512.000 · Promoción válida hasta el 31 de diciembre de 2026.",
+   "categoria": "hogar",
+   "subcategoria": "Cuotas sin interés",
+   "dias": [],
+   "modalidad": [],
+   "medio": "Tarjetas de crédito Banco de Chile / Edwards (cuotas sin interés)",
+   "tope": null,
+   "desde": null,
+   "hasta": "2026-12-31",
+   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/no-pago-luz",
+   "imagen": "https://assets.bancochile.cl/uploads/000/125/337/b5d163d5-a289-44be-8ea1-4a6ef354d08a/original/logo-web-No-Pago-Luz.jpg",
+   "regiones": []
+  },
+  {
    "id": "orquidea",
    "comercio": "Orquídea",
    "titulo": "25% dto. lunes en todos los hilados Orquídea y Retwisst",
    "pct": 25,
-   "detalle": "Sumérgete en el placer de crear con Lanas Orquídea! Aquí encontrarás todo lo que necesitas para tus tejidos, bordados, costuras y manualidades. · 25% dto. lunes en todos los hilados Orquídea y Retwisst. · No acumulable con otras promociones. · Descuento no aplica en accesorios. · Solicita tu descuento al momento de pagar con tus Tarjetas del Chile. · Promoción válida hasta el 31 de diciembre de 2026.",
+   "detalle": "Sumérgete en el placer de crear con Lanas Orquídea! Aquí encontrarás todo lo que necesitas para tus tejidos, bordados, costuras y manualidades. · 25% dto. lunes en todos los hilados Orquídea y Retwisst. · No acumulable con otras promociones. · Descuento no aplica en accesorios. · Solicita tu descuento al momento de pagar con tus Tarjetas del Chile. · Promoción válida hasta el 31 de diciembre de 2027.",
    "categoria": "hogar",
    "subcategoria": "Hogar",
    "dias": [
@@ -17008,7 +17114,7 @@
    "medio": "Tarjetas de crédito y débito Banco de Chile / Edwards",
    "tope": null,
    "desde": null,
-   "hasta": "2026-12-31",
+   "hasta": "2027-12-31",
    "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/orquidea",
    "imagen": "https://assets.bancochile.cl/uploads/000/042/780/4814fd9b-a3f8-4ece-b6c5-44da0d154808/original/logo-web-orquidea.jpg",
    "regiones": [
@@ -18626,7 +18732,7 @@
    "comercio": "Bata",
    "titulo": "25% dto. jueves y viernes presencial y online",
    "pct": 25,
-   "detalle": "25% dto. jueves y viernes en compra presencial y en bata.com · Para compra presencial solicita tu descuento al momento de pagar. · Para compra online ingresa los 6 primeros dígitos de tu Tarjeta como cupón de descuento. · Descuento no aplica para valor del despacho. · Revisa cobertura de despacho en bata.com · Descuento válido solo en productos de la marca Bata. · No acumulable con otras promociones. · Descuento exclusivo pagando con tus Tarjetas del Chile. · Promoción válida hasta el 30 de abril de 2027.",
+   "detalle": "25% dto. jueves y viernes en compra presencial y en bata.com · Para compra presencial solicita tu descuento al momento de pagar. · Para compra online ingresa los 6 primeros dígitos de tu Tarjeta como cupón de descuento. · Descuento no aplica para valor del despacho. · Revisa cobertura de despacho en bata.com · No aplica sobre productos de marcas de terceras (Skechers, Adidas, Puma, Reebok, Flex Metatarsal, Adaptative Widh, Zero Drop). · No acumulable con otras promociones. · Descuento exclusivo pagando con tus Tarjetas del Chile. · Promoción válida hasta el 30 de abril de 2027.",
    "categoria": "vestuario",
    "subcategoria": "Vestuario y calzado",
    "dias": [
@@ -20316,7 +20422,7 @@
    "comercio": "Marathon",
    "titulo": "20% dto. adicional miércoles presencial y online en categoría zapatillas",
    "pct": 20,
-   "detalle": "20% dto. adicional miércoles presencial y online en categoría zapatillas. · Para compras presenciales solicita tu descuento al momento de pagar con tus Tarjetas Banco de Chile. · Para compras online, obtén descuento ingresando los seis primeros dígitos de tu tarjeta al momento de finalizar compra en marathon.cl · Descuento no aplica sobre el valor del despacho. · Beneficio no es válido para el Outlet de Estación Central. · Promoción válida hasta el 31 de diciembre de 2026.",
+   "detalle": "20% dto. adicional miércoles presencial y online en categoría zapatillas. · Para compras presenciales solicita tu descuento al momento de pagar con tus Tarjetas Banco de Chile. · Para compras online, obtén descuento ingresando los seis primeros dígitos de tu tarjeta al momento de finalizar compra en marathon.cl · Descuento no aplica sobre el valor del despacho. · Beneficio no es válido para el Outlet de Estación Central. · Promoción válida hasta el 31 de diciembre de 2027.",
    "categoria": "vestuario",
    "subcategoria": "Vestuario y calzado",
    "dias": [
@@ -20329,7 +20435,7 @@
    "medio": "Tarjetas de crédito y débito Banco de Chile / Edwards",
    "tope": null,
    "desde": null,
-   "hasta": "2026-12-31",
+   "hasta": "2027-12-31",
    "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/marathon-20-dto",
    "imagen": "https://assets.bancochile.cl/uploads/000/045/654/5b4b55ff-b98a-4d23-83ba-c0ddbb746640/original/LOGO-MARATHON.jpg",
    "regiones": []

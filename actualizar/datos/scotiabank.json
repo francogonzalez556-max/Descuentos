@@ -1,7 +1,7 @@
 {
  "fuente": "scotiabank",
  "nombre": "Scotiabank",
- "actualizado": "2026-12-08T18:50:11",
+ "actualizado": "2026-12-09T16:57:57",
  "items": [
   {
    "id": "d12196",
@@ -1144,6 +1144,24 @@
    "hasta": "2026-12-31",
    "url": "https://www.scotiarewards.cl/scclubfront/categoria/mundos/descuentos?beneficio=HOTELVIKAON",
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/banner/HOTELVIK1793429020.jpg",
+   "regiones": []
+  },
+  {
+   "id": "d12581",
+   "comercio": "Decathlon",
+   "titulo": "3, 6 y 10 Cuotas Sin Interés",
+   "pct": null,
+   "detalle": "Disfruta todos los días de diciembre de 2026 pagando en 3,6 y 10 cuotas sin interés en Decathlon con tus Tarjetas de Crédito Scotiabank. / - La promoción de Cuotas sin Interés consiste en que no se devengarán intereses por compras en 3,6 y 10 cuotas sin interés, cargándose sólo la comisión de administración mensual de la Tarjeta de Crédito. Cuotas afectadas al impuesto al crédito, el cual es de cargo del cliente. / - CAE: 1,36% Costo Total del Crédito: $501.980. Calculado por un monto de $500.000 en 6 cuotas. / - Minimo de compra $50.000 / - No acumulable con otras promociones y/o convenios.",
+   "categoria": "entretencion",
+   "subcategoria": "Deportes y Wellness, E-commerce",
+   "dias": [],
+   "modalidad": [],
+   "medio": "Tarjeta de Crédito Scotiabank",
+   "tope": "",
+   "desde": "2026-12-01",
+   "hasta": "2026-12-31",
+   "url": "https://www.scotiarewards.cl/scclubfront/categoria/mundos/cuotassininteres?beneficio=DECATHLONCSI",
+   "imagen": "https://www.scotiarewards.cl/scclubfront/resource/banner/DECATHLON1796823548.jpg",
    "regiones": []
   },
   {

@@ -1,6 +1,6 @@
 // Red primero: si hay conexión se usa lo último publicado; sin conexión, la copia guardada.
-const VERSION = 'desc-v2';
-const ARCHIVOS = ['./', 'index.html', 'style.css', 'app.js', 'data.json', 'manifest.json', 'icon-192.png'];
+const VERSION = 'desc-v3';
+const ARCHIVOS = ['./', 'index.html', 'style.css', 'fonts.css', 'app.js', 'data.json', 'manifest.json', 'icon-192.png', 'fonts/InstrumentSans.woff2', 'fonts/InstrumentSerif-italic.woff2'];
 
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(VERSION).then(c => c.addAll(ARCHIVOS)).then(() => self.skipWaiting()));
