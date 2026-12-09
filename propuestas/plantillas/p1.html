@@ -1,0 +1,37 @@
+<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cuponera</title>
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f0e4;color:#2b2118;font:15px/1.35 Rubik,sans-serif}
+header{padding:22px 18px 6px}
+.dia{font-size:13px;text-transform:uppercase;letter-spacing:2px;color:#b0754a;font-weight:700}
+h1{font-size:34px;font-weight:900;margin:2px 0 4px;letter-spacing:-1px}
+h1 em{font-style:normal;background:#ffcf4a;padding:0 6px;border-radius:6px}
+.busca{margin:12px 0 4px;background:#fff;border:2px solid #2b2118;border-radius:12px;padding:11px 14px;color:#9a8a78;box-shadow:3px 3px 0 #2b2118}
+.fil{display:flex;gap:8px;overflow:auto;padding:12px 18px;scrollbar-width:none}
+.fil span{flex:none;border:2px solid #2b2118;border-radius:999px;padding:6px 12px;font-weight:500;background:#fff}
+.fil span.on{background:#2b2118;color:#f6f0e4}
+.lista{padding:6px 16px 40px;display:grid;gap:14px}
+.cup{display:flex;background:#fff;border-radius:14px;position:relative;filter:drop-shadow(0 2px 0 #d9ccb6)}
+.stub{width:92px;flex:none;background:var(--c);color:#fff;border-radius:14px 0 0 14px;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:10px 4px}
+.stub b{font-size:30px;font-weight:900;line-height:1}.stub small{font-size:11px;letter-spacing:1px;text-transform:uppercase;opacity:.9}
+.corte{width:0;border-left:2px dashed #d9ccb6;position:relative}
+.corte:before,.corte:after{content:"";position:absolute;left:-10px;width:18px;height:18px;border-radius:50%;background:#f6f0e4}
+.corte:before{top:-9px}.corte:after{bottom:-9px}
+.info{padding:12px 14px;flex:1;min-width:0}
+.info h3{margin:0;font-size:17px;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.info p{margin:3px 0 8px;color:#6d5f50;font-size:13px}
+.info .t{display:flex;gap:6px;flex-wrap:wrap;font-size:11px}
+.info .t span{background:#f6f0e4;border-radius:6px;padding:3px 7px;font-weight:500}
+.info .t span.b{color:var(--c);background:none;border:1.5px solid var(--c)}
+</style></head><body>
+<header><div class="dia" id="dia"></div><h1>Tus cupones de <em>hoy</em></h1><div class="busca">🔍 Buscar comercio…</div></header>
+<div class="fil" id="fil"></div>
+<div class="lista" id="l"></div>
+<script>/*DATA*/
+document.getElementById('dia').textContent=D.diaN+' '+D.fecha+' · '+D.total+' descuentos';
+document.getElementById('fil').innerHTML='<span class="on">Todo</span>'+D.cats.slice(0,7).map(c=>`<span>${c.e} ${c.n}</span>`).join('');
+document.getElementById('l').innerHTML=D.items.map(i=>`<div class="cup" style="--c:${i.col}">
+<div class="stub"><b>${i.p}%</b><small>dcto.</small></div><div class="corte"></div>
+<div class="info"><h3>${i.c}</h3><p>${i.t}</p><div class="t"><span class="b">${i.fn}</span><span>📅 ${i.d}</span><span>${i.m}</span></div></div></div>`).join('');
+</script></body></html>

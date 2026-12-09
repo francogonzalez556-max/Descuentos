@@ -1,0 +1,31 @@
+<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Editorial</title>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,700;9..144,900&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#fbfaf7;color:#111;font:14px/1.4 Inter,sans-serif}
+header{padding:20px 20px 0;border-bottom:3px double #111}
+.top{display:flex;justify-content:space-between;font-size:11px;text-transform:uppercase;letter-spacing:1.5px;color:#555}
+h1{font-family:Fraunces,serif;font-weight:900;font-size:44px;line-height:.95;margin:10px 0 6px;letter-spacing:-1.5px}
+.sub{font-family:Fraunces,serif;font-style:italic;color:#444;margin:0 0 12px;font-size:16px}
+nav{display:flex;gap:18px;overflow:auto;padding:10px 20px;border-bottom:1px solid #111;font-size:13px;scrollbar-width:none}
+nav span{flex:none;color:#666}nav span.on{color:#111;font-weight:600;text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:2px}
+ol{list-style:none;margin:0;padding:0 20px 40px}
+li{display:grid;grid-template-columns:86px 1fr;gap:14px;padding:16px 0;border-bottom:1px solid #d8d4cc;align-items:start}
+.p{font-family:Fraunces,serif;font-weight:900;font-size:46px;line-height:.85;letter-spacing:-2px}
+.p sup{font-size:20px;letter-spacing:0}
+.b{font-size:10px;text-transform:uppercase;letter-spacing:1.5px;font-weight:600;color:var(--c)}
+h3{font-family:Fraunces,serif;font-size:21px;margin:2px 0 3px;font-weight:700;line-height:1.1}
+li p{margin:0;color:#444}
+.m{margin-top:6px;font-size:12px;color:#777}
+</style></head><body>
+<header><div class="top"><span id="f"></span><span>Edición diaria</span></div>
+<h1>Los descuentos<br>del día</h1><p class="sub" id="s"></p></header>
+<nav id="n"></nav>
+<ol id="l"></ol>
+<script>/*DATA*/
+document.getElementById('f').textContent=D.diaN+' '+D.fecha;
+document.getElementById('s').textContent=D.total+' ofertas vigentes en tus 6 bancos y compañías';
+document.getElementById('n').innerHTML='<span class="on">Portada</span>'+D.cats.slice(0,8).map(c=>`<span>${c.n}</span>`).join('');
+document.getElementById('l').innerHTML=D.items.map(i=>`<li style="--c:${i.col}"><div class="p">${i.p}<sup>%</sup></div>
+<div><div class="b">${i.fn} · ${i.cn}</div><h3>${i.c}</h3><p>${i.t}</p><div class="m">${i.d} — ${i.m}${i.hasta?' — hasta el '+i.hasta:''}</div></div></li>`).join('');
+</script></body></html>

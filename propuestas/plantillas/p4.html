@@ -1,0 +1,41 @@
+<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Vitrina</title>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;800;900&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}body{margin:0;background:linear-gradient(180deg,#ece8ff 0,#f7f5ff 40%);color:#2d2a4a;font:15px/1.35 Nunito,sans-serif}
+header{padding:22px 18px 4px}
+.hola{color:#7a74a8;font-weight:700}
+h1{margin:2px 0 0;font-size:26px;font-weight:900;line-height:1.15}
+h1 b{color:#6c4cf1}
+.busca{margin-top:14px;background:#fff;border-radius:16px;padding:13px 16px;color:#a29dc4;box-shadow:0 6px 20px -8px #6c4cf155}
+.cats{display:flex;gap:14px;overflow:auto;padding:16px 18px 6px;scrollbar-width:none}
+.cat{flex:none;text-align:center;width:64px;font-size:12px;font-weight:700;color:#5b5680}
+.cat i{display:grid;place-items:center;width:58px;height:58px;margin:0 auto 5px;border-radius:20px;background:#fff;font-style:normal;font-size:26px;box-shadow:0 4px 14px -6px #6c4cf144}
+.cat.on i{background:#6c4cf1;box-shadow:0 6px 16px -4px #6c4cf1}
+section{margin-top:14px}
+h2{font-size:18px;font-weight:900;margin:0 18px 8px;display:flex;justify-content:space-between;align-items:baseline}
+h2 small{font-size:13px;color:#6c4cf1;font-weight:800}
+.car{display:flex;gap:12px;overflow:auto;padding:4px 18px 14px;scroll-snap-type:x mandatory;scrollbar-width:none}
+.c{flex:none;width:158px;background:#fff;border-radius:20px;overflow:hidden;scroll-snap-align:start;box-shadow:0 8px 22px -12px #2d2a4a55}
+.c .im{height:96px;background:#fff center/62% no-repeat;position:relative;border-bottom:1px solid #f0eefb}
+.c .r{position:absolute;left:10px;bottom:-14px;background:#ff5d8f;color:#fff;font-weight:900;font-size:17px;padding:4px 10px;border-radius:12px;box-shadow:0 4px 10px -3px #ff5d8f}
+.c .x{padding:20px 12px 12px}
+.c h3{margin:0;font-size:15px;font-weight:800;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.c p{margin:2px 0 8px;font-size:12px;color:#7a74a8;height:32px;overflow:hidden}
+.c .b{font-size:11px;font-weight:800;color:var(--c);display:flex;align-items:center;gap:5px}
+.c .b:before{content:"";width:8px;height:8px;border-radius:50%;background:var(--c)}
+</style></head><body>
+<header><div class="hola">Hola 👋 feliz <span id="dn"></span></div><h1>Hoy tienes <b id="t"></b> descuentos esperándote</h1>
+<div class="busca">🔎 ¿Qué andas buscando?</div></header>
+<div class="cats" id="cats"></div>
+<div id="secs"></div>
+<script>/*DATA*/
+dn.textContent=D.diaN;t.textContent=D.total;
+cats.innerHTML='<div class="cat on"><i>✨</i>Todo</div>'+D.cats.slice(0,7).map(c=>`<div class="cat"><i>${c.e}</i>${c.n}</div>`).join('');
+const grupos={};D.items.forEach(i=>{const k=i.cat==='comida'?'comida':'otros';(grupos[k]=grupos[k]||[]).push(i)});
+const tit={comida:'🍽️ Para comer hoy',otros:'🛍️ Compras y panoramas'};
+const card=i=>`<div class="c" style="--c:${i.col}"><div class="im" style="background-image:url('${i.img}')"><span class="r">-${i.p}%</span></div>
+<div class="x"><h3>${i.c}</h3><p>${i.t}</p><div class="b">${i.fn}</div></div></div>`;
+secs.innerHTML=Object.keys(tit).map(k=>`<section><h2>${tit[k]}<small>Ver todo ›</small></h2><div class="car">${(grupos[k]||[]).map(card).join('')}</div></section>`).join('')
+ +`<section><h2>⭐ Los más altos<small>Ver todo ›</small></h2><div class="car">${[...D.items].sort((a,b)=>b.p-a.p).slice(0,6).map(card).join('')}</div></section>`;
+</script></body></html>
