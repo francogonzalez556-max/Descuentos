@@ -70,16 +70,18 @@ DATA = json.dumps({
 }, ensure_ascii=False)
 
 TPL = Path(__file__).resolve().parent / "plantillas"
-nombres = []
-for n in range(1, 6):
-    src = (TPL / f"p{n}.html").read_text(encoding="utf-8")
-    (OUT / f"p{n}.html").write_text(src.replace("/*DATA*/", "const D = " + DATA + ";"), encoding="utf-8")
-    nombres.append(src.split("<title>")[1].split("</title>")[0])
+pags = []
+for f in sorted(TPL.glob("*.html")):
+    src = f.read_text(encoding="utf-8")
+    (OUT / f.name).write_text(src.replace("/*DATA*/", "const D = " + DATA + ";"), encoding="utf-8")
+    pags.append((f.stem, src.split("<title>")[1].split("</title>")[0]))
 
-links = "".join(f'<a href="p{n}.html"><b>{n}</b><span>{t}</span></a>' for n, t in enumerate(nombres, 1))
+# las variantes nuevas (v*) primero
+pags.sort(key=lambda x: (not x[0].startswith("v"), x[0]))
+links = "".join(f'<a href="{s}.html"><b>{s.upper()}</b><span>{t}</span></a>' for s, t in pags)
 (OUT / "index.html").write_text(f"""<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Propuestas de diseño</title><style>body{{font:16px -apple-system,system-ui,sans-serif;margin:0;padding:24px;background:#eee}}
 h1{{font-size:22px}}a{{display:flex;gap:14px;align-items:center;background:#fff;border-radius:14px;padding:16px;margin:10px 0;color:#111;text-decoration:none}}
 b{{font-size:24px;width:40px;height:40px;border-radius:50%;background:#111;color:#fff;display:grid;place-items:center}}</style></head>
-<body><h1>Elige un diseño</h1><p>Mismos descuentos reales de hoy en 5 estilos. Toca cada uno y vuelve con el botón atrás.</p>{links}</body></html>""", encoding="utf-8")
+<body><h1>Elige un diseño</h1><p>Mismos descuentos reales de hoy. V1–V3 son las versiones modernas de Vitrina; P1–P5, las primeras propuestas.</p>{links}</body></html>""", encoding="utf-8")
 print(len(items), "items de muestra;", len(hoyit), "válidos hoy")
