@@ -1,7 +1,7 @@
 {
  "fuente": "bancochile",
  "nombre": "Banco de Chile",
- "actualizado": "2026-12-09T17:03:57",
+ "actualizado": "2026-12-09T21:41:24",
  "items": [
   {
    "id": "avis-rent-a-car",
@@ -90,7 +90,7 @@
    "medio": "Tarjetas de crédito y débito Banco de Chile / Edwards",
    "tope": null,
    "desde": null,
-   "hasta": "2027-12-31",
+   "hasta": "2026-12-31",
    "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/fco-motor-services",
    "imagen": "https://assets.bancochile.cl/uploads/000/027/550/c8b634a1-41b7-441a-b0a0-8b562521751c/original/logo_fco.jpg",
    "regiones": []
