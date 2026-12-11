@@ -1,7 +1,7 @@
 {
  "fuente": "bancochile",
  "nombre": "Banco de Chile",
- "actualizado": "2026-12-09T21:41:24",
+ "actualizado": "2026-12-11T00:07:17",
  "items": [
   {
    "id": "avis-rent-a-car",
@@ -8259,6 +8259,26 @@
    "regiones": []
   },
   {
+   "id": "justo-primera-compra",
+   "comercio": "Justo – Primera compra",
+   "titulo": "Disfruta $8.000 dto. en tu primera compra Justo App",
+   "pct": null,
+   "detalle": "Ingresando el código SOYBCH como cupón de descuento y pagando con tus Tarjetas del Chile. · Valido para 1 canje por usuario. · Válido en todos los locales disponibles en Justo App. · Compra mínima: $20.000 · El descuento se verá reflejado al momento de la compra. · Válido únicamente para la primera compra en Justo App. · Beneficio exclusivo para delivery. · Descuento no acumulable en el costo de envío. · No acumulable con otros cupones de descuento. · Descuento exclusivo pagando con tus Tarjetas del Chile. · Promoción válida hasta el 31 de diciembre de 2026.",
+   "categoria": "comida",
+   "subcategoria": "Delivery",
+   "dias": [],
+   "modalidad": [
+    "online"
+   ],
+   "medio": "Tarjetas de crédito y débito Banco de Chile / Edwards",
+   "tope": null,
+   "desde": null,
+   "hasta": "2026-12-31",
+   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/justo-primera-compra",
+   "imagen": "https://assets.bancochile.cl/uploads/000/107/615/bf1147b4-c16d-4b2e-a9d1-fc3526192ddc/original/logo-web-Justo.jpg",
+   "regiones": []
+  },
+  {
    "id": "kechua",
    "comercio": "Kechua",
    "titulo": "20% dto. todos los días",
@@ -15678,6 +15698,27 @@
    "regiones": []
   },
   {
+   "id": "doce-doce-dolares-premio",
+   "comercio": "Esta Navidad, ¡tus compras tienen premio!",
+   "titulo": "Haz 12 compras desde $10.000 y recibe 12 Dólares-Premio",
+   "pct": null,
+   "detalle": "Celebra esta Navidad y recibe Dólares-Premio por tus compras con Tarjetas de Crédito Banco de Chile. · Promoción válida jueves 10 al domingo 13 de diciembre de 2026. · Realiza 12 compras desde $10.000 cada una. · Utiliza tus Tarjetas de Crédito Banco de Chile. · Tienes desde el 10 hasta el 13 de diciembre de 2026. · Recibe 12 Dólares-Premio al completar tus compras. · Máximo 12 Dólares-Premio por cliente. · Abono de Dólares-Premio: 24 de diciembre.",
+   "categoria": "entretencion",
+   "subcategoria": "Entretención",
+   "dias": [
+    5,
+    6
+   ],
+   "modalidad": [],
+   "medio": "Visa Gold crédito, Visa Infinite crédito, Visa Platinum crédito, Visa Signature crédito Banco de Chile / Edwards",
+   "tope": null,
+   "desde": null,
+   "hasta": "2026-12-13",
+   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/doce-doce-dolares-premio",
+   "imagen": "",
+   "regiones": []
+  },
+  {
    "id": "faith-no-more-and-alice-in-chains",
    "comercio": "Faith no more and Alice in chains - 4 de noviembre 2027",
    "titulo": "Compra tus entradas con los mejores beneficios de tus Tarjetas",
@@ -16140,24 +16181,6 @@
    "desde": null,
    "hasta": "2027-05-08",
    "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/simple-plan",
-   "imagen": "",
-   "regiones": []
-  },
-  {
-   "id": "slayer-10-de-diciembre-de-2026",
-   "comercio": "Slayer - 10 de diciembre de 2026",
-   "titulo": "Compra tus entradas con los mejores beneficios de tus Tarjetas del Chile",
-   "pct": null,
-   "detalle": "Promoción válida hasta el 10 de diciembre de 2026.",
-   "categoria": "entretencion",
-   "subcategoria": "Música",
-   "dias": [],
-   "modalidad": [],
-   "medio": "Visa Infinite débito, Visa Signature débito Banco de Chile / Edwards — solo clientes seleccionados",
-   "tope": null,
-   "desde": null,
-   "hasta": "2026-12-10",
-   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/slayer-10-de-diciembre-de-2026",
    "imagen": "",
    "regiones": []
   },
@@ -17165,6 +17188,7 @@
    "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/piwen",
    "imagen": "https://assets.bancochile.cl/uploads/000/104/654/a5b68cfc-7d3e-4f0f-9bec-e1ac6bf6fa24/original/logo-web-Piwen.jpg",
    "regiones": [
+    "Valparaíso",
     "Metropolitana",
     "Los Lagos"
    ]
@@ -18475,55 +18499,6 @@
    "regiones": []
   },
   {
-   "id": "7veinte-online-dcto",
-   "comercio": "7Veinte",
-   "titulo": "40% dto. miércoles online",
-   "pct": 40,
-   "detalle": "Genera tu código e ingrésalo como cupón en 7veinte.cl · Tope de dto. $35.000 · 500 códigos disponibles para esta promoción. · Descarga del código estará disponible el día que participe la marca, desde las 00:00 hrs. · No acumulable con otras promociones. · Descuento no aplica para el valor del despacho. · Revisa cobertura de despacho en 7veinte.cl · Descuento no aplica para compras con facturas y en cambios. · Descuento exclusivo pagando con tus Tarjetas del Chile. · Promoción válida miércoles 2 y 9 de diciembre de 2026.",
-   "categoria": "vestuario",
-   "subcategoria": "Vestuario y calzado",
-   "dias": [
-    3
-   ],
-   "modalidad": [
-    "online"
-   ],
-   "medio": "Tarjetas de crédito y débito Banco de Chile / Edwards",
-   "tope": "Tope de dto. $35.000",
-   "desde": "2026-12-02",
-   "hasta": "2026-12-09",
-   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/7veinte-online-dcto",
-   "imagen": "https://assets.bancochile.cl/uploads/000/055/419/53f3788b-ab24-45fd-a5a3-2ea0066bb0df/original/logo-web2-sieteveinte.jpg",
-   "regiones": []
-  },
-  {
-   "id": "7veinte-presencial",
-   "comercio": "7Veinte",
-   "titulo": "40% dto. miércoles presencial",
-   "pct": 40,
-   "detalle": "Tope de dto. $35.000 · Genera tu código de descuento y preséntalo al momento de pagar. · 750 códigos disponibles para esta promoción. · Descarga del código estará disponible el día que participe la marca, desde las 00:00 hrs. · No acumulable con otras promociones. · Descuento no aplica para compras con facturas y en cambios. · Descuento exclusivo pagando con tus Tarjetas del Chile. · Promoción válida miércoles 2 y 9 de diciembre de 2026.",
-   "categoria": "vestuario",
-   "subcategoria": "Vestuario y calzado",
-   "dias": [
-    3
-   ],
-   "modalidad": [
-    "presencial"
-   ],
-   "medio": "Tarjetas de crédito y débito Banco de Chile / Edwards",
-   "tope": "Tope de dto. $35.000",
-   "desde": "2026-12-02",
-   "hasta": "2026-12-09",
-   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/7veinte-presencial",
-   "imagen": "https://assets.bancochile.cl/uploads/000/055/419/53f3788b-ab24-45fd-a5a3-2ea0066bb0df/original/logo-web2-sieteveinte.jpg",
-   "regiones": [
-    "Metropolitana",
-    "Maule",
-    "Ñuble",
-    "Los Lagos"
-   ]
-  },
-  {
    "id": "adidas-dto",
    "comercio": "Adidas",
    "titulo": "30% dto. adicional miércoles a viernes en adidas.cl/alianza",
@@ -19211,64 +19186,6 @@
    "regiones": []
   },
   {
-   "id": "cat-online-40-dto",
-   "comercio": "CAT",
-   "titulo": "40% dto. jueves online",
-   "pct": 40,
-   "detalle": "Genera tu código e ingrésalo como cupón en cat.cl · Tope de dto. $35.000 · 3.000 códigos disponibles para esta promoción. · Descarga del código estará disponible el día que participe la marca, desde las 00:00 hrs. · No acumulable con otras promociones. · Descuento no aplica para el valor del despacho. · Revisa cobertura de despacho en cat.cl · Descuento no aplica para compras con facturas y en cambios. · Descuento exclusivo pagando con tus Tarjetas del Chile. · Promoción válida jueves 3 y 10 de diciembre de 2026.",
-   "categoria": "vestuario",
-   "subcategoria": "Vestuario y calzado",
-   "dias": [
-    4
-   ],
-   "modalidad": [
-    "online"
-   ],
-   "medio": "Tarjetas de crédito y débito Banco de Chile / Edwards",
-   "tope": "Tope de dto. $35.000",
-   "desde": "2026-12-03",
-   "hasta": "2026-12-10",
-   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/cat-online-40-dto",
-   "imagen": "https://assets.bancochile.cl/uploads/000/027/435/491be80f-a1c9-4284-b860-1ddf6aadb5ab/original/logo-web-CAT.jpg",
-   "regiones": []
-  },
-  {
-   "id": "cat-presencial",
-   "comercio": "CAT",
-   "titulo": "40% dto. jueves presencial",
-   "pct": 40,
-   "detalle": "Tope de dto. $35.000 · Genera tu código de descuento y preséntalo al momento de pagar. · 2.250 códigos disponibles para esta promoción. · Descarga del código estará disponible el día que participe la marca, desde las 00:00 hrs. · No acumulable con otras promociones. · Descuento no aplica para compras con facturas y en cambios. · Descuento exclusivo pagando con tus Tarjetas del Chile. · Promoción válida jueves 3 y 10 de diciembre de 2026.",
-   "categoria": "vestuario",
-   "subcategoria": "Vestuario y calzado",
-   "dias": [
-    4
-   ],
-   "modalidad": [
-    "presencial"
-   ],
-   "medio": "Tarjetas de crédito y débito Banco de Chile / Edwards",
-   "tope": "Tope de dto. $35.000",
-   "desde": "2026-12-03",
-   "hasta": "2026-12-10",
-   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/cat-presencial",
-   "imagen": "https://assets.bancochile.cl/uploads/000/027/435/491be80f-a1c9-4284-b860-1ddf6aadb5ab/original/logo-web-CAT.jpg",
-   "regiones": [
-    "Tarapacá",
-    "Antofagasta",
-    "Atacama",
-    "Coquimbo",
-    "Valparaíso",
-    "Metropolitana",
-    "O'Higgins",
-    "Maule",
-    "Ñuble",
-    "Biobío",
-    "La Araucanía",
-    "Los Ríos",
-    "Los Lagos"
-   ]
-  },
-  {
    "id": "clickepp",
    "comercio": "CLICKEPP",
    "titulo": "20% dto. todos los días online y presencial",
@@ -19349,63 +19266,6 @@
    "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/columbia-online",
    "imagen": "https://assets.bancochile.cl/uploads/000/041/636/fba2996a-0307-4e7f-9ca4-0fdd833abfc7/original/logo-web-columbia.jpg",
    "regiones": []
-  },
-  {
-   "id": "columbia-online-40dto",
-   "comercio": "Columbia",
-   "titulo": "40% dto. miércoles online",
-   "pct": 40,
-   "detalle": "Genera tu código e ingrésalo como cupón en columbia.cl · Tope de dto. $35.000 · 3.000 códigos disponibles para esta promoción. · Descarga del código estará disponible el día que participe la marca, desde las 00:00 hrs. · No acumulable con otras promociones. · Descuento no aplica para el valor del despacho. · Revisa cobertura de despacho en columbia.cl · Descuento no aplica para compras con facturas y en cambios. · Descuento exclusivo pagando con tus Tarjetas del Chile. · Promoción válida miércoles 2 y 9 de diciembre de 2026.",
-   "categoria": "vestuario",
-   "subcategoria": "Vestuario y calzado",
-   "dias": [
-    3
-   ],
-   "modalidad": [
-    "online"
-   ],
-   "medio": "Tarjetas de crédito y débito Banco de Chile / Edwards",
-   "tope": "Tope de dto. $35.000",
-   "desde": "2026-12-02",
-   "hasta": "2026-12-09",
-   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/columbia-online-40dto",
-   "imagen": "https://assets.bancochile.cl/uploads/000/041/636/fba2996a-0307-4e7f-9ca4-0fdd833abfc7/original/logo-web-columbia.jpg",
-   "regiones": []
-  },
-  {
-   "id": "columbia-presencial",
-   "comercio": "Columbia",
-   "titulo": "40% dto. miércoles presencial",
-   "pct": 40,
-   "detalle": "Tope de dto. $35.000 · Genera tu código de descuento y preséntalo al momento de pagar. · 2.300 códigos disponibles para esta promoción. · Descarga del código estará disponible el día que participe la marca, desde las 00:00 hrs. · No acumulable con otras promociones. · Descuento no aplica para compras con facturas y en cambios. · Descuento exclusivo pagando con tus Tarjetas del Chile. · Promoción válida miércoles 2 y 9 de diciembre de 2026.",
-   "categoria": "vestuario",
-   "subcategoria": "Vestuario y calzado",
-   "dias": [
-    3
-   ],
-   "modalidad": [
-    "presencial"
-   ],
-   "medio": "Tarjetas de crédito y débito Banco de Chile / Edwards",
-   "tope": "Tope de dto. $35.000",
-   "desde": "2026-12-02",
-   "hasta": "2026-12-09",
-   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/columbia-presencial",
-   "imagen": "https://assets.bancochile.cl/uploads/000/041/636/fba2996a-0307-4e7f-9ca4-0fdd833abfc7/original/logo-web-columbia.jpg",
-   "regiones": [
-    "Antofagasta",
-    "Atacama",
-    "Valparaíso",
-    "Metropolitana",
-    "Maule",
-    "Ñuble",
-    "Biobío",
-    "La Araucanía",
-    "Los Ríos",
-    "Los Lagos",
-    "Aysén",
-    "Magallanes"
-   ]
   },
   {
    "id": "crocs-dto-online",
@@ -21029,61 +20889,6 @@
    ]
   },
   {
-   "id": "rockford-40dto-online",
-   "comercio": "Rockford",
-   "titulo": "40% dto. jueves online",
-   "pct": 40,
-   "detalle": "Genera tu código e ingrésalo como cupón en rkflife.com · Tope de dto. $35.000 · 3.000 códigos disponibles para esta promoción. · Descarga del código estará disponible el día que participe la marca, desde las 00:00 hrs. · No acumulable con otras promociones. · Descuento no aplica para el valor del despacho. · Revisa cobertura de despacho en rkflife.com · Descuento no aplica para compras con facturas y en cambios. · Descuento exclusivo pagando con tus Tarjetas del Chile. · Promoción válida jueves 3 y 10 de diciembre de 2026.",
-   "categoria": "vestuario",
-   "subcategoria": "Vestuario y calzado",
-   "dias": [
-    4
-   ],
-   "modalidad": [
-    "online"
-   ],
-   "medio": "Tarjetas de crédito y débito Banco de Chile / Edwards",
-   "tope": "Tope de dto. $35.000",
-   "desde": "2026-12-03",
-   "hasta": "2026-12-10",
-   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/rockford-40dto-online",
-   "imagen": "https://assets.bancochile.cl/uploads/000/026/874/55d203b0-c6a9-4f0d-92b9-8aa7a6565200/original/logo-web-ROCKFORD.jpg",
-   "regiones": []
-  },
-  {
-   "id": "rockford-40dto-presencial",
-   "comercio": "Rockford",
-   "titulo": "40% dto. jueves presencial",
-   "pct": 40,
-   "detalle": "Tope de dto. $35.000 · Genera tu código de descuento y preséntalo al momento de pagar. · 4.850 códigos disponibles para esta promoción. · Descarga del código estará disponible el día que participe la marca, desde las 00:00 hrs. · No acumulable con otras promociones. · Descuento no aplica para compras con facturas y en cambios. · Descuento exclusivo pagando con tus Tarjetas del Chile. · Promoción válida jueves 3 y 10 de diciembre de 2026.",
-   "categoria": "vestuario",
-   "subcategoria": "Vestuario y calzado",
-   "dias": [
-    4
-   ],
-   "modalidad": [
-    "presencial"
-   ],
-   "medio": "Tarjetas de crédito y débito Banco de Chile / Edwards",
-   "tope": "Tope de dto. $35.000",
-   "desde": "2026-12-03",
-   "hasta": "2026-12-10",
-   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/rockford-40dto-presencial",
-   "imagen": "https://assets.bancochile.cl/uploads/000/026/874/55d203b0-c6a9-4f0d-92b9-8aa7a6565200/original/logo-web-ROCKFORD.jpg",
-   "regiones": [
-    "Tarapacá",
-    "Antofagasta",
-    "Coquimbo",
-    "Valparaíso",
-    "Metropolitana",
-    "Maule",
-    "Ñuble",
-    "Biobío",
-    "Los Ríos",
-    "Los Lagos"
-   ]
-  },
-  {
    "id": "rockford-online",
    "comercio": "Rockford",
    "titulo": "20% dto. miércoles, jueves y viernes compra online",
@@ -21479,28 +21284,6 @@
    ]
   },
   {
-   "id": "under-armour-40dto-online",
-   "comercio": "Under Armour",
-   "titulo": "40% dto. miércoles online",
-   "pct": 40,
-   "detalle": "Genera tu código e ingrésalo como cupón en underarmour.cl · Tope de dto. $35.000 · 3.000 códigos disponibles para esta promoción. · Descarga del código estará disponible el día que participe la marca, desde las 00:00 hrs. · No acumulable con otras promociones. · Descuento no aplica para el valor del despacho. · Revisa cobertura de despacho en underarmour.cl · Descuento no aplica para compras con facturas y en cambios. · Descuento exclusivo pagando con tus Tarjetas del Chile. · Promoción válida miércoles 2 y 9 de diciembre de 2026.",
-   "categoria": "vestuario",
-   "subcategoria": "Vestuario y calzado",
-   "dias": [
-    3
-   ],
-   "modalidad": [
-    "online"
-   ],
-   "medio": "Tarjetas de crédito y débito Banco de Chile / Edwards",
-   "tope": "Tope de dto. $35.000",
-   "desde": "2026-12-02",
-   "hasta": "2026-12-09",
-   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/under-armour-40dto-online",
-   "imagen": "https://assets.bancochile.cl/uploads/000/055/411/cf44b87b-9b92-4ae6-879a-ac9933d60c74/original/logo-web-Under-Armour_1_.jpg",
-   "regiones": []
-  },
-  {
    "id": "under-armour-online",
    "comercio": "Under Armour",
    "titulo": "20% dto. miércoles, jueves y viernes en compra online",
@@ -21523,38 +21306,6 @@
    "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/under-armour-online",
    "imagen": "https://assets.bancochile.cl/uploads/000/026/860/a25062a7-6b1f-4460-a6a2-aca375f6f1c2/original/logo-web-UNDER-ARMOUR.jpg",
    "regiones": []
-  },
-  {
-   "id": "under-armour-presencial",
-   "comercio": "Under Armour",
-   "titulo": "40% dto. miércoles presencial",
-   "pct": 40,
-   "detalle": "Tope de dto. $35.000 · Genera tu código de descuento y preséntalo al momento de pagar. · 2.800 códigos disponibles para esta promoción. · Descarga del código estará disponible el día que participe la marca, desde las 00:00 hrs. · No acumulable con otras promociones. · Descuento no aplica para compras con facturas y en cambios. · Descuento exclusivo pagando con tus Tarjetas del Chile. · Promoción válida miércoles 2 y 9 de diciembre de 2026.",
-   "categoria": "vestuario",
-   "subcategoria": "Vestuario y calzado",
-   "dias": [
-    3
-   ],
-   "modalidad": [
-    "presencial"
-   ],
-   "medio": "Tarjetas de crédito y débito Banco de Chile / Edwards",
-   "tope": "Tope de dto. $35.000",
-   "desde": "2026-12-02",
-   "hasta": "2026-12-09",
-   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/under-armour-presencial",
-   "imagen": "https://assets.bancochile.cl/uploads/000/055/411/cf44b87b-9b92-4ae6-879a-ac9933d60c74/original/logo-web-Under-Armour_1_.jpg",
-   "regiones": [
-    "Antofagasta",
-    "Coquimbo",
-    "Valparaíso",
-    "Metropolitana",
-    "Maule",
-    "Biobío",
-    "La Araucanía",
-    "Los Ríos",
-    "Los Lagos"
-   ]
   },
   {
    "id": "forus-30-dto",

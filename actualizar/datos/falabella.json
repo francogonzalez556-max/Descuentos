@@ -1,7 +1,7 @@
 {
  "fuente": "falabella",
  "nombre": "Falabella CMR",
- "actualizado": "2026-12-09T21:41:57",
+ "actualizado": "2026-12-11T00:07:41",
  "items": [
   {
    "id": "concierto-luis-miguel-chile",
@@ -42,46 +42,6 @@
    "hasta": "2026-12-25",
    "url": "https://www.bancofalabella.cl/descuentos/detalle/calendario-adviento",
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/2ZRExV84OX6QbhQtDCVZEc/0a8f1e1978b72011425ccbed31519394/18453611-b685-4e94-a705-b1c6c58ca849.webp",
-   "regiones": []
-  },
-  {
-   "id": "viaja-ya",
-   "comercio": "Viaja Ya",
-   "titulo": "Viaja Ya Especial Mundo: Desde 290.000 Fpuntos (Este 10 de Diciembre a las 11am)",
-   "pct": null,
-   "detalle": "Destinos 290.000 Fpuntos Playas Cartagena - Colombia San José - Costa Rica Salvador de Bahía - Brasil Curazao Aruba Punta Cana Destinos 590.000 Fpuntos Europa Lisboa Madrid Barcelona Paris Roma Ámsterdam Londres Destinos 850.000 Fpuntos Lejanos Melbourne Tokio - Japón Shanghái - China Seúl - Corea del Sur Bali Bangkok - Tailandia",
-   "categoria": "viajes",
-   "subcategoria": "Viajes",
-   "dias": [],
-   "modalidad": [
-    "online"
-   ],
-   "medio": "CMR Mastercard, CMR Mastercard Premium, CMR Mastercard Elite, Tarjeta Débito Banco Falabella",
-   "tope": "",
-   "desde": "2026-12-03",
-   "hasta": "2026-12-10",
-   "url": "https://www.bancofalabella.cl/descuentos/detalle/viaja-ya",
-   "imagen": "https://images.ctfassets.net/p6eyia4djstu/1mrg9uBxVe4YNp6pu9NhMr/1a57861a3f2941dee7ae824b9d847ad1/ViajaYa_Fpuntos_Logo_OU.webp",
-   "regiones": []
-  },
-  {
-   "id": "concierto-laura-pausini-chile",
-   "comercio": "Preventa Concierto de Laura Pausini en Chile 2027",
-   "titulo": "Preventa Concierto de Laura Pausini en Chile 2027: 20% Descuento (Preventa exclusiva)",
-   "pct": 20,
-   "detalle": "Preventa Exclusiva 2 de diciembre exclusivo con tu tarjeta de crédito CMR y Débito Banco Falabella ¿Cuándo viene Laura Pausini a Chile? Laura Pausini se presentará en Chile el 23 de febrero 2027 en el Claro Arena. ¡Prepárate para disfrutar de una noche inolvidable! ¿Cuándo comienza la preventa de entradas para Laura Pausini? La preventa es exclusiva para clientes de Banco Falabella y comienza el miércoles 2 de diciembre a las 11:00 am. ¡No te quedes sin tus entradas! ¿Cómo puedo acceder a la preventa exclusiva de Banco Falabella para el concierto de Laura Pausini? Es muy simple, solo...",
-   "categoria": "entretencion",
-   "subcategoria": "Entretención",
-   "dias": [],
-   "modalidad": [
-    "online"
-   ],
-   "medio": "CMR Mastercard, CMR Mastercard Premium, Tarjeta Débito Banco Falabella, CMR Mastercard Elite",
-   "tope": "",
-   "desde": "2026-11-24",
-   "hasta": "2027-02-24",
-   "url": "https://www.bancofalabella.cl/descuentos/detalle/concierto-laura-pausini-chile",
-   "imagen": "https://images.ctfassets.net/p6eyia4djstu/319umlSMgpmHBFkTnrhWQ3/745670e4cf9fab88baaf7d41e3d9a898/PDM_Concierto_Laura_Pausini.svg",
    "regiones": []
   },
   {
@@ -5230,6 +5190,30 @@
    ]
   },
   {
+   "id": "barbazul",
+   "comercio": "Barbazul",
+   "titulo": "Dcto en Restaurante: Hasta 20% (Exclusivo presencial)",
+   "pct": 20,
+   "detalle": "Usa tu tarjeta CMR o Débito Banco Falabella como medio de pago Y listo! Ya tienes tu 20% dcto con CMR con Débito Banco Falabella con tope $200.000 Condiciones: Revisa Barbazul Nueva Apoquindo (Avenida Apoquindo 7741): domingo a miércoles Barbazul Beach Garden Apoquindo (Av Apoquindo 7581) : domingo a miércoles Barbazul Plaza Ñuñoa (Jorge Washington 58 ) : domingo a miércoles Barbazul Barrio Italia (Avenida Italia 1034) : domingo a miércoles Barbazul Bellavista (Constitución 241) : todos los días Barbazul General Holley (General Holley 2285 2285) : todos los días Barbazul Pedro de Valdivia...",
+   "categoria": "comida",
+   "subcategoria": "Restaurantes",
+   "dias": [
+    3
+   ],
+   "modalidad": [
+    "presencial"
+   ],
+   "medio": "Tarjeta Débito Banco Falabella, CMR Mastercard Elite, CMR Mastercard Premium, CMR Mastercard",
+   "tope": "Tope $200.000",
+   "desde": "2026-09-01",
+   "hasta": "2026-12-31",
+   "url": "https://www.bancofalabella.cl/descuentos/detalle/barbazul",
+   "imagen": "https://images.ctfassets.net/p6eyia4djstu/66HTO6MCYQ3y3WYr7HVuTB/02296cbcaf1081f7e401914d8e5d6fce/Cards_Octubre_Logo_Web_Barba_Azul.webp",
+   "regiones": [
+    "Región Metropolitana de Santiago"
+   ]
+  },
+  {
    "id": "mallplaza-el-mall-de-la-entretencion",
    "comercio": "Mallplaza, el Mall de la entretención",
    "titulo": "Dcto en Mall Plaza: Hasta 40% Sin Tope (Llegó el Mall de la entretención)",
@@ -6371,27 +6355,6 @@
    "hasta": "2026-12-24",
    "url": "https://www.bancofalabella.cl/descuentos/detalle/falabella-regalables-fpuntos",
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/1jN0IYzJZEHbj3PmtxjriL/92088145a4df6a1dd9df3e77e7e8f419/ultra_rebajado.webp",
-   "regiones": []
-  },
-  {
-   "id": "calendario-adviento-9",
-   "comercio": "Calendario de Adviento",
-   "titulo": "$$30.000 Cashback por aperura CMR + compras Grupo: Descubre un Beneficio Cada día (Sorteo 2 pasajes Brasil)",
-   "pct": null,
-   "detalle": "Descubre una sorpresa nueva cada día Del 1 al 24 de diciembre encontrarás beneficios y descuentos especiales pensadas para acompañarte en una de las épocas más esperadas del año. ¡Entra cada día y sorpréndete con una nueva experiencia! | Concurso y promoción vigentes desde las 00:00 horas hasta las 23:59 horas del 9 de diciembre de 2026. Participan las personas que abran una tarjeta de crédito CMR y realicen una única compra por un monto igual o superior a $30.000 en Falabella, Sodimac, Tottus o IKEA, utilizando la tarjeta CMR. Los participantes recibirán un (1) cashback de $30.000 y,...",
-   "categoria": "viajes",
-   "subcategoria": "Servicios",
-   "dias": [],
-   "modalidad": [
-    "presencial",
-    "online"
-   ],
-   "medio": "CMR Mastercard, CMR Mastercard Premium, Tarjeta Débito Banco Falabella, CMR Mastercard Elite",
-   "tope": "",
-   "desde": "2026-12-08",
-   "hasta": "2026-12-09",
-   "url": "https://www.bancofalabella.cl/descuentos/detalle/calendario-adviento-9",
-   "imagen": "https://images.ctfassets.net/p6eyia4djstu/2ZRExV84OX6QbhQtDCVZEc/0a8f1e1978b72011425ccbed31519394/18453611-b685-4e94-a705-b1c6c58ca849.webp",
    "regiones": []
   }
  ]
