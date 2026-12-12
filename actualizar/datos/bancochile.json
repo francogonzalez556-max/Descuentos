@@ -1,7 +1,7 @@
 {
  "fuente": "bancochile",
  "nombre": "Banco de Chile",
- "actualizado": "2026-12-11T00:07:17",
+ "actualizado": "2026-12-12T00:06:29",
  "items": [
   {
    "id": "avis-rent-a-car",
@@ -8459,30 +8459,6 @@
    "regiones": [
     "Antofagasta"
    ]
-  },
-  {
-   "id": "la-barra",
-   "comercio": "La Barra",
-   "titulo": "20% dto. adicional del 9 al 11 de diciembre",
-   "pct": 20,
-   "detalle": "¿Cómo obtener tu descuento? · Ingresa a labarra.cl o App La Barra. · Paga a través del Botón de Pago Banco de Chile con tus Tarjetas de Crédito o Débito del Banco de Chile. ¡Recibe tu pedido y disfruta! · 2 transacciones por cliente durante la vigencia de la promoción. · Tope de dto. $60.000 por transacción. · Paga en 3 cuotas sin interés. · Tus compras en esta campaña tienen doble acumulación de Dólares-Premio. · Envío gratis por compras desde $49.990 solo por la App La Barra, desde Coquimbo a Concepción. · Importante: EL CONSUMO DE ALCOHOL EN MENORES DE 18 AÑOS SE ENCUENTRA PROHIBIDO. · P...",
-   "categoria": "comida",
-   "subcategoria": "Restaurantes y bares",
-   "dias": [
-    1,
-    2,
-    3
-   ],
-   "modalidad": [
-    "online"
-   ],
-   "medio": "Tarjetas de crédito y débito Banco de Chile / Edwards",
-   "tope": "Tope de dto. $60.000 por transacción",
-   "desde": "2026-12-09",
-   "hasta": "2026-12-11",
-   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/la-barra",
-   "imagen": "https://assets.bancochile.cl/uploads/000/103/562/be5496e4-7e9e-43c9-b966-305202de2fc4/original/logo-web-labarra.jpg",
-   "regiones": []
   },
   {
    "id": "la-barra-dp",
@@ -18796,28 +18772,6 @@
    "regiones": []
   },
   {
-   "id": "bsoul",
-   "comercio": "Bsoul",
-   "titulo": "40% dto. viernes online",
-   "pct": 40,
-   "detalle": "Genera tu código e ingrésalo como cupón en bsoul.com · Tope de dto. $35.000 · 2.000 códigos disponibles para esta promoción. · Descarga del código estará disponible el día que participe la marca, desde las 00:00 hrs. · No acumulable con otras promociones. · Descuento no aplica para el valor del despacho. · Revisa cobertura de despacho en bsoul.com · Descuento no aplica para compras con facturas y en cambios. · Descuento exclusivo pagando con tus Tarjetas del Chile. · Promoción válida viernes 4 y 11 de diciembre de 2026.",
-   "categoria": "vestuario",
-   "subcategoria": "Vestuario y calzado",
-   "dias": [
-    5
-   ],
-   "modalidad": [
-    "online"
-   ],
-   "medio": "Tarjetas de crédito y débito Banco de Chile / Edwards",
-   "tope": "Tope de dto. $35.000",
-   "desde": "2026-12-04",
-   "hasta": "2026-12-11",
-   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/bsoul",
-   "imagen": "https://assets.bancochile.cl/uploads/000/097/844/d7144e2e-f4e0-448c-9f8f-57544c43ce7b/original/Logo-web-Bsoul.png",
-   "regiones": []
-  },
-  {
    "id": "bsoul-20",
    "comercio": "BSoul",
    "titulo": "20% dto. miércoles a viernes presencial",
@@ -18838,32 +18792,6 @@
    "desde": null,
    "hasta": "2026-12-31",
    "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/bsoul-20",
-   "imagen": "https://assets.bancochile.cl/uploads/000/026/992/55541b15-4ced-494c-b84a-5c85d3c9cb78/original/logo-Bsoul.jpg",
-   "regiones": [
-    "Valparaíso",
-    "Metropolitana",
-    "Los Lagos"
-   ]
-  },
-  {
-   "id": "bsoul-40dto-presencial",
-   "comercio": "BSoul",
-   "titulo": "40% dto. viernes presencial",
-   "pct": 40,
-   "detalle": "Tope de dto. $35.000 · Genera tu código de descuento y preséntalo al momento de pagar. · 850 códigos disponibles para esta promoción. · Descarga del código estará disponible el día que participe la marca, desde las 00:00 hrs. · No acumulable con otras promociones. · Descuento no aplica para compras con facturas y en cambios. · Descuento exclusivo pagando con tus Tarjetas del Chile. · Promoción válida viernes 4 y 11 de diciembre de 2026.",
-   "categoria": "vestuario",
-   "subcategoria": "Vestuario y calzado",
-   "dias": [
-    5
-   ],
-   "modalidad": [
-    "presencial"
-   ],
-   "medio": "Tarjetas de crédito y débito Banco de Chile / Edwards",
-   "tope": "Tope de dto. $35.000",
-   "desde": "2026-12-04",
-   "hasta": "2026-12-11",
-   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/bsoul-40dto-presencial",
    "imagen": "https://assets.bancochile.cl/uploads/000/026/992/55541b15-4ced-494c-b84a-5c85d3c9cb78/original/logo-Bsoul.jpg",
    "regiones": [
     "Valparaíso",
@@ -19996,28 +19924,6 @@
    "desde": null,
    "hasta": "2026-12-31",
    "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/jansport-20",
-   "imagen": "https://assets.bancochile.cl/uploads/000/027/427/70cfd8cb-10aa-4092-b7d1-7f2b887cf365/original/logo-Jansport.jpg",
-   "regiones": []
-  },
-  {
-   "id": "jansport-40-dto-online",
-   "comercio": "Jansport",
-   "titulo": "40% dto. viernes online",
-   "pct": 40,
-   "detalle": "Genera tu código e ingrésalo como cupón en jansport.cl · Tope de dto. $35.000 · 500 códigos disponibles para esta promoción. · Descarga del código estará disponible el día que participe la marca, desde las 00:00 hrs. · No acumulable con otras promociones. · Descuento no aplica para el valor del despacho. · Revisa cobertura de despacho en jansport.cl · Descuento no aplica para compras con facturas y en cambios. · Descuento exclusivo pagando con tus Tarjetas del Chile. · Promoción válida viernes 4 y 11 de diciembre de 2026.",
-   "categoria": "vestuario",
-   "subcategoria": "Vestuario y calzado",
-   "dias": [
-    5
-   ],
-   "modalidad": [
-    "online"
-   ],
-   "medio": "Tarjetas de crédito y débito Banco de Chile / Edwards",
-   "tope": "Tope de dto. $35.000",
-   "desde": "2026-12-04",
-   "hasta": "2026-12-11",
-   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/jansport-40-dto-online",
    "imagen": "https://assets.bancochile.cl/uploads/000/027/427/70cfd8cb-10aa-4092-b7d1-7f2b887cf365/original/logo-Jansport.jpg",
    "regiones": []
   },
@@ -21305,6 +21211,50 @@
    "hasta": "2026-12-31",
    "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/under-armour-online",
    "imagen": "https://assets.bancochile.cl/uploads/000/026/860/a25062a7-6b1f-4460-a6a2-aca375f6f1c2/original/logo-web-UNDER-ARMOUR.jpg",
+   "regiones": []
+  },
+  {
+   "id": "vans-40-presencial",
+   "comercio": "Vans",
+   "titulo": "40% dto. domingo presencial",
+   "pct": 40,
+   "detalle": "Tope de dto. $35.000 · Genera tu código de descuento y preséntalo al momento de pagar. · Beneficio exclusivo en tiendas Vans. · 7.000 códigos disponibles para esta promoción. · Descarga del código estará disponible el día que participe la marca, desde las 00:00 hrs. · No acumulable con otras promociones. · Descuento no aplica para compras con facturas y en cambios. · Descuento exclusivo pagando con tus Tarjetas del Chile. · Promoción válida domingo 13 de diciembre de 2026.",
+   "categoria": "vestuario",
+   "subcategoria": "Vestuario y calzado",
+   "dias": [
+    7
+   ],
+   "modalidad": [
+    "presencial"
+   ],
+   "medio": "Tarjetas de crédito y débito Banco de Chile / Edwards",
+   "tope": "Tope de dto. $35.000",
+   "desde": null,
+   "hasta": "2026-12-13",
+   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/vans-40-presencial",
+   "imagen": "https://assets.bancochile.cl/uploads/000/126/094/1e7b80cb-cfd3-4b52-a540-fe3fabd4360a/original/logo-web-Vans.jpg",
+   "regiones": []
+  },
+  {
+   "id": "vans-dto",
+   "comercio": "Vans",
+   "titulo": "40% dto. domingo online",
+   "pct": 40,
+   "detalle": "Genera tu código e ingrésalo como cupón en vans.cl · Tope de dto. $35.000 · 7.000 códigos disponibles para esta promoción. · Descarga del código estará disponible el día que participe la marca, desde las 00:00 hrs. · No acumulable con otras promociones. · Descuento no aplica para el valor del despacho. · Revisa cobertura de despacho en vans.cl · Descuento no aplica para compras con facturas y en cambios. · Descuento exclusivo pagando con tus Tarjetas del Chile. · Promoción válida domingo 13 de diciembre de 2026.",
+   "categoria": "vestuario",
+   "subcategoria": "Vestuario y calzado",
+   "dias": [
+    7
+   ],
+   "modalidad": [
+    "online"
+   ],
+   "medio": "Tarjetas de crédito y débito Banco de Chile / Edwards",
+   "tope": "Tope de dto. $35.000",
+   "desde": null,
+   "hasta": "2026-12-13",
+   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/vans-dto",
+   "imagen": "https://assets.bancochile.cl/uploads/000/126/094/1e7b80cb-cfd3-4b52-a540-fe3fabd4360a/original/logo-web-Vans.jpg",
    "regiones": []
   },
   {

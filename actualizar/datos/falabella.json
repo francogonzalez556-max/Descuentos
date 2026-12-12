@@ -1,14 +1,36 @@
 {
  "fuente": "falabella",
  "nombre": "Falabella CMR",
- "actualizado": "2026-12-11T00:07:41",
+ "actualizado": "2026-12-12T00:07:03",
  "items": [
+  {
+   "id": "20-klimber-sodimac",
+   "comercio": "Sodimac.cl",
+   "titulo": "Sodimac Klimber: 20% de ahorro (20% de ahorro)",
+   "pct": 20,
+   "detalle": "¡Aprovecha un 20% de descuento en toda la marca Klimber todos los lunes de diciembre! Compra con tu CMR en Sodimac.cl o App Sodimac y disfruta este beneficio. | Ofertas válidas desde el 1 hasta el 31 de Diciembre 2026 inclusive, pagando con tarjeta CMR. Términos, condiciones y exclusiones de los descuentos y de las oportunidades únicas en www.bancofalabella.cl. El descuento se realizará al momento de pagar y es de exclusiva responsabilidad del comercio. No acumulable con otras promociones u ofertas. Promoción de 10 cuotas sin interés en productos seleccionados, exclusivo pagando con...",
+   "categoria": "hogar",
+   "subcategoria": "Hogar",
+   "dias": [
+    1
+   ],
+   "modalidad": [
+    "online"
+   ],
+   "medio": "CMR Mastercard, CMR Mastercard Premium, CMR Mastercard Elite",
+   "tope": "",
+   "desde": "2026-12-01",
+   "hasta": "2026-12-31",
+   "url": "https://www.bancofalabella.cl/descuentos/detalle/20-klimber-sodimac",
+   "imagen": "https://images.ctfassets.net/p6eyia4djstu/7yNcgdKPwItUDExxJsPM6v/54c9922c74b2b7b6bbd1b6d2aad06663/Cards_Logo_Sodimac_2.webp",
+   "regiones": []
+  },
   {
    "id": "concierto-luis-miguel-chile",
    "comercio": "Preventa Concierto de Luis Miguel en Chile 2027",
    "titulo": "Preventa Exclusiva de Luis Miguel en Chile: 20% Descuento (Con tu CMR o Débito Banco Falabella)",
    "pct": 20,
-   "detalle": "Preventa Exclusiva 16 de diciembre, a las 11:00 hrs, exclusivo con tu tarjeta de crédito CMR y Débito Banco Falabella ¿Cuándo es el concierto de Luis Miguel en Chile? La fecha de concierto de Luis Miguel en chile para este 2027 es el próximo 18 de Diciembre en el Estadio Nacional. ¡No te lo pierdas! ¿Cuál es el precio de las entradas para el concierto? En la venta entradas para Luis Miguel, los clientes de Banco Falabella tendrán un 20% de descuento exclusivo pagando con tarjeta de débito o tarjeta de crédito CMR desde el 16 de diciembre de 2026 a las 11:00 hrs en Punto Ticket. ¡Consigue...",
+   "detalle": "Preventa Exclusiva 16 de diciembre, a las 11:00 hrs, exclusivo con tu tarjeta de crédito CMR y Débito Banco Falabella ¿Cuándo es el concierto de Luis Miguel en Chile? La fecha de concierto de Luis Miguel en chile para este 2027 es el próximo 18 de Diciembre en el Estadio Nacional. ¡No te lo pierdas! ¿Cuál es el precio de las entradas para el concierto? En la venta entradas para Luis Miguel, los clientes de Banco Falabella tendrán un 20% de descuento exclusivo pagando con tarjeta de débito o tarjeta de crédito CMR desde el 16 de diciembre de 2026 a las 11:00 hrs en Punto Ticket. ¿Aún no...",
    "categoria": "entretencion",
    "subcategoria": "Entretención",
    "dias": [],
@@ -3576,6 +3598,30 @@
    "regiones": []
   },
   {
+   "id": "cosenza",
+   "comercio": "Cosenza",
+   "titulo": "Descuento en Cosenza: 40% Sin tope (Exclusivo presencial)",
+   "pct": 40,
+   "detalle": "Condiciones: Exclusivo presencial con tu CMR Elite No acumulable sobre otras promociones Martes | El pago con Tarjetas de Crédito puede tener costos asociados. Consultar al emisor para mayor información. Oferta válida pagando con tarjetas CMR Falabella MasterCard o Débito Banco Falabella. Descuento se aplicará al momento del pago, cumpliendo con el método de pago establecido y el día estipulado de la oferta. Términos, condiciones y exclusiones de los descuentos y de las oportunidades únicas en www.bancofalabella.cl. Descuento de exclusiva responsabilidad del comercio y solo validos hasta...",
+   "categoria": "comida",
+   "subcategoria": "Restaurantes",
+   "dias": [
+    2
+   ],
+   "modalidad": [
+    "presencial"
+   ],
+   "medio": "CMR Mastercard Elite (exclusivo Elite)",
+   "tope": "Sin tope",
+   "desde": "2026-03-01",
+   "hasta": "2026-12-31",
+   "url": "https://www.bancofalabella.cl/descuentos/detalle/cosenza",
+   "imagen": "https://images.ctfassets.net/p6eyia4djstu/1YCS5rGvsbTTEKjenkdnY7/918067e2613d75064440ae7484bd1807/Logo_web_Cosenza.webp",
+   "regiones": [
+    "Región Metropolitana de Santiago"
+   ]
+  },
+  {
    "id": "40-skin-fit",
    "comercio": "Skin Fit",
    "titulo": "Dcto en Skin Fit: 40% Sin Tope (Exclusivo Tarjeta CMR Elite)",
@@ -5263,6 +5309,28 @@
    "regiones": []
   },
   {
+   "id": "ahorro-transporte-publico-gran-concepcion-mastercard",
+   "comercio": "Transporte Público Gran Concepción MasterCard",
+   "titulo": "Transporte Público Gran Concepción: Recibe 50% De Cashback (Con CMR Mastercard)",
+   "pct": 50,
+   "detalle": "Como Funciona: Acerca y paga con tu MasterCard débito o prepago, sin contacto, sea física, desde tu reloj o desde tu celular. Al pagar se realizará un cargo temporal, al tercer día verás el cobro total de los viajes. A la semana siguiente verás reflejado en tu estado de cuenta la devolución del cashback. Válido en; Penco, Concepción, Chiguayante, Hualqui, Hualpén, San Pedro de La Paz, Talcahuano, Tomé, Lota, Coronel, Santa Juana. Del 1 de diciembre al 15 de diciembre. | La Promoción consiste en otorgar un 50% de devolución del valor del pasaje pagado por concepto de viajes diarios...",
+   "categoria": "viajes",
+   "subcategoria": "Viajes",
+   "dias": [],
+   "modalidad": [
+    "presencial"
+   ],
+   "medio": "CMR Mastercard, CMR Mastercard Premium, CMR Mastercard Elite, Tarjeta Débito Banco Falabella",
+   "tope": "Tope de reintegro de $4.000",
+   "desde": "2026-12-01",
+   "hasta": "2026-12-31",
+   "url": "https://www.bancofalabella.cl/descuentos/detalle/ahorro-transporte-publico-gran-concepcion-mastercard",
+   "imagen": "https://images.ctfassets.net/p6eyia4djstu/3V9sZ5GeScBWYAwnGzoMP2/5fc2f5a4753c5deb67cd295e10c4a161/Cards_Diciembre_LOGO_Master_Card_Priceless.webp",
+   "regiones": [
+    "Región de Biobío"
+   ]
+  },
+  {
    "id": "dias-d-20-carnes-de-vacuno",
    "comercio": "Tottus.cl",
    "titulo": "Día D Carnes: 20% descuento (Todos los Miércoles)",
@@ -5782,28 +5850,6 @@
    "url": "https://www.bancofalabella.cl/descuentos/detalle/gc-fpuntos",
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/5gmVKIMjeztQYJAesRGjRK/f4c570183503635eb1faccf04e09ac0a/logo_fpuntos.png",
    "regiones": []
-  },
-  {
-   "id": "ahorro-transporte-publico-gran-concepcion-mastercard",
-   "comercio": "Transporte Público Gran Concepción MasterCard",
-   "titulo": "Transporte Público Gran Concepción: Recibe 50% De Cashback (Con CMR Mastercard)",
-   "pct": 50,
-   "detalle": "Como Funciona: Acerca y paga con tu MasterCard débito o prepago, sin contacto, sea física, desde tu reloj o desde tu celular. Al pagar se realizará un cargo temporal, al tercer día verás el cobro total de los viajes. A la semana siguiente verás reflejado en tu estado de cuenta la devolución del cashback. Válido en; Penco, Concepción, Chiguayante, Hualqui, Hualpén, San Pedro de La Paz, Talcahuano, Tomé, Lota, Coronel, Santa Juana. Del 1 de diciembre al 15 de diciembre. | La Promoción consiste en otorgar un 50% de devolución del valor del pasaje pagado por concepto de viajes diarios...",
-   "categoria": "viajes",
-   "subcategoria": "Viajes",
-   "dias": [],
-   "modalidad": [
-    "presencial"
-   ],
-   "medio": "CMR Mastercard, CMR Mastercard Premium, CMR Mastercard Elite, Tarjeta Débito Banco Falabella",
-   "tope": "Tope de reintegro de $4.000",
-   "desde": "2026-12-01",
-   "hasta": "2026-12-15",
-   "url": "https://www.bancofalabella.cl/descuentos/detalle/ahorro-transporte-publico-gran-concepcion-mastercard",
-   "imagen": "https://images.ctfassets.net/p6eyia4djstu/3V9sZ5GeScBWYAwnGzoMP2/5fc2f5a4753c5deb67cd295e10c4a161/Cards_Diciembre_LOGO_Master_Card_Priceless.webp",
-   "regiones": [
-    "Región de Biobío"
-   ]
   },
   {
    "id": "eliglu",
@@ -6355,6 +6401,50 @@
    "hasta": "2026-12-24",
    "url": "https://www.bancofalabella.cl/descuentos/detalle/falabella-regalables-fpuntos",
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/1jN0IYzJZEHbj3PmtxjriL/92088145a4df6a1dd9df3e77e7e8f419/ultra_rebajado.webp",
+   "regiones": []
+  },
+  {
+   "id": "falabella-csi-segmentada-test",
+   "comercio": "Falabella CSI Segmentada TEST",
+   "titulo": "-: 10 Cuotas Sin Interés (10 cuotas sin interés)",
+   "pct": null,
+   "detalle": "TestData Detalle 1 | Promoción de 10 cuotas sin interés en todo Falabella.com exclusivo en productos vendidos por Falabella o Marketplace, pagando con tarjeta CMR desde el 15 al 26 de noviembre de 2025 inclusive. El pago en 10 cuotas considera CAE 1,56% calculado por un monto referencial de compra de $100.000 en 10 cuotas de $10.000. Costo total del crédito: $100.660. Operación sujeta al Impuesto de Timbres y Estampillas (ITE). El pago con Tarjetas de Crédito puede tener costos asociados. Consultar al emisor para mayor información. Infórmese sobre la garantía estatal de los depósitos en su...",
+   "categoria": "otros",
+   "subcategoria": "Otros",
+   "dias": [
+    4
+   ],
+   "modalidad": [],
+   "medio": "CMR Mastercard, CMR Mastercard Premium, CMR Mastercard Elite, Tarjeta Débito Banco Falabella",
+   "tope": "",
+   "desde": "2025-11-05",
+   "hasta": "2026-12-26",
+   "url": "https://www.bancofalabella.cl/descuentos/detalle/falabella-csi-segmentada-test",
+   "imagen": "https://images.ctfassets.net/p6eyia4djstu/5P1n5ucml9mZ7B3htSh0Sr/bfa82a7b70d2b16d9102107791ea5796/Logos_Cards_Sitio_Beneficios_Falabella.com.png",
+   "regiones": [
+    "Región de Los Lagos"
+   ]
+  },
+  {
+   "id": "canjea-ya",
+   "comercio": "Falabella.com",
+   "titulo": "Canjea ya Consola Switch Oled White Bu Nintendo: Prepárate 200.000 Fpuntos (Martes 15 de diciembre a las 11 am)",
+   "pct": null,
+   "detalle": "Prepárate para este Canjea Ya Producto: Consola Switch Oled White Bu Nintendo Canjéalo por 200.000 Fpuntos Fecha: 15 de diciembre a las 11 am. Hasta agotar stock de 500 unidades ¡y con despacho gratis! en falabella.com | Vigente desde las 11:00 horas del 15 de diciembre de 2026, hasta agotar stock de unidades disponibles de 500 unidades Consola Switch Oled White Bu Nintendo (SKU: 80627204) lo que ocurra primero. Canje disponible en falabella.com, máximo 01 unidad por cliente. No acumulable con otras ofertas, promociones o beneficios. Canje y acumulación de Fpuntos sujeto a los términos y...",
+   "categoria": "entretencion",
+   "subcategoria": "Otros",
+   "dias": [
+    2
+   ],
+   "modalidad": [
+    "online"
+   ],
+   "medio": "CMR Mastercard, CMR Mastercard Premium, CMR Mastercard Elite (exclusivo Elite)",
+   "tope": "",
+   "desde": "2026-12-10",
+   "hasta": "2026-12-15",
+   "url": "https://www.bancofalabella.cl/descuentos/detalle/canjea-ya",
+   "imagen": "https://images.ctfassets.net/p6eyia4djstu/2Z1exNeH0NKOZ3OSulNPCM/d5cf6ba7e4074e9ef87c9df9f21f334f/Canjea_Ya_Nintendo_Switch_Logo_OU.webp",
    "regiones": []
   }
  ]
