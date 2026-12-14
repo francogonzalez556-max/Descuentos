@@ -1,7 +1,7 @@
 {
  "fuente": "bancochile",
  "nombre": "Banco de Chile",
- "actualizado": "2026-12-12T22:53:24",
+ "actualizado": "2026-12-13T22:38:28",
  "items": [
   {
    "id": "avis-rent-a-car",
@@ -18579,61 +18579,6 @@
    ]
   },
   {
-   "id": "azaleia-40dto-online",
-   "comercio": "Azaleia",
-   "titulo": "40% dto. sábado online",
-   "pct": 40,
-   "detalle": "Genera tu código e ingrésalo como cupón en azaleia.cl · Tope de dto. $35.000 · 1.000 códigos disponibles para esta promoción. · Descarga del código estará disponible el día que participe la marca, desde las 00:00 hrs. · No acumulable con otras promociones. · Descuento no aplica para el valor del despacho. · Revisa cobertura de despacho en azaleia.cl · Descuento no aplica para compras con facturas y en cambios. · Descuento exclusivo pagando con tus Tarjetas del Chile. · Promoción válida sábado 5 y 12 de diciembre de 2026.",
-   "categoria": "vestuario",
-   "subcategoria": "Vestuario y calzado",
-   "dias": [
-    6
-   ],
-   "modalidad": [
-    "online"
-   ],
-   "medio": "Tarjetas de crédito y débito Banco de Chile / Edwards",
-   "tope": "Tope de dto. $35.000",
-   "desde": "2026-12-05",
-   "hasta": "2026-12-12",
-   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/azaleia-40dto-online",
-   "imagen": "https://assets.bancochile.cl/uploads/000/125/634/279984a5-bdcd-45aa-82fb-fbcc5aa94bd0/original/logo-web-Azaleia-v2.jpg",
-   "regiones": []
-  },
-  {
-   "id": "azaleia-40dto-presencial",
-   "comercio": "Azaleia",
-   "titulo": "40% dto. sábado presencial",
-   "pct": 40,
-   "detalle": "Tope de dto. $35.000 · Genera tu código de descuento y preséntalo al momento de pagar. · 900 códigos disponibles para esta promoción. · Descarga del código estará disponible el día que participe la marca, desde las 00:00 hrs. · No acumulable con otras promociones. · Descuento no aplica para compras con facturas y en cambios. · Descuento exclusivo pagando con tus Tarjetas del Chile. · Promoción válida sábado 5 y 12 de diciembre de 2026.",
-   "categoria": "vestuario",
-   "subcategoria": "Vestuario y calzado",
-   "dias": [
-    6
-   ],
-   "modalidad": [
-    "presencial"
-   ],
-   "medio": "Tarjetas de crédito y débito Banco de Chile / Edwards",
-   "tope": "Tope de dto. $35.000",
-   "desde": "2026-12-05",
-   "hasta": "2026-12-12",
-   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/azaleia-40dto-presencial",
-   "imagen": "https://assets.bancochile.cl/uploads/000/125/634/279984a5-bdcd-45aa-82fb-fbcc5aa94bd0/original/logo-web-Azaleia-v2.jpg",
-   "regiones": [
-    "Antofagasta",
-    "Atacama",
-    "Coquimbo",
-    "Valparaíso",
-    "Metropolitana",
-    "O'Higgins",
-    "Maule",
-    "Biobío",
-    "La Araucanía",
-    "Los Lagos"
-   ]
-  },
-  {
    "id": "azaleia-online",
    "comercio": "Azaleia",
    "titulo": "20% dto. miércoles, jueves y viernes en compra online",
@@ -19977,28 +19922,6 @@
    "desde": null,
    "hasta": "2026-12-31",
    "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/keds-20",
-   "imagen": "https://assets.bancochile.cl/uploads/000/027/425/0868bec6-f7c6-41a1-978a-3c0bf7270bd0/original/logo-Keds.jpg",
-   "regiones": []
-  },
-  {
-   "id": "keds-40-online",
-   "comercio": "Keds",
-   "titulo": "40% dto. sábado online",
-   "pct": 40,
-   "detalle": "Genera tu código e ingrésalo como cupón en keds.cl · Tope de dto. $35.000 · 1.000 códigos disponibles para esta promoción. · Descarga del código estará disponible el día que participe la marca, desde las 00:00 hrs. · No acumulable con otras promociones. · Descuento no aplica para el valor del despacho. · Revisa cobertura de despacho en keds.cl · Descuento no aplica para compras con facturas y en cambios. · Descuento exclusivo pagando con tus Tarjetas del Chile. · Promoción válida sábado 5 y 12 de diciembre de 2026.",
-   "categoria": "vestuario",
-   "subcategoria": "Vestuario y calzado",
-   "dias": [
-    6
-   ],
-   "modalidad": [
-    "online"
-   ],
-   "medio": "Tarjetas de crédito y débito Banco de Chile / Edwards",
-   "tope": "Tope de dto. $35.000",
-   "desde": "2026-12-05",
-   "hasta": "2026-12-12",
-   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/keds-40-online",
    "imagen": "https://assets.bancochile.cl/uploads/000/027/425/0868bec6-f7c6-41a1-978a-3c0bf7270bd0/original/logo-Keds.jpg",
    "regiones": []
   },

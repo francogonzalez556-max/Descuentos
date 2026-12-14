@@ -1,7 +1,7 @@
 {
  "fuente": "falabella",
  "nombre": "Falabella CMR",
- "actualizado": "2026-12-12T22:53:52",
+ "actualizado": "2026-12-13T22:39:04",
  "items": [
   {
    "id": "20-klimber-sodimac",
@@ -6448,27 +6448,6 @@
    "regiones": []
   },
   {
-   "id": "calendario-adviento-12",
-   "comercio": "Calendario de Adviento",
-   "titulo": "20% Dcto Calzado Falabella y Falabella.com: Descubre un Beneficio Cada día (Vendidos por Falabella)",
-   "pct": 20,
-   "detalle": "Descubre una sorpresa nueva cada día Del 1 al 24 de diciembre encontrarás beneficios y descuentos especiales pensadas para acompañarte en una de las épocas más esperadas del año. ¡Entra cada día y sorpréndete con una nueva experiencia! | Válido solo el 12 de diciembre 2026 pagando con la CMR Falabella en Falabella.com y tiendas Falabella. Solo en productos de vestuario vendidos por Falabella, excluye MarketF. Infórmese sobre la garantía estatal de los depósitos en su banco o en www.cmfchile.cl. Para revisar todas las promociones visitar www.falabella.com.",
-   "categoria": "vestuario",
-   "subcategoria": "Servicios",
-   "dias": [],
-   "modalidad": [
-    "presencial",
-    "online"
-   ],
-   "medio": "CMR Mastercard, CMR Mastercard Premium, Tarjeta Débito Banco Falabella, CMR Mastercard Elite",
-   "tope": "",
-   "desde": "2026-12-11",
-   "hasta": "2026-12-12",
-   "url": "https://www.bancofalabella.cl/descuentos/detalle/calendario-adviento-12",
-   "imagen": "https://images.ctfassets.net/p6eyia4djstu/2ZRExV84OX6QbhQtDCVZEc/0a8f1e1978b72011425ccbed31519394/18453611-b685-4e94-a705-b1c6c58ca849.webp",
-   "regiones": []
-  },
-  {
    "id": "calendario-adviento-13",
    "comercio": "Calendario de Adviento",
    "titulo": "40% Dcto Pavo en Tottus: Descubre un Beneficio Cada día (Con tu CMR y Débito Banco Falabella)",
@@ -6486,6 +6465,29 @@
    "desde": "2026-12-11",
    "hasta": "2026-12-13",
    "url": "https://www.bancofalabella.cl/descuentos/detalle/calendario-adviento-13",
+   "imagen": "https://images.ctfassets.net/p6eyia4djstu/2ZRExV84OX6QbhQtDCVZEc/0a8f1e1978b72011425ccbed31519394/18453611-b685-4e94-a705-b1c6c58ca849.webp",
+   "regiones": []
+  },
+  {
+   "id": "calendario-adviento-14",
+   "comercio": "Calendario de Adviento",
+   "titulo": "Entradas a Cinemark: Descubre un Beneficio Cada día (1.000 Fpuntos)",
+   "pct": null,
+   "detalle": "Descubre una sorpresa nueva cada día Del 1 al 24 de diciembre encontrarás beneficios y descuentos especiales pensadas para acompañarte en una de las épocas más esperadas del año. ¡Entra cada día y sorpréndete con una nueva experiencia! | Promoción válida el 14 de diciembre 2026 o hasta agotar stock, lo que suceda primero. No acumulable con otras ofertas y/o promociones. Canje y acumulación de puntos sujeto a términos y condiciones de Reglamento del Programa Fpuntos vigente https://www.fpuntos.cl/reglamento-fpuntos-vigente.",
+   "categoria": "entretencion",
+   "subcategoria": "Servicios",
+   "dias": [
+    1
+   ],
+   "modalidad": [
+    "presencial",
+    "online"
+   ],
+   "medio": "CMR Mastercard, CMR Mastercard Premium, Tarjeta Débito Banco Falabella, CMR Mastercard Elite",
+   "tope": "",
+   "desde": "2026-12-12",
+   "hasta": "2026-12-14",
+   "url": "https://www.bancofalabella.cl/descuentos/detalle/calendario-adviento-14",
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/2ZRExV84OX6QbhQtDCVZEc/0a8f1e1978b72011425ccbed31519394/18453611-b685-4e94-a705-b1c6c58ca849.webp",
    "regiones": []
   }
