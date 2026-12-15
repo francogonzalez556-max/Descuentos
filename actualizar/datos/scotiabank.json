@@ -1,7 +1,7 @@
 {
  "fuente": "scotiabank",
  "nombre": "Scotiabank",
- "actualizado": "2026-12-13T22:38:43",
+ "actualizado": "2026-12-15T04:26:33",
  "items": [
   {
    "id": "d12196",
@@ -52,7 +52,7 @@
    "comercio": "Viajes Scotia",
    "titulo": "Doble Acumulación",
    "pct": null,
-   "detalle": "Accede a una doble acumulación de ScotiaPesos en todas las compras en Viajes Scotia exclusivamente a través de www.scotiabank.despegar.cl / - Realiza la compra de cualquier producto o servicio en Viajes Scotia. / - Válido en todas tus compras con Tarjeta de Crédito Scotiabank a través de Viajes Scotia. / Válido en todas tus compras con Tarjeta de Crédito Scotiabank a través de Viajes Scotia scotiabank.despegar.cl",
+   "detalle": "Accede a una doble acumulación de ScotiaPesos en todas las compras en Viajes Scotia exclusivamente a través de www.scotiabank.despegar.cl / - Realiza la compra de cualquier producto o servicio en Viajes Scotia. / - Válido en todas tus compras con Tarjeta de Crédito Scotiabank a través de Viajes Scotia. / - Tope de 30.000 ScotiaPesos adicionales por cliente durante la vigencia de la promoción. / Válido en todas tus compras con Tarjeta de Crédito Scotiabank a través de Viajes Scotia scotiabank.despegar.cl .",
    "categoria": "viajes",
    "subcategoria": "Viajes",
    "dias": [],
@@ -83,6 +83,26 @@
    "hasta": null,
    "url": "https://www.scotiarewards.cl/scclubfront/categoria/mundos/descuentos?beneficio=SALONES2025",
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/banner/SalonesVip-CalugaX21745332014.jpg",
+   "regiones": []
+  },
+  {
+   "id": "d12577",
+   "comercio": "Scotia Marketplace",
+   "titulo": "Triple Acumulación",
+   "pct": null,
+   "detalle": "Accede a una triple acumulación de ScotiaPesos en todas las compras en Scotia Marketplace exclusivamente a través de www.scotiamarketplace.cl / - Realiza la compra de cualquier producto o servicio en Scotia Marketplace. / - Válido en todas tus compras con Tarjeta de Crédito Scotiabank a través de Scotia Marketplace. / - Tope de 30.000 ScotiaPesos adicionales por cliente durante la vigencia de la promoción. / Válido en todas tus compras con Tarjeta de Crédito Scotiabank a través de ScotiaMarketplace scotiamarketplace.cl .",
+   "categoria": "otros",
+   "subcategoria": "",
+   "dias": [],
+   "modalidad": [
+    "online"
+   ],
+   "medio": "Tarjeta de Crédito Scotiabank",
+   "tope": "",
+   "desde": "2026-12-01",
+   "hasta": "2026-12-31",
+   "url": "https://www.scotiarewards.cl/scclubfront/categoria/mundos/descuentos?beneficio=TRIPLEACUMULACION26",
+   "imagen": "https://www.scotiarewards.cl/scclubfront/resource/banner/X2ACUMULACION1796645600.jpg",
    "regiones": []
   },
   {
@@ -126,26 +146,6 @@
    "hasta": "2026-12-31",
    "url": "https://www.scotiarewards.cl/scclubfront/categoria/mundos/descuentos?beneficio=PEDIDOSYA30",
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/banner/PEDIDOSYASPOT261784321409.jpg",
-   "regiones": []
-  },
-  {
-   "id": "d11832",
-   "comercio": "Alisha Perfumes",
-   "titulo": "20% Dcto.",
-   "pct": 20,
-   "detalle": "Sorprende esta navidad: aprovecha 20% de descuento en Alisha Perfumes en tiendas ubicadas en: / - Mall Plaza Vespucio: Av. Vicuña Mackenna 7110, nivel 1, locales 037-038, La Florida. / - Cenco Costanera: Av. Andrés Bello 2425, nivel 1, local 1517, Providencia. / - Santiago Centro: Paseo Ahumada 152, ex 154, local 5. / - Los Leones: Av. Nueva Providencia 2224 y/o 2234, locales PM4-PM5, salida Metro Los Leones. / - Oficina Providencia: Av. Nueva Providencia 2155, Edificio Panorámico, Torre A, piso 5, oficina 504. / - El descuento no es acumulable con otras promociones. / - Tope de descuento es…",
-   "categoria": "belleza_salud",
-   "subcategoria": "Salud y Belleza",
-   "dias": [],
-   "modalidad": [
-    "presencial"
-   ],
-   "medio": "Tarjetas Scotiabank",
-   "tope": "Tope de descuento es de $50.000 por cliente titular",
-   "desde": "2026-12-07",
-   "hasta": "2026-12-13",
-   "url": "https://www.scotiarewards.cl/scclubfront/categoria/mundos/descuentos?beneficio=ALISHACAMPA%C3%91A26",
-   "imagen": "https://www.scotiarewards.cl/scclubfront/resource/banner/ALISHAPERFUMESSPOT261796645863.jpg",
    "regiones": []
   },
   {
@@ -1472,148 +1472,6 @@
    "hasta": "2026-12-31",
    "url": "https://www.scotiarewards.cl/scclubfront/categoria/mundos/cuotassininteres?beneficio=NEXSOLARCSI",
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/banner/NexSolar%20%281%291762357903.jpg",
-   "regiones": []
-  },
-  {
-   "id": "d12576",
-   "comercio": "Samsung",
-   "titulo": "Hasta 50% Dcto.",
-   "pct": 50,
-   "detalle": "Disfruta hasta un 50% de descuento en productos seleccionados a través de Compra en samsung.com/cl/multistore/cl_scotiabank / Válido en productos seleccionados a través de samsung.com/cl/multistore/cl_scotiabank",
-   "categoria": "tecnologia",
-   "subcategoria": "Especial Navidad",
-   "dias": [],
-   "modalidad": [
-    "online"
-   ],
-   "medio": "Tarjetas Scotiabank",
-   "tope": "",
-   "desde": "2026-12-07",
-   "hasta": "2026-12-13",
-   "url": "https://www.scotiarewards.cl/scclubfront/categoria/mundos/especialnavidad?beneficio=SAMSUNGNAV26",
-   "imagen": "https://www.scotiarewards.cl/scclubfront/resource/banner/samsung%20navidad1796406603.jpg",
-   "regiones": []
-  },
-  {
-   "id": "d12579",
-   "comercio": "OKAMI",
-   "titulo": "40% Dcto.",
-   "pct": 40,
-   "detalle": "Aprovecha de un 40% de descuento en toda la línea de productos de skincare, haircare, rituales, pack y set a través de www.okamiskincare.com / - Válido en toda la línea de productos de skincare, haircare, rituales, pack y set . / - Tope descuento de $50.000 por cliente titular. / - No acumulable con otras promociones y/o descuentos.",
-   "categoria": "belleza_salud",
-   "subcategoria": "Salud y Belleza, Regalos",
-   "dias": [],
-   "modalidad": [
-    "online"
-   ],
-   "medio": "Tarjetas de débito y crédito Scotiabank",
-   "tope": "Tope descuento de $50.000 por cliente titular",
-   "desde": "2026-12-07",
-   "hasta": "2026-12-13",
-   "url": "https://www.scotiarewards.cl/scclubfront/categoria/mundos/especialnavidad?beneficio=OKAMICAMPA%C3%91A26",
-   "imagen": "https://www.scotiarewards.cl/scclubfront/resource/banner/OKAMI%20%281%291796654039.jpg",
-   "regiones": []
-  },
-  {
-   "id": "d12574",
-   "comercio": "Studio MB",
-   "titulo": "40% Dcto.",
-   "pct": 40,
-   "detalle": "Disfruta de un 40% de descuento en la tienda https://studiomb.cl/ / - No acumulable con otras promociones y/o descuentos. / - Tope descuento de $50.000 por cliente titular.",
-   "categoria": "vestuario",
-   "subcategoria": "Vestuario y Calzado, E-commerce",
-   "dias": [],
-   "modalidad": [
-    "online"
-   ],
-   "medio": "Tarjetas Scotiabank",
-   "tope": "Tope descuento de $50.000 por cliente titular",
-   "desde": "2026-12-07",
-   "hasta": "2026-12-13",
-   "url": "https://www.scotiarewards.cl/scclubfront/categoria/mundos/especialnavidad?beneficio=STUDIOMBSPOT26",
-   "imagen": "https://www.scotiarewards.cl/scclubfront/resource/banner/STUDIOMB1796398835.jpg",
-   "regiones": []
-  },
-  {
-   "id": "d12575",
-   "comercio": "Mery Satt",
-   "titulo": "40% de Dcto.",
-   "pct": 40,
-   "detalle": "Disfruta de un 40% de descuento en joyas seleccionas de Mery Satt en tiendas ubicadas en Mall Casacostanera, Mall Portal la Dehesa y Pueblo del Inglés / - Tope descuento de $50.000 por cliente titular. / - Promoción no acumulable sobre otras promociones. / - Excluye Longines, hechuras y reparaciones.",
-   "categoria": "otros",
-   "subcategoria": "Regalos",
-   "dias": [],
-   "modalidad": [
-    "presencial"
-   ],
-   "medio": "Tarjetas Scotiabank",
-   "tope": "Tope descuento de $50.000 por cliente titular",
-   "desde": "2026-12-07",
-   "hasta": "2026-12-13",
-   "url": "https://www.scotiarewards.cl/scclubfront/categoria/mundos/especialnavidad?beneficio=MERYSATTNAV26",
-   "imagen": "https://www.scotiarewards.cl/scclubfront/resource/banner/Mery%20Satt1796401030.jpg",
-   "regiones": []
-  },
-  {
-   "id": "d12580",
-   "comercio": "Sense & CE",
-   "titulo": "40% Dcto.",
-   "pct": 40,
-   "detalle": "Aprovecha de un 40% de descuento en productos de limpieza y fragancia para tu hogar a través de https://senseandce.com / - Tope de descuento es de $50.000 por cliente titular. / - No acumulable con otras promociones y/o descuentos.",
-   "categoria": "otros",
-   "subcategoria": "Regalos",
-   "dias": [],
-   "modalidad": [
-    "online"
-   ],
-   "medio": "Tarjetas de débito y crédito Scotiabank",
-   "tope": "Tope de descuento es de $50.000 por cliente titular",
-   "desde": "2026-12-07",
-   "hasta": "2026-12-13",
-   "url": "https://www.scotiarewards.cl/scclubfront/categoria/mundos/especialnavidad?beneficio=SENSECAMPA%C3%91A26",
-   "imagen": "https://www.scotiarewards.cl/scclubfront/resource/banner/SENSECE1796656071.jpg",
-   "regiones": []
-  },
-  {
-   "id": "d12578",
-   "comercio": "BloKids",
-   "titulo": "20% Dcto.",
-   "pct": 20,
-   "detalle": "Aprovecha un 20% Dcto. en productos de juegos infantiles para esta Navidad, válido para compras presenciales y a través de https://www.blokids.cl/ / - Tope descuento de $50.000 por cliente titular. / - No acumulable con otras promociones y/o descuentos.",
-   "categoria": "entretencion",
-   "subcategoria": "Niños, Regalos",
-   "dias": [],
-   "modalidad": [
-    "presencial",
-    "online"
-   ],
-   "medio": "Tarjetas Scotiabank",
-   "tope": "Tope descuento de $50.000 por cliente titular",
-   "desde": "2026-12-07",
-   "hasta": "2026-12-13",
-   "url": "https://www.scotiarewards.cl/scclubfront/categoria/mundos/especialnavidad?beneficio=BLOKIDSCAMPA%C3%91A26",
-   "imagen": "https://www.scotiarewards.cl/scclubfront/resource/banner/BLOKIDS1796652587.jpg",
-   "regiones": []
-  },
-  {
-   "id": "d10854",
-   "comercio": "Mishka",
-   "titulo": "30% Dcto.",
-   "pct": 30,
-   "detalle": "Disfruta de un 30% de descuento en vestuario y accesorios femeninos en tiendas y a través de https://www.mishka.cl/ / - Tope descuento de $100.000 por cliente titular. / - Promoción no acumulable sobre otras promociones.",
-   "categoria": "vestuario",
-   "subcategoria": "Accesorios",
-   "dias": [],
-   "modalidad": [
-    "presencial",
-    "online"
-   ],
-   "medio": "Tarjetas de débito y crédito Scotiabank",
-   "tope": "Tope descuento de $100.000 por cliente titular",
-   "desde": "2026-12-07",
-   "hasta": "2026-12-13",
-   "url": "https://www.scotiarewards.cl/scclubfront/categoria/mundos/especialnavidad?beneficio=MISHKASPOT26",
-   "imagen": "https://www.scotiarewards.cl/scclubfront/resource/banner/mishkaspot261777581876.jpg",
    "regiones": []
   },
   {
@@ -3564,35 +3422,6 @@
    "hasta": "2026-12-31",
    "url": "https://www.scotiarewards.cl/scclubfront/categoria/platosycomida/rutagourmet?beneficio=388",
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/images/SaborAroma%20%281%291767354153.jpg",
-   "regiones": [
-    "Metropolitana"
-   ]
-  },
-  {
-   "id": "s718",
-   "comercio": "Anima",
-   "titulo": "25% Dcto. en Ruta Gourmet",
-   "pct": 25,
-   "detalle": "25% Dcto. martes a domingo. Dirección: Constitución 172, Providencia. / 25% Dcto. / Providencia / - Pagando con tus Tarjeta de Débito o Crédito Scotiabank en el Restaurante. / - Descuento de 25% de martes a domingo hasta el 31 de diciembre de 2026. / - Consultar días y horarios del restaurante en su dirección web. / - Sujeto a disponibilidad de los locales. / - Válido sólo para consumo presencial. / - Solicita el descuento al momento de pagar en el restaurante. / - Tope de descuento: $25.000 por cuenta y cliente titular. / - Descuento no acumulable con otras promociones. / Promoción válida de…",
-   "categoria": "comida",
-   "subcategoria": "Ruta Gourmet",
-   "dias": [
-    2,
-    3,
-    4,
-    5,
-    6,
-    7
-   ],
-   "modalidad": [
-    "presencial"
-   ],
-   "medio": "Tarjeta de Débito o Crédito Scotiabank",
-   "tope": "Tope de descuento: $25.000 por cuenta y cliente titular",
-   "desde": null,
-   "hasta": "2026-12-31",
-   "url": "https://www.scotiarewards.cl/scclubfront/categoria/platosycomida/rutagourmet?beneficio=718",
-   "imagen": "https://www.scotiarewards.cl/scclubfront/resource/images/ANIMA1788221803.jpg",
    "regiones": [
     "Metropolitana"
    ]

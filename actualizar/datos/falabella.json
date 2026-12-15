@@ -1,7 +1,7 @@
 {
  "fuente": "falabella",
  "nombre": "Falabella CMR",
- "actualizado": "2026-12-13T22:39:04",
+ "actualizado": "2026-12-15T04:26:51",
  "items": [
   {
    "id": "20-klimber-sodimac",
@@ -6026,7 +6026,7 @@
    "comercio": "Club Deportivo USS",
    "titulo": "Club Deportivo USS: 30% Sin Tope (Exclusivo App Easycancha)",
    "pct": 30,
-   "detalle": "¡Juega con 30% de descuento enClub Deportivo USS! Haz tu reserva a través de Easycancha para los días lunes en Club Deportivo USS y obtén un 30% de descuento sin tope pagando con tu tarjeta CMR o Débito Banco Falabella. ¿Cómo obtener tu beneficio? Ingresa a la app Easycancha y selecciona Club Deportivo USS. Al momento de reservar, ingresa como código de descuento los 6 primeros dígitos de tu tarjeta CMR o Débito Banco Falabella. Finaliza la reserva pagando con nuestros medios de pago. Condiciones: Válido exclusivamente para reservas realizadas a través de la app Easycancha. Aplica solo...",
+   "detalle": "¡Juega con 30% de descuento enClub Deportivo USS! Haz tu reserva a través de Easycancha para los días lunes en Club Deportivo USS y obtén un 30% de descuento sin tope pagando con tu tarjeta CMR o Débito Banco Falabella. ¿Cómo obtener tu beneficio? Ingresa a la app Easycancha y selecciona Club Deportivo USS. Finaliza la reserva pagando con la tarjeta CMR o Débito Banco Falabella. Condiciones: Válido exclusivamente para reservas realizadas a través de la app Easycancha. Aplica solo para jugar los días lunes. Válido pagando con tarjetas CMR o Débito Banco Falabella. No acumulable con otras...",
    "categoria": "belleza_salud",
    "subcategoria": "Salud",
    "dias": [
@@ -6040,7 +6040,7 @@
    "desde": "2026-12-01",
    "hasta": "2026-12-31",
    "url": "https://www.bancofalabella.cl/descuentos/detalle/club-deportivo-uss",
-   "imagen": "https://images.ctfassets.net/p6eyia4djstu/1vbGSi3W3Mt75OnXUP98ZC/ce572be848f764adc41b116a8a55693f/__arena_maipu-logo-web.webp",
+   "imagen": "https://images.ctfassets.net/p6eyia4djstu/77PwUeysNQMLx417K78Fld/5ee0f735a856a7f20ae8ff0e41f9ba06/Cards_Octubre_LOGO_Club_USS.webp",
    "regiones": [
     "Región Metropolitana de Santiago"
    ]
@@ -6194,7 +6194,7 @@
    "comercio": "Club de Padel Recrear",
    "titulo": "Dcto en Club de Padel Recrear: 30% Sin Tope (Exclusivo App Easycancha)",
    "pct": 30,
-   "detalle": "¡Juega con 30% de descuento en Club de Padel Recrear! Haz tu reserva a través de Easycancha para los días lunes en Club de Padel Recrear y obtén un 30% de descuento sin tope pagando con tu tarjeta CMR o Débito Banco Falabella. ¿Cómo obtener tu beneficio? Ingresa a la app Easycancha y selecciona Club de Padel Recrear. Al momento de reservar, ingresa como código de descuento los 6 primeros dígitos de tu tarjeta CMR o Débito Banco Falabella. Finaliza la reserva pagando con nuestros medios de pago. Condiciones: Válido exclusivamente para reservas realizadas a través de la app Easycancha....",
+   "detalle": "¡Juega con 30% de descuento en Club de Padel Recrear! Haz tu reserva a través de Easycancha para los días lunes en Club de Padel Recrear y obtén un 30% de descuento sin tope pagando con tu tarjeta CMR o Débito Banco Falabella. ¿Cómo obtener tu beneficio? Ingresa a la app Easycancha y selecciona Club de Padel Recrear. Finaliza la reserva pagando con nuestros medios de pago. Condiciones: Válido exclusivamente para reservas realizadas a través de la app Easycancha. Aplica solo para jugar los días lunes. Válido pagando con tarjetas CMR o Débito Banco Falabella. No acumulable con otras...",
    "categoria": "belleza_salud",
    "subcategoria": "Salud",
    "dias": [
@@ -6208,7 +6208,7 @@
    "desde": "2026-12-01",
    "hasta": "2026-12-31",
    "url": "https://www.bancofalabella.cl/descuentos/detalle/club-de-padel-recrear",
-   "imagen": "https://images.ctfassets.net/p6eyia4djstu/1vbGSi3W3Mt75OnXUP98ZC/ce572be848f764adc41b116a8a55693f/__arena_maipu-logo-web.webp",
+   "imagen": "https://images.ctfassets.net/p6eyia4djstu/5LFsTmgGkD78AUXy7M21nf/897d28dd0d6f6d02b522ce8e67a5e8c5/__club_recrear-logo-web.webp",
    "regiones": [
     "Región Metropolitana de Santiago"
    ]
@@ -6422,7 +6422,9 @@
    "url": "https://www.bancofalabella.cl/descuentos/detalle/falabella-csi-segmentada-test",
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/5P1n5ucml9mZ7B3htSh0Sr/bfa82a7b70d2b16d9102107791ea5796/Logos_Cards_Sitio_Beneficios_Falabella.com.png",
    "regiones": [
-    "Región de Los Lagos"
+    "Región de La Araucanía",
+    "Región de Los Lagos",
+    "Región de Los Ríos"
    ]
   },
   {
@@ -6448,12 +6450,12 @@
    "regiones": []
   },
   {
-   "id": "calendario-adviento-13",
+   "id": "calendario-adviento-15",
    "comercio": "Calendario de Adviento",
-   "titulo": "40% Dcto Pavo en Tottus: Descubre un Beneficio Cada día (Con tu CMR y Débito Banco Falabella)",
-   "pct": 40,
-   "detalle": "Descubre una sorpresa nueva cada día Del 1 al 24 de diciembre encontrarás beneficios y descuentos especiales pensadas para acompañarte en una de las épocas más esperadas del año. ¡Entra cada día y sorpréndete con una nueva experiencia! | Válido sólo el 13/12/2026 pagando con tarjeta CMR Falabella o Débito Banco Falabella en tottus.cl. Infórmese sobre la garantía estatal de los depósitos en su banco o en www.cmfchile.cl. Para revisar todas las promociones visitar https://www.tottus.cl/tottus-cl",
-   "categoria": "supermercado",
+   "titulo": "50% Dcto Dunkin Donuts: Descubre un Beneficio Cada día (Con tu CMR y Débito Banco Falabella)",
+   "pct": 50,
+   "detalle": "Descubre una sorpresa nueva cada día Del 1 al 24 de diciembre encontrarás beneficios y descuentos especiales pensadas para acompañarte en una de las épocas más esperadas del año. ¡Entra cada día y sorpréndete con una nueva experiencia! | Promoción válida el 14 de Diciembre de 2026 con CMR o Débito Banco Falabella. Descuento se realizará al momento de pagar y es de exclusiva responsabilidad del comercio. Términos, condiciones y exclusiones en www. bancofalabella.cl/descuentos. No acumulable con otras promociones u ofertas. El pago con Tarjetas de Crédito puede tener costos asociados....",
+   "categoria": "otros",
    "subcategoria": "Servicios",
    "dias": [],
    "modalidad": [
@@ -6462,32 +6464,9 @@
    ],
    "medio": "CMR Mastercard, CMR Mastercard Premium, Tarjeta Débito Banco Falabella, CMR Mastercard Elite",
    "tope": "",
-   "desde": "2026-12-11",
-   "hasta": "2026-12-13",
-   "url": "https://www.bancofalabella.cl/descuentos/detalle/calendario-adviento-13",
-   "imagen": "https://images.ctfassets.net/p6eyia4djstu/2ZRExV84OX6QbhQtDCVZEc/0a8f1e1978b72011425ccbed31519394/18453611-b685-4e94-a705-b1c6c58ca849.webp",
-   "regiones": []
-  },
-  {
-   "id": "calendario-adviento-14",
-   "comercio": "Calendario de Adviento",
-   "titulo": "Entradas a Cinemark: Descubre un Beneficio Cada día (1.000 Fpuntos)",
-   "pct": null,
-   "detalle": "Descubre una sorpresa nueva cada día Del 1 al 24 de diciembre encontrarás beneficios y descuentos especiales pensadas para acompañarte en una de las épocas más esperadas del año. ¡Entra cada día y sorpréndete con una nueva experiencia! | Promoción válida el 14 de diciembre 2026 o hasta agotar stock, lo que suceda primero. No acumulable con otras ofertas y/o promociones. Canje y acumulación de puntos sujeto a términos y condiciones de Reglamento del Programa Fpuntos vigente https://www.fpuntos.cl/reglamento-fpuntos-vigente.",
-   "categoria": "entretencion",
-   "subcategoria": "Servicios",
-   "dias": [
-    1
-   ],
-   "modalidad": [
-    "presencial",
-    "online"
-   ],
-   "medio": "CMR Mastercard, CMR Mastercard Premium, Tarjeta Débito Banco Falabella, CMR Mastercard Elite",
-   "tope": "",
-   "desde": "2026-12-12",
-   "hasta": "2026-12-14",
-   "url": "https://www.bancofalabella.cl/descuentos/detalle/calendario-adviento-14",
+   "desde": "2026-12-14",
+   "hasta": "2026-12-15",
+   "url": "https://www.bancofalabella.cl/descuentos/detalle/calendario-adviento-15",
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/2ZRExV84OX6QbhQtDCVZEc/0a8f1e1978b72011425ccbed31519394/18453611-b685-4e94-a705-b1c6c58ca849.webp",
    "regiones": []
   }
