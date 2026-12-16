@@ -1,7 +1,7 @@
 {
  "fuente": "falabella",
  "nombre": "Falabella CMR",
- "actualizado": "2026-12-16T18:16:17",
+ "actualizado": "2026-12-16T20:45:31",
  "items": [
   {
    "id": "calendario-adviento-16",
@@ -22,7 +22,8 @@
    "hasta": "2026-12-16",
    "url": "https://www.bancofalabella.cl/descuentos/detalle/calendario-adviento-16",
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/2ZRExV84OX6QbhQtDCVZEc/0a8f1e1978b72011425ccbed31519394/18453611-b685-4e94-a705-b1c6c58ca849.webp",
-   "regiones": []
+   "regiones": [],
+   "locales": []
   },
   {
    "id": "promociones-fpuntos-navidad",
@@ -42,7 +43,8 @@
    "hasta": "2026-12-23",
    "url": "https://www.bancofalabella.cl/descuentos/detalle/promociones-fpuntos-navidad",
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/5ZocSr9Z9WXqdrOTQkYSsT/b2bfbf8f2af4b5c963dec8830c68306c/Cards_Fpuntos.webp",
-   "regiones": []
+   "regiones": [],
+   "locales": []
   },
   {
    "id": "e-kart",
@@ -64,7 +66,8 @@
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/3DR41OKJFAc9OOhyeGXt9S/997fc2a5d344844b6eb6d587c4be0910/elise-e-kart-logo.jpeg",
    "regiones": [
     "Región Metropolitana de Santiago"
-   ]
+   ],
+   "locales": []
   },
   {
    "id": "carnes-vinos-cervezas",
@@ -86,7 +89,8 @@
    "hasta": "2027-10-31",
    "url": "https://www.bancofalabella.cl/descuentos/detalle/carnes-vinos-cervezas",
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/6mqOwdSG5Plk57tRyLTg0r/83af17bc0cea71adb383b7a240bc008c/Cards_Tottus_Logo_Tottus.webp",
-   "regiones": []
+   "regiones": [],
+   "locales": []
   },
   {
    "id": "20-klimber-sodimac",
@@ -108,7 +112,8 @@
    "hasta": "2026-12-31",
    "url": "https://www.bancofalabella.cl/descuentos/detalle/20-klimber-sodimac",
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/7yNcgdKPwItUDExxJsPM6v/54c9922c74b2b7b6bbd1b6d2aad06663/Cards_Logo_Sodimac_2.webp",
-   "regiones": []
+   "regiones": [],
+   "locales": []
   },
   {
    "id": "concierto-luis-miguel-chile",
@@ -128,7 +133,8 @@
    "hasta": "2027-12-18",
    "url": "https://www.bancofalabella.cl/descuentos/detalle/concierto-luis-miguel-chile",
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/7iSrd8ylE5dfDG4nVuhluL/33eedbb30d05b424b9c48a209be07343/Luis_miguel_-_152x48.webp",
-   "regiones": []
+   "regiones": [],
+   "locales": []
   },
   {
    "id": "calendario-adviento",
@@ -149,7 +155,8 @@
    "hasta": "2026-12-25",
    "url": "https://www.bancofalabella.cl/descuentos/detalle/calendario-adviento",
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/2ZRExV84OX6QbhQtDCVZEc/0a8f1e1978b72011425ccbed31519394/18453611-b685-4e94-a705-b1c6c58ca849.webp",
-   "regiones": []
+   "regiones": [],
+   "locales": []
   },
   {
    "id": "descuentos-exclusivos-tottus",
@@ -170,7 +177,8 @@
    "hasta": "2027-12-31",
    "url": "https://www.bancofalabella.cl/descuentos/detalle/descuentos-exclusivos-tottus",
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/6mqOwdSG5Plk57tRyLTg0r/83af17bc0cea71adb383b7a240bc008c/Cards_Tottus_Logo_Tottus.webp",
-   "regiones": []
+   "regiones": [],
+   "locales": []
   },
   {
    "id": "fpuntos-whatsapp",
@@ -190,7 +198,8 @@
    "hasta": "2027-12-30",
    "url": "https://www.bancofalabella.cl/descuentos/detalle/fpuntos-whatsapp",
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/5ZocSr9Z9WXqdrOTQkYSsT/b2bfbf8f2af4b5c963dec8830c68306c/Cards_Fpuntos.webp",
-   "regiones": []
+   "regiones": [],
+   "locales": []
   },
   {
    "id": "neli",
@@ -214,6 +223,17 @@
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/4ozBVmwYTrkc7C6MEUWUiV/8f58054aeadca0bb65c7cb61f9181530/Logos_Cards_Sitio_Beneficios_Neli.png",
    "regiones": [
     "Región Metropolitana de Santiago"
+   ],
+   "locales": [
+    {
+     "n": "Parque Arauco",
+     "d": "Av. Presidente Kennedy 5413",
+     "c": "Las Condes",
+     "ll": [
+      -33.4023,
+      -70.5772
+     ]
+    }
    ]
   },
   {
@@ -238,6 +258,13 @@
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/2fPbh6Pa9bqGUU5IVjC3X/155c5801514e3f2b02fd32b4b4c309b5/Dmng_Nikkei_LOGO_Dmng_Nikkei.webp",
    "regiones": [
     "Región Metropolitana de Santiago"
+   ],
+   "locales": [
+    {
+     "d": "El Rodeo 12699",
+     "c": "Lo Barnechea",
+     "n": "Dmng Nikkei"
+    }
    ]
   },
   {
@@ -262,6 +289,33 @@
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/7nDqP7hXy7nfaUYDgtuUyh/79282a04ee828740af1a810da45bf3c8/rocoto_LOGO_CASA_ROCOTO.webp",
    "regiones": [
     "Región Metropolitana de Santiago"
+   ],
+   "locales": [
+    {
+     "d": "Avenida Pedro de Valdivia 2573",
+     "c": "Ñuñoa",
+     "n": "ROCOTO"
+    },
+    {
+     "d": "Avenida las Condes 7134",
+     "c": "Las Condes",
+     "n": "ROCOTO"
+    },
+    {
+     "d": "Roberto Espinoza 718",
+     "c": "Santiago",
+     "n": "ROCOTO"
+    },
+    {
+     "d": "Partenón 1727",
+     "c": "Vitacura",
+     "n": "ROCOTO"
+    },
+    {
+     "d": "Avenida Francisco Bilbao 2752",
+     "c": "Providencia",
+     "n": "ROCOTO"
+    }
    ]
   },
   {
@@ -287,6 +341,13 @@
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/CdDKQiWafmh1hPBWnvpEW/f5857183788ec6520971afc7c36907e7/Logos_Cards_Sitio_Beneficios_La_Maestranza.png",
    "regiones": [
     "Región Metropolitana de Santiago"
+   ],
+   "locales": [
+    {
+     "d": "Avenida Vitacura 5468",
+     "c": "Vitacura",
+     "n": "La Maestranza"
+    }
    ]
   },
   {
@@ -316,6 +377,13 @@
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/kSShw2nAjwHR4N656LX7A/bdf931fba530fc65b8ce61298c85831e/BAR_LA_SANTORIA_LOGO_BAR_LA_SANTORIA.webp",
    "regiones": [
     "Región Metropolitana de Santiago"
+   ],
+   "locales": [
+    {
+     "d": "Manuel Montt 422",
+     "c": "Providencia",
+     "n": "La santoría"
+    }
    ]
   },
   {
@@ -343,7 +411,8 @@
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/5dRGBPDG6A3CN9I4uee9sk/d5a6b0bdf85a5d73ba8a3dc6d5387634/Cards_LOGO_Web_De_Barrio.webp",
    "regiones": [
     "Región Metropolitana de Santiago"
-   ]
+   ],
+   "locales": []
   },
   {
    "id": "vapiano",
@@ -371,6 +440,18 @@
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/5DzQEcJrX8TMqj9ZN77MhX/49b372657232f88a62ff8def7712886d/Logos_Cards_Sitio_Beneficios_Vapiano.png",
    "regiones": [
     "Región Metropolitana de Santiago"
+   ],
+   "locales": [
+    {
+     "d": "Avenida Presidente Kennedy 5413",
+     "c": "Las Condes",
+     "n": "Vapiano"
+    },
+    {
+     "d": "Avenida Providencia 1984",
+     "c": "Providencia",
+     "n": "Vapiano"
+    }
    ]
   },
   {
@@ -395,7 +476,8 @@
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/40HmkznASq8RaHhMi5q7aZ/56dac679868f0a83899360d29c48a479/Cards_2_Logo_Web_Barra_Olivo.webp",
    "regiones": [
     "Región Metropolitana de Santiago"
-   ]
+   ],
+   "locales": []
   },
   {
    "id": "40-de-dcto-en-restaurantes-mallplaza-paris-texas",
@@ -422,6 +504,17 @@
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/3mD5Mhjw26vra7RommlYnY/1b827942f1f1119977216de7c2eb1542/Logos_Cards_Sitio_Beneficios_Paris_Texas.png",
    "regiones": [
     "Región Metropolitana de Santiago"
+   ],
+   "locales": [
+    {
+     "n": "Mallplaza Vespucio",
+     "d": "Av. Vicuña Mackenna Oriente 7110",
+     "c": "La Florida",
+     "ll": [
+      -33.5175,
+      -70.5983
+     ]
+    }
    ]
   },
   {
@@ -449,6 +542,17 @@
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/6uZcAOqucva9CYbAHaLuLn/136d65c957726b187e18eb07b166081f/DisenÌ_o_sin_tiÌ_tulo-99.png",
    "regiones": [
     "Región Metropolitana de Santiago"
+   ],
+   "locales": [
+    {
+     "n": "Mallplaza Vespucio",
+     "d": "Av. Vicuña Mackenna Oriente 7110",
+     "c": "La Florida",
+     "ll": [
+      -33.5175,
+      -70.5983
+     ]
+    }
    ]
   },
   {
@@ -476,7 +580,8 @@
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/36sxvCmkdhaQrPW5PYWjlU/e0f92265c985185fef553f22f7e8ad98/Logos_Cards_Sitio_Beneficios_Vendetta.png",
    "regiones": [
     "Región Metropolitana de Santiago"
-   ]
+   ],
+   "locales": []
   },
   {
    "id": "tigre-bravo",
@@ -501,6 +606,17 @@
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/5d7Oj13xAMi8Qf86iLq2dO/823b0f84537d3811aed74ac0524b1abb/Logos_Cards_Sitio_Beneficios_Tigre_Bravo.png",
    "regiones": [
     "Región Metropolitana de Santiago"
+   ],
+   "locales": [
+    {
+     "n": "Mall Arauco Maipú",
+     "d": "Av. Américo Vespucio 399",
+     "c": "Maipú",
+     "ll": [
+      -33.4824,
+      -70.7512
+     ]
+    }
    ]
   },
   {
@@ -526,6 +642,13 @@
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/cRafgSuHbblJNBBdBTPsm/eec3b5d4f76027173b6deca35984dd6e/Logos_Cards_Sitio_Beneficios_Danes__1_.png",
    "regiones": [
     "Región Metropolitana de Santiago"
+   ],
+   "locales": [
+    {
+     "d": "Cristobal Colon 4455",
+     "c": "Las Condes",
+     "n": "Danés"
+    }
    ]
   },
   {
@@ -554,6 +677,13 @@
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/1fOcXoumy4b0Zz9kvyMmUi/1b6d4bba56ae99e290db7436634bb8c7/Cards_LOGO_Exo.webp",
    "regiones": [
     "Región Metropolitana de Santiago"
+   ],
+   "locales": [
+    {
+     "d": "Candelaria Goyenechea 3868",
+     "c": "Vitacura",
+     "n": "Exò Nuit"
+    }
    ]
   },
   {
@@ -579,6 +709,18 @@
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/4HXxCAZhnCcRU6UMhXwrXm/38d67536dd49cabd3ff6a73369ae7954/Logos_logo_Berlin_doner.webp",
    "regiones": [
     "Región Metropolitana de Santiago"
+   ],
+   "locales": [
+    {
+     "d": "Gerónimo de Alderete 1579",
+     "c": "Vitacura",
+     "n": "Berlín Doner Kebab"
+    },
+    {
+     "d": "Irarrázaval 1520",
+     "c": "Ñuñoa",
+     "n": "Berlín Doner Kebab"
+    }
    ]
   },
   {
@@ -604,6 +746,13 @@
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/7FvSYkMtT66pXivPnFeZw/a260d792a265f8f28ec0ffbd0483c849/Cards_Logo_Web_Cantina_Montt.webp",
    "regiones": [
     "Región Metropolitana de Santiago"
+   ],
+   "locales": [
+    {
+     "d": "Avenida Manuel Montt 1201",
+     "c": "Providencia",
+     "n": "Cantina Montt"
+    }
    ]
   },
   {
@@ -633,6 +782,13 @@
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/qghFCguYSPymSuXI97pau/512ff7f33b2225185183c0b1b31130e8/Cards_LOGO_Web_Cantina_Varas.webp",
    "regiones": [
     "Región Metropolitana de Santiago"
+   ],
+   "locales": [
+    {
+     "d": "Antonio Varas 443",
+     "c": "Providencia",
+     "n": "Cantina Varas"
+    }
    ]
   },
   {
@@ -661,6 +817,26 @@
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/61dAfvUk9DbS2Nut2NdlJc/dbd457276d1b5fb17893c11f80cc19ac/Cards_Noviembre_2_Logo_App_Kento.png",
    "regiones": [
     "Región Metropolitana de Santiago"
+   ],
+   "locales": [
+    {
+     "n": "Alto Las Condes",
+     "d": "Av. Presidente Kennedy 9001",
+     "c": "Las Condes",
+     "ll": [
+      -33.3898,
+      -70.5468
+     ]
+    },
+    {
+     "n": "Parque Arauco",
+     "d": "Av. Presidente Kennedy 5413",
+     "c": "Las Condes",
+     "ll": [
+      -33.4023,
+      -70.5772
+     ]
+    }
    ]
   },
   {
@@ -686,6 +862,13 @@
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/4dBYjUiCzXOOWr0LdS4XZB/e2635526ab2be78529ffd21469fbb97f/Cards_4_LOGO_Web_Miscelaneo.webp",
    "regiones": [
     "Región Metropolitana de Santiago"
+   ],
+   "locales": [
+    {
+     "d": "Av. Santa María 5870",
+     "c": "Vitacura",
+     "n": "MISCELANEO"
+    }
    ]
   },
   {
@@ -715,7 +898,8 @@
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/3rifIfXk3Mk9c4AGivYzYV/c32abeb77288c35b495158cef2d6c56f/Cards_Febrero_LOGO_Kato.webp",
    "regiones": [
     "Región Metropolitana de Santiago"
-   ]
+   ],
+   "locales": []
   },
   {
    "id": "hijo-del-sol-santiago",
@@ -740,7 +924,8 @@
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/6TwMVJ8C7hEKcS71gseLDg/09ed809373dc3745267dbbf2f1c01785/Cards_LOGO_Web_Hijo_del_Sol.webp",
    "regiones": [
     "Región Metropolitana de Santiago"
-   ]
+   ],
+   "locales": []
   },
   {
    "id": "kila-coffee",
@@ -764,6 +949,13 @@
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/5NQDuI5pII8y7TOwzFoAeO/06d51b36345f9c5db547cdcb51af91d6/Cards_2_Logo_Web_Kila_Cafe.webp",
    "regiones": [
     "Región Metropolitana de Santiago"
+   ],
+   "locales": [
+    {
+     "d": "Román Díaz 2023",
+     "c": "Ñuñoa",
+     "n": "Kila Coffee"
+    }
    ]
   },
   {
@@ -786,6 +978,17 @@
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/18AFyEGSRxlecdwCi26zsH/3c0ae8530f19943a1a19363e2aa15e4f/Logos_Cards_Sitio_Beneficios_Siete_Cortes.png",
    "regiones": [
     "Región Metropolitana de Santiago"
+   ],
+   "locales": [
+    {
+     "n": "Open Kennedy",
+     "d": "Av. Presidente Kennedy 5601",
+     "c": "Las Condes",
+     "ll": [
+      -33.4011,
+      -70.5753
+     ]
+    }
    ]
   },
   {
@@ -815,6 +1018,17 @@
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/2vxCFclO4z88rVxGnoOuTP/4c8a7b9e4265bd5319384fc935fd9372/logo_web_badass.webp",
    "regiones": [
     "Región Metropolitana de Santiago"
+   ],
+   "locales": [
+    {
+     "n": "Parque Arauco",
+     "d": "Av. Presidente Kennedy 5413",
+     "c": "Las Condes",
+     "ll": [
+      -33.4023,
+      -70.5772
+     ]
+    }
    ]
   },
   {
@@ -838,6 +1052,53 @@
    "regiones": [
     "Región Metropolitana de Santiago",
     "Región de Valparaíso"
+   ],
+   "locales": [
+    {
+     "n": "Alto Las Condes",
+     "d": "Av. Presidente Kennedy 9001",
+     "c": "Las Condes",
+     "ll": [
+      -33.3898,
+      -70.5468
+     ]
+    },
+    {
+     "n": "Mallplaza Los Dominicos",
+     "d": "Av. Padre Hurtado Sur 875",
+     "c": "Las Condes",
+     "ll": [
+      -33.4152,
+      -70.5408
+     ]
+    },
+    {
+     "n": "Mallplaza Egaña",
+     "d": "Av. Larraín 5862",
+     "c": "La Reina",
+     "ll": [
+      -33.4527,
+      -70.5698
+     ]
+    },
+    {
+     "n": "Mallplaza Vespucio",
+     "d": "Av. Vicuña Mackenna Oriente 7110",
+     "c": "La Florida",
+     "ll": [
+      -33.5175,
+      -70.5983
+     ]
+    },
+    {
+     "n": "Vivo Panorámico",
+     "d": "Av. Nueva Providencia 2155",
+     "c": "Providencia",
+     "ll": [
+      -33.4233,
+      -70.6098
+     ]
+    }
    ]
   },
   {
@@ -860,6 +1121,17 @@
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/4WdIUj26B3t0IUBLdmpiJG/79672ca2dba494971cfaae1da53840e4/Logos_Cards_Sitio_Beneficios_Ekeko.png",
    "regiones": [
     "Región Metropolitana de Santiago"
+   ],
+   "locales": [
+    {
+     "n": "Mercado Bulnes (Plaza de Armas)",
+     "d": "Paseo Phillips 3",
+     "c": "Santiago",
+     "ll": [
+      -33.438,
+      -70.6505
+     ]
+    }
    ]
   },
   {
@@ -882,6 +1154,17 @@
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/5ixj3b9lpPO0Ty2Cjc3CZU/130e7252e349453cd90d6bfe5d63d40b/Logos_Cards_Sitio_Beneficios_El_Bodegon.png",
    "regiones": [
     "Región Metropolitana de Santiago"
+   ],
+   "locales": [
+    {
+     "n": "Open Kennedy",
+     "d": "Av. Presidente Kennedy 5601",
+     "c": "Las Condes",
+     "ll": [
+      -33.4011,
+      -70.5753
+     ]
+    }
    ]
   },
   {
@@ -904,6 +1187,71 @@
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/1JKO1UY08MPkDtWFzmiSeL/2c1adb5c01c4e246cc6861596c63ada1/Logos_Cards_Sitio_Beneficios_El_Japones.png",
    "regiones": [
     "Región Metropolitana de Santiago"
+   ],
+   "locales": [
+    {
+     "n": "Isidora 3000",
+     "d": "Isidora Goyenechea 3000",
+     "c": "Las Condes",
+     "ll": [
+      -33.4138,
+      -70.5983
+     ]
+    },
+    {
+     "n": "Mall Florida Center",
+     "d": "Av. Vicuña Mackenna Oriente 6100",
+     "c": "La Florida",
+     "ll": [
+      -33.5104,
+      -70.6065
+     ]
+    },
+    {
+     "n": "Mall Paseo Quilín",
+     "d": "Av. Américo Vespucio 3300",
+     "c": "Peñalolén",
+     "ll": [
+      -33.4875,
+      -70.5782
+     ]
+    },
+    {
+     "n": "Mallplaza Norte",
+     "d": "Av. Américo Vespucio 1737",
+     "c": "Huechuraba",
+     "ll": [
+      -33.3658,
+      -70.6784
+     ]
+    },
+    {
+     "n": "Mallplaza Tobalaba",
+     "d": "Av. Camilo Henríquez 3296",
+     "c": "Puente Alto",
+     "ll": [
+      -33.5693,
+      -70.5574
+     ]
+    },
+    {
+     "n": "Mercado Bulnes (Plaza de Armas)",
+     "d": "Paseo Phillips 3",
+     "c": "Santiago",
+     "ll": [
+      -33.438,
+      -70.6505
+     ]
+    },
+    {
+     "n": "Vivo Panorámico",
+     "d": "Av. Nueva Providencia 2155",
+     "c": "Providencia",
+     "ll": [
+      -33.4233,
+      -70.6098
+     ]
+    }
    ]
   },
   {
@@ -926,6 +1274,17 @@
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/6CAxuot0503shtgwpzYhVH/72c677726e618e8c8675615d0c4ec7fd/Cards_Enero_LOGO_Enrique_Tomas.webp",
    "regiones": [
     "Región Metropolitana de Santiago"
+   ],
+   "locales": [
+    {
+     "n": "Costanera Center",
+     "d": "Av. Andrés Bello 2425",
+     "c": "Providencia",
+     "ll": [
+      -33.418,
+      -70.6067
+     ]
+    }
    ]
   },
   {
@@ -948,6 +1307,17 @@
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/60nyBCZkoq3IDEmMC6l7fN/a7e8bc2abd976cca9d4b0942d1522035/Logos_logo_Frida.webp",
    "regiones": [
     "Región Metropolitana de Santiago"
+   ],
+   "locales": [
+    {
+     "n": "Costanera Center",
+     "d": "Av. Andrés Bello 2425",
+     "c": "Providencia",
+     "ll": [
+      -33.418,
+      -70.6067
+     ]
+    }
    ]
   },
   {
@@ -970,6 +1340,44 @@
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/4w52bvHHi6MCaVepNzfHuE/ac41f10a2ee860071adb4952c67ff30d/Logos_Cards_Sitio_Beneficios_Jalisco.png",
    "regiones": [
     "Región Metropolitana de Santiago"
+   ],
+   "locales": [
+    {
+     "n": "Costanera Center",
+     "d": "Av. Andrés Bello 2425",
+     "c": "Providencia",
+     "ll": [
+      -33.418,
+      -70.6067
+     ]
+    },
+    {
+     "n": "Parque Arauco",
+     "d": "Av. Presidente Kennedy 5413",
+     "c": "Las Condes",
+     "ll": [
+      -33.4023,
+      -70.5772
+     ]
+    },
+    {
+     "n": "Open Kennedy",
+     "d": "Av. Presidente Kennedy 5601",
+     "c": "Las Condes",
+     "ll": [
+      -33.4011,
+      -70.5753
+     ]
+    },
+    {
+     "n": "Vivo Panorámico",
+     "d": "Av. Nueva Providencia 2155",
+     "c": "Providencia",
+     "ll": [
+      -33.4233,
+      -70.6098
+     ]
+    }
    ]
   },
   {
@@ -995,6 +1403,17 @@
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/11mZqgayhclSRnNuyuo1Xd/f62316150897c9b8ac7d0c4522f8f96a/Logos_Cards_Sitio_Beneficios_Kairos_Garden.png",
    "regiones": [
     "Región Metropolitana de Santiago"
+   ],
+   "locales": [
+    {
+     "n": "Mallplaza Vespucio",
+     "d": "Av. Vicuña Mackenna Oriente 7110",
+     "c": "La Florida",
+     "ll": [
+      -33.5175,
+      -70.5983
+     ]
+    }
    ]
   },
   {
@@ -1017,6 +1436,71 @@
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/6kP3ieuqiM8oppQkLUlHe8/c6aebde2c64d82098fed5453f707e16f/DisenÌ_o_sin_tiÌ_tulo-98.png",
    "regiones": [
     "Región Metropolitana de Santiago"
+   ],
+   "locales": [
+    {
+     "n": "Mall Florida Center",
+     "d": "Av. Vicuña Mackenna Oriente 6100",
+     "c": "La Florida",
+     "ll": [
+      -33.5104,
+      -70.6065
+     ]
+    },
+    {
+     "n": "Mallplaza Los Dominicos",
+     "d": "Av. Padre Hurtado Sur 875",
+     "c": "Las Condes",
+     "ll": [
+      -33.4152,
+      -70.5408
+     ]
+    },
+    {
+     "n": "Mallplaza Oeste",
+     "d": "Av. Américo Vespucio 1501",
+     "c": "Cerrillos",
+     "ll": [
+      -33.5178,
+      -70.7173
+     ]
+    },
+    {
+     "n": "Mallplaza Tobalaba",
+     "d": "Av. Camilo Henríquez 3296",
+     "c": "Puente Alto",
+     "ll": [
+      -33.5693,
+      -70.5574
+     ]
+    },
+    {
+     "n": "Mallplaza Vespucio",
+     "d": "Av. Vicuña Mackenna Oriente 7110",
+     "c": "La Florida",
+     "ll": [
+      -33.5175,
+      -70.5983
+     ]
+    },
+    {
+     "n": "Mercado Bulnes (Plaza de Armas)",
+     "d": "Paseo Phillips 3",
+     "c": "Santiago",
+     "ll": [
+      -33.438,
+      -70.6505
+     ]
+    },
+    {
+     "n": "Vivo Panorámico",
+     "d": "Av. Nueva Providencia 2155",
+     "c": "Providencia",
+     "ll": [
+      -33.4233,
+      -70.6098
+     ]
+    }
    ]
   },
   {
@@ -1039,6 +1523,26 @@
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/3Vaiu0m9UsUrm83Cc13F3G/ffd691ae082f0dc5cd120317c033ea67/Cards_Febrero_LOGO_Fuente_Suiza.webp",
    "regiones": [
     "Región Metropolitana de Santiago"
+   ],
+   "locales": [
+    {
+     "n": "Open Kennedy",
+     "d": "Av. Presidente Kennedy 5601",
+     "c": "Las Condes",
+     "ll": [
+      -33.4011,
+      -70.5753
+     ]
+    },
+    {
+     "n": "Mallplaza Los Dominicos",
+     "d": "Av. Padre Hurtado Sur 875",
+     "c": "Las Condes",
+     "ll": [
+      -33.4152,
+      -70.5408
+     ]
+    }
    ]
   },
   {
@@ -1061,6 +1565,26 @@
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/fNSjXWxmGr9yo7WlpcerT/94da020b90a9a9bb6a7909343e74a67d/Logos_Cards_Sitio_Beneficios_La_Piazza.png",
    "regiones": [
     "Región Metropolitana de Santiago"
+   ],
+   "locales": [
+    {
+     "n": "Mallplaza Vespucio",
+     "d": "Av. Vicuña Mackenna Oriente 7110",
+     "c": "La Florida",
+     "ll": [
+      -33.5175,
+      -70.5983
+     ]
+    },
+    {
+     "n": "Open Kennedy",
+     "d": "Av. Presidente Kennedy 5601",
+     "c": "Las Condes",
+     "ll": [
+      -33.4011,
+      -70.5753
+     ]
+    }
    ]
   },
   {
@@ -1083,6 +1607,53 @@
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/64o6NAjfWT1NnA41BIK6Yp/d7609a3c2bcd2ff5b54233407dd10dfc/Logos_Cards_Sitio_Beneficios_La_Sanguchera.png",
    "regiones": [
     "Región Metropolitana de Santiago"
+   ],
+   "locales": [
+    {
+     "n": "Mallplaza Egaña",
+     "d": "Av. Larraín 5862",
+     "c": "La Reina",
+     "ll": [
+      -33.4527,
+      -70.5698
+     ]
+    },
+    {
+     "n": "Mercado Bulnes (Plaza de Armas)",
+     "d": "Paseo Phillips 3",
+     "c": "Santiago",
+     "ll": [
+      -33.438,
+      -70.6505
+     ]
+    },
+    {
+     "n": "Vivo Imperio",
+     "d": "Huérfanos 830",
+     "c": "Santiago",
+     "ll": [
+      -33.4398,
+      -70.6486
+     ]
+    },
+    {
+     "n": "Costanera Center",
+     "d": "Av. Andrés Bello 2425",
+     "c": "Providencia",
+     "ll": [
+      -33.418,
+      -70.6067
+     ]
+    },
+    {
+     "n": "Mallplaza Tobalaba",
+     "d": "Av. Camilo Henríquez 3296",
+     "c": "Puente Alto",
+     "ll": [
+      -33.5693,
+      -70.5574
+     ]
+    }
    ]
   },
   {
@@ -1105,6 +1676,44 @@
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/6kNycgFimjUFKbHxrxLXKJ/608724e4130fc2fb4eb92ae3b5e2fdbe/Logos_Cards_Sitio_Beneficios_MammaMia.png",
    "regiones": [
     "Región Metropolitana de Santiago"
+   ],
+   "locales": [
+    {
+     "n": "Mallplaza Tobalaba",
+     "d": "Av. Camilo Henríquez 3296",
+     "c": "Puente Alto",
+     "ll": [
+      -33.5693,
+      -70.5574
+     ]
+    },
+    {
+     "n": "Vivo Panorámico",
+     "d": "Av. Nueva Providencia 2155",
+     "c": "Providencia",
+     "ll": [
+      -33.4233,
+      -70.6098
+     ]
+    },
+    {
+     "n": "Parque Arauco",
+     "d": "Av. Presidente Kennedy 5413",
+     "c": "Las Condes",
+     "ll": [
+      -33.4023,
+      -70.5772
+     ]
+    },
+    {
+     "n": "Mallplaza Antofagasta",
+     "d": "Av. Balmaceda 2355",
+     "c": "Antofagasta",
+     "ll": [
+      -23.6469,
+      -70.4031
+     ]
+    }
    ]
   },
   {
@@ -1128,6 +1737,26 @@
    "regiones": [
     "Región Metropolitana de Santiago",
     "Región de Antofagasta"
+   ],
+   "locales": [
+    {
+     "n": "Open Kennedy",
+     "d": "Av. Presidente Kennedy 5601",
+     "c": "Las Condes",
+     "ll": [
+      -33.4011,
+      -70.5753
+     ]
+    },
+    {
+     "n": "Mallplaza Antofagasta",
+     "d": "Av. Balmaceda 2355",
+     "c": "Antofagasta",
+     "ll": [
+      -23.6469,
+      -70.4031
+     ]
+    }
    ]
   },
   {
@@ -1150,6 +1779,26 @@
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/5mjsuH8ypjPVA8hPPL4UC8/421ef922e62e4904a993e8556433b81e/Logos_Cards_Sitio_Beneficios_Mila__1_.png",
    "regiones": [
     "Región Metropolitana de Santiago"
+   ],
+   "locales": [
+    {
+     "n": "Vivo Imperio",
+     "d": "Huérfanos 830",
+     "c": "Santiago",
+     "ll": [
+      -33.4398,
+      -70.6486
+     ]
+    },
+    {
+     "n": "Alto Las Condes",
+     "d": "Av. Presidente Kennedy 9001",
+     "c": "Las Condes",
+     "ll": [
+      -33.3898,
+      -70.5468
+     ]
+    }
    ]
   },
   {
@@ -1173,6 +1822,116 @@
    "regiones": [
     "Región Metropolitana de Santiago",
     "Región de Valparaíso"
+   ],
+   "locales": [
+    {
+     "n": "Alto Las Condes",
+     "d": "Av. Presidente Kennedy 9001",
+     "c": "Las Condes",
+     "ll": [
+      -33.3898,
+      -70.5468
+     ]
+    },
+    {
+     "n": "Costanera Center",
+     "d": "Av. Andrés Bello 2425",
+     "c": "Providencia",
+     "ll": [
+      -33.418,
+      -70.6067
+     ]
+    },
+    {
+     "n": "Isidora 3000",
+     "d": "Isidora Goyenechea 3000",
+     "c": "Las Condes",
+     "ll": [
+      -33.4138,
+      -70.5983
+     ]
+    },
+    {
+     "n": "Mallplaza Los Dominicos",
+     "d": "Av. Padre Hurtado Sur 875",
+     "c": "Las Condes",
+     "ll": [
+      -33.4152,
+      -70.5408
+     ]
+    },
+    {
+     "n": "Mallplaza Egaña",
+     "d": "Av. Larraín 5862",
+     "c": "La Reina",
+     "ll": [
+      -33.4527,
+      -70.5698
+     ]
+    },
+    {
+     "n": "Mallplaza Oeste",
+     "d": "Av. Américo Vespucio 1501",
+     "c": "Cerrillos",
+     "ll": [
+      -33.5178,
+      -70.7173
+     ]
+    },
+    {
+     "n": "Mallplaza Tobalaba",
+     "d": "Av. Camilo Henríquez 3296",
+     "c": "Puente Alto",
+     "ll": [
+      -33.5693,
+      -70.5574
+     ]
+    },
+    {
+     "n": "Mallplaza Vespucio",
+     "d": "Av. Vicuña Mackenna Oriente 7110",
+     "c": "La Florida",
+     "ll": [
+      -33.5175,
+      -70.5983
+     ]
+    },
+    {
+     "n": "Mercado Bulnes (Plaza de Armas)",
+     "d": "Paseo Phillips 3",
+     "c": "Santiago",
+     "ll": [
+      -33.438,
+      -70.6505
+     ]
+    },
+    {
+     "n": "Vivo Panorámico",
+     "d": "Av. Nueva Providencia 2155",
+     "c": "Providencia",
+     "ll": [
+      -33.4233,
+      -70.6098
+     ]
+    },
+    {
+     "n": "Mall Marina",
+     "d": "Av. Libertad 1348",
+     "c": "Viña del Mar",
+     "ll": [
+      -33.0088,
+      -71.5472
+     ]
+    },
+    {
+     "n": "Mallplaza Antofagasta",
+     "d": "Av. Balmaceda 2355",
+     "c": "Antofagasta",
+     "ll": [
+      -23.6469,
+      -70.4031
+     ]
+    }
    ]
   },
   {
@@ -1195,6 +1954,17 @@
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/10L2RTR913Rv45NUsG3nyg/c58749b5b3a73a5d1ce28d009e7c60aa/Cards_Logo_Web_Panchita.webp",
    "regiones": [
     "Región Metropolitana de Santiago"
+   ],
+   "locales": [
+    {
+     "n": "Alto Las Condes",
+     "d": "Av. Presidente Kennedy 9001",
+     "c": "Las Condes",
+     "ll": [
+      -33.3898,
+      -70.5468
+     ]
+    }
    ]
   },
   {
@@ -1217,6 +1987,62 @@
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/6MyObQyLhLQGrkNZBL6Y7M/e1b7d3e50d1d0b0df03dbf86e6385b18/Logos_Cards_Sitio_Beneficios_Take_a_Wok.png",
    "regiones": [
     "Región Metropolitana de Santiago"
+   ],
+   "locales": [
+    {
+     "n": "Mallplaza Egaña",
+     "d": "Av. Larraín 5862",
+     "c": "La Reina",
+     "ll": [
+      -33.4527,
+      -70.5698
+     ]
+    },
+    {
+     "n": "Mallplaza Oeste",
+     "d": "Av. Américo Vespucio 1501",
+     "c": "Cerrillos",
+     "ll": [
+      -33.5178,
+      -70.7173
+     ]
+    },
+    {
+     "n": "Mallplaza Tobalaba",
+     "d": "Av. Camilo Henríquez 3296",
+     "c": "Puente Alto",
+     "ll": [
+      -33.5693,
+      -70.5574
+     ]
+    },
+    {
+     "n": "Parque Arauco",
+     "d": "Av. Presidente Kennedy 5413",
+     "c": "Las Condes",
+     "ll": [
+      -33.4023,
+      -70.5772
+     ]
+    },
+    {
+     "n": "Vivo Imperio",
+     "d": "Huérfanos 830",
+     "c": "Santiago",
+     "ll": [
+      -33.4398,
+      -70.6486
+     ]
+    },
+    {
+     "n": "Mallplaza Antofagasta",
+     "d": "Av. Balmaceda 2355",
+     "c": "Antofagasta",
+     "ll": [
+      -23.6469,
+      -70.4031
+     ]
+    }
    ]
   },
   {
@@ -1239,6 +2065,26 @@
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/0ZjkWEfrWDc3DObu4zqdg/bf202be7cfed79161a199a183efdd91a/tanta__1_.png",
    "regiones": [
     "Región Metropolitana de Santiago"
+   ],
+   "locales": [
+    {
+     "n": "Isidora 3000",
+     "d": "Isidora Goyenechea 3000",
+     "c": "Las Condes",
+     "ll": [
+      -33.4138,
+      -70.5983
+     ]
+    },
+    {
+     "n": "Mall Paseo Quilín",
+     "d": "Av. Américo Vespucio 3300",
+     "c": "Peñalolén",
+     "ll": [
+      -33.4875,
+      -70.5782
+     ]
+    }
    ]
   },
   {
@@ -1261,6 +2107,35 @@
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/6lPkozdSGkjOG35duii4Tz/c9a3804276e5e6727e99cd93838758e9/Cards_Enero_LOGO_Udoâ__Ã_n.webp",
    "regiones": [
     "Región Metropolitana de Santiago"
+   ],
+   "locales": [
+    {
+     "n": "Alto Las Condes",
+     "d": "Av. Presidente Kennedy 9001",
+     "c": "Las Condes",
+     "ll": [
+      -33.3898,
+      -70.5468
+     ]
+    },
+    {
+     "n": "Portal La Dehesa",
+     "d": "Av. La Dehesa 1445",
+     "c": "Lo Barnechea",
+     "ll": [
+      -33.3578,
+      -70.5156
+     ]
+    },
+    {
+     "n": "Costanera Center",
+     "d": "Av. Andrés Bello 2425",
+     "c": "Providencia",
+     "ll": [
+      -33.418,
+      -70.6067
+     ]
+    }
    ]
   },
   {
@@ -1285,7 +2160,8 @@
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/4tbirUFPdI707He5Oo3wE7/460c71e54e88d5f87c6c04823630c0f6/Sushi___burger_home_LOGO_Sushi___burger_home.webp",
    "regiones": [
     "Región de Valparaíso"
-   ]
+   ],
+   "locales": []
   },
   {
    "id": "sushi-home",
@@ -1309,7 +2185,8 @@
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/w1bGud8Jlu2uGxeZ0tajN/bee10475bf788f65702874168b917363/SUSHIHOME_LOGO_SUSHIHOME.webp",
    "regiones": [
     "Región de Valparaíso"
-   ]
+   ],
+   "locales": []
   },
   {
    "id": "lebol-restobar",
@@ -1333,7 +2210,8 @@
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/4Cy2ygngAx8AscHkZCWubx/534c66a739c6f40a65b32c9f8717827f/Cards_4_LOGO_Lebol.webp",
    "regiones": [
     "Región del Biobío"
-   ]
+   ],
+   "locales": []
   },
   {
    "id": "terraangamos",
@@ -1357,6 +2235,13 @@
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/r8v728uJ8767mE37USBSK/a4fe884c0dde9763e00e2a865dec8c25/Cards_Octubre_LOGO_Terrangamos.webp",
    "regiones": [
     "Región de Biobío"
+   ],
+   "locales": [
+    {
+     "d": "Colón 1062",
+     "c": "Talcahuano",
+     "n": "Terraangamos"
+    }
    ]
   },
   {
@@ -1381,6 +2266,13 @@
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/7Mch9B1IRckSKK5TrM57QU/55d72392c8e83b10e237a00f146960c3/Cards_Beneficios_Agosto_LOGO_Boreal.webp",
    "regiones": [
     "Región de O'Higgins"
+   ],
+   "locales": [
+    {
+     "d": "Av. Miguel Ramírez 715",
+     "c": "Rancagua",
+     "n": "Boreal bar Rancagua"
+    }
    ]
   },
   {
@@ -1405,6 +2297,13 @@
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/3FkM3saEnJti20AhY1a8um/e3317ef6a597cee03a202764c1af4ba3/La_Fabrica_Talca_LOGO_Martin_La_Fabrica_Talca.webp",
    "regiones": [
     "Región de Maule"
+   ],
+   "locales": [
+    {
+     "d": "Av. 2 Ote. 1254",
+     "c": "Talca",
+     "n": "La Fabrica Talca"
+    }
    ]
   },
   {
@@ -1429,6 +2328,13 @@
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/21vuqNeXsrk71gzYDPRz1q/819b7c1bbe7333a08c3a580ddcfa4047/Cerveceriâ__Ã_a_Kuntsmann_Valdivia_LOGO_Cerveceriâ__Ã_a_Kuntsmann_Valdivia.webp",
    "regiones": [
     "Región de Los Ríos"
+   ],
+   "locales": [
+    {
+     "d": "Ruta T 350 950",
+     "c": "Valdivia",
+     "n": "Cervecería Kunstmann Valdivia"
+    }
    ]
   },
   {
@@ -1453,7 +2359,8 @@
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/2ozWhDAreKjnBEfOaOj1LQ/5f6b0ef4003c3799b4631f6099d172c1/Cards_2_Logo_Web_La_Independiente.jpg",
    "regiones": [
     "Región de Los Lagos"
-   ]
+   ],
+   "locales": []
   },
   {
    "id": "greed-taproom",
@@ -1477,6 +2384,13 @@
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/1nxwNHO8icrMJfImSDGRVv/4018cf78387bb729a68042692211cbaa/Cards_Beneficios_Agosto_LOGO_Greed.webp",
    "regiones": [
     "Región de Los Lagos"
+   ],
+   "locales": [
+    {
+     "d": "Ignacio Zenteno 2661",
+     "c": "Osorno",
+     "n": "Greed Taproom"
+    }
    ]
   },
   {
@@ -1501,6 +2415,13 @@
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/788PpAjYFCJs2k6IL92umr/3d2056ebbeda9d897490f423d8f23127/Cards_Noviembre_2_LOGO_Nomade.webp",
    "regiones": [
     "Región Metropolitana de Santiago"
+   ],
+   "locales": [
+    {
+     "d": "Villaseca 445",
+     "c": "Buin",
+     "n": "Nomade Nikkei"
+    }
    ]
   },
   {
@@ -1525,6 +2446,13 @@
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/7D4nO1ltm4TPcviMdkFaYl/1fe69fc61de4808dc61098a39dd5150a/Terralomas_Concepcioâ__Ã_n_LOGO_Terralomas_Concepcioâ__Ã_n.webp",
    "regiones": [
     "Región de Biobío"
+   ],
+   "locales": [
+    {
+     "d": "Ramón Carrasco 355",
+     "c": "Concepción",
+     "n": "Terralomas Concepción"
+    }
    ]
   },
   {
@@ -1549,7 +2477,8 @@
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/35lkJcjAfjTggCKpdNw6Z3/293712385176b1417b72c3f10ff74303/Cards_LOGO_Web_Baqueano.webp",
    "regiones": [
     "Región de La Araucanía"
-   ]
+   ],
+   "locales": []
   },
   {
    "id": "dominga-bistro-valdivia",
@@ -1573,7 +2502,8 @@
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/6aJ9fe1irxVWQDrHSL58kj/301bc0432b9881986a31bc14b13f574e/Cards_DOMINGA_BISTRO_LOGO_WEB-15.webp",
    "regiones": [
     "Región de Los Ríos"
-   ]
+   ],
+   "locales": []
   },
   {
    "id": "dominga-bistro-pucon",
@@ -1597,7 +2527,8 @@
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/6aJ9fe1irxVWQDrHSL58kj/301bc0432b9881986a31bc14b13f574e/Cards_DOMINGA_BISTRO_LOGO_WEB-15.webp",
    "regiones": [
     "Región de Los Ríos"
-   ]
+   ],
+   "locales": []
   },
   {
    "id": "roberta-osteria",
@@ -1621,7 +2552,8 @@
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/3lys8MgJMbRWXOLQeY3Uza/38f456638c4f90294d2748abb5948d2a/Roberta_Osteriâ__Ã_a_Logo.webp",
    "regiones": [
     "Región de Valparaíso"
-   ]
+   ],
+   "locales": []
   },
   {
    "id": "taurus-steak-bar-chillan",
@@ -1645,7 +2577,8 @@
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/5FpZ7XTBhubYARX7eJlyxk/f9daa4d2364e9b55cfb0366ccde3cdfe/Cards_LOGO_Web_Taurus.webp",
    "regiones": [
     "Región de Ñuble"
-   ]
+   ],
+   "locales": []
   },
   {
    "id": "martina-lounge-bar",
@@ -1669,6 +2602,13 @@
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/5bQbcXrnusGu2FOLm4i7m1/02a2bd7d27600d4f74309cecad8e2eef/Cards_Beneficios_Agosto_LOGO_Martina_Bar.webp",
    "regiones": [
     "Región de La Araucanía"
+   ],
+   "locales": [
+    {
+     "d": "Torremolinos 485",
+     "c": "Temuco",
+     "n": "Martina Lounge Bar"
+    }
    ]
   },
   {
@@ -1693,6 +2633,13 @@
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/4PZn0936HZtvr99qqi2MFZ/030425a6705f109637f952654e9d6dc2/Cards_LOGO_Web_Esquina_Tropera.webp",
    "regiones": [
     "Región de Aysén del General Carlos Ibáñez del Campo"
+   ],
+   "locales": [
+    {
+     "d": "Gral. Parra 302",
+     "c": "Coyhaique",
+     "n": "Esquina Tropera Coyhaique"
+    }
    ]
   },
   {
@@ -1717,6 +2664,13 @@
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/1NPwpTHOLH4lKnV4gnC2DU/251611878031de4d6e8b1244e2432b9b/Cards_Beneficios_Agosto_LOGO_Fratello.webp",
    "regiones": [
     "Región de La Araucanía"
+   ],
+   "locales": [
+    {
+     "d": "Av. Miguel Ramírez 715",
+     "c": "Rancagua",
+     "n": "Fratello Trattoría"
+    }
    ]
   },
   {
@@ -1741,6 +2695,13 @@
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/5PI9jmcG3jWIuwSlQO8pQ8/4d62578e13ea133e43f7b050ed7c80e5/Cards_Logo_Web_Fogo%C3%A2__%C3%83_n_Greed.webp",
    "regiones": [
     "Región de Los Lagos"
+   ],
+   "locales": [
+    {
+     "d": "Ignacio Zenteno 2661",
+     "c": "Osorno",
+     "n": "Fogon Greed"
+    }
    ]
   },
   {
@@ -1765,7 +2726,8 @@
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/4UjENxd2tIymmrVfO14yrt/926453ea276f66a5dd6b4f6d13f8f0f6/Cards_LOGO_Web_Barros_Negros.webp",
    "regiones": [
     "Región de O'Higgins"
-   ]
+   ],
+   "locales": []
   },
   {
    "id": "chokolata-cafeteria",
@@ -1789,7 +2751,8 @@
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/5sYqYLU3AszmViSIWgDfAz/a0725df9ed93f825e2ae21f608d29766/Cards_Logo_Web_Chokolata.webp",
    "regiones": [
     "Región de La Araucanía"
-   ]
+   ],
+   "locales": []
   },
   {
    "id": "coppelia",
@@ -1814,7 +2777,8 @@
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/6b5cNWJNX1vTuywNFaY1HQ/9f10b9bf1a6c5a653ca90f4495981e93/Cards_Logo_Web_Coppelia.webp",
    "regiones": [
     "Región Metropolitana de Santiago"
-   ]
+   ],
+   "locales": []
   },
   {
    "id": "santo-aire-restobar",
@@ -1838,7 +2802,8 @@
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/2RywLeVoMG3UH8JSxgWhuQ/511818976632a849f55659cf93b7e0a9/Cards_Logo_Web_Santo_Aire.webp",
    "regiones": [
     "Región de Biobío"
-   ]
+   ],
+   "locales": []
   },
   {
    "id": "barroco-restobar",
@@ -1862,7 +2827,8 @@
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/3UyYxVsmakQLu32ihmNJV0/228ba79746fc1ddfed60bfcafcc2c90c/Cards_Octubre_Logo_Web_Barroco.webp",
    "regiones": [
     "Región de Biobío"
-   ]
+   ],
+   "locales": []
   },
   {
    "id": "mamut",
@@ -1890,7 +2856,8 @@
     "Región de Magallanes y de la Antártica Chilena",
     "Región del Biobío",
     "Región del Maule"
-   ]
+   ],
+   "locales": []
   },
   {
    "id": "biancolatte",
@@ -1914,7 +2881,8 @@
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/4qDPCs9hwk12YVoPBgV2sG/4164403fc583c0128a3ce3693471eea0/Logos_Cards_Sitio_Beneficios_Biancolatte.png",
    "regiones": [
     "Región Metropolitana de Santiago"
-   ]
+   ],
+   "locales": []
   },
   {
    "id": "boka-sushi",
@@ -1938,7 +2906,8 @@
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/28LpWyiyJe1hJPNEM2Jrd3/6a9f9ced9f0fca96511b690925a0c1d2/Cards_LOGO_Boka.webp",
    "regiones": [
     "Región Metropolitana de Santiago"
-   ]
+   ],
+   "locales": []
   },
   {
    "id": "boost",
@@ -1962,7 +2931,8 @@
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/7HYawDJgJ2HR5AEzyQLmw5/f1904041d32176e532633bc22b08ef6d/Logos_Cards_Sitio_Beneficios_Boost.png",
    "regiones": [
     "Región Metropolitana de Santiago"
-   ]
+   ],
+   "locales": []
   },
   {
    "id": "caffe-pascucci",
@@ -1986,7 +2956,8 @@
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/6U7v0h9UKM1aRfDsO0NnfE/d37dd7ec3194819ae65d654a53b829ee/Cards_LOGO_Web_Pascucci.webp",
    "regiones": [
     "Región Metropolitana de Santiago"
-   ]
+   ],
+   "locales": []
   },
   {
    "id": "dominos-pizza",
@@ -2023,7 +2994,8 @@
     "Región de Ñuble",
     "Región del Biobío",
     "Región del Maule"
-   ]
+   ],
+   "locales": []
   },
   {
    "id": "dunkin",
@@ -2061,7 +3033,8 @@
     "Región de Ñuble",
     "Región del Biobío",
     "Región del Maule"
-   ]
+   ],
+   "locales": []
   },
   {
    "id": "juan-valdez-copec",
@@ -2085,7 +3058,8 @@
    "hasta": "2026-12-31",
    "url": "https://www.bancofalabella.cl/descuentos/detalle/juan-valdez-copec",
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/7EHqUswKMFsqhe7abnLlku/f8c6af36ab97b98a307a892938932eef/Cards_Logo_Web_Juan_Valdez.webp",
-   "regiones": []
+   "regiones": [],
+   "locales": []
   },
   {
    "id": "pronto-copec",
@@ -2108,7 +3082,8 @@
    "hasta": "2026-12-31",
    "url": "https://www.bancofalabella.cl/descuentos/detalle/pronto-copec",
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/5DUiczzbRv7bDsZCMr0Pje/5ec988ac452f97bf85dd2029a0d9636e/Cards_Logo_Web_Pronto_Copec.webp",
-   "regiones": []
+   "regiones": [],
+   "locales": []
   },
   {
    "id": "mr-pretzel",
@@ -2132,7 +3107,8 @@
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/Nv9r8s8riCE36q3GIe1sX/b002f36ee4a583d4bcdb6e5bcabdd9a9/Logos_Cards_Sitio_Beneficios_Mr_Pretzels.png",
    "regiones": [
     "Región Metropolitana de Santiago"
-   ]
+   ],
+   "locales": []
   },
   {
    "id": "sbarro",
@@ -2155,7 +3131,8 @@
    "hasta": "2026-12-31",
    "url": "https://www.bancofalabella.cl/descuentos/detalle/sbarro",
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/5sDQHkuJL5UrR0krsnqzbU/dd242484646a08febacabc6505f96342/Cards_Logo_Web_SBarro.webp",
-   "regiones": []
+   "regiones": [],
+   "locales": []
   },
   {
    "id": "yogen-fruz",
@@ -2191,7 +3168,8 @@
     "Región de Ñuble",
     "Región del Biobío",
     "Región del Maule"
-   ]
+   ],
+   "locales": []
   },
   {
    "id": "5asec",
@@ -2216,7 +3194,8 @@
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/1H3DYxcIkchrpxjY8zzJpK/48a67f4c9f5772112a0523630fe863fa/Cards_Logo_Web_5aSec.webp",
    "regiones": [
     "Región Metropolitana de Santiago"
-   ]
+   ],
+   "locales": []
   },
   {
    "id": "easycancha",
@@ -2247,7 +3226,8 @@
     "Región de Los Lagos",
     "Región de O'Higgins",
     "Región de Tarapacá"
-   ]
+   ],
+   "locales": []
   },
   {
    "id": "centro-de-salud-uss",
@@ -2269,7 +3249,8 @@
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/62HofM7GjgcBAFOBG9faPU/b96c1b4ca498d9fd39b7195b698b615d/Cards_Diciembre_2_LOGO_Centro_de_Salud_USS.webp",
    "regiones": [
     "Región Metropolitana de Santiago"
-   ]
+   ],
+   "locales": []
   },
   {
    "id": "jueves-de-belleza-en-mallplaza",
@@ -2293,7 +3274,8 @@
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/6ivXqsvJouNLwcuZKmALQE/84edf09e50ff1b38c55f7f9214218a3d/Cards_Logo_Web_Jueves_de_Belleza.webp",
    "regiones": [
     "Región Metropolitana de Santiago"
-   ]
+   ],
+   "locales": []
   },
   {
    "id": "sana-salud",
@@ -2317,7 +3299,8 @@
     "Región Metropolitana de Santiago",
     "Región de O'Higgins",
     "Región de Valparaíso"
-   ]
+   ],
+   "locales": []
   },
   {
    "id": "hyla",
@@ -2339,7 +3322,8 @@
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/3Pi2wc6j0C0N6EQnTD0j3k/e714f6a581e688679c3c8d82182d33ba/Logos_Cards_Sitio_Beneficios_Hyla.png",
    "regiones": [
     "Región Metropolitana de Santiago"
-   ]
+   ],
+   "locales": []
   },
   {
    "id": "thermomix",
@@ -2360,7 +3344,8 @@
    "hasta": "2026-12-31",
    "url": "https://www.bancofalabella.cl/descuentos/detalle/thermomix",
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/3AOeWwq5GkuANr9pLmQ2s1/8898e74461a6bf38c3ddbf887aadf26d/Logos_Cards_Sitio_Beneficios_Thermomix.png",
-   "regiones": []
+   "regiones": [],
+   "locales": []
   },
   {
    "id": "bxo-boxing",
@@ -2382,6 +3367,13 @@
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/6Orw3GWOyucEvJqkoS8zgd/738d8b584e00bf63eded0ac58d8cabb6/Cards-_BXO_BOXING_LOGO_WEB.webp",
    "regiones": [
     "Región Metropolitana de Santiago"
+   ],
+   "locales": [
+    {
+     "d": "San Lucas 230",
+     "c": "Lo Barnechea",
+     "n": "BXO Boxing"
+    }
    ]
   },
   {
@@ -2404,7 +3396,8 @@
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/77PwUeysNQMLx417K78Fld/5ee0f735a856a7f20ae8ff0e41f9ba06/Cards_Octubre_LOGO_Club_USS.webp",
    "regiones": [
     "Región Metropolitana de Santiago"
-   ]
+   ],
+   "locales": []
   },
   {
    "id": "gimnasio-strong",
@@ -2427,6 +3420,13 @@
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/7Hcl5DKHdy1Vn5OfXbsbHm/82da003f071fcde1d960dac3b4b7bf1a/Cards_Febrero_LOGO_Strong.webp",
    "regiones": [
     "Región Metropolitana de Santiago"
+   ],
+   "locales": [
+    {
+     "d": "El Coihue 3900",
+     "c": "Vitacura",
+     "n": "Gimnasio strong"
+    }
    ]
   },
   {
@@ -2452,6 +3452,26 @@
    "regiones": [
     "Región Metropolitana de Santiago",
     "Región de La Araucanía"
+   ],
+   "locales": [
+    {
+     "n": "Mallplaza Oeste",
+     "d": "Av. Américo Vespucio 1501",
+     "c": "Cerrillos",
+     "ll": [
+      -33.5178,
+      -70.7173
+     ]
+    },
+    {
+     "n": "Portal Temuco",
+     "d": "Av. Alemania 0671",
+     "c": "Temuco",
+     "ll": [
+      -38.7326,
+      -72.6103
+     ]
+    }
    ]
   },
   {
@@ -2473,7 +3493,8 @@
    "hasta": "2026-12-31",
    "url": "https://www.bancofalabella.cl/descuentos/detalle/app-copec",
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/395gRR6DqN25oxe48qYSpA/9e55dd44e5ead00afbc90c75ad9d0825/Cards_Logo_Web_Copec.webp",
-   "regiones": []
+   "regiones": [],
+   "locales": []
   },
   {
    "id": "chuck-e-cheese",
@@ -2502,7 +3523,8 @@
     "Región de La Araucanía",
     "Región de Valparaíso",
     "Región del Biobío"
-   ]
+   ],
+   "locales": []
   },
   {
    "id": "family-park",
@@ -2536,7 +3558,8 @@
     "Región de Ñuble",
     "Región del Biobío",
     "Región del Maule"
-   ]
+   ],
+   "locales": []
   },
   {
    "id": "jumpin",
@@ -2562,7 +3585,8 @@
    "regiones": [
     "Región Metropolitana de Santiago",
     "Región de Los Lagos"
-   ]
+   ],
+   "locales": []
   },
   {
    "id": "loop-virtual-reality",
@@ -2587,6 +3611,17 @@
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/3Tn50WBO9Vaj7unGr8W6fs/ce4e4f6fad2791c6058c9ae586055382/Cards_2_Logo_Web_Loop.webp",
    "regiones": [
     "Región Metropolitana de Santiago"
+   ],
+   "locales": [
+    {
+     "n": "Mallplaza Oeste",
+     "d": "Av. Américo Vespucio 1501",
+     "c": "Cerrillos",
+     "ll": [
+      -33.5178,
+      -70.7173
+     ]
+    }
    ]
   },
   {
@@ -2610,7 +3645,8 @@
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/6zchGpgcJqsOoa7SCyVyMr/4d9a67d7c0827b7b38ba4bb813b7ee69/Logos_Cards_Sitio_Beneficios_Parque_Aventura.png",
    "regiones": [
     "Región Metropolitana de Santiago"
-   ]
+   ],
+   "locales": []
   },
   {
    "id": "parque-aventura-kids-mallplaza",
@@ -2637,6 +3673,17 @@
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/3rYVBkj06FBPzBqFcjsLcO/ed87af5244b35cd81b680c298f4d0d54/Cards_LOGO_Web_Parque_Aventura_Kids.webp",
    "regiones": [
     "Región Metropolitana de Santiago"
+   ],
+   "locales": [
+    {
+     "n": "Mallplaza Vespucio",
+     "d": "Av. Vicuña Mackenna Oriente 7110",
+     "c": "La Florida",
+     "ll": [
+      -33.5175,
+      -70.5983
+     ]
+    }
    ]
   },
   {
@@ -2664,6 +3711,17 @@
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/31JuwnLExgBqJlJoK37HRR/4f3941c220e32bda686fd8c76b76f762/alt_image__2_.png",
    "regiones": [
     "Región Metropolitana de Santiago"
+   ],
+   "locales": [
+    {
+     "n": "Mallplaza Los Dominicos",
+     "d": "Av. Padre Hurtado Sur 875",
+     "c": "Las Condes",
+     "ll": [
+      -33.4152,
+      -70.5408
+     ]
+    }
    ]
   },
   {
@@ -2687,7 +3745,8 @@
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/7eIWNzhS2895kWVrksCaLx/b7e18060ef6e2ab5c8c90a21ab614c6b/Logos_Cards_Sitio_Beneficios_Parque_Aventura_Golf.png",
    "regiones": [
     "Región Metropolitana de Santiago"
-   ]
+   ],
+   "locales": []
   },
   {
    "id": "house-bar",
@@ -2718,7 +3777,8 @@
     "Región de Valparaíso",
     "Región del Biobío",
     "Región del Maule"
-   ]
+   ],
+   "locales": []
   },
   {
    "id": "vina-emiliana",
@@ -2740,7 +3800,8 @@
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/5DYMmr5Rz3MpZmkM8OeQzf/37802a88bcbeb3bf7f72d62213da83b8/2fa0afdb-5442-4fae-865d-554e712792e8.jpg",
    "regiones": [
     "Región Metropolitana de Santiago"
-   ]
+   ],
+   "locales": []
   },
   {
    "id": "vina-sutil",
@@ -2760,7 +3821,8 @@
    "hasta": "2026-12-31",
    "url": "https://www.bancofalabella.cl/descuentos/detalle/vina-sutil",
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/qI5hMNrZQQc7qXt0RQCHa/46c4c72963f281950ebcbac1ae3acb08/Logos_Cards_Sitio_Beneficios_VinÌ_a_Sutil.png",
-   "regiones": []
+   "regiones": [],
+   "locales": []
   },
   {
    "id": "vina-vinamar",
@@ -2782,7 +3844,8 @@
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/7bJGIG8MMHTppKeuffxo8P/df0e20c030a1257b86f8bf67d02d8476/a66c0b18-1356-40d6-9320-2fa974b52822.jpg",
    "regiones": [
     "Región Metropolitana de Santiago"
-   ]
+   ],
+   "locales": []
   },
   {
    "id": "shell",
@@ -2804,7 +3867,8 @@
    "hasta": "2026-12-31",
    "url": "https://www.bancofalabella.cl/descuentos/detalle/shell",
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/4r4KAuxhDxE1jStd5XgTDm/77cd72d8d491b053130b5b94c2916101/PDM_Shell_Logo_Card_Web.webp",
-   "regiones": []
+   "regiones": [],
+   "locales": []
   },
   {
    "id": "mccombodelmes",
@@ -2840,7 +3904,8 @@
     "Región de Ñuble",
     "Región del Biobío",
     "Región del Maule"
-   ]
+   ],
+   "locales": []
   },
   {
    "id": "papa-johns",
@@ -2877,7 +3942,8 @@
     "Región de Ñuble",
     "Región del Biobío",
     "Región del Maule"
-   ]
+   ],
+   "locales": []
   },
   {
    "id": "barrio-chicken",
@@ -2906,7 +3972,8 @@
     "Región de Valparaíso",
     "Región del Biobío",
     "Región del Maule"
-   ]
+   ],
+   "locales": []
   },
   {
    "id": "doggis",
@@ -2942,7 +4009,8 @@
     "Región de Ñuble",
     "Región del Biobío",
     "Región del Maule"
-   ]
+   ],
+   "locales": []
   },
   {
    "id": "juan-maestro",
@@ -2975,7 +4043,8 @@
     "Región de Valparaíso",
     "Región del Biobío",
     "Región del Maule"
-   ]
+   ],
+   "locales": []
   },
   {
    "id": "le-vice",
@@ -3000,7 +4069,8 @@
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/4gyUXhqyWi8y0LCH6XVbGD/eaecaf5e7b803f85519e1385b3063cfc/Landing_Le-Vice-logo.jpg",
    "regiones": [
     "Región Metropolitana de Santiago"
-   ]
+   ],
+   "locales": []
   },
   {
    "id": "take-a-break",
@@ -3022,7 +4092,8 @@
    "hasta": "2026-12-31",
    "url": "https://www.bancofalabella.cl/descuentos/detalle/take-a-break",
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/2KVqfLwytamgCFdMA4F43O/7999548a90cb71e87457774afbd7eb48/Logos_Cards_Sitio_Beneficios_Take_a_Break.png",
-   "regiones": []
+   "regiones": [],
+   "locales": []
   },
   {
    "id": "tommybeans",
@@ -3060,7 +4131,8 @@
     "Región de Ñuble",
     "Región del Biobío",
     "Región del Maule"
-   ]
+   ],
+   "locales": []
   },
   {
    "id": "clinica-belenus",
@@ -3095,7 +4167,8 @@
     "Región de Valparaíso",
     "Región del Biobío",
     "Región del Maule"
-   ]
+   ],
+   "locales": []
   },
   {
    "id": "beauty-plus",
@@ -3120,7 +4193,8 @@
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/2Zp6BEO1Lb18A8t0FmiFs0/d145f34ba9567f80b17f8a330bc8040d/Logos_Cards_Sitio_Beneficios_Beauty_Plus.png",
    "regiones": [
     "Región Metropolitana de Santiago"
-   ]
+   ],
+   "locales": []
   },
   {
    "id": "palumbo",
@@ -3152,7 +4226,8 @@
     "Región de Valparaíso",
     "Región del Biobío",
     "Región del Maule"
-   ]
+   ],
+   "locales": []
   },
   {
    "id": "happyland",
@@ -3185,7 +4260,8 @@
     "Región de Ñuble",
     "Región del Biobío",
     "Región del Maule"
-   ]
+   ],
+   "locales": []
   },
   {
    "id": "el-extraordinario-circo",
@@ -3205,7 +4281,8 @@
    "hasta": "2026-12-31",
    "url": "https://www.bancofalabella.cl/descuentos/detalle/el-extraordinario-circo",
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/2NO5dxpfS1d3UbVm2mcpjK/e3d2326ddd7ae886a49c42aa69ac5cb7/Logos_Cards_Sitio_Beneficios_Circo_Extraordinario.png",
-   "regiones": []
+   "regiones": [],
+   "locales": []
   },
   {
    "id": "funpark",
@@ -3233,7 +4310,8 @@
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/1MqWXooU9L0qqBVucWB011/e0ae6f8c86c47fe15eeb5157a25080da/Cards_2_LOGO_Web_Funpark.webp",
    "regiones": [
     "Región Metropolitana de Santiago"
-   ]
+   ],
+   "locales": []
   },
   {
    "id": "prosegur-alarms",
@@ -3256,7 +4334,8 @@
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/2BXHtPdG1XEw8JFx5pjSbp/03ca7e43bababf4ee33638c3ca69a3a7/Logos_Cards_Sitio_Beneficios_Prosegur.png",
    "regiones": [
     "Región Metropolitana de Santiago"
-   ]
+   ],
+   "locales": []
   },
   {
    "id": "dr-pet",
@@ -3282,7 +4361,8 @@
    "regiones": [
     "Región Metropolitana de Santiago",
     "Región de Coquimbo"
-   ]
+   ],
+   "locales": []
   },
   {
    "id": "dogin",
@@ -3302,7 +4382,8 @@
    "hasta": "2026-12-31",
    "url": "https://www.bancofalabella.cl/descuentos/detalle/dogin",
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/2ja8ipUXXqR8mdgj6l2Mfz/971e22cf67b63d51022ee296cd12c753/Logos_Cards_Sitio_Beneficios_Dogin.png",
-   "regiones": []
+   "regiones": [],
+   "locales": []
   },
   {
    "id": "petsmann",
@@ -3326,6 +4407,13 @@
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/vmP2KLXDEj9IYJqugWNWy/06fa9adbeb9310c27ea5ae68f72934d2/Logos_Logo_Petsmann.webp",
    "regiones": [
     "Región Metropolitana de Santiago"
+   ],
+   "locales": [
+    {
+     "d": "Coronel Pereira 180",
+     "c": "Las Condes",
+     "n": "Petsmann"
+    }
    ]
   },
   {
@@ -3346,7 +4434,8 @@
    "hasta": "2026-12-31",
    "url": "https://www.bancofalabella.cl/descuentos/detalle/bienestar-animal-flores-de-paz",
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/6dfcea0o84fj9CuSxWY3ge/361a5fa3081be02b6d3b559c7afd001c/Logos_Cards_Sitio_Beneficios_Bienestar_Animal.png",
-   "regiones": []
+   "regiones": [],
+   "locales": []
   },
   {
    "id": "superzoo",
@@ -3380,7 +4469,8 @@
     "Región de Ñuble",
     "Región del Biobío",
     "Región del Maule"
-   ]
+   ],
+   "locales": []
   },
   {
    "id": "puppies-and-kittens",
@@ -3402,7 +4492,8 @@
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/1VruG3BqvwSXqOqtPG22MZ/ed16568091e1bd62aa8d2839508e229b/Cards_2_LOGO_Web_Puppies___Kittens.webp",
    "regiones": [
     "Región Metropolitana de Santiago"
-   ]
+   ],
+   "locales": []
   },
   {
    "id": "ktm",
@@ -3422,7 +4513,8 @@
    "hasta": "2026-12-31",
    "url": "https://www.bancofalabella.cl/descuentos/detalle/ktm",
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/2n8Ikh8gvYinUHQarU0TC8/9f0f11127da6d1a592998684dafe1e76/Logos_Cards_Sitio_Beneficios_KTM.png",
-   "regiones": []
+   "regiones": [],
+   "locales": []
   },
   {
    "id": "leonidas",
@@ -3445,7 +4537,8 @@
    "hasta": "2026-12-31",
    "url": "https://www.bancofalabella.cl/descuentos/detalle/leonidas",
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/fuI6EzCnwcVsKjDjzQXmX/04d1043c3400ca59624b9d4a7fa50aec/Cards_Beneficios_Agosto_LOGO_Leonidas.webp",
-   "regiones": []
+   "regiones": [],
+   "locales": []
   },
   {
    "id": "diario-financiero",
@@ -3465,7 +4558,8 @@
    "hasta": "2026-12-31",
    "url": "https://www.bancofalabella.cl/descuentos/detalle/diario-financiero",
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/5eMhas9Teqers6AHTifxrv/fdd146ce4eb0e0108cfcc640460af958/Logos_Cards_Sitio_Beneficios_Diario_Financiero.png",
-   "regiones": []
+   "regiones": [],
+   "locales": []
   },
   {
    "id": "mibodega",
@@ -3486,7 +4580,8 @@
    "hasta": "2026-12-31",
    "url": "https://www.bancofalabella.cl/descuentos/detalle/mibodega",
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/4XFduWs5z5ZNTGVJtdeTSg/dfbf7123bc0fb0911a34fc3bca72c220/Logos_Cards_Sitio_Beneficios_MiBodega.png",
-   "regiones": []
+   "regiones": [],
+   "locales": []
   },
   {
    "id": "carvuk",
@@ -3508,7 +4603,8 @@
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/62x51hUyQ85I0tx4EfrvUl/38d08ccb8b2dd17c0dd00f232c3e5ff7/Logos_Cards_Sitio_Beneficios_Carvuk.png",
    "regiones": [
     "Región Metropolitana de Santiago"
-   ]
+   ],
+   "locales": []
   },
   {
    "id": "whoosh",
@@ -3530,7 +4626,8 @@
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/1VFbK9MXnNbxhkpW6HfTr0/d50ea3281e65a0d1824600367001448c/Logos_Logo_Whoosh.webp",
    "regiones": [
     "Región Metropolitana de Santiago"
-   ]
+   ],
+   "locales": []
   },
   {
    "id": "turbus",
@@ -3553,7 +4650,8 @@
    "hasta": "2026-12-31",
    "url": "https://www.bancofalabella.cl/descuentos/detalle/turbus",
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/5YUO9hGhF1LfhkX96CzWbA/1e42bdc4b76059c80d8dc101f414d855/Logos_Cards_Sitio_Beneficios_Turbus.png",
-   "regiones": []
+   "regiones": [],
+   "locales": []
   },
   {
    "id": "avis-budget",
@@ -3573,7 +4671,8 @@
    "hasta": "2026-12-31",
    "url": "https://www.bancofalabella.cl/descuentos/detalle/avis-budget",
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/6lLxLCcfAOcaYZ8aPlv1kU/c98a745369f99ca8ad153ca32e19d8e0/Cards_Diciembre2_LOGO_AvisBudget.webp",
-   "regiones": []
+   "regiones": [],
+   "locales": []
   },
   {
    "id": "mcparking",
@@ -3595,7 +4694,8 @@
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/6Cd70Gz2vfaosMtXHN1rjv/9a02e4218c69ba6110ddcb6ad9098b85/Logos_Cards_Sitio_Beneficios_McParking.png",
    "regiones": [
     "Región Metropolitana de Santiago"
-   ]
+   ],
+   "locales": []
   },
   {
    "id": "estacionamiento-aeropuerto",
@@ -3617,7 +4717,8 @@
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/7EiidwA3Lyzf8eFLB9ItDx/30a92a0c5e51b47704d2f639ba97c1d5/Logos_Cards_Sitio_Beneficios_Estacionamiento_Aeropuerto.png",
    "regiones": [
     "Región Metropolitana de Santiago"
-   ]
+   ],
+   "locales": []
   },
   {
    "id": "okparking",
@@ -3639,7 +4740,8 @@
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/5hWVM1RiKSBJkJB5lP8BSj/29fbe2687c63ad1495e366b74d93ca51/Cards_Noviembre_LOGO_OkParking.webp",
    "regiones": [
     "Región Metropolitana de Santiago"
-   ]
+   ],
+   "locales": []
   },
   {
    "id": "hellowine",
@@ -3659,7 +4761,8 @@
    "hasta": "2026-12-31",
    "url": "https://www.bancofalabella.cl/descuentos/detalle/hellowine",
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/6iVVgVPTnnTqNJNAl61d2C/732c1e81be238730a22a84b172485cb8/Cards_Logo_Web_HelloWine.webp",
-   "regiones": []
+   "regiones": [],
+   "locales": []
   },
   {
    "id": "cosenza",
@@ -3683,7 +4786,8 @@
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/1YCS5rGvsbTTEKjenkdnY7/918067e2613d75064440ae7484bd1807/Logo_web_Cosenza.webp",
    "regiones": [
     "Región Metropolitana de Santiago"
-   ]
+   ],
+   "locales": []
   },
   {
    "id": "40-skin-fit",
@@ -3707,7 +4811,8 @@
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/1hRckUW5cMwTju1POfxCOr/830d35490caddd017fdd3b27345c4cba/Logos_Cards_Sitio_Beneficios_Skin_Fit.png",
    "regiones": [
     "Región Metropolitana de Santiago"
-   ]
+   ],
+   "locales": []
   },
   {
    "id": "flores-deocoa",
@@ -3731,7 +4836,8 @@
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/7F6dOVknS5piwA0NZg0AMf/e4d6edaf0ab35ba27fe48ffc0602cfee/Logo_Flores_de_Ocoa.svg",
    "regiones": [
     "Región Metropolitana de Santiago"
-   ]
+   ],
+   "locales": []
   },
   {
    "id": "lovdo",
@@ -3764,7 +4870,8 @@
     "Región de Valparaíso",
     "Región del Biobío",
     "Región del Maule"
-   ]
+   ],
+   "locales": []
   },
   {
    "id": "am-dulceria",
@@ -3789,7 +4896,8 @@
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/2NKuqepQQ5t39ayZwgcPig/c460fabe13360347378cd064ff00bbc0/AM_DULCERIâ__Ã_A_LOGO_AM_DULCERIâ__Ã_A.webp",
    "regiones": [
     "Región Metropolitana de Santiago"
-   ]
+   ],
+   "locales": []
   },
   {
    "id": "mel-studio",
@@ -3811,7 +4919,8 @@
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/3UX0lojDbcuELeMq0AZuc6/40380cae970e7a2e9aa87b95487b7aef/Cards_Logo_Web_MelStudio.webp",
    "regiones": [
     "Región Metropolitana de Santiago"
-   ]
+   ],
+   "locales": []
   },
   {
    "id": "ecodry",
@@ -3833,6 +4942,17 @@
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/rAr4hhhoZNts2cIPVPQPQ/99b79eab4b9e7237e31cc3311d8c2813/ECODRY_152x48.png",
    "regiones": [
     "Región Metropolitana de Santiago"
+   ],
+   "locales": [
+    {
+     "n": "Mallplaza Los Dominicos",
+     "d": "Av. Padre Hurtado Sur 875",
+     "c": "Las Condes",
+     "ll": [
+      -33.4152,
+      -70.5408
+     ]
+    }
    ]
   },
   {
@@ -3857,7 +4977,8 @@
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/1Je7j81VyNeCbPEPwJCKfq/4977ca211d274767b9a988030d80b4a4/Cards_LOGO_Web_Carpintero_Negro.webp",
    "regiones": [
     "Región Metropolitana de Santiago"
-   ]
+   ],
+   "locales": []
   },
   {
    "id": "cinemark-combo-banco-falabella",
@@ -3884,7 +5005,8 @@
    "regiones": [
     "Región Metropolitana de Santiago",
     "Región de Los Lagos"
-   ]
+   ],
+   "locales": []
   },
   {
    "id": "juan-valdez",
@@ -3914,7 +5036,8 @@
     "Región de O'Higgins",
     "Región de Valparaíso",
     "Región del Biobío"
-   ]
+   ],
+   "locales": []
   },
   {
    "id": "borderio-bistro-cascade",
@@ -3938,6 +5061,17 @@
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/7yViBtCQ9BfxlmacfVrJOl/c13d49811ac71eea461531f8e0a09806/Logos_Cards_Sitio_Beneficios_Bistro_Cascade.png",
    "regiones": [
     "Región Metropolitana de Santiago"
+   ],
+   "locales": [
+    {
+     "n": "BordeRío",
+     "d": "Costanera Sur Escrivá de Balaguer 6400",
+     "c": "Vitacura",
+     "ll": [
+      -33.3819,
+      -70.5808
+     ]
+    }
    ]
   },
   {
@@ -3962,6 +5096,17 @@
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/1V5GfllQlfxRg4bRtf5q9x/b868cc6115b0d8281aa2deb5bb584e47/Logos_logo_Kechua.webp",
    "regiones": [
     "Región Metropolitana de Santiago"
+   ],
+   "locales": [
+    {
+     "n": "BordeRío",
+     "d": "Costanera Sur Escrivá de Balaguer 6400",
+     "c": "Vitacura",
+     "ll": [
+      -33.3819,
+      -70.5808
+     ]
+    }
    ]
   },
   {
@@ -3986,6 +5131,17 @@
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/5qY2I1tWjpiqsnroLPFXgQ/53612aaf42e38162157dc8cbadb493d1/DisenÌ_o_sin_tiÌ_tulo-96.png",
    "regiones": [
     "Región Metropolitana de Santiago"
+   ],
+   "locales": [
+    {
+     "n": "BordeRío",
+     "d": "Costanera Sur Escrivá de Balaguer 6400",
+     "c": "Vitacura",
+     "ll": [
+      -33.3819,
+      -70.5808
+     ]
+    }
    ]
   },
   {
@@ -4010,6 +5166,17 @@
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/2zx4CRxW5BYyAOVvoigEar/deb9e2feefd9c3db99aff0ee3b592fb5/Logos_Cards_Sitio_Beneficios_La_Tabla.png",
    "regiones": [
     "Región Metropolitana de Santiago"
+   ],
+   "locales": [
+    {
+     "n": "BordeRío",
+     "d": "Costanera Sur Escrivá de Balaguer 6400",
+     "c": "Vitacura",
+     "ll": [
+      -33.3819,
+      -70.5808
+     ]
+    }
    ]
   },
   {
@@ -4035,7 +5202,8 @@
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/1Ts2SIi8105IlLzOYBovhl/7c70aa58adbb64a3e81e3b2d7f50e0ed/Cards_2_LOGO_Web_Local.webp",
    "regiones": [
     "Región Metropolitana de Santiago"
-   ]
+   ],
+   "locales": []
   },
   {
    "id": "naoki",
@@ -4059,6 +5227,13 @@
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/SGwCyhn5Srl6Uu41JQAGA/cd73a944591b17184e6963c9110a061c/Cards_4_LOGO_Web_Naoki.webp",
    "regiones": [
     "Región Metropolitana de Santiago"
+   ],
+   "locales": [
+    {
+     "d": "Av Vitacura 3875",
+     "c": "Vitacura",
+     "n": "Naoki"
+    }
    ]
   },
   {
@@ -4083,7 +5258,8 @@
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/6JiBhj7QVo4Z7BS2TqIdHQ/b65be47512bb05a03bffe09b08523316/logo_web_sabor_634x201.png",
    "regiones": [
     "Región Metropolitana de Santiago"
-   ]
+   ],
+   "locales": []
   },
   {
    "id": "panchita",
@@ -4111,6 +5287,13 @@
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/4sG3pM8XVAm0SEFU8JwF5D/9ed57ee2f3df7d309c35ad52dcc0e23b/Cards_Logo_Web_Petit.webp",
    "regiones": [
     "Región Metropolitana de Santiago"
+   ],
+   "locales": [
+    {
+     "d": "Av. Nueva Costanera 3979",
+     "c": "Vitacura",
+     "n": "Panchita"
+    }
    ]
   },
   {
@@ -4135,6 +5318,13 @@
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/3dFMs2fEUI2cYVh0COaYg3/247c752e017e8eeff7ca35bd742e3a68/Don_Carlos_LOGO_Don_Carlos.webp",
    "regiones": [
     "Región Metropolitana de Santiago"
+   ],
+   "locales": [
+    {
+     "d": "Isidora Goyenechea 2895",
+     "c": "Las Condes",
+     "n": "Don Carlos"
+    }
    ]
   },
   {
@@ -4164,7 +5354,8 @@
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/536Lq76X7EKvHitdH0dCCV/5893e5d39472e2c7e23f2700d3895165/Cards_LOGO_Anima.webp",
    "regiones": [
     "Región Metropolitana de Santiago"
-   ]
+   ],
+   "locales": []
   },
   {
    "id": "sakura",
@@ -4189,7 +5380,8 @@
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/o0pJE6RC7soRr4RlCaWYN/0ed4b7678083abb0e0a9cb4870f07267/sakura_152x48_sin_deformar.png",
    "regiones": [
     "Región Metropolitana de Santiago"
-   ]
+   ],
+   "locales": []
   },
   {
    "id": "club-de-restaurantes",
@@ -4209,7 +5401,8 @@
    "hasta": "2026-12-31",
    "url": "https://www.bancofalabella.cl/descuentos/detalle/club-de-restaurantes",
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/6TZ4JkAekcUzPRCSNejwo5/b173f562d3204f678899820c34d72f2b/Logos_Cards_Sitio_Beneficios_Club_Restaurantes.png",
-   "regiones": []
+   "regiones": [],
+   "locales": []
   },
   {
    "id": "poga-helados",
@@ -4234,7 +5427,8 @@
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/2Lwh2z11HHR5ap7vTpVwHR/5b7c351bfcc965d32d90c686c8b785e9/poga.png",
    "regiones": [
     "Región Metropolitana de Santiago"
-   ]
+   ],
+   "locales": []
   },
   {
    "id": "salud-y-bienestar",
@@ -4255,7 +5449,8 @@
    "hasta": "2026-12-31",
    "url": "https://www.bancofalabella.cl/descuentos/detalle/salud-y-bienestar",
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/29HSd0QmdFbr9FyZvKvrdZ/87c6f7d5eb86cb800907e8c888115feb/Salud_y_Bienestar_LOGO_Web_S_B.webp",
-   "regiones": []
+   "regiones": [],
+   "locales": []
   },
   {
    "id": "automotriz",
@@ -4276,7 +5471,8 @@
    "hasta": "2026-12-30",
    "url": "https://www.bancofalabella.cl/descuentos/detalle/automotriz",
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/54TmLF7CsEmWammb4GkYtF/5a8c27abafbe411c21c21b38267fe5f1/Cards_Logo_Web_Automotriz.webp",
-   "regiones": []
+   "regiones": [],
+   "locales": []
   },
   {
    "id": "maleta-gratis-elite",
@@ -4296,7 +5492,8 @@
    "hasta": "2026-12-31",
    "url": "https://www.bancofalabella.cl/descuentos/detalle/maleta-gratis-elite",
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/2iMamaCbur2aoFvO266XyO/a3ec8b254c2f516dcaf8b193673b0dfb/Logos_Logo_Viajes_Falabella.webp",
-   "regiones": []
+   "regiones": [],
+   "locales": []
   },
   {
    "id": "traslado-al-aeropuerto-elite",
@@ -4316,7 +5513,8 @@
    "hasta": "2026-12-31",
    "url": "https://www.bancofalabella.cl/descuentos/detalle/traslado-al-aeropuerto-elite",
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/2iMamaCbur2aoFvO266XyO/a3ec8b254c2f516dcaf8b193673b0dfb/Logos_Logo_Viajes_Falabella.webp",
-   "regiones": []
+   "regiones": [],
+   "locales": []
   },
   {
    "id": "vip-pacific-club",
@@ -4346,7 +5544,8 @@
     "Región de Magallanes y de la Antártica Chilena",
     "Región de Tarapacá",
     "Región del Biobío"
-   ]
+   ],
+   "locales": []
   },
   {
    "id": "despacho-gratis",
@@ -4380,7 +5579,8 @@
     "Región de Ñuble",
     "Región del Biobío",
     "Región del Maule"
-   ]
+   ],
+   "locales": []
   },
   {
    "id": "2-estacionamientos-mallplaza",
@@ -4407,7 +5607,8 @@
     "Región de Atacama",
     "Región de Coquimbo",
     "Región del Biobío"
-   ]
+   ],
+   "locales": []
   },
   {
    "id": "cuotas-sin-interes-en-viajes-falabella",
@@ -4428,7 +5629,8 @@
    "hasta": "2026-12-31",
    "url": "https://www.bancofalabella.cl/descuentos/detalle/cuotas-sin-interes-en-viajes-falabella",
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/2iMamaCbur2aoFvO266XyO/a3ec8b254c2f516dcaf8b193673b0dfb/Logos_Logo_Viajes_Falabella.webp",
-   "regiones": []
+   "regiones": [],
+   "locales": []
   },
   {
    "id": "pacific-f-puntos",
@@ -4448,7 +5650,8 @@
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/7cgYoj1LGYTrWWbN0SfQDZ/eb41d4becb087031ac1fcbf368028e3a/Logos_Cards_Sitio_Beneficios_Pacific_Club.png",
    "regiones": [
     "Región Metropolitana de Santiago"
-   ]
+   ],
+   "locales": []
   },
   {
    "id": "canje-de-hoteles-viajes-falabella",
@@ -4468,7 +5671,8 @@
    "hasta": "2026-12-31",
    "url": "https://www.bancofalabella.cl/descuentos/detalle/canje-de-hoteles-viajes-falabella",
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/2iMamaCbur2aoFvO266XyO/a3ec8b254c2f516dcaf8b193673b0dfb/Logos_Logo_Viajes_Falabella.webp",
-   "regiones": []
+   "regiones": [],
+   "locales": []
   },
   {
    "id": "primeclass-f-puntos",
@@ -4490,7 +5694,8 @@
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/2XIkgfqCXZCpPSv14v0yxO/547fec69a622d98517d80591176f818b/Logos_Cards_Sitio_Beneficios_Primeclass_Pacifico.png",
    "regiones": [
     "Región Metropolitana de Santiago"
-   ]
+   ],
+   "locales": []
   },
   {
    "id": "farmacias-ahumada-medicamentos",
@@ -4515,7 +5720,8 @@
    "hasta": "2026-12-31",
    "url": "https://www.bancofalabella.cl/descuentos/detalle/farmacias-ahumada-medicamentos",
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/3O17B0kLTiq9LPa0CgI1cK/75ea41de0ff8ebffca18068e42a89070/Logos_Cards_Sitio_Beneficios_FASA.png",
-   "regiones": []
+   "regiones": [],
+   "locales": []
   },
   {
    "id": "panales-falabella",
@@ -4537,7 +5743,8 @@
    "hasta": "2026-12-31",
    "url": "https://www.bancofalabella.cl/descuentos/detalle/panales-falabella",
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/100FPt3xjwEIgYotzPVMK7/11f130913f2e1d7450c4f38777994d8e/Cards_Beneficios_Falabella_LOGO_1.webp",
-   "regiones": []
+   "regiones": [],
+   "locales": []
   },
   {
    "id": "invisalign",
@@ -4559,7 +5766,8 @@
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/XGJglqF5iMPoh6UN9D3av/984316778f418dc9cdb227d4ade1b9d4/Cards_Beneficios_AlingLOGO.svg",
    "regiones": [
     "Región Metropolitana de Santiago"
-   ]
+   ],
+   "locales": []
   },
   {
    "id": "palumbo-mallplaza",
@@ -4591,7 +5799,8 @@
     "Región de Valparaíso",
     "Región del Biobío",
     "Región del Maule"
-   ]
+   ],
+   "locales": []
   },
   {
    "id": "cinemark",
@@ -4626,7 +5835,8 @@
     "Región de Tarapacá",
     "Región de Valparaíso",
     "Región del Biobío"
-   ]
+   ],
+   "locales": []
   },
   {
    "id": "lipigas-cmr",
@@ -4646,7 +5856,8 @@
    "hasta": "2026-12-30",
    "url": "https://www.bancofalabella.cl/descuentos/detalle/lipigas-cmr",
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/3ZtMWKuSTvQzTWSsU2mDT5/b09401c6313eef300dab77d30e3ae7b3/Logos_Cards_Sitio_Beneficios_Lipigas.png",
-   "regiones": []
+   "regiones": [],
+   "locales": []
   },
   {
    "id": "cuponera-elite",
@@ -4667,7 +5878,8 @@
    "hasta": "2027-12-31",
    "url": "https://www.bancofalabella.cl/descuentos/detalle/cuponera-elite",
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/3OcALMhpxx4o0ATmNBqFHh/a387035be62c2d215a0c26142e6232d4/Cards_Cuponeras_Logo_Web_Cuponera_Elite.webp",
-   "regiones": []
+   "regiones": [],
+   "locales": []
   },
   {
    "id": "cuponera-gastronomica",
@@ -4688,7 +5900,8 @@
    "hasta": "2027-12-31",
    "url": "https://www.bancofalabella.cl/descuentos/detalle/cuponera-gastronomica",
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/EjenCRZB7NQQIcGvOlVNQ/bfac64d86f8fc10f68a73929bdf88ab7/Cards_Cuponeras_Logo_Web_Cuponera_Gastro.webp",
-   "regiones": []
+   "regiones": [],
+   "locales": []
   },
   {
    "id": "cuponera-generica",
@@ -4709,7 +5922,8 @@
    "hasta": "2027-12-30",
    "url": "https://www.bancofalabella.cl/descuentos/detalle/cuponera-generica",
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/5FPJp3CVDF7oAVHoLCxYT6/95da03964b3b1016d6e7eb84c37e59a9/90ea2b9e-6f55-4df9-88dd-1b2b6e89383c.webp",
-   "regiones": []
+   "regiones": [],
+   "locales": []
   },
   {
    "id": "pago-metro",
@@ -4731,7 +5945,8 @@
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/39VjCj3nbK8mYETYtNTAlh/cab79c82147004824990cec83facd061/Cards_Sitio_Beneficios_logo_web.webp",
    "regiones": [
     "Región Metropolitana de Santiago"
-   ]
+   ],
+   "locales": []
   },
   {
    "id": "jueves-de-belleza-mallplaza-clinica-cela",
@@ -4766,7 +5981,8 @@
     "Región de Ñuble",
     "Región del Biobío",
     "Región del Maule"
-   ]
+   ],
+   "locales": []
   },
   {
    "id": "jueves-de-belleza-mallplaza-hands-y-company",
@@ -4801,7 +6017,8 @@
     "Región de Ñuble",
     "Región del Biobío",
     "Región del Maule"
-   ]
+   ],
+   "locales": []
   },
   {
    "id": "hijo-del-sol-5ta-region",
@@ -4826,7 +6043,8 @@
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/4hpyME1vdQPg0ecue20caj/c05183fdfea16779ebb05c1c2c59bc70/Cards_LOGO_Web_Hijo_del_Sol.webp",
    "regiones": [
     "Región de Valparaíso"
-   ]
+   ],
+   "locales": []
   },
   {
    "id": "canje-shell",
@@ -4847,7 +6065,8 @@
    "hasta": "2026-12-31",
    "url": "https://www.bancofalabella.cl/descuentos/detalle/canje-shell",
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/NlY8UcRt2UMqFQwY9F4F1/f8ea825698fecad0a22ebcbf8974ee13/Logos_Cards_Sitio_Beneficios_Shell.png",
-   "regiones": []
+   "regiones": [],
+   "locales": []
   },
   {
    "id": "canje-de-maletas-viajes-falabella",
@@ -4867,7 +6086,8 @@
    "hasta": "2026-12-31",
    "url": "https://www.bancofalabella.cl/descuentos/detalle/canje-de-maletas-viajes-falabella",
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/2iMamaCbur2aoFvO266XyO/a3ec8b254c2f516dcaf8b193673b0dfb/Logos_Logo_Viajes_Falabella.webp",
-   "regiones": []
+   "regiones": [],
+   "locales": []
   },
   {
    "id": "canje-de-traslados-viajes-falabella",
@@ -4887,7 +6107,8 @@
    "hasta": "2026-12-31",
    "url": "https://www.bancofalabella.cl/descuentos/detalle/canje-de-traslados-viajes-falabella",
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/2iMamaCbur2aoFvO266XyO/a3ec8b254c2f516dcaf8b193673b0dfb/Logos_Logo_Viajes_Falabella.webp",
-   "regiones": []
+   "regiones": [],
+   "locales": []
   },
   {
    "id": "lipigas-fpuntos",
@@ -4907,7 +6128,8 @@
    "hasta": "2026-12-31",
    "url": "https://www.bancofalabella.cl/descuentos/detalle/lipigas-fpuntos",
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/3ZtMWKuSTvQzTWSsU2mDT5/b09401c6313eef300dab77d30e3ae7b3/Logos_Cards_Sitio_Beneficios_Lipigas.png",
-   "regiones": []
+   "regiones": [],
+   "locales": []
   },
   {
    "id": "paga-f-puntos",
@@ -4928,7 +6150,8 @@
    "hasta": "2026-12-31",
    "url": "https://www.bancofalabella.cl/descuentos/detalle/paga-f-puntos",
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/5ZocSr9Z9WXqdrOTQkYSsT/b2bfbf8f2af4b5c963dec8830c68306c/Cards_Fpuntos.webp",
-   "regiones": []
+   "regiones": [],
+   "locales": []
   },
   {
    "id": "paga-menos-viajes-falabella",
@@ -4948,7 +6171,8 @@
    "hasta": "2028-01-30",
    "url": "https://www.bancofalabella.cl/descuentos/detalle/paga-menos-viajes-falabella",
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/2iMamaCbur2aoFvO266XyO/a3ec8b254c2f516dcaf8b193673b0dfb/Logos_Logo_Viajes_Falabella.webp",
-   "regiones": []
+   "regiones": [],
+   "locales": []
   },
   {
    "id": "martes-de-peluqueria",
@@ -4970,7 +6194,8 @@
    "hasta": "2026-12-31",
    "url": "https://www.bancofalabella.cl/descuentos/detalle/martes-de-peluqueria",
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/2DWpf7kuaAHKojXa6XkRaA/5617760b0c3ffab1b5791336eded3f92/Cards_Agendra_Pro_Logo_Web_Agenda_Pro.webp",
-   "regiones": []
+   "regiones": [],
+   "locales": []
   },
   {
    "id": "martes-de-manicure",
@@ -4992,7 +6217,8 @@
    "hasta": "2026-12-31",
    "url": "https://www.bancofalabella.cl/descuentos/detalle/martes-de-manicure",
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/2DWpf7kuaAHKojXa6XkRaA/5617760b0c3ffab1b5791336eded3f92/Cards_Agendra_Pro_Logo_Web_Agenda_Pro.webp",
-   "regiones": []
+   "regiones": [],
+   "locales": []
   },
   {
    "id": "martes-de-salud",
@@ -5014,7 +6240,8 @@
    "hasta": "2026-12-31",
    "url": "https://www.bancofalabella.cl/descuentos/detalle/martes-de-salud",
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/2DWpf7kuaAHKojXa6XkRaA/5617760b0c3ffab1b5791336eded3f92/Cards_Agendra_Pro_Logo_Web_Agenda_Pro.webp",
-   "regiones": []
+   "regiones": [],
+   "locales": []
   },
   {
    "id": "martes-de-barberia",
@@ -5036,7 +6263,8 @@
    "hasta": "2026-12-31",
    "url": "https://www.bancofalabella.cl/descuentos/detalle/martes-de-barberia",
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/2DWpf7kuaAHKojXa6XkRaA/5617760b0c3ffab1b5791336eded3f92/Cards_Agendra_Pro_Logo_Web_Agenda_Pro.webp",
-   "regiones": []
+   "regiones": [],
+   "locales": []
   },
   {
    "id": "umara",
@@ -5071,7 +6299,8 @@
     "Región de Ñuble",
     "Región del Biobío",
     "Región del Maule"
-   ]
+   ],
+   "locales": []
   },
   {
    "id": "docetrece",
@@ -5095,7 +6324,8 @@
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/2npBWd8yoiTgb2XPMXCzFA/51813505543c6c69010900d06601ee13/Docetrece_LOGO_Docetrece.webp",
    "regiones": [
     "Región Metropolitana de Santiago"
-   ]
+   ],
+   "locales": []
   },
   {
    "id": "kmi-studi",
@@ -5127,7 +6357,8 @@
     "Región de Valparaíso",
     "Región del Biobío",
     "Región del Maule"
-   ]
+   ],
+   "locales": []
   },
   {
    "id": "casaluz",
@@ -5151,6 +6382,13 @@
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/5xlPFAxlg8jSCaf6uxVt2o/a505ff59b1a9185072490f663f5faec4/Cards_Beneficios_Agosto_LOGO_Casaluz.webp",
    "regiones": [
     "Región Metropolitana de Santiago"
+   ],
+   "locales": [
+    {
+     "d": "Av. italia 805",
+     "c": "Providencia",
+     "n": "Casaluz"
+    }
    ]
   },
   {
@@ -5175,6 +6413,13 @@
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/QM4jclRjPd5kccyGTrXhl/f9704092b731fc485b98dbe5d616fb63/logo_web_ciros_634x201.png",
    "regiones": [
     "Región Metropolitana de Santiago"
+   ],
+   "locales": [
+    {
+     "d": "Isidora Goyenechea 2971",
+     "c": "Las Condes",
+     "n": "Ciros"
+    }
    ]
   },
   {
@@ -5196,7 +6441,8 @@
    "hasta": "2026-12-31",
    "url": "https://www.bancofalabella.cl/descuentos/detalle/10csi-educacion",
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/4SK5ETVKW9TNlM15hSQaAu/39367795fd73def146ff0a0dbbd3470b/CSI_Educacion_LogoWeb.webp",
-   "regiones": []
+   "regiones": [],
+   "locales": []
   },
   {
    "id": "mr-joy-mallplaza",
@@ -5223,7 +6469,8 @@
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/1id7HFwRT4IdodkCqpVGAW/ebda844130acb8a2869453773987e208/MrJoy_152x48.png",
    "regiones": [
     "Región Metropolitana de Santiago"
-   ]
+   ],
+   "locales": []
   },
   {
    "id": "infinity-jump-mallplaza",
@@ -5250,6 +6497,17 @@
     "Región de La Araucanía",
     "Región de Valparaíso",
     "Región del Biobío"
+   ],
+   "locales": [
+    {
+     "n": "Mallplaza Los Dominicos",
+     "d": "Av. Padre Hurtado Sur 875",
+     "c": "Las Condes",
+     "ll": [
+      -33.4152,
+      -70.5408
+     ]
+    }
    ]
   },
   {
@@ -5282,6 +6540,17 @@
     "Región de La Araucanía",
     "Región de Valparaíso",
     "Región del Biobío"
+   ],
+   "locales": [
+    {
+     "n": "Mallplaza Tobalaba",
+     "d": "Av. Camilo Henríquez 3296",
+     "c": "Puente Alto",
+     "ll": [
+      -33.5693,
+      -70.5574
+     ]
+    }
    ]
   },
   {
@@ -5310,6 +6579,26 @@
    "regiones": [
     "Región Metropolitana de Santiago",
     "Región de Biobío"
+   ],
+   "locales": [
+    {
+     "n": "Mallplaza Oeste",
+     "d": "Av. Américo Vespucio 1501",
+     "c": "Cerrillos",
+     "ll": [
+      -33.5178,
+      -70.7173
+     ]
+    },
+    {
+     "n": "Mallplaza Norte",
+     "d": "Av. Américo Vespucio 1737",
+     "c": "Huechuraba",
+     "ll": [
+      -33.3658,
+      -70.6784
+     ]
+    }
    ]
   },
   {
@@ -5334,7 +6623,8 @@
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/66HTO6MCYQ3y3WYr7HVuTB/02296cbcaf1081f7e401914d8e5d6fce/Cards_Octubre_Logo_Web_Barba_Azul.webp",
    "regiones": [
     "Región Metropolitana de Santiago"
-   ]
+   ],
+   "locales": []
   },
   {
    "id": "mallplaza-el-mall-de-la-entretencion",
@@ -5361,7 +6651,8 @@
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/6BilScQlLzExvLiHpOWgLk/df552aac7b45ec1f47efb45025ec6294/mallplaza-card.jpg",
    "regiones": [
     "Región Metropolitana de Santiago"
-   ]
+   ],
+   "locales": []
   },
   {
    "id": "martes-de-belleza",
@@ -5383,7 +6674,8 @@
    "hasta": "2026-12-31",
    "url": "https://www.bancofalabella.cl/descuentos/detalle/martes-de-belleza",
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/2DWpf7kuaAHKojXa6XkRaA/5617760b0c3ffab1b5791336eded3f92/Cards_Agendra_Pro_Logo_Web_Agenda_Pro.webp",
-   "regiones": []
+   "regiones": [],
+   "locales": []
   },
   {
    "id": "ahorro-transporte-publico-gran-concepcion-mastercard",
@@ -5405,7 +6697,8 @@
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/3V9sZ5GeScBWYAwnGzoMP2/5fc2f5a4753c5deb67cd295e10c4a161/Cards_Diciembre_LOGO_Master_Card_Priceless.webp",
    "regiones": [
     "Región de Biobío"
-   ]
+   ],
+   "locales": []
   },
   {
    "id": "dias-d-20-pollo-y-pavo",
@@ -5427,7 +6720,8 @@
    "hasta": "2027-10-31",
    "url": "https://www.bancofalabella.cl/descuentos/detalle/dias-d-20-pollo-y-pavo",
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/6mqOwdSG5Plk57tRyLTg0r/83af17bc0cea71adb383b7a240bc008c/Cards_Tottus_Logo_Tottus.webp",
-   "regiones": []
+   "regiones": [],
+   "locales": []
   },
   {
    "id": "estaciona-en-mallplaza",
@@ -5452,7 +6746,8 @@
     "Región de Antofagasta",
     "Región de Atacama",
     "Región del Biobío"
-   ]
+   ],
+   "locales": []
   },
   {
    "id": "slime-huum-mallplaza",
@@ -5479,7 +6774,8 @@
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/MZK400I0scbGlYEC2QIb6/2a964a3985ff86b5c433cb308ee544ae/Cards_Noviembre_Logo_Web_slime_huum.webp",
    "regiones": [
     "Región Metropolitana de Santiago"
-   ]
+   ],
+   "locales": []
   },
   {
    "id": "dublin-chile",
@@ -5505,7 +6801,8 @@
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/3xKt5qNQr1sEqZEuhoAvE0/766ee8c5cd228167756bd5f7a4b43bd6/Cards_Noviembre_Logo_Web_Dublin.webp",
    "regiones": [
     "Región Metropolitana de Santiago"
-   ]
+   ],
+   "locales": []
   },
   {
    "id": "chilexpress",
@@ -5529,7 +6826,8 @@
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/vBG2NRW7Z3J8wAY0GxFeU/abb17bfb3074ce71f325d168c9831878/Chilexpress_logo_501x501.webp",
    "regiones": [
     "Región Metropolitana de Santiago"
-   ]
+   ],
+   "locales": []
   },
   {
    "id": "rac-asistencia",
@@ -5552,7 +6850,8 @@
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/1irD0LWNgCnZ4sZOxHydBX/24a7ff0b2b82bd5593bf8817664359fd/Cards_Noviembre_Logo_Web_RAC_Asistencia.webp",
    "regiones": [
     "Región Metropolitana de Santiago"
-   ]
+   ],
+   "locales": []
   },
   {
    "id": "rac-asistencia-sh",
@@ -5575,7 +6874,8 @@
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/1irD0LWNgCnZ4sZOxHydBX/24a7ff0b2b82bd5593bf8817664359fd/Cards_Noviembre_Logo_Web_RAC_Asistencia.webp",
    "regiones": [
     "Región Metropolitana de Santiago"
-   ]
+   ],
+   "locales": []
   },
   {
    "id": "6-csi-herramientas-automovil-motores-de-porton",
@@ -5595,7 +6895,8 @@
    "hasta": "2026-12-16",
    "url": "https://www.bancofalabella.cl/descuentos/detalle/6-csi-herramientas-automovil-motores-de-porton",
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/7yNcgdKPwItUDExxJsPM6v/54c9922c74b2b7b6bbd1b6d2aad06663/Cards_Logo_Sodimac_2.webp",
-   "regiones": []
+   "regiones": [],
+   "locales": []
   },
   {
    "id": "vina-casa-del-bosque",
@@ -5617,7 +6918,8 @@
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/IBmJ6XuHgSrFgSGbe0cnN/b2c2582773033f39bb2c3796cd2735fa/Cards_Noviembre_Logo_Web_Casas_del_Bosque.webp",
    "regiones": [
     "Región Metropolitana de Santiago"
-   ]
+   ],
+   "locales": []
   },
   {
    "id": "el-bodegon-la-argentina-pizzeria",
@@ -5639,6 +6941,17 @@
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/11gkp2Qwkw8pKDM7n5pHud/a0d63d8fa8ee3909426a76b9297e4aa8/logo_el_bodegon_501x501.webp",
    "regiones": [
     "Región Metropolitana de Santiago"
+   ],
+   "locales": [
+    {
+     "n": "Mall Paseo Quilín",
+     "d": "Av. Américo Vespucio 3300",
+     "c": "Peñalolén",
+     "ll": [
+      -33.4875,
+      -70.5782
+     ]
+    }
    ]
   },
   {
@@ -5661,7 +6974,8 @@
    "hasta": "2027-10-31",
    "url": "https://www.bancofalabella.cl/descuentos/detalle/dias-d-6-dcto-total-de-tu-boleta",
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/6mqOwdSG5Plk57tRyLTg0r/83af17bc0cea71adb383b7a240bc008c/Cards_Tottus_Logo_Tottus.webp",
-   "regiones": []
+   "regiones": [],
+   "locales": []
   },
   {
    "id": "donut-2x1-fpuntos",
@@ -5682,7 +6996,8 @@
    "hasta": "2026-12-30",
    "url": "https://www.bancofalabella.cl/descuentos/detalle/donut-2x1-fpuntos",
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/YacKpH08tyTB5s7QvTt8d/61e6c70ea0fa0828c04dd85ac97908b7/Logos_Cards_Sitio_Beneficios_Dunkin.png",
-   "regiones": []
+   "regiones": [],
+   "locales": []
   },
   {
    "id": "5000-fasa-fpuntos",
@@ -5702,7 +7017,8 @@
    "hasta": "2026-12-30",
    "url": "https://www.bancofalabella.cl/descuentos/detalle/5000-fasa-fpuntos",
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/3O17B0kLTiq9LPa0CgI1cK/75ea41de0ff8ebffca18068e42a89070/Logos_Cards_Sitio_Beneficios_FASA.png",
-   "regiones": []
+   "regiones": [],
+   "locales": []
   },
   {
    "id": "donut-2x1-iced-latte-fpuntos",
@@ -5723,7 +7039,8 @@
    "hasta": "2026-12-30",
    "url": "https://www.bancofalabella.cl/descuentos/detalle/donut-2x1-iced-latte-fpuntos",
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/YacKpH08tyTB5s7QvTt8d/61e6c70ea0fa0828c04dd85ac97908b7/Logos_Cards_Sitio_Beneficios_Dunkin.png",
-   "regiones": []
+   "regiones": [],
+   "locales": []
   },
   {
    "id": "30-xclusive-fpuntos",
@@ -5743,7 +7060,8 @@
    "hasta": "2026-12-30",
    "url": "https://www.bancofalabella.cl/descuentos/detalle/30-xclusive-fpuntos",
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/1Wl1KcAGshEAVMZ8G9A16q/096fa2f4cb30341ac7e3cd71ffdb94e2/logo_xclusive.png",
-   "regiones": []
+   "regiones": [],
+   "locales": []
   },
   {
    "id": "40-cinemark-fpuntos",
@@ -5763,7 +7081,8 @@
    "hasta": "2026-12-30",
    "url": "https://www.bancofalabella.cl/descuentos/detalle/40-cinemark-fpuntos",
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/1fnsKZFQQKxaDYX2yxGkZj/7551f5c4e45b6759ed3a6929fd13be1a/Logos_Logo_Cinemark.webp",
-   "regiones": []
+   "regiones": [],
+   "locales": []
   },
   {
    "id": "majestic",
@@ -5788,6 +7107,13 @@
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/3Qwb45XtpZYvIpTCIaWvKb/48936d63079632c97239032336cae120/Logo_majestic.png",
    "regiones": [
     "Región Metropolitana de Santiago"
+   ],
+   "locales": [
+    {
+     "d": "Av. Kennedy 5600",
+     "c": "Vitacura",
+     "n": "Majestic"
+    }
    ]
   },
   {
@@ -5812,7 +7138,8 @@
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/2J5qfSQarZ8g54nqNXQPP5/8e19852c91f0a3d51f8626c98b3ef2e1/Al_Pesto_LOGO_Al_Pesto.webp",
    "regiones": [
     "Región Metropolitana de Santiago"
-   ]
+   ],
+   "locales": []
   },
   {
    "id": "estacion-tropera",
@@ -5836,6 +7163,13 @@
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/5gKFgONIoxIKOi8eetK3Hw/cb6065d3bcb5509105ddd67795385537/Estacioâ__Ã_n_Tropera_LOGO_Estacioâ__Ã_n_Tropera.webp",
    "regiones": [
     "Región Metropolitana de Santiago"
+   ],
+   "locales": [
+    {
+     "d": "Av. Vitacura 3285",
+     "c": "Vitacura",
+     "n": "Estación Tropera"
+    }
    ]
   },
   {
@@ -5860,6 +7194,18 @@
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/2dfY9N26GX2GEz2ltfQurO/1a9746b5a2a323609b71e060e9689b22/Cards_Holy_Moly_LOGO_WEB.webp",
    "regiones": [
     "Región Metropolitana de Santiago"
+   ],
+   "locales": [
+    {
+     "d": "Merced 318",
+     "c": "Santiago",
+     "n": "Holy Moly"
+    },
+    {
+     "d": "Avenida Hernando de Aguirre 129",
+     "c": "Providencia",
+     "n": "Holy Moly"
+    }
    ]
   },
   {
@@ -5884,7 +7230,8 @@
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/dzH5kPyQ0ivOweBmbFJa2/5906a324a6931ba0cd2ebcda2a16bf93/Cards_Febrero_LOGO_Ruta_41.webp",
    "regiones": [
     "Región Metropolitana de Santiago"
-   ]
+   ],
+   "locales": []
   },
   {
    "id": "gc-fpuntos",
@@ -5904,7 +7251,8 @@
    "hasta": "2026-12-30",
    "url": "https://www.bancofalabella.cl/descuentos/detalle/gc-fpuntos",
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/5gmVKIMjeztQYJAesRGjRK/f4c570183503635eb1faccf04e09ac0a/logo_fpuntos.png",
-   "regiones": []
+   "regiones": [],
+   "locales": []
   },
   {
    "id": "eliglu",
@@ -5929,7 +7277,8 @@
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/31nfL7lSbgzUVrTpvVaVOU/5fe78cc1ef2f944dfbc2b5d092a13ce6/Cards_Eliglu_y_Miela_Logo_Web_Eliglu.webp",
    "regiones": [
     "Región Metropolitana de Santiago"
-   ]
+   ],
+   "locales": []
   },
   {
    "id": "miela",
@@ -5954,7 +7303,8 @@
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/698VBDyhqhqxR4MTp7bQ0S/ecd73fcdff947b8ee20f41a804423da8/Cards_Eliglu_y_Miela_Logo_Web_Miela.webp",
    "regiones": [
     "Región Metropolitana de Santiago"
-   ]
+   ],
+   "locales": []
   },
   {
    "id": "taberna-nose-puerto-varas",
@@ -5978,7 +7328,8 @@
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/4NVLGs7XeTJ5ig3WFyJNsZ/68bd12b2755d098b242896233e5ef678/Taberna_nose_LOGO_CASA_TABERNA_NOSEâ__Ã_.webp",
    "regiones": [
     "Región de Los Lagos"
-   ]
+   ],
+   "locales": []
   },
   {
    "id": "arena-maipu",
@@ -6002,7 +7353,8 @@
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/1vbGSi3W3Mt75OnXUP98ZC/ce572be848f764adc41b116a8a55693f/__arena_maipu-logo-web.webp",
    "regiones": [
     "Región Metropolitana de Santiago"
-   ]
+   ],
+   "locales": []
   },
   {
    "id": "padel-club-puerto-montt",
@@ -6026,7 +7378,8 @@
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/ALf9PWe8pMgexD93kYkby/90ec22493d7f807c84253bf4aa720fdf/__padel_club_pto_montt-logo-web.webp",
    "regiones": [
     "Región de Los Lagos"
-   ]
+   ],
+   "locales": []
   },
   {
    "id": "tenis-puerto-varas",
@@ -6050,7 +7403,8 @@
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/3X8SlsVWxI4bz47UgWU2sO/36fcc9f5dd0beb541c1e615dc82c2c79/__Tenis_Puerto_Varas-logo-web.webp",
    "regiones": [
     "Región de Los Lagos"
-   ]
+   ],
+   "locales": []
   },
   {
    "id": "arena-sport-iquique",
@@ -6074,7 +7428,8 @@
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/7sg3lzdeGFgssnGp7MxPz4/757a0e20415389862a2c20bc84d31173/__Arena_Sport_Iquique-logo-web.webp",
    "regiones": [
     "Región de Tarapacá"
-   ]
+   ],
+   "locales": []
   },
   {
    "id": "club-deportivo-uss",
@@ -6098,7 +7453,8 @@
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/77PwUeysNQMLx417K78Fld/5ee0f735a856a7f20ae8ff0e41f9ba06/Cards_Octubre_LOGO_Club_USS.webp",
    "regiones": [
     "Región Metropolitana de Santiago"
-   ]
+   ],
+   "locales": []
   },
   {
    "id": "centro-deportivo-austral",
@@ -6122,7 +7478,8 @@
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/3iWc2TNKFfru07mSySpyPw/73bbe9a5a58da523438fd9cda413c6eb/__centro_deportivo_austral-logo-web.webp",
    "regiones": [
     "Región de Los Lagos"
-   ]
+   ],
+   "locales": []
   },
   {
    "id": "club-el-semillero",
@@ -6146,7 +7503,8 @@
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/5VOfdvf05qj9MnL7lyWp6X/0fec6a67f24f2dc49e1c0c92b2ac3b94/__el_semillero-logo-web.webp",
    "regiones": [
     "Región de O'Higgins"
-   ]
+   ],
+   "locales": []
   },
   {
    "id": "club-de-padel-huayquique-iquique",
@@ -6170,7 +7528,8 @@
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/6sK1P6UEo5UIHbOVROrUsQ/56add618e9bff1b3aa8a588ac3c629cb/__Club_de_Padel_Huayquique-logo-web.webp",
    "regiones": [
     "Región de Tarapacá"
-   ]
+   ],
+   "locales": []
   },
   {
    "id": "match-padel-l-a",
@@ -6194,7 +7553,8 @@
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/7Cc52oKT421N2fRdlmwNdX/524cf8fcb6d162dec45c9f63fcce05c2/__match_padel_LA-logo-web.webp",
    "regiones": [
     "Región de Biobío"
-   ]
+   ],
+   "locales": []
   },
   {
    "id": "club-de-tenis-concon",
@@ -6218,7 +7578,8 @@
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/6LbN8sWc1OnDWT7DGhwwdC/c359da611862c249f39c7115260b2fee/__club_de_tenis_concon-logo-web.webp",
    "regiones": [
     "Región de Valparaíso"
-   ]
+   ],
+   "locales": []
   },
   {
    "id": "patagonia-padel-portal",
@@ -6242,7 +7603,8 @@
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/1mUgIsBd3w8FDQi95llq1v/0a96d0e2b9bcf725b435f4b9deb22f9b/__Patagonia_Padel_Portal-logo-web.webp",
    "regiones": [
     "Región de La Araucanía"
-   ]
+   ],
+   "locales": []
   },
   {
    "id": "club-de-padel-recrear",
@@ -6266,7 +7628,8 @@
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/5LFsTmgGkD78AUXy7M21nf/897d28dd0d6f6d02b522ce8e67a5e8c5/__club_recrear-logo-web.webp",
    "regiones": [
     "Región Metropolitana de Santiago"
-   ]
+   ],
+   "locales": []
   },
   {
    "id": "campo-deportivo-recrear",
@@ -6290,7 +7653,8 @@
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/5LFsTmgGkD78AUXy7M21nf/897d28dd0d6f6d02b522ce8e67a5e8c5/__club_recrear-logo-web.webp",
    "regiones": [
     "Región Metropolitana de Santiago"
-   ]
+   ],
+   "locales": []
   },
   {
    "id": "premier-league-chicureo",
@@ -6314,7 +7678,8 @@
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/Wz2SdinUdcvbfIRbCjPMr/1f362e8bc5cd62f9b6e6dcbea5f31cfc/__premier_league_chicureo-logo-web.webp",
    "regiones": [
     "Región Metropolitana de Santiago"
-   ]
+   ],
+   "locales": []
   },
   {
    "id": "experiencia-futbol",
@@ -6339,6 +7704,17 @@
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/7GBSDeWt2JzX6dRkpSjoFB/2685868b456d56d9a3ad59e066e99673/__experencia_futbol-logo-web.webp",
    "regiones": [
     "Región Metropolitana de Santiago"
+   ],
+   "locales": [
+    {
+     "n": "Mallplaza Oeste",
+     "d": "Av. Américo Vespucio 1501",
+     "c": "Cerrillos",
+     "ll": [
+      -33.5178,
+      -70.7173
+     ]
+    }
    ]
   },
   {
@@ -6364,6 +7740,17 @@
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/54OlUQuc0PsmD4Kb2z85B7/29570b189e46d1f0e2a1c190d2f5fdbe/__experencia_king-logo-web.webp",
    "regiones": [
     "Región Metropolitana de Santiago"
+   ],
+   "locales": [
+    {
+     "n": "Mallplaza Oeste",
+     "d": "Av. Américo Vespucio 1501",
+     "c": "Cerrillos",
+     "ll": [
+      -33.5178,
+      -70.7173
+     ]
+    }
    ]
   },
   {
@@ -6388,6 +7775,17 @@
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/2Q0ISDdhUiGVNVcau8FncE/f774abf147d70cbe3ab23d0125e5aaed/__Bocamar-logo-web.webp",
    "regiones": [
     "Región Metropolitana de Santiago"
+   ],
+   "locales": [
+    {
+     "n": "BordeRío",
+     "d": "Costanera Sur Escrivá de Balaguer 6400",
+     "c": "Vitacura",
+     "ll": [
+      -33.3819,
+      -70.5808
+     ]
+    }
    ]
   },
   {
@@ -6413,7 +7811,8 @@
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/5yJSqtDF6uzfr7aOAI6ium/0b78cb9ebb5cff5ceb0aafc187114a4f/__urban_pizza-logo-web.webp",
    "regiones": [
     "Región Metropolitana de Santiago"
-   ]
+   ],
+   "locales": []
   },
   {
    "id": "tera",
@@ -6438,6 +7837,13 @@
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/63ImxrGHLchwxCWDPrsQ8v/67687b0140d5a6d06635d6863b77dabd/__tera-logo-web.webp",
    "regiones": [
     "Región Metropolitana de Santiago"
+   ],
+   "locales": [
+    {
+     "d": "Av. Los Leones 229",
+     "c": "Providencia",
+     "n": "Tera"
+    }
    ]
   },
   {
@@ -6458,7 +7864,8 @@
    "hasta": "2026-12-24",
    "url": "https://www.bancofalabella.cl/descuentos/detalle/falabella-regalables-fpuntos",
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/1jN0IYzJZEHbj3PmtxjriL/92088145a4df6a1dd9df3e77e7e8f419/ultra_rebajado.webp",
-   "regiones": []
+   "regiones": [],
+   "locales": []
   },
   {
    "id": "falabella-csi-segmentada-test",
@@ -6480,7 +7887,8 @@
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/5P1n5ucml9mZ7B3htSh0Sr/bfa82a7b70d2b16d9102107791ea5796/Logos_Cards_Sitio_Beneficios_Falabella.com.png",
    "regiones": [
     "Región de Los Lagos"
-   ]
+   ],
+   "locales": []
   }
  ]
 }

@@ -23,6 +23,10 @@
 -35.4292,
 -71.63984
 ],
+"1 sur 1537 local fc-2|talca": [
+-35.42734,
+-71.65481
+],
 "1 sur 1537|talca": [
 -35.42734,
 -71.65481
@@ -52,6 +56,7 @@
 -71.54574
 ],
 "14 nte. 821 av. libertad 1348|vina del mar": null,
+"15 de mayo st 1 colina|chicureo": null,
 "15 norte 871|vina del mar": [
 -33.00894,
 -71.54295
@@ -68,6 +73,7 @@
 -35.42512,
 -71.59543
 ],
+"2 nte. 3815|talca": null,
 "2 sur 2015|talca": [
 -35.42947,
 -71.65101
@@ -91,6 +97,10 @@
 "21 de mayo 4436|penaflor": [
 -33.60632,
 -70.89446
+],
+"21 de mayo 450|arica": [
+-18.48164,
+-70.31555
 ],
 "21 de mayo n447|coyhaique": [
 -45.5716,
@@ -124,6 +134,10 @@
 "8 norte 313|vina del mar": [
 -33.01621,
 -71.54413
+],
+"8 norte 404|vina del mar": [
+-33.01502,
+-71.55353
 ],
 "@clubdepadel.laflorida|region metropolitana": null,
 "a. libertad 1348|vina del mar": [
@@ -253,11 +267,19 @@
 -33.60609,
 -70.89631
 ],
+"alcaldesa balbina vera 3561|nunoa": [
+-33.45378,
+-70.59363
+],
 "alcantara 295|las condes": [
 -33.42843,
 -70.58402
 ],
 "aldunate 1459|ovalle": null,
+"alferez real 1485|providencia": [
+-33.43813,
+-70.61427
+],
 "almagro 596|los angeles": [
 -37.46567,
 -72.34947
@@ -279,6 +301,10 @@
 -33.45177,
 -70.66412
 ],
+"alonso de cordova 2337|vitacura": [
+-33.40204,
+-70.59367
+],
 "alonso de cordova 2373|vitacura": [
 -33.40052,
 -70.59968
@@ -299,6 +325,10 @@
 -33.40311,
 -70.58853
 ],
+"alonso de cordova 4294|vitacura": [
+-33.40327,
+-70.58806
+],
 "alonso de cordova 4355|vitacura": [
 -33.40415,
 -70.58769
@@ -310,6 +340,10 @@
 "alonso de ercilla 2192|calama": [
 -22.45159,
 -68.95167
+],
+"alonso garcia de ramon 215|concepcion": [
+-36.79093,
+-73.05803
 ],
 "alto las condes local 3236|las condes": [
 -33.3898,
@@ -326,6 +360,10 @@
 "altos del parque sur 5800 local 201|penalolen": [
 -33.49913,
 -70.55542
+],
+"alvarez 1106|vina del mar": [
+-33.02443,
+-71.56441
 ],
 "alvarez 314|vina del mar": [
 -33.02443,
@@ -356,6 +394,10 @@
 -70.58145
 ],
 "americo vespucios 1501 local 222|cerrillos": null,
+"amunategui 1022|santiago": [
+-33.4324,
+-70.65758
+],
 "amunategui 489|la serena": [
 -29.9101,
 -71.25117
@@ -373,6 +415,10 @@
 -70.63048
 ],
 "andres bello 2447 local 5128|providencia": [
+-33.41744,
+-70.60615
+],
+"andres bello 2447, local 5548|providencia": [
 -33.41744,
 -70.60615
 ],
@@ -419,6 +465,10 @@
 "antonio varas 364|region metropolitana": [
 -33.59744,
 -70.69161
+],
+"antonio varas 443|providencia": [
+-33.43165,
+-70.61627
 ],
 "antonio varas 445|providencia": [
 -33.44306,
@@ -530,6 +580,10 @@
 -29.90209,
 -71.24728
 ],
+"arturo prat 699|la serena": [
+-29.90212,
+-71.24717
+],
 "arturo prat 701|taltal": [
 -25.40848,
 -70.48794
@@ -610,6 +664,10 @@
 -35.44942,
 -71.63897
 ],
+"av colin 665 local 1062|talca": [
+-35.44526,
+-71.68786
+],
 "av colin 665 local 1063|talca": [
 -35.44526,
 -71.68786
@@ -645,6 +703,10 @@
 -70.60439
 ],
 "av guido beck de ramberga 1930|temuco padre las casas": null,
+"av guillermo ulriksen 2845|la serena": [
+-29.94528,
+-71.24128
+],
 "av la dehesa 1445|santiago": [
 -33.35789,
 -70.51561
@@ -666,6 +728,14 @@
 -33.39373,
 -70.54477
 ],
+"av las perdices 2990|penalolen": [
+-33.49149,
+-70.53988
+],
+"av libertador bernardo ohiggins 291|santiago": [
+-33.43989,
+-70.6406
+],
 "av libertador bernardo ohiggins 3470|estacion central": [
 -33.45296,
 -70.68221
@@ -674,7 +744,12 @@
 -33.51301,
 -70.61246
 ],
+"av padre hurtado sur 785, l:3032|las condes": null,
 "av pedro de vladivia 291|providencia": null,
+"av presidente kennedy 5413|las condes": [
+-33.40191,
+-70.57613
+],
 "av presidente kennedy 5413|local 83": null,
 "av presidente kennedy 5413|vitacura": [
 -33.40232,
@@ -688,6 +763,7 @@
 -33.81432,
 -70.74015
 ],
+"av pte eduardo frei m. 9709 y 9719|quilicura": null,
 "av radial aeropuerto 14.080|pudahuel": [
 -33.42219,
 -70.78863
@@ -712,6 +788,10 @@
 -33.41121,
 -70.60262
 ],
+"av vitacura 3875|vitacura": [
+-33.40066,
+-70.59236
+],
 "av vitacura 8133|vitacura": [
 -33.38563,
 -70.55565
@@ -724,16 +804,28 @@
 -33.02041,
 -71.55535
 ],
+"av. 2 ote. 1254|talca": [
+-35.48367,
+-71.54694
+],
 "av. 21 de mayo 311 lc 14 y 16|quillota": null,
 "av. 21 de mayo 439|arica": [
 -18.48289,
 -70.31418
+],
+"av. alberto einstein 287-290|rancagua": [
+-34.18436,
+-70.72668
 ],
 "av. alberto solari 1400 local 105-113|la serena": [
 -29.91267,
 -71.25821
 ],
 "av. alberto solari 1400 local b-209|la serena": [
+-29.91267,
+-71.25821
+],
+"av. alberto solari 1400 local fc: 225- 229- 233-237-241|la serena": [
 -29.91267,
 -71.25821
 ],
@@ -746,6 +838,14 @@
 -71.25821
 ],
 "av. alberto solari n1400|la serena": null,
+"av. alcalde fernando castillo velasco 8751|la reina": [
+-33.45204,
+-70.54041
+],
+"av. alcaldesa balbina vera 3561|nunoa": [
+-33.45378,
+-70.59363
+],
 "av. alemania 0671 l1034|temuco": [
 -38.73399,
 -72.61121
@@ -757,6 +857,10 @@
 "av. alemania 0671, local 2066|temuco": [
 -38.73399,
 -72.61121
+],
+"av. alemania 0671, local 3510|temuco": [
+-38.73346,
+-72.61097
 ],
 "av. alemania 0671|temuco": [
 -38.73346,
@@ -804,6 +908,11 @@
 -70.75701
 ],
 "av. americo vespucio 1501 - loc. d 133 y d137|cerrillos": null,
+"av. americo vespucio 1501 l.c-265|cerrillos": null,
+"av. americo vespucio 1501 local b 302-306|cerrillos": [
+-33.51511,
+-70.71839
+],
 "av. americo vespucio 1501 local b-203, cerrillos|cerrillos": [
 -33.51511,
 -70.71839
@@ -816,6 +925,10 @@
 "av. americo vespucio 1501|santiago": [
 -33.51731,
 -70.71743
+],
+"av. americo vespucio 1737 local 1001|huechuraba": [
+-33.36584,
+-70.67986
 ],
 "av. americo vespucio 1737 local 3|huechuraba": [
 -33.36581,
@@ -846,6 +959,10 @@
 -33.48752,
 -70.5778
 ],
+"av. americo vespucio 33|la cisterna": [
+-33.53841,
+-70.66362
+],
 "av. americo vespucio 399 local 8|maipu": [
 -33.48228,
 -70.75168
@@ -866,6 +983,10 @@
 "av. americo vespucio 6325 local 7|la florida": [
 -33.51132,
 -70.59162
+],
+"av. americo vespucio 642|maipu": [
+-33.46532,
+-70.76254
 ],
 "av. americo vespucio 981|santiago": [
 -33.37591,
@@ -922,6 +1043,10 @@
 -33.41753,
 -70.60596
 ],
+"av. andres bello 2465 local 1173 piso - 1|providencia": [
+-33.43492,
+-70.63048
+],
 "av. andres bello 2465 local 6120 piso 1|providencia": [
 -33.43186,
 -70.62586
@@ -950,6 +1075,10 @@
 -23.69537,
 -70.41583
 ],
+"av. anibal leon bustos 0280 local 15|linares": [
+-35.84301,
+-71.60618
+],
 "av. anibal leon bustos n 280|linares": [
 -35.84352,
 -71.60692
@@ -974,6 +1103,18 @@
 -33.41416,
 -70.58546
 ],
+"av. apoquindo 5701|las condes": [
+-33.40999,
+-70.57013
+],
+"av. apoquindo 5817|las condes": [
+-33.41464,
+-70.58626
+],
+"av. apoquindo 6087, local 4|las condes": [
+-33.40885,
+-70.56683
+],
 "av. apoquindo 6554|las condes": [
 -33.40741,
 -70.55938
@@ -982,6 +1123,7 @@
 -33.41019,
 -70.56851
 ],
+"av. arauco 561 local 365|valdivia": null,
 "av. argentina 540, valparaiso|valparaiso": [
 -33.04901,
 -71.6043
@@ -1006,6 +1148,10 @@
 -23.64693,
 -70.40315
 ],
+"av. balmaceda 2885 local 212|la serena": [
+-29.92569,
+-71.25957
+],
 "av. balmaceda 3242 - local c 122|calama": [
 -22.44836,
 -68.92167
@@ -1022,9 +1168,17 @@
 -22.44836,
 -68.92167
 ],
+"av. balmaceda 3242, local fc-217/fc-221|calama": [
+-22.44836,
+-68.92167
+],
 "av. balmaceda 3242|calama": [
 -22.44836,
 -68.92167
+],
+"av. balmaceda 3290|la serena": [
+-29.91843,
+-71.25403
 ],
 "av. balmaceda n 2355|antofagasta": null,
 "av. balmaceda n 3242|calama": [
@@ -1047,7 +1201,12 @@
 "av. barros luco 1391-1399 local 2|san antonio": null,
 "av. bdo o higgins nro 201|curico": null,
 "av. bdo o`higgins 4099,a local a|estacion central": null,
+"av. bdo.ohiggins 3156 local 25-26-27-28|estacion central": null,
 "av. benidor (ex 15 norte) 961 local 102|vina del mar": null,
+"av. benidorm 961 local 226|vina del mar": [
+-33.00679,
+-71.54539
+],
 "av. benidorm 961 local 232-233|vina del mar": [
 -33.00679,
 -71.54539
@@ -1063,6 +1222,10 @@
 "av. bernardo ohiggins 1449 local 1505|santiago": [
 -33.34573,
 -70.72866
+],
+"av. bernardo ohiggins 1581|quilicura": [
+-33.33993,
+-70.72856
 ],
 "av. bernardo ohiggins 201|curico": [
 -34.99166,
@@ -1124,6 +1287,7 @@
 -33.04432,
 -71.60644
 ],
+"av. bulnes 02235, km 3,5 norte|punta arenas": null,
 "av. bulnes km. 3,5 norte, local 403|punta arenas": [
 -53.13345,
 -70.87697
@@ -1132,6 +1296,10 @@
 "av. camilo henriquez 3692 - local a-159|puente alto": [
 -33.57029,
 -70.55734
+],
+"av. camilo henriquez 3692 local bh 126-128-132|puente alto": [
+-33.5699,
+-70.55709
 ],
 "av. camilo henriquez 3692 mp 2040|puente alto": null,
 "av. camilo henriquez 3692, local c-273/c-277|puente alto": [
@@ -1149,6 +1317,10 @@
 "av. camino el alba 11969 local 301|los dominicos": null,
 "av. camino henriquez 3296 local a-204|puente alto": null,
 "av. camino henriquez 3594 local a|puente alto": null,
+"av. camino san jose de maipo 06355 local c-11|puente alto": [
+-33.59825,
+-70.51851
+],
 "av. carlos condell 1687 local c4|quillota": [
 -32.68785,
 -71.21932
@@ -1199,6 +1371,10 @@
 -70.67755
 ],
 "av. cinco de abril n33, local 1918|maipu": null,
+"av. circunvalacion oriente 1055 local 242|talca": [
+-35.43212,
+-71.63064
+],
 "av. circunvalacion oriente 1055|talca": [
 -35.43212,
 -71.63064
@@ -1211,6 +1387,7 @@
 -35.42466,
 -71.67574
 ],
+"av. circunvalacion ote|talca": null,
 "av. colin 635|talca": [
 -35.44818,
 -71.68984
@@ -1227,6 +1404,11 @@
 -33.44014,
 -70.6686
 ],
+"av. con-con renaca 3850 local 1028|concon": null,
+"av. concha y toro 1040|puente alto": [
+-33.6023,
+-70.57752
+],
 "av. concha y toro 118|puente alto": [
 -33.61096,
 -70.5757
@@ -1234,6 +1416,10 @@
 "av. concha y toro 3909|puente alto": [
 -33.57104,
 -70.58316
+],
+"av. concha y toro 494|puente alto": [
+-33.60736,
+-70.57656
 ],
 "av. concha y toro n 1149|puente alto": [
 -33.60014,
@@ -1254,6 +1440,10 @@
 "av. cuarto centenario 996|las condes": [
 -33.41716,
 -70.55346
+],
+"av. de los poetas 249|temuco": [
+-38.74794,
+-72.59047
 ],
 "av. del libertador bernardo ohiggins 3470, local a-126|estacion central": [
 -33.45032,
@@ -1287,7 +1477,15 @@
 ],
 "av. ecuardor 499|chillan": null,
 "av. eduardo frei m.01110 local 177|punta arenas": null,
+"av. eduardo frei montalva 01110|punta arenas": [
+-53.13119,
+-70.90784
+],
 "av. eduardo frei montalva 1110 local fc 04|punta arenas": [
+-53.13059,
+-70.90928
+],
+"av. eduardo frei montalva 1110 local fc 05|punta arenas": [
 -53.13059,
 -70.90928
 ],
@@ -1326,6 +1524,10 @@
 "av. espana 01405|punta arenas": [
 -53.13876,
 -70.88987
+],
+"av. espana 1210|curico": [
+-34.9856,
+-71.22602
 ],
 "av. espana 215|curico": [
 -34.9856,
@@ -1377,7 +1579,12 @@
 -70.60053
 ],
 "av. gaston hamel nieto 527, l.u.c 125 1piso, local 4, renaca bajo|vina del mar": null,
+"av. gral. oscar bonilla 5900|lo prado": [
+-33.45735,
+-70.71555
+],
 "av. hacienda sta maria 149 loc 1 y 2|temuco": null,
+"av. heroes de la concepcion 2555, l: fc-2032|iquique": null,
 "av. heroes de la concepcion 2555|iquique": [
 -20.24053,
 -70.14476
@@ -1390,10 +1597,19 @@
 -29.91643,
 -71.2447
 ],
+"av. independencia 3351|conchali": [
+-33.39973,
+-70.6673
+],
 "av. independencia 565 local tm-147|independencia": [
 -33.42421,
 -70.6538
 ],
+"av. independencia 565 piso 3 local tm 338-a|independencia": [
+-33.42421,
+-70.6538
+],
+"av. independencia 565, l: fc10a|independencia": null,
 "av. independencia 565|independencia": [
 -33.42421,
 -70.6538
@@ -1406,7 +1622,12 @@
 -33.42421,
 -70.6538
 ],
+"av. ines de suarez 1250|temuco": [
+-38.73795,
+-72.6344
+],
 "av. irarrazabal 2087|nunoa": null,
+"av. irarrazabal 2928 local l/8|nunoa": null,
 "av. irarrazabal n5674|nunoa": null,
 "av. irarrazaval 200|nunoa": [
 -33.45205,
@@ -1419,6 +1640,10 @@
 "av. irarrazaval n2810|nunoa": [
 -33.45356,
 -70.62238
+],
+"av. italia 805|providencia": [
+-33.44221,
+-70.62646
 ],
 "av. italia 830|providencia": [
 -33.44202,
@@ -1475,6 +1700,10 @@
 -33.3567,
 -70.53978
 ],
+"av. jose alcalde delano 10545 local 128|lo barnechea": [
+-33.35351,
+-70.52388
+],
 "av. jose alessandri 3177|talcahuano": null,
 "av. jose francisco vergara 409|quilicura": [
 -33.36906,
@@ -1504,6 +1733,11 @@
 -33.51258,
 -70.65592
 ],
+"av. jose pedro alessandri 1132 local 2005|nunoa": [
+-33.46987,
+-70.59864
+],
+"av. jose pedro alessandri 1132, l: 4529|nunoa": null,
 "av. jose pedro alessandri 1166, l: 4517|nunoa": null,
 "av. jose pedro alessandri 1166, local 3036|nunoa 7800002": [
 -33.4653,
@@ -1516,6 +1750,10 @@
 "av. jose pedro alessandri 1166|santiago": [
 -33.4653,
 -70.59727
+],
+"av. jose tomas urmeneta 612|limache": [
+-32.98861,
+-71.26913
 ],
 "av. juan bosco 2084, local 4|concepcion": [
 -36.81779,
@@ -1533,6 +1771,10 @@
 -33.40191,
 -70.57613
 ],
+"av. kennedy 5413 local 609|las condes": [
+-33.40232,
+-70.57729
+],
 "av. kennedy 5413|las condes": [
 -33.40232,
 -70.57729
@@ -1546,6 +1788,10 @@
 -70.57692
 ],
 "av. kennedy 5600 esquina luis carrera|vitacura": null,
+"av. kennedy 5600|vitacura": [
+-33.39912,
+-70.57579
+],
 "av. kennedy 5601 local 1-15|las condes": [
 -33.4012,
 -70.57538
@@ -1553,6 +1799,10 @@
 "av. kennedy 7100|vitacura": [
 -33.38769,
 -70.54295
+],
+"av. kennedy 9001 local 1116|las condes": [
+-33.39018,
+-70.54563
 ],
 "av. kennedy 9001|las condes": [
 -33.39018,
@@ -1618,9 +1868,17 @@
 -33.54596,
 -70.56859
 ],
+"av. la florida|la florida": [
+-33.53057,
+-70.57553
+],
 "av. la plaza 2500|las condes": [
 -33.39786,
 -70.50641
+],
+"av. larrain 5862 local s-1042|nunoa": [
+-33.45343,
+-70.57078
 ],
 "av. larrain 5862|la reina": [
 -33.45196,
@@ -1670,8 +1928,14 @@
 "av. lib. bernardo ohiggins n1665|santiago": null,
 "av. lib. bernardo ohiggins n985|santiago": null,
 "av. lib.bdo ohiggins 3470 local az 103|estacion central": null,
+"av. lib.bernardo ohiggins 3470 local c102-104|estacion central": null,
 "av. lib.bernardo ohiggins 644 local 4|santiago": null,
 "av. lib.bernardo ohiggins 701, local fc 3220|san fernando": null,
+"av. lib.ohiggins 3750|estacion central": null,
+"av. libertad 1323|vina del mar": [
+-33.01817,
+-71.55055
+],
 "av. libertad 1348 - loc. 073|vina del mar": null,
 "av. libertad 1348 local 234|vina del mar": [
 -33.00884,
@@ -1682,6 +1946,10 @@
 -71.5473
 ],
 "av. libertad 1348, local 141|vina del mar": [
+-33.00884,
+-71.5473
+],
+"av. libertad 1348, local 5|vina del mar": [
 -33.00884,
 -71.5473
 ],
@@ -1701,7 +1969,12 @@
 -33.02251,
 -71.55154
 ],
+"av. libertador bernardo ohiggins 3170|santiago": [
+-33.45132,
+-70.67967
+],
 "av. libertador bernardo ohiggins 3322-3350 mall arauco estacion, local 0117|estacion central": null,
+"av. libertador bernardo ohiggins 3470 az 109-113-115a|estacion central": null,
 "av. libertador bernardo ohiggins 3470|estacion central": [
 -33.45296,
 -70.68221
@@ -1713,6 +1986,10 @@
 "av. libertador bernardo ohiggins 711|santiago": [
 -33.44263,
 -70.64649
+],
+"av. libertador bernardo ohiggins 740|santiago": [
+-33.44321,
+-70.64678
 ],
 "av. libertador bernardo ohiggins n 3250|estacion central": [
 -33.45267,
@@ -1735,9 +2012,17 @@
 -36.82968,
 -73.06333
 ],
+"av. los carrera 754 local 310|quilpue": [
+-33.04882,
+-71.44281
+],
 "av. los carrera 754|quilpue": [
 -33.04882,
 -71.44281
+],
+"av. los carrera poniente 301, local fc-208|concepcion": [
+-36.82946,
+-73.06243
 ],
 "av. los carrera poniente 301|concepcion": [
 -36.82968,
@@ -1752,9 +2037,21 @@
 -33.42105,
 -70.6052
 ],
+"av. los leones 229|providencia": [
+-33.42194,
+-70.60534
+],
 "av. los pablos 2050|temuco": [
 -38.74471,
 -72.64149
+],
+"av. los pajaritos 1790|maipu": [
+-33.5112,
+-70.75788
+],
+"av. los pajaritos 2018|maipu": [
+-33.50888,
+-70.75765
 ],
 "av. los pajaritos n1960|maipu": [
 -33.50912,
@@ -1780,6 +2077,10 @@
 -33.48253,
 -70.59955
 ],
+"av. maipu 0110 local 1029-1033|copiapo": [
+-27.36981,
+-70.33859
+],
 "av. manquehue norte 1931|vitacura": [
 -33.39588,
 -70.57172
@@ -1796,6 +2097,10 @@
 -34.99129,
 -71.23309
 ],
+"av. manso de velasco 638|curico": [
+-34.96511,
+-71.23378
+],
 "av. manuel montt 2222|nunoa": [
 -33.44806,
 -70.61323
@@ -1803,6 +2108,10 @@
 "av. manuel montt 2328 local 1|coronel": [
 -37.03137,
 -73.1451
+],
+"av. manuel montt 727|providencia": [
+-33.43478,
+-70.61682
 ],
 "av. manuel rodriguez 921|chiguayante": [
 -36.95991,
@@ -1816,9 +2125,17 @@
 -36.84269,
 -73.09326
 ],
+"av. miguel ramirez 715|rancagua": [
+-34.17371,
+-70.71601
+],
 "av. monsenor ramon munita 1600 local 8 9 y 10|puerto montt": [
 -41.45435,
 -72.93486
+],
+"av. nueva alberto einstein 290 local 303|rancagua": [
+-34.17313,
+-70.71602
 ],
 "av. nueva alberto einstein 290, local 304|rancagua": [
 -34.17313,
@@ -1833,7 +2150,15 @@
 -33.39836,
 -70.59856
 ],
+"av. nueva costanera 3979|vitacura": [
+-33.39748,
+-70.59731
+],
 "av. nueva providencia 2155 - loc. 10-200-202|providencia": null,
+"av. nueva providencia 2155, local 15|providencia": [
+-33.42331,
+-70.60985
+],
 "av. ohiggins 1650|chillan": [
 -36.61152,
 -72.11057
@@ -1846,6 +2171,10 @@
 -34.99166,
 -71.24523
 ],
+"av. ohiggins 581|quilicura": [
+-33.36813,
+-70.73005
+],
 "av. ossa 235, oficina 405|la reina": [
 -33.45138,
 -70.57031
@@ -1853,6 +2182,14 @@
 "av. ossa 235|la reina": [
 -33.45138,
 -70.57031
+],
+"av. padre alberto hurtado 75|estacion central": [
+-33.46134,
+-70.68259
+],
+"av. padre hurtado 1376|vitacura": [
+-33.38961,
+-70.5485
 ],
 "av. padre hurtado 875|las condes": [
 -33.42951,
@@ -1878,6 +2215,14 @@
 "av. pajaritos 1790, local 3028|maipu": [
 -33.5112,
 -70.75788
+],
+"av. pajaritos 1790, local 3032|maipu": [
+-33.5112,
+-70.75788
+],
+"av. pajaritos 1948, local 5|maipu": [
+-33.50962,
+-70.7582
 ],
 "av. pajaritos 1948, local 7,piso 2|maipu": [
 -33.50945,
@@ -1922,6 +2267,7 @@
 -33.40252,
 -70.57836
 ],
+"av. pdte. kennedy 5413, parque arauco, foodcourt, piso 4, zona c|las condes": null,
 "av. pdte. kennedy 5413|las condes": [
 -33.40252,
 -70.57836
@@ -1967,6 +2313,10 @@
 -36.84612,
 -73.05158
 ],
+"av. pedro fontova 6651|huechuraba": [
+-33.3621,
+-70.66999
+],
 "av. pedro fontova 7789 local 13|huechuraba": [
 -33.37101,
 -70.67128
@@ -1996,6 +2346,10 @@
 "av. presidente frei montalva 01110 loc.182-184|punta arenas": [
 -53.12968,
 -70.90563
+],
+"av. presidente jorge alessandri 20040 local b-2083|san bernardo": [
+-33.63151,
+-70.71095
 ],
 "av. presidente jorge alessandri 3177|concepcion": null,
 "av. presidente kennedy 2702|rancagua": null,
@@ -2029,6 +2383,10 @@
 -70.62028
 ],
 "av. providencia 2098 l10-14|providencia": null,
+"av. providencia 2296|providencia": [
+-33.42048,
+-70.60844
+],
 "av. providencia n1333|providencia": [
 -33.42867,
 -70.61959
@@ -2052,6 +2410,10 @@
 -36.78948,
 -73.05986
 ],
+"av. ramon freire (ex av. pajaritos) 1790|maipu": [
+-33.5112,
+-70.75788
+],
 "av. ramon freire 2414 local 1044|quilpue": [
 -33.04567,
 -71.42199
@@ -2059,6 +2421,10 @@
 "av. ramon freire 2414 local 1116 quilpue|quilpue": [
 -33.04554,
 -71.42292
+],
+"av. ramon freire 7299|pudahuel": [
+-33.46949,
+-70.73419
 ],
 "av. ramon picarte 422, local l105a+105b|valdivia": [
 -39.81437,
@@ -2076,6 +2442,10 @@
 -39.81462,
 -73.24362
 ],
+"av. recoleta 2302|recoleta": [
+-33.40549,
+-70.64348
+],
 "av. recoleta 888 local 06|recoleta": [
 -33.42243,
 -70.64553
@@ -2092,6 +2462,10 @@
 -23.67822,
 -70.41291
 ],
+"av. republica n 20 local 1|santiago": [
+-33.44827,
+-70.66835
+],
 "av. retiro sur 139 local 5|quilpue": [
 -33.04342,
 -71.43748
@@ -2103,6 +2477,10 @@
 "av. san francisco de borja 122, local n p-2|estacion central": [
 -33.45598,
 -70.68061
+],
+"av. san ignacio 1624|padre hurtado": [
+-33.56144,
+-70.82802
 ],
 "av. san jose de la estrella 816|la florida": [
 -33.55287,
@@ -2133,6 +2511,10 @@
 -33.49521,
 -70.55861
 ],
+"av. santa maria 5870|vitacura": [
+-33.38006,
+-70.58554
+],
 "av. santa maria 7030 piso 2|vitacura": [
 -33.37652,
 -70.56732
@@ -2150,6 +2532,14 @@
 -70.62429
 ],
 "av. sotomayor 2171 o granaderos 1711|calama": null,
+"av. sta. isabel 209|santiago": [
+-33.4479,
+-70.63461
+],
+"av. tadeo haenke 1690|iquique": [
+-20.23801,
+-70.12793
+],
 "av. tobalaba 12175|penalolen": [
 -33.4872,
 -70.5593
@@ -2166,6 +2556,10 @@
 "av. valparaiso 1070 local 3048|vina del mar": [
 -33.02644,
 -71.54712
+],
+"av. valparaiso 468|vina del mar": [
+-33.02457,
+-71.55613
 ],
 "av. valparaiso 472|vina del mar": [
 -33.02565,
@@ -2187,6 +2581,10 @@
 -29.95177,
 -71.33658
 ],
+"av. vicente mendez 1340|chillan": [
+-36.59129,
+-72.08422
+],
 "av. vicente mendez 1545, local n 1081|chillan": [
 -36.58959,
 -72.07468
@@ -2196,6 +2594,10 @@
 -72.08704
 ],
 "av. vicu?a mackena n?6100|santiago": null,
+"av. vicuna mackenna 4927|san joaquin": [
+-33.50089,
+-70.6162
+],
 "av. vicuna mackenna 6.100 - local 1058|la florida": [
 -33.5229,
 -70.59869
@@ -2224,6 +2626,11 @@
 -33.5229,
 -70.59869
 ],
+"av. vicuna mackenna 7110 l.c-106 b|la florida": null,
+"av. vicuna mackenna 7110 local fc 205|la florida": [
+-33.55603,
+-70.58627
+],
 "av. vicuna mackenna 7110 mp1045|la florida": null,
 "av. vicuna mackenna 7110|la florida": [
 -33.5229,
@@ -2238,6 +2645,10 @@
 -33.51755,
 -70.59837
 ],
+"av. vicuna mackenna oriente 7434|la florida": [
+-33.51525,
+-70.60342
+],
 "av. vicuna mackenna oriente n7110|santiago": [
 -33.51625,
 -70.60258
@@ -2250,6 +2661,10 @@
 -33.52544,
 -70.59738
 ],
+"av. vicuna mackenna|la florida": [
+-33.52544,
+-70.59738
+],
 "av. vitacura 10.018|vitacura": [
 -33.38074,
 -70.54311
@@ -2258,9 +2673,17 @@
 -33.41121,
 -70.60262
 ],
+"av. vitacura 3285|vitacura": [
+-33.40653,
+-70.59863
+],
 "av. vitacura 4607 local 3-4|vitacura": [
 -33.39891,
 -70.58593
+],
+"av. vitacura 5708|vitacura": [
+-33.39235,
+-70.57568
 ],
 "av. vitacura 6345|vitacura": [
 -33.39014,
@@ -2284,6 +2707,18 @@
 -71.51305
 ],
 "av.americo vespucio 1501 nivel 3 l:b-337|cerrillos": null,
+"av.americo vespucio 1737 local d14|huechuraba": [
+-33.36584,
+-70.67986
+],
+"av.americo vespucio 33 local 9|la cisterna": [
+-33.53793,
+-70.66393
+],
+"av.americo vespucio 399, local 12 a|maipu": [
+-33.4827,
+-70.75052
+],
 "av.americo vespucio 7310|la florida": [
 -33.51979,
 -70.59541
@@ -2295,9 +2730,17 @@
 ],
 "av.anibal leon bustos 0280 loc:31|linares": null,
 "av.balmaceda nro 2355|antofagasta": null,
+"av.barros luco 105 local lg 08b|san antonio": [
+-33.58176,
+-71.6137
+],
 "av.bernardo ohiggins 201 lg 06|curico": [
 -34.99166,
 -71.24523
+],
+"av.bernardo ohiggins 201, local 22-23|curico": [
+-34.99114,
+-71.2451
 ],
 "av.concepcion 47|colina": [
 -33.20377,
@@ -2306,6 +2749,10 @@
 "av.concha y toro 1149 local 49|puente alto": [
 -33.60014,
 -70.57484
+],
+"av.diego portales 822 local 309-310|quilpue": [
+-33.04664,
+-71.44163
 ],
 "av.edmundo eluchans 1850 local 12|vina del mar": [
 -32.95805,
@@ -2323,35 +2770,74 @@
 -29.90269,
 -71.25773
 ],
+"av.francisco de aguirre 2 local fc-05|la serena": [
+-29.90269,
+-71.25773
+],
 "av.heroes de la concepcion 2555, local fc-2040|iquique": [
 -20.24053,
 -70.14476
 ],
+"av.huerfanos 830, local 5008|santiago": [
+-33.44093,
+-70.66364
+],
 "av.independencia 565 fc 10, 3er nivel|independencia": null,
 "av.j.alessandri 3177 local b 214|talcahuano": null,
+"av.jorge alessandri 3177, local fc 225|talcahuano": [
+-36.7909,
+-73.06649
+],
+"av.jose joaquin perez 12010, local lc01|la calera": [
+-32.78946,
+-71.18946
+],
+"av.kennedy 5413, local 610 a|las condes": [
+-33.40191,
+-70.57613
+],
 "av.larrain 5800 local 2036|la reina": [
 -33.45304,
 -70.5653
 ],
+"av.lib.bernardo ohiggins 701 - local fc 3500|san fernando": null,
 "av.los heroes de la concepcion 2855 loc:20|iquique": null,
 "av.pajaritos 4500 dpto 11|maipu": [
 -33.48038,
 -70.74722
 ],
+"av.presidente kennedy 9001, local 3519|las condes": [
+-33.39007,
+-70.54714
+],
+"av.prolongacion benavente 1075 local 2110|ovalle": null,
 "av.santa teresa 683 local n 102|los andes": [
 -32.78533,
 -70.55148
+],
+"av.sargento jose bernardo cuevas 483, local 204|rancagua": null,
+"av.vicuna mackena 6100 local 3503|la florida": [
+-33.53592,
+-70.5929
 ],
 "av.vicuna mackenna oriente 7110 l:fc-203|la florida": null,
 "avda alonso de cordova 5320|las condes": [
 -33.40634,
 -70.57428
 ],
+"avda argentina 540, local 300|valparaiso": [
+-33.04901,
+-71.6043
+],
 "avda argentina 540, local 305|valparaiso": [
 -33.04901,
 -71.6043
 ],
 "avda carlos condell 1687, local e3|quillota": [
+-32.68785,
+-71.21932
+],
+"avda carlos condell 1687, local e5|quillota": [
 -32.68785,
 -71.21932
 ],
@@ -2363,6 +2849,14 @@
 -36.76365,
 -73.08705
 ],
+"avda diego portales n640 local fc 1025|arica": [
+-18.4701,
+-70.30767
+],
+"avda errazuriz 629 local e-201|valparaiso": [
+-33.03826,
+-71.62713
+],
 "avda errazuriz 629 local e-203 y e-204|valparaiso": [
 -33.03826,
 -71.62713
@@ -2371,13 +2865,25 @@
 -29.94722,
 -71.24215
 ],
+"avda manquehue sur 31|las condes": [
+-33.40988,
+-70.5679
+],
 "avda. 13 norte 853|vina del mar": [
 -33.03494,
 -71.50152
 ],
 "avda. americo vespucio 399 - loc. 347|maipu": null,
+"avda. bernardo ohiggins 3470 local fc 4016|estacion central": [
+-33.45296,
+-70.68221
+],
 "avda. calera de tango p4 medio loc a 4|calera de tango": null,
 "avda. circunvalacion oriente 1055 l 241|talca": null,
+"avda. cristobal colon 8767|hualpen": [
+-36.80471,
+-73.08036
+],
 "avda. jorge alessandri 3177, local a 228 - a 230|talcahuano": [
 -36.79179,
 -73.0668
@@ -2420,6 +2926,10 @@
 "avda.las condes 13451|santiago": [
 -33.37058,
 -70.50666
+],
+"avenida 11 de septiembre 2226|providencia": [
+-33.42732,
+-70.61666
 ],
 "avenida 18 de septiembre 2501|arica": [
 -18.43825,
@@ -2561,6 +3071,10 @@
 "avenida angamos 785|antofagasta": [
 -23.66688,
 -70.40435
+],
+"avenida anibal leon bustos 0280, local 17|linares": [
+-35.84301,
+-71.60618
 ],
 "avenida anibal leon bustos 280|linares": [
 -35.84352,
@@ -2826,6 +3340,10 @@
 -33.60778,
 -70.57647
 ],
+"avenida concha y toro n 3909 (ex 3835), local 1322|puente alto": [
+-33.57104,
+-70.58316
+],
 "avenida consistorial 2100|penalolen": [
 -33.47925,
 -70.54431
@@ -2861,6 +3379,10 @@
 "avenida cristobal colon 6071|las condes": [
 -33.41703,
 -70.56506
+],
+"avenida cristobal colon 6158|las condes": [
+-33.4163,
+-70.56414
 ],
 "avenida crucero 1915|puerto montt": [
 -41.47649,
@@ -2961,6 +3483,7 @@
 -53.16322,
 -70.91695
 ],
+"avenida ferrocarril n 2001, camino a alerce|puerto montt": null,
 "avenida ferrocarril s/n km 3.5 camino a alerce|puerto montt": null,
 "avenida ferrocarril|puerto montt": [
 -41.4608,
@@ -2973,6 +3496,10 @@
 "avenida francisco bilbao 2191|providencia": [
 -33.4379,
 -70.60407
+],
+"avenida francisco bilbao 2752|providencia": [
+-33.43567,
+-70.59433
 ],
 "avenida francisco bilbao 2851|providencia": [
 -33.43576,
@@ -3005,6 +3532,10 @@
 "avenida general oscar bonilla 5900|lo prado": [
 -33.45735,
 -70.71555
+],
+"avenida general san martin 50 colina. local 44|colina": [
+-33.30495,
+-70.69844
 ],
 "avenida general san martin 50, colina. local 44|colina": [
 -33.22945,
@@ -3041,6 +3572,10 @@
 "avenida guillermo ulriksen 2965|la serena": [
 -29.94722,
 -71.24215
+],
+"avenida hernando de aguirre 129|providencia": [
+-33.41948,
+-70.60134
 ],
 "avenida heroes de la concepcion 2555|iquique": [
 -20.24053,
@@ -3184,9 +3719,21 @@
 -33.36592,
 -70.51332
 ],
+"avenida la dehesa 3372|lo barnechea": [
+-33.3409,
+-70.52182
+],
+"avenida la dehesa 4590|lo barnechea": [
+-33.36592,
+-70.51332
+],
 "avenida la florida (ex macul) 8988|la florida": [
 -33.53488,
 -70.57318
+],
+"avenida la florida 7959|la florida": [
+-33.51062,
+-70.58795
 ],
 "avenida la florida 9127|la florida": [
 -33.53057,
@@ -3232,9 +3779,21 @@
 -33.36891,
 -70.50239
 ],
+"avenida las condes 7134|las condes": [
+-33.40439,
+-70.55738
+],
 "avenida las condes 9111|las condes": [
 -33.39373,
 -70.54477
+],
+"avenida las perdices 2990 local 14|penalolen": [
+-33.49149,
+-70.53988
+],
+"avenida las perdices 2990|penalolen": [
+-33.49149,
+-70.53988
 ],
 "avenida las perdices 547|temuco": [
 -38.76728,
@@ -3269,6 +3828,10 @@
 "avenida libertador bernardo ohiggins 2293-2295|santiago": null,
 "avenida libertador bernardo ohiggins 3700-3750|estacion central": null,
 "avenida libertador bernardo ohiggins 505|chile chico": null,
+"avenida libertador bernardo ohiggins n 5091, local 07|estacion central": [
+-33.45697,
+-70.70506
+],
 "avenida libertador ohiggins 1486|santiago": [
 -33.44575,
 -70.65691
@@ -3390,6 +3953,10 @@
 -70.96529
 ],
 "avenida manuel labra lillo 350|curico": null,
+"avenida manuel montt 1201|providencia": [
+-33.44583,
+-70.61411
+],
 "avenida manuel montt 1221|providencia": [
 -33.43913,
 -70.6161
@@ -3518,6 +4085,10 @@
 -33.47364,
 -70.73841
 ],
+"avenida pajaritos n 1790, local 3020|maipu": [
+-33.5112,
+-70.75788
+],
 "avenida parque central esquina camino a melipilla lote 1|maipu": null,
 "avenida paseo colina sur 14500|colina": null,
 "avenida paseo pie andino 4850|lo barnechea": [
@@ -3561,6 +4132,10 @@
 -33.44561,
 -70.60577
 ],
+"avenida pedro de valdivia 2573|nunoa": [
+-33.45804,
+-70.60559
+],
 "avenida pedro de valdivia 3601|nunoa": [
 -33.45576,
 -70.60551
@@ -3576,6 +4151,10 @@
 "avenida pedro fontova 7523|huechuraba": [
 -33.35234,
 -70.66983
+],
+"avenida pedro fontova 7777|huechuraba": [
+-33.34795,
+-70.66987
 ],
 "avenida pedro fontova 7789|huechuraba": [
 -33.36563,
@@ -3601,6 +4180,7 @@
 -33.44798,
 -70.63547
 ],
+"avenida prat s/n sector playa|arauco": null,
 "avenida presidente arturo alessandri 1117|coquimbo": [
 -29.97219,
 -71.33629
@@ -3609,6 +4189,7 @@
 -33.35973,
 -70.70351
 ],
+"avenida presidente eduardo frei montalva n 9709 y n 9719|quilicura": null,
 "avenida presidente ibanez 173|puerto montt": [
 -41.46199,
 -72.94455
@@ -3623,12 +4204,20 @@
 ],
 "avenida presidente jorge alessandri rodriguez 5001|talcahuano": null,
 "avenida presidente kennedy 5413|las condes": [
--33.40252,
--70.57836
+-33.40191,
+-70.57613
+],
+"avenida presidente kennedy 5413|vitacura": [
+-33.39908,
+-70.57437
 ],
 "avenida presidente kennedy 9001|las condes": [
 -33.39018,
 -70.54563
+],
+"avenida presidente kennedy lateral 9001|las condes": [
+-33.39033,
+-70.54719
 ],
 "avenida principe de gales 5800|la reina": [
 -33.43752,
@@ -3649,6 +4238,10 @@
 "avenida providencia 1956|providencia": [
 -33.42402,
 -70.61343
+],
+"avenida providencia 1984|providencia": [
+-33.42358,
+-70.61284
 ],
 "avenida providencia 2120|providencia": [
 -33.42252,
@@ -3759,6 +4352,10 @@
 "avenida santa rosa 9233|san ramon": [
 -33.54534,
 -70.63392
+],
+"avenida santa teresa 683, local 84|los andes": [
+-32.78533,
+-70.55148
 ],
 "avenida serrano 323|melipilla": [
 -33.68896,
@@ -3893,6 +4490,14 @@
 -33.39891,
 -70.58593
 ],
+"avenida vitacura 5460|vitacura": [
+-33.39486,
+-70.57947
+],
+"avenida vitacura 5468|vitacura": [
+-33.3945,
+-70.5792
+],
 "avenida vitacura 6195|vitacura": [
 -33.39084,
 -70.57172
@@ -3922,6 +4527,10 @@
 -72.71316
 ],
 "balmaceda 2355, fc 19 / fc 21|antofagasta": [
+-23.64693,
+-70.40315
+],
+"balmaceda 2355, local 14-16|antofagasta": [
 -23.64693,
 -70.40315
 ],
@@ -3961,6 +4570,14 @@
 -33.40655,
 -70.56969
 ],
+"bandera 101 local 13 piso 2|santiago": [
+-33.44167,
+-70.65164
+],
+"bandera 101|santiago": [
+-33.44167,
+-70.65164
+],
 "bandera 313|santiago": [
 -33.43958,
 -70.65226
@@ -3993,6 +4610,10 @@
 -29.86907,
 -71.24226
 ],
+"baquedano 86, coquimbo|coquimbo": [
+-29.86535,
+-71.24182
+],
 "barcelona 2095|providencia": [
 -33.4251,
 -70.61077
@@ -4002,6 +4623,10 @@
 "barros arana 1038|concepcion": [
 -36.8287,
 -73.05567
+],
+"barros arana 1068 local lg 04-04|concepcion": [
+-36.82492,
+-73.04502
 ],
 "barros arana 1068, local comercial n43 (24-02 uso interno mall)|concepcion": [
 -36.82492,
@@ -4074,14 +4699,23 @@
 -41.47114,
 -72.94044
 ],
+"benjamin vicuna mackenna|ovalle": [
+-30.60766,
+-71.21382
+],
 "bernardo ohiggins 1274|valparaiso": [
 -33.06394,
 -71.58636
+],
+"bernardo ohiggins 201|curico": [
+-34.94207,
+-71.20731
 ],
 "bernardo ohiggins 396|valdivia": [
 -39.8126,
 -73.24593
 ],
+"bernardo ohiggins 701 local m3408|san fernando": null,
 "bernardo ohiggins 701|san fernando": null,
 "bilbao 2704|providencia": [
 -33.4358,
@@ -4129,6 +4763,10 @@
 -33.02835,
 -71.50943
 ],
+"calle 2 norte 2207|talca": [
+-35.4291,
+-71.63552
+],
 "calle 2 norte n|region valparaiso": [
 -33.09878,
 -71.66344
@@ -4142,6 +4780,7 @@
 ],
 "calle arauco 561 local 229-235|valdivia": null,
 "calle arauco 561|valdivia": null,
+"calle arauco 697, local 245|valdivia": null,
 "calle arturo prat 199|concepcion": [
 -36.91144,
 -73.02303
@@ -4153,9 +4792,11 @@
 "calle bernardo ohiggins 51|los muermos": null,
 "calle blanco encalada 446|pitrufquen": null,
 "calle camilo henriquez 1042|puente alto": null,
+"calle camino melipilla 15900, local 2316|maipu": null,
 "calle carrera 1500|aysen": null,
 "calle carrera pinto 614|los alamos": null,
 "calle compania 1214|santiago": null,
+"calle concha y toro 1149 l: 47-48|puente alto": null,
 "calle cuevas 599|rancagua": null,
 "calle el roble n 770|chillan": null,
 "calle el roble n770|chillan": null,
@@ -4165,6 +4806,7 @@
 -37.11874,
 -72.02968
 ],
+"calle eusebio lillo 446|recoleta": null,
 "calle francisco bilbao 1129|osorno": null,
 "calle gabriela mistral 1268|los angeles": [
 -37.47654,
@@ -4172,6 +4814,7 @@
 ],
 "calle huanhuali 254|la serena": null,
 "calle ignacio serrano 574|puerto montt": null,
+"calle illapel 10, local 301|puerto montt": null,
 "calle illapel n10|puerto montt": null,
 "calle independencia 550|valdivia": null,
 "calle isabel riquelme nro709-745|chillan": null,
@@ -4244,6 +4887,7 @@
 "calle portales 2998 local 104|valparaiso": null,
 "calle quillota 145|vina del mar": null,
 "calle san francisco 666|puerto montt": null,
+"calle san francisco n 666, local 312a|puerto varas": null,
 "calle san francisco n666|puerto varas": null,
 "calle san ignacio 300|santiago": [
 -33.58535,
@@ -4258,26 +4902,39 @@
 "calle san martin 98|los lagos": null,
 "calle santa rosa 512-514/520|santiago": null,
 "calle sargento jose bernardo cuevas n 483, local 139|rancagua": null,
+"calle serrano n 395, local fc02|melipilla": null,
 "calle suecia 55|providencia": null,
 "calle tobalaba 12.155|penalolen": [
 -33.47865,
 -70.53981
 ],
 "calle uno sur n1537|talca": null,
+"calle urmeneta 580, local:303-304|puerto montt": null,
 "calle valdivia 440, local 228|los angeles": null,
 "calle valdivia 440|los angeles": null,
 "calle valdivia n440|los angeles": null,
+"calle valparaiso 1070,vina del mar|vina del mar": [
+-33.00272,
+-71.53993
+],
+"calle valparaiso 1070|vina del mar": [
+-33.00272,
+-71.53993
+],
 "calle valparaiso 286-298 esquina traslavina|vina del mar": null,
 "calle victoria 745|coyhaique": null,
 "calle vicuna mackenna 780|los angeles": null,
 "calle zenteno 21 local prfc 3048|antofagasta": null,
 "calle zenteno 21|antofagasta": null,
+"calle zenteno n 21, local 3056|antofagasta": null,
+"calle zenteno n21 local 3068|antofagasta": null,
 "cam. central 2063|lo barnechea": null,
 "cam. el alba 11969|las condes": [
 -33.40309,
 -70.53461
 ],
 "cam. internacional 2440|vina del mar": null,
+"camilo henriquez 3296, fc 208|santiago": null,
 "camilo henriquez 3296|puente alto": [
 -33.56945,
 -70.55759
@@ -4289,6 +4946,10 @@
 "camilo henriquez 446|villarrica": [
 -39.28146,
 -72.22642
+],
+"camilo henriquez 466 local 5|valdivia": [
+-39.81663,
+-73.24527
 ],
 "camilo henriquez 466|valdivia": [
 -39.81416,
@@ -4302,12 +4963,14 @@
 -33.57029,
 -70.55734
 ],
+"caminio a melipilla 15900|maipu": null,
 "camino a chicureo 2 km esquina camino los ingleses boulevard|chicureo colina": null,
 "camino a la cantera 2325|coquimbo": null,
 "camino a melipilla 15900|maipu": [
 -33.53255,
 -70.76458
 ],
+"camino a san jose del maipo 6195|puente alto": null,
 "camino aeropuerto s/n|calama": null,
 "camino al tepual km 10787, ruta 226|puerto montt": null,
 "camino apacible 635|pudahuel": [
@@ -4325,6 +4988,7 @@
 -33.40203,
 -70.51455
 ],
+"camino el alba 11969 paseo los dominicos|las condes": null,
 "camino el alba 11969|las condes": [
 -33.40203,
 -70.51455
@@ -4368,6 +5032,10 @@
 -33.34661,
 -70.54295
 ],
+"camino los trapenses 3515 local 215|lo barnechea": [
+-33.34344,
+-70.54448
+],
 "camino melipilla 15900 local 1054, maipu|maipu": [
 -33.51685,
 -70.73735
@@ -4382,6 +5050,14 @@
 ],
 "camino segunda faja al volcan lote 3-a|villarrica": null,
 "camino troncal 1561. locales 3 y 4|villa alemana": null,
+"candelaria goyenechea 3868|vitacura": [
+-33.39991,
+-70.59344
+],
+"capitan roberto perez 131|iquique": [
+-20.23555,
+-70.14967
+],
 "caracoles 359|san pedro de atacama": null,
 "carampangue 681|san fernando": [
 -34.58584,
@@ -4401,6 +5077,10 @@
 -73.23985
 ],
 "carlos condell 1687|quillota": [
+-32.68785,
+-71.21932
+],
+"carlos condell 1744|quillota": [
 -32.68785,
 -71.21932
 ],
@@ -4489,6 +5169,7 @@
 -71.33883
 ],
 "centro comercial zofri, nivel 2 l:3005-3006|iquique": null,
+"centro comercial zona austral local 420|punta arenas": null,
 "cerro el plomo 5680|las condes": [
 -33.40523,
 -70.57385
@@ -4532,6 +5213,10 @@
 "chacabuco 357|arauco": [
 -37.24674,
 -73.31666
+],
+"chacabuco 424|concepcion": [
+-36.83183,
+-73.05079
 ],
 "chicureo 2300|colina": [
 -33.28365,
@@ -4589,6 +5274,14 @@
 -33.53939,
 -70.58362
 ],
+"colon 1062|talcahuano": [
+-36.76706,
+-73.08651
+],
+"colon 170 local 2032|talcahuano": [
+-36.71277,
+-73.11473
+],
 "colon 341|los angeles": [
 -37.46978,
 -72.35073
@@ -4625,6 +5318,18 @@
 -40.33593,
 -72.95617
 ],
+"compania 1214 local 305|santiago": [
+-33.43897,
+-70.65426
+],
+"compania 1214, local 307 b, esq.morande|santiago": [
+-33.43897,
+-70.65426
+],
+"compania de jesus 1214|santiago": [
+-33.43897,
+-70.65426
+],
 "compania de jesus 2304|santiago": [
 -33.44044,
 -70.66862
@@ -4643,6 +5348,10 @@
 ],
 "concha y toro 26 loc:50 y 51 piso 2|puente alto": null,
 "concha y toro 26 local 50-51|puente alto": [
+-33.61449,
+-70.57515
+],
+"concha y toro 26, local 204|puente alto": [
 -33.61449,
 -70.57515
 ],
@@ -4671,6 +5380,10 @@
 -40.57858,
 -73.1315
 ],
+"constitucion 241 local o|providencia": [
+-33.43154,
+-70.63498
+],
 "constitucion 241|providencia": [
 -33.43154,
 -70.63498
@@ -4696,6 +5409,10 @@
 -71.25203
 ],
 "cordovez 672 of. 276|la serena": null,
+"coronel pereira 180|las condes": [
+-33.41369,
+-70.57864
+],
 "coronel santiago bueras 1000|valdivia": [
 -39.8269,
 -73.23459
@@ -4717,6 +5434,14 @@
 "cristobal colon 180|talcahuano": [
 -36.77852,
 -73.08632
+],
+"cristobal colon 4455|las condes": [
+-33.4235,
+-70.57812
+],
+"cristobal colon 7435|las condes": [
+-33.41989,
+-70.57308
 ],
 "cruz 280|constitucion": [
 -35.33167,
@@ -4758,6 +5483,11 @@
 -36.82677,
 -73.04091
 ],
+"diecinueve de abril 3526|nunoa": null,
+"diego portales 081|san vicente": [
+-34.43835,
+-71.07303
+],
 "diego portales 157|arica": [
 -18.46875,
 -70.30738
@@ -4774,6 +5504,10 @@
 "diego portales 640 local b1034 - b1038|arica": [
 -18.4701,
 -70.30767
+],
+"diego portales 640, local 1012|arica": [
+-18.46892,
+-70.30891
 ],
 "diego portales 640, local 1016|arica": [
 -18.46914,
@@ -4805,6 +5539,10 @@
 "doctor manuel barros borgono 71|providencia": [
 -33.42963,
 -70.61912
+],
+"doctor wilhelm 1010|concepcion": [
+-36.83234,
+-73.04448
 ],
 "domeyko 231|coquimbo": [
 -29.96932,
@@ -4857,6 +5595,18 @@
 -33.40175,
 -70.59222
 ],
+"el coihue 3900|vitacura": [
+-33.40061,
+-70.59153
+],
+"el espino 1949|lo barnechea": [
+-33.35257,
+-70.51617
+],
+"el gabino 13551|lo barnechea": [
+-33.35311,
+-70.51037
+],
 "el libano 5001|macul": [
 -33.4994,
 -70.59264
@@ -4865,7 +5615,15 @@
 -33.37946,
 -70.5412
 ],
+"el retiro sur 139|quilpue": [
+-33.04342,
+-71.43748
+],
 "el roble 770 - local 027|chillan": [
+-36.60977,
+-72.10085
+],
+"el roble 770, chillan|chillan": [
 -36.60977,
 -72.10085
 ],
@@ -4880,6 +5638,10 @@
 "el roble n 770|chillan": [
 -36.6051,
 -72.07546
+],
+"el rodeo 12699|lo barnechea": [
+-33.35514,
+-70.52065
 ],
 "el rodeo 13052|lo barnechea": [
 -33.35249,
@@ -4896,6 +5658,10 @@
 "eleuterio ramirez 1000|osorno": [
 -40.57314,
 -73.13344
+],
+"eleuterio ramirez 1419|santiago": [
+-33.45028,
+-70.65499
 ],
 "eleuterio ramirez 1977|calama": [
 -22.46206,
@@ -4940,9 +5706,17 @@
 ],
 "entre 11 y 12 norte|vina del mar": null,
 "entre 3 y 4 poniente|vina del mar": null,
+"errazuriz 1040 local 1016|valdivia": [
+-39.81839,
+-73.23431
+],
 "errazuriz 1040|valdivia": [
 -39.81839,
 -73.23431
+],
+"escriva de balaguer 6400|vitacura": [
+-33.38163,
+-70.57902
 ],
 "esmeralda 700|la union": [
 -40.29468,
@@ -4955,9 +5729,17 @@
 "espacio urbano las rejas|las rejas": null,
 "estacion metro pajaritos local 7 (gral. oscar bonilla 5900)|lo prado": null,
 "estacion plaza de puente alto|puente alto": null,
+"estado 155, santiago|santiago": [
+-33.44127,
+-70.64913
+],
 "estado 234|santiago": [
 -33.44024,
 -70.64957
+],
+"estado 235|santiago": [
+-33.44021,
+-70.64932
 ],
 "estado 273|santiago": [
 -33.43984,
@@ -4995,6 +5777,10 @@
 -33.04487,
 -71.60366
 ],
+"eusebio lillo 440 local 7|recoleta": [
+-33.42879,
+-70.64443
+],
 "eusebio lillo 440|recoleta": [
 -33.42879,
 -70.64443
@@ -5019,6 +5805,10 @@
 -33.59006,
 -70.70438
 ],
+"eyzaguirre 566|san bernardo": [
+-33.59386,
+-70.70557
+],
 "eyzaguirre 574|san bernardo": [
 -33.59381,
 -70.70585
@@ -5028,6 +5818,18 @@
 -70.70661
 ],
 "eyzaguirre 650 local 302|san bernardo": [
+-33.59538,
+-70.70661
+],
+"eyzaguirre 650 local 309-310|san bernardo": [
+-33.59538,
+-70.70661
+],
+"eyzaguirre 650, san bernardo|san bernardo": [
+-33.59538,
+-70.70661
+],
+"eyzaguirre 650|san bernardo": [
 -33.59538,
 -70.70661
 ],
@@ -5047,9 +5849,21 @@
 -33.42579,
 -70.61228
 ],
+"filomena valenzuela 151-a|iquique": [
+-20.23623,
+-70.15082
+],
 "filomena valenzuela 221|iquique": [
 -20.23654,
 -70.14976
+],
+"filomena valenzuela 270|iquique": [
+-20.23654,
+-70.14976
+],
+"francisco bilbao 1185|providencia": [
+-33.44149,
+-70.6247
 ],
 "francisco bilbao 434|temuco": [
 -38.73275,
@@ -5074,6 +5888,10 @@
 "franklin 798|santiago": [
 -33.47314,
 -70.64358
+],
+"freire 1131|concepcion": [
+-36.82504,
+-73.04993
 ],
 "freire 1351 local 5 el belloto|quilpue": [
 -33.04547,
@@ -5102,6 +5920,10 @@
 "froilan roa 580 local 13|la florida": [
 -33.5148,
 -70.59897
+],
+"froilan roa 7205|la florida": [
+-33.51837,
+-70.5935
 ],
 "galeria planta baja local 259b|vitacura": null,
 "galvarino riveros 1277|castro": [
@@ -5158,11 +5980,23 @@
 -53.16166,
 -70.90843
 ],
+"gral. parra 302|coyhaique": [
+-45.56985,
+-72.06922
+],
+"gral. san martin 50|colina": [
+-33.22945,
+-70.68685
+],
 "gran av. jose miguel carrera 6150, local 1144, 8930520|san miguel": [
 -33.51258,
 -70.65592
 ],
 "gran av. jose miguel carrera n 6150|san miguel": [
+-33.51258,
+-70.65592
+],
+"gran avda jose miguel carrera 6150 local 1048|san miguel": [
 -33.51258,
 -70.65592
 ],
@@ -5182,6 +6016,10 @@
 -33.50752,
 -70.656
 ],
+"gran avenida 6150 local 1068|san miguel": [
+-33.51258,
+-70.65592
+],
 "gran avenida 6567|la cisterna": [
 -33.52968,
 -70.66223
@@ -5198,6 +6036,18 @@
 "gran avenida jose miguel carrera 10375|el bosque": [
 -33.55351,
 -70.67809
+],
+"gran avenida jose miguel carrera 5001|san miguel": [
+-33.49948,
+-70.65449
+],
+"gran avenida jose miguel carrera 5553 local 25|san miguel": [
+-33.50454,
+-70.65555
+],
+"gran avenida jose miguel carrera 5553|san miguel": [
+-33.50454,
+-70.65555
 ],
 "gran avenida jose miguel carrera 6150 local 1072|san miguel": [
 -33.51258,
@@ -5219,6 +6069,10 @@
 -33.42461,
 -70.61017
 ],
+"guardia vieja 71|providencia": [
+-33.42646,
+-70.60915
+],
 "guillermo ulriksen 1634 local 12|la serena": [
 -29.94009,
 -71.24004
@@ -5226,6 +6080,10 @@
 "hans christian andersen 34|las condes": [
 -33.41418,
 -70.58612
+],
+"hernando de aguirre 129|providencia": [
+-33.41948,
+-70.60134
 ],
 "heroes de la concepcion 2555 local 180-182|iquique": [
 -20.23298,
@@ -5238,6 +6096,14 @@
 "heroes de la concepcion n 2655, local 12-13|iquique": [
 -20.21769,
 -70.13919
+],
+"hochstetter 397|temuco": [
+-38.72589,
+-72.60612
+],
+"hochstetter 662|temuco": [
+-38.73549,
+-72.61469
 ],
 "huerfanos 1022|santiago": [
 -33.43977,
@@ -5291,6 +6157,10 @@
 -42.43687,
 -73.76668
 ],
+"ignacio serrano 57|castro": [
+-42.43687,
+-73.76668
+],
 "ignacio serrano 594 local 205b, castro|castro": [
 -42.43687,
 -73.76668
@@ -5298,6 +6168,10 @@
 "ignacio serrano n 574|castro": [
 -42.43687,
 -73.76668
+],
+"ignacio zenteno 2661|osorno": [
+-40.59246,
+-73.11416
 ],
 "ilanes 86|las condes": [
 -33.39947,
@@ -5347,6 +6221,10 @@
 -33.45423,
 -70.57891
 ],
+"irarrazaval 1520|nunoa": [
+-33.45356,
+-70.62238
+],
 "irarrazaval 2401|nunoa": [
 -33.45422,
 -70.60645
@@ -5354,6 +6232,10 @@
 "irarrazaval 2520|nunoa": [
 -33.45397,
 -70.60471
+],
+"irarrazaval 2650|nunoa": [
+-33.45408,
+-70.60366
 ],
 "irarrazaval 3965|nunoa": [
 -33.45572,
@@ -5371,6 +6253,10 @@
 -36.60885,
 -72.09997
 ],
+"isidora goyenechea 2895|las condes": [
+-33.41416,
+-70.60179
+],
 "isidora goyenechea 2897, piso -1, local 8|las condes": [
 -33.41434,
 -70.59452
@@ -5382,6 +6268,10 @@
 "isidora goyenechea 2940|las condes": [
 -33.41385,
 -70.6002
+],
+"isidora goyenechea 2971|las condes": [
+-33.41444,
+-70.59955
 ],
 "isidora goyenechea 3051|las condes": [
 -33.41434,
@@ -5400,6 +6290,7 @@
 -70.76235
 ],
 "j. alessandri 3.177|talcahuano": null,
+"j. j. perez 12010|la calera": null,
 "jorge alessandri 20040|san bernardo": [
 -33.63151,
 -70.71095
@@ -5411,6 +6302,10 @@
 "jorge alessandri n 20040|san bernardo": [
 -33.65859,
 -70.71675
+],
+"jorge washington 2421|antofagasta": [
+-23.64721,
+-70.40002
 ],
 "jose alcalde delano 10533|lo barnechea": [
 -33.3567,
@@ -5489,6 +6384,10 @@
 -33.47191,
 -70.59921
 ],
+"jose pedro alessandri|nunoa": [
+-33.47191,
+-70.59921
+],
 "jose santiago aldunate n1160|coquimbo": [
 -29.96013,
 -71.34004
@@ -5498,11 +6397,23 @@
 -70.39716
 ],
 "juan ladrilleros 399|quellon": null,
+"juan soler manfredini 131 local 406|puerto montt": [
+-41.4737,
+-72.93457
+],
 "juan soler manfredini 131 local 407|puerto montt": [
 -41.4737,
 -72.93457
 ],
+"juan soler manfredini 131 local 416 a|puerto montt": [
+-41.4737,
+-72.93457
+],
 "juan soler manfredini 131, local 105|puerto montt": [
+-41.4737,
+-72.93457
+],
+"juan soler manfredini 131, local 420|puerto montt": [
 -41.4737,
 -72.93457
 ],
@@ -5531,6 +6442,7 @@
 "kilometro 3,5 norte s/n a l: 8-a zona franca|punta arenas": null,
 "kilometro 3,5 norte s/n local 3 zona franca|punta arenas": null,
 "km 1000 castro aeropuerto|castro": null,
+"km 3.5 norte avenida bulnes 02235 local 4, zona franca|punta arenas": null,
 "kuzma slavic 784 a|punta arenas": [
 -53.14159,
 -70.87952
@@ -5552,6 +6464,10 @@
 -70.57335
 ],
 "la marinana s/n camino a roma|san fernando": null,
+"la montana sur 2394|lampa": [
+-33.3322,
+-70.77309
+],
 "la serena 7987, local b|la granja": [
 -33.53175,
 -70.62321
@@ -5576,6 +6492,10 @@
 "las encinas 3041|nunoa": [
 -33.46919,
 -70.59977
+],
+"las golondrinas 1765|vina del mar": [
+-32.95888,
+-71.54283
 ],
 "las heras 453|temuco": [
 -38.7371,
@@ -5606,6 +6526,10 @@
 -37.79866,
 -72.71258
 ],
+"leon bustos 280|linares": [
+-35.84352,
+-71.60692
+],
 "leonardo da vinci 7410|las condes": [
 -33.40307,
 -70.55455
@@ -5622,6 +6546,8 @@
 -36.60853,
 -72.09308
 ],
+"libertador general bernardo ohiggins 1102|concepcion": null,
+"libertador gral. bernardo ohiggins 1102|concepcion": null,
 "limache 3865|vina del mar": [
 -33.04688,
 -71.51152
@@ -5641,6 +6567,11 @@
 "llano subercaseaux 3597|san miguel": [
 -33.48731,
 -70.65109
+],
+"llano subercaseuax 3151|san miguel": null,
+"lo barnechea 1223|lo barnechea": [
+-33.35732,
+-70.50667
 ],
 "lo barnechea 840 a|lo barnechea": [
 -33.35373,
@@ -5695,10 +6626,19 @@
 -33.4163,
 -70.59596
 ],
+"local 2|vitacura": [
+-33.39818,
+-70.60132
+],
 "local 3|quilicura": [
 -33.36004,
 -70.71186
 ],
+"local 4|vina del mar": [
+-32.97446,
+-71.49939
+],
+"local 4|vitacura": null,
 "local 5|las condes": [
 -33.40845,
 -70.56715
@@ -5708,6 +6648,10 @@
 -70.56715
 ],
 "local 6|vitacura": null,
+"local l5|quillota": [
+-32.88222,
+-71.23418
+],
 "local n 37|vina del mar": null,
 "local n 3|vina del mar": null,
 "locales 13, 14 y 15|arica": null,
@@ -5745,6 +6689,7 @@
 -27.39771,
 -70.29393
 ],
+"los carrera 754 fc 404|quilpue": null,
 "los carrera 754 fc 407|quilpue": null,
 "los carrera poniente 301 local a-1061|concepcion": [
 -36.82968,
@@ -5816,6 +6761,10 @@
 -32.96212,
 -71.53849
 ],
+"los robles 061|valdivia": [
+-39.81124,
+-73.25145
+],
 "los toros 5441|puente alto": [
 -33.56731,
 -70.55819
@@ -5827,6 +6776,10 @@
 "luis pasteur 5899|vitacura": [
 -33.38825,
 -70.5772
+],
+"luis pasteur 6411 local 2|vitacura": [
+-33.38302,
+-70.57241
 ],
 "luis pasteur 6614|vitacura": [
 -33.38108,
@@ -5889,12 +6842,20 @@
 -33.44871,
 -70.62578
 ],
+"mall plaza 531, antofagasta|antofagasta": [
+-23.64544,
+-70.404
+],
 "mall portal angamos, av. angamos 745|antofagasta": [
 -23.66757,
 -70.40515
 ],
 "mall portal el llano, el llano subercaseaux 3519 a, local 2018|san miguel": null,
 "mall zofri local 7101 / en recinto amurallado|iquique": [
+-20.2058,
+-70.13897
+],
+"mall zofri, local 305-2do nivel|iquique": [
 -20.2058,
 -70.13897
 ],
@@ -5923,6 +6884,10 @@
 -33.36121,
 -70.54463
 ],
+"manquehue sur 31 local 8-b|las condes": [
+-33.40988,
+-70.5679
+],
 "manquehue sur 31 local 9|las condes": [
 -33.40988,
 -70.5679
@@ -5939,6 +6904,10 @@
 -23.64998,
 -70.39617
 ],
+"manuel bulnes 563|temuco": [
+-38.73418,
+-72.58794
+],
 "manuel bulnes 570|temuco": [
 -38.73903,
 -72.5893
@@ -5950,6 +6919,10 @@
 "manuel montt 1201|providencia": [
 -33.44583,
 -70.61411
+],
+"manuel montt 1349|providencia": [
+-33.4403,
+-70.61574
 ],
 "manuel montt 15|providencia": [
 -33.42912,
@@ -5971,11 +6944,19 @@
 -37.02653,
 -73.14751
 ],
+"manuel montt 422|providencia": [
+-33.44583,
+-70.61411
+],
 "manuel montt 455, local 102|curico": [
 -34.98224,
 -71.24128
 ],
 "manuel montt 455, local 11|curico": [
+-34.98224,
+-71.24128
+],
+"manuel montt 455, local 12|curico": [
 -34.98224,
 -71.24128
 ],
@@ -5985,6 +6966,11 @@
 -71.24128
 ],
 "manuel montt 765 nivel 4 local 6|temuco": null,
+"manuel montt 765, l.3502|temuco": null,
+"manuel montt 765|temuco": [
+-38.73992,
+-72.57989
+],
 "manuel montt 847|temuco": [
 -38.73944,
 -72.58314
@@ -6022,6 +7008,10 @@
 -33.41017,
 -70.56884
 ],
+"mar tirreneo 3349|penalolen": [
+-33.48408,
+-70.57922
+],
 "mar tirreno 3.349, local 2024-2026|penalolen": [
 -33.48806,
 -70.57631
@@ -6034,6 +7024,10 @@
 -33.48855,
 -70.57685
 ],
+"mar tirreno 3349 local pc 205|penalolen": [
+-33.48855,
+-70.57685
+],
 "mar tirreno 3349|pudahuel": null,
 "mar tirreno 5449|penalolen": [
 -33.49091,
@@ -6043,9 +7037,21 @@
 -33.48855,
 -70.57685
 ],
+"maule 1073|santiago": [
+-33.55118,
+-70.6139
+],
 "merced 176|san felipe": [
 -32.75141,
 -70.72504
+],
+"merced 318|santiago": [
+-33.4379,
+-70.64526
+],
+"merced 875|santiago": [
+-33.43824,
+-70.64942
 ],
 "miguel claro 1873|providencia": [
 -33.44619,
@@ -6071,6 +7077,14 @@
 "monjitas 801|santiago": [
 -33.43692,
 -70.64873
+],
+"monsenor edwards 1196|la reina": [
+-33.44364,
+-70.56185
+],
+"monsenor ramon munita|puerto montt": [
+-41.45392,
+-72.93898
 ],
 "monumento n1909|maipu": [
 -33.51036,
@@ -6141,6 +7155,10 @@
 -41.47195,
 -72.94066
 ],
+"oficina salitrera victoria 5|iquique": [
+-20.20493,
+-70.13592
+],
 "ohiggins 176 local 1 piso 5|quillota": [
 -32.8806,
 -71.24676
@@ -6166,6 +7184,10 @@
 "ohiggins 572|san bernardo": [
 -33.62472,
 -70.71448
+],
+"ohiggins 581 local 58|quilicura": [
+-33.36813,
+-70.73005
 ],
 "ohiggins 680 local 18|concepcion": [
 -36.82778,
@@ -6217,9 +7239,21 @@
 -33.41384,
 -70.54042
 ],
+"padre hurtado sur 875, local a-3041-3045|las condes": [
+-33.41528,
+-70.54053
+],
+"padre hurtado sur 875, local bs 1420 y area mesas mp 949|las condes": [
+-33.41528,
+-70.54053
+],
 "padre hurtado sur 875|las condes": [
 -33.41467,
 -70.54072
+],
+"padre las casas 511|hualpen": [
+-36.80527,
+-73.08883
 ],
 "padre mariano 210|providencia": [
 -33.42515,
@@ -6248,6 +7282,10 @@
 ],
 "parque enea la oracion 1301|pudahuel": null,
 "parque enea, radial aeropuerto 14080|pudahuel": null,
+"partenon 1727|vitacura": [
+-33.38496,
+-70.55963
+],
 "pasaje inacaliri 4083|calama": null,
 "paseo independencia 793|rancagua": [
 -34.1699,
@@ -6287,6 +7325,7 @@
 -33.63146,
 -70.71164
 ],
+"pedro aguirre cerda 10578, n 406|antofagasta": null,
 "pedro aguirre cerda 10578, n 408|antofagasta": null,
 "pedro aguirre cerda 10578|antofagasta": [
 -23.57749,
@@ -6328,6 +7367,7 @@
 -33.43815,
 -70.60725
 ],
+"pedro de valdivia 911 / mahuzier|concepcion": null,
 "pedro de valdivia 976|concepcion": [
 -36.84553,
 -73.05226
@@ -6335,6 +7375,10 @@
 "pedro fontova 6491|huechuraba": [
 -33.36275,
 -70.6701
+],
+"pedro fontova 7777|huechuraba": [
+-33.34795,
+-70.66987
 ],
 "pedro montt 1902|valparaiso": [
 -33.05621,
@@ -6359,6 +7403,10 @@
 ],
 "piacavi 284|concepcion": null,
 "pilpilco 800 barrio industrial|puerto montt": null,
+"pio xi 1615|vitacura": [
+-33.39732,
+-70.58232
+],
 "piso 2|las condes": [
 -33.40845,
 -70.56715
@@ -6393,6 +7441,10 @@
 "plaza yungay, 609 local 3513|osorno": [
 -40.57378,
 -73.13068
+],
+"plaza yungay, 609 local 3517|osorno": [
+-40.57433,
+-73.13093
 ],
 "plaza yungay, osorno 609, local 2067|osorno": [
 -40.57384,
@@ -6542,6 +7594,14 @@
 -73.14291
 ],
 "ramon barros luco 105 local n68|san antonio": null,
+"ramon carrasco 352|concepcion": [
+-36.78285,
+-73.05387
+],
+"ramon carrasco 355|concepcion": [
+-36.78915,
+-73.058
+],
 "ramon carrasco 52|concepcion": [
 -36.79064,
 -73.06059
@@ -6554,6 +7614,14 @@
 -32.88959,
 -71.24565
 ],
+"ramon freire 2414|quilpue": [
+-33.04567,
+-71.42199
+],
+"rancagua 693|providencia": [
+-33.43966,
+-70.62366
+],
 "raul labbe 12559|lo barnechea": [
 -33.36465,
 -70.51479
@@ -6565,6 +7633,11 @@
 "recoleta 3501 local 8|recoleta": [
 -33.39359,
 -70.64123
+],
+"rene salinas palacios - calle illapel 60|puerto montt": null,
+"rengo 346|concepcion": [
+-36.82895,
+-73.05132
 ],
 "rengo 451|concepcion": [
 -36.82787,
@@ -6587,6 +7660,10 @@
 -70.59589
 ],
 "reyes lavalle 3330 - metro el golf|las condes": null,
+"rio aconcagua 310|concon": [
+-32.93587,
+-71.53045
+],
 "rio claro 199|cabrero": [
 -37.03465,
 -72.40192
@@ -6594,6 +7671,14 @@
 "rio de janeiro 278|recoleta": [
 -33.43055,
 -70.64339
+],
+"roberto espinoza 718|santiago": [
+-33.45475,
+-70.65304
+],
+"roman diaz 2023|nunoa": [
+-33.44978,
+-70.61688
 ],
 "roosevelt 1694|concepcion": [
 -36.82223,
@@ -6628,7 +7713,19 @@
 -42.41135,
 -73.78025
 ],
+"ruta 68 1150|curauma": [
+-33.14122,
+-71.56254
+],
 "ruta 68 km 45.500 km 45,5|curacavi": null,
+"ruta h 66|peumo": [
+-34.40222,
+-71.16761
+],
+"ruta t 350 950|valdivia": [
+-39.83699,
+-73.27827
+],
 "ruta t-350 1800|valdivia": [
 -39.84348,
 -73.30102
@@ -6697,9 +7794,17 @@
 -41.31931,
 -72.98578
 ],
+"san francisco 666 local 312|puerto varas": [
+-41.31931,
+-72.98578
+],
 "san francisco de borja 122 local p 215|estacion central": [
 -33.45295,
 -70.68001
+],
+"san francisco de borja 184 local 019 h|estacion central": [
+-33.45401,
+-70.6803
 ],
 "san francisco de borja 184|estacion central": [
 -33.45401,
@@ -6724,6 +7829,7 @@
 ],
 "san ignacio 500 y 300|quilicura": null,
 "san ignacio 500, y 300, local 30-b|quilicura": null,
+"san ignacio 500, y 300|quilicura": null,
 "san ignacio 500|quilicura": [
 -33.3309,
 -70.70323
@@ -6736,6 +7842,10 @@
 "san jose de maipo 7722|puente alto": [
 -33.56135,
 -70.55679
+],
+"san lucas 230|lo barnechea": [
+-33.36274,
+-70.51227
 ],
 "san luis de macul 4355|penalolen": [
 -33.50803,
@@ -6858,6 +7968,10 @@
 -32.83343,
 -70.59874
 ],
+"santa teresa 683 local 78|los andes": [
+-32.83554,
+-70.60447
+],
 "santa teresa n 683, local 113|los andes": [
 -32.83554,
 -70.60447
@@ -6901,6 +8015,7 @@
 -33.68451,
 -71.21321
 ],
+"serrano 395 fc, local 9, piso 3|melipilla": null,
 "serrano 395 local 1 nivel 3|melipilla": [
 -33.68451,
 -71.21321
@@ -6939,6 +8054,7 @@
 -22.46316,
 -68.93257
 ],
+"sotomayor 30|valparaiso": null,
 "sta. teresa 638|los andes": [
 -32.83381,
 -70.60318
@@ -6964,6 +8080,14 @@
 "thompson n1491|quilpue": [
 -33.05143,
 -71.43963
+],
+"tobalaba 1099|providencia": [
+-33.4251,
+-70.59301
+],
+"tobalaba 12095|penalolen": [
+-33.48582,
+-70.55858
 ],
 "tobalaba 1385|providencia": [
 -33.42693,
@@ -6994,6 +8118,10 @@
 -70.49537
 ],
 "torre laguna 412|colina": null,
+"torremolinos 485|temuco": [
+-38.7334,
+-72.61533
+],
 "trinidad ote. 1307|la florida": [
 -33.54629,
 -70.5881
@@ -7021,6 +8149,10 @@
 "urmeneta 28|coquimbo": [
 -29.96721,
 -71.34672
+],
+"urmeneta 580 local. 213|puerto montt": [
+-41.47192,
+-72.94342
 ],
 "urmeneta 580, local 101|puerto montt": [
 -41.47192,
@@ -7052,6 +8184,10 @@
 -37.46733,
 -72.35334
 ],
+"valdivia 440 local t-413|los angeles": [
+-37.46733,
+-72.35334
+],
 "valdivia 440|los angeles": [
 -37.46832,
 -72.35255
@@ -7068,6 +8204,11 @@
 -33.34456,
 -70.54386
 ],
+"valparaiso 1070. local 3052|vina del mar": [
+-33.02644,
+-71.54712
+],
+"varela 1524, local fc 4236|coquimbo": null,
 "varela 1524|coquimbo": null,
 "varela n1524|coquimbo": null,
 "veintiuno de mayo 274|san antonio": null,
@@ -7098,6 +8239,10 @@
 -73.1576
 ],
 "vicu?a mackenna 6100|santiago": null,
+"vicuna mackenna 1 local 2|ovalle": [
+-30.60268,
+-71.20004
+],
 "vicuna mackenna 1-25, local 1|ovalle": [
 -30.60268,
 -71.20004
@@ -7141,6 +8286,10 @@
 "villagran 770|mulchen": [
 -37.72351,
 -72.23596
+],
+"villaseca 445|buin": [
+-33.74341,
+-70.74391
 ],
 "villota 348|curico": [
 -34.98822,

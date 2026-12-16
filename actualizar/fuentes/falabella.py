@@ -352,6 +352,107 @@ def categoria(site_cats, comercio, titulo, sub):
     return base or "otros"
 
 
+# ---------------------------------------------------------------- locales
+# Malls y centros gastronómicos que el sitio nombra sin dirección: coordenadas fijas
+# (verificadas en OpenStreetMap). (patrón sobre texto normalizado, nombre, dirección, comuna, lat, lng)
+MALLS = [
+    (r"parque arauco", "Parque Arauco", "Av. Presidente Kennedy 5413", "Las Condes", -33.4023, -70.5772),
+    (r"costanera center", "Costanera Center", "Av. Andrés Bello 2425", "Providencia", -33.4180, -70.6067),
+    (r"alto las condes", "Alto Las Condes", "Av. Presidente Kennedy 9001", "Las Condes", -33.3898, -70.5468),
+    (r"plaza vespucio", "Mallplaza Vespucio", "Av. Vicuña Mackenna Oriente 7110", "La Florida", -33.5175, -70.5983),
+    (r"plaza egana", "Mallplaza Egaña", "Av. Larraín 5862", "La Reina", -33.4527, -70.5698),
+    (r"plaza tobalaba", "Mallplaza Tobalaba", "Av. Camilo Henríquez 3296", "Puente Alto", -33.5693, -70.5574),
+    (r"plaza oeste", "Mallplaza Oeste", "Av. Américo Vespucio 1501", "Cerrillos", -33.5178, -70.7173),
+    (r"plaza norte", "Mallplaza Norte", "Av. Américo Vespucio 1737", "Huechuraba", -33.3658, -70.6784),
+    (r"plaza (los )?dominicos", "Mallplaza Los Dominicos", "Av. Padre Hurtado Sur 875", "Las Condes", -33.4152, -70.5408),
+    (r"plaza antofagasta", "Mallplaza Antofagasta", "Av. Balmaceda 2355", "Antofagasta", -23.6469, -70.4031),
+    (r"florida center", "Mall Florida Center", "Av. Vicuña Mackenna Oriente 6100", "La Florida", -33.5104, -70.6065),
+    (r"paseo quilin", "Mall Paseo Quilín", "Av. Américo Vespucio 3300", "Peñalolén", -33.4875, -70.5782),
+    (r"panoramico", "Vivo Panorámico", "Av. Nueva Providencia 2155", "Providencia", -33.4233, -70.6098),
+    (r"vivo imperio", "Vivo Imperio", "Huérfanos 830", "Santiago", -33.4398, -70.6486),
+    (r"mercado bulnes", "Mercado Bulnes (Plaza de Armas)", "Paseo Phillips 3", "Santiago", -33.4380, -70.6505),
+    (r"open kennedy", "Open Kennedy", "Av. Presidente Kennedy 5601", "Las Condes", -33.4011, -70.5753),
+    (r"isidora (goyenechea )?3000", "Isidora 3000", "Isidora Goyenechea 3000", "Las Condes", -33.4138, -70.5983),
+    (r"portal la dehesa", "Portal La Dehesa", "Av. La Dehesa 1445", "Lo Barnechea", -33.3578, -70.5156),
+    (r"arauco maipu", "Mall Arauco Maipú", "Av. Américo Vespucio 399", "Maipú", -33.4824, -70.7512),
+    (r"mall marina|marina arauco", "Mall Marina", "Av. Libertad 1348", "Viña del Mar", -33.0088, -71.5472),
+    (r"portal temuco", "Portal Temuco", "Av. Alemania 0671", "Temuco", -38.7326, -72.6103),
+    (r"borde ?rio", "BordeRío", "Costanera Sur Escrivá de Balaguer 6400", "Vitacura", -33.3819, -70.5808),
+]
+REGIONES_TXT = r"^(region|chile$|santiago de chile$|bio ?bio$|los rios$|los lagos$|araucania$|aysen$|maule$|o'?higgins$|rm$)"
+COMPLEMENTO = r"^(local|loc\.?|piso|of\.?|oficina|torre|bodega|stand|isla|m[oó]dulo|depto|\d+[a-z]?$)"
+NO_DIRECCION = (r"%|\$|dcto|descuento|cuota|clase|plan |hrs|dias|litros|transacci|unidades|minutos|precio"
+                r"|\b(enero|febrero|marzo|abril|mayo|junio|julio|agosto|septiembre|octubre|noviembre|diciembre)\b")
+CIUDADES = ["Concepción", "Temuco", "Valdivia", "Pucón", "Chillán", "Chillan", "Rancagua", "Talca", "Osorno",
+            "Puerto Varas", "Puerto Montt", "Coyhaique", "Antofagasta", "La Serena", "Viña del Mar",
+            "Valparaíso", "Iquique", "Arica", "Punta Arenas", "Talcahuano", "Los Ángeles", "Curicó"]
+
+
+def _comuna_de(partes, comercio):
+    validas = []
+    for p in partes:
+        p = re.sub(r"^\d{7}\s*", "", p.strip(" .*")).strip(" .")
+        if (not p or len(p) > 30 or re.search(r"\d", p) or re.search(COMPLEMENTO, p, re.I)
+                or re.search(REGIONES_TXT, norm(p)) or re.match(r"(?i)esquina\b", p)):
+            continue
+        validas.append(re.sub(r"(?i)\s+centro$", "", p))
+    if validas:
+        # "7500000 Santiago, Providencia": Santiago es la ciudad, la comuna viene después
+        return validas[1] if norm(validas[0]) == "santiago" and len(validas) > 1 else validas[0]
+    nc = norm(comercio)
+    for c in CIUDADES:
+        if re.search(r"\b" + norm(c) + r"\b", nc):
+            return c
+    return ""
+
+
+def locales_de(texto, comercio):
+    """Locales del texto de la ficha: malls conocidos (con coordenadas) y direcciones 'Calle 123, Comuna'."""
+    out, vistos = [], set()
+
+    def agregar(loc):
+        k = (norm(loc["d"]), norm(loc["c"]))
+        if k not in vistos:
+            vistos.add(k)
+            out.append(loc)
+
+    for linea in (texto or "").split("\n"):
+        linea = clean(linea).strip(" *-•")
+        if not linea:
+            continue
+        nl = norm(linea)
+        malls = [m for m in MALLS if re.search(m[0], nl)]
+        for pat, nom, d, c, lat, lng in malls:
+            agregar({"n": nom, "d": d, "c": c, "ll": [lat, lng]})
+        if malls:
+            continue
+        linea = re.sub(r"(?i)^(direcci[oó]n|sede|ubicaci[oó]n)\s*:\s*", "", linea)
+        linea = re.sub(r"\(.*?\)", " ", linea)
+        if ":" in linea:
+            izq, der = linea.split(":", 1)
+            if re.search(r"\d", der) and not re.search(r"\d", izq):
+                linea = der
+            elif re.search(r"\d", izq):
+                linea = izq
+        if " - " in linea:
+            izq, der = linea.split(" - ", 1)
+            if re.search(r"\d", der) and not re.search(r"\d", izq):
+                linea = der
+        if re.search(NO_DIRECCION, norm(linea)):
+            continue
+        for trozo in re.split(r"\s+y\s+(?=[A-ZÁÉÍÓÚÑa-z][^,]*\d)", linea):
+            partes = [p.strip() for p in re.split(r",|\s+[–—]\s+|\.\s+(?=Regi[oó]n)", trozo) if p.strip()]
+            if len(partes) > 1 and re.fullmatch(r"\d{1,5}", partes[1]):
+                partes[0] += " " + partes.pop(1)  # "Av. Santa María, 5870"
+            calle = partes[0] if partes else ""
+            if not re.search(r"^[A-Za-zÁÉÍÓÚÑáéíóúñ][\w.'’ ]*?\s\d{1,5}\b", calle):
+                continue
+            comuna = _comuna_de(partes[1:], comercio)
+            if comuna:
+                agregar({"d": calle.strip(" ."), "c": comuna, "n": comercio[:60]})
+    return out[:40]
+
+
 TODAS_REGIONES = 15  # (el sitio repite "de Maule"/"del Maule")
 
 
@@ -448,6 +549,7 @@ def build(card, det, site_cats):
         "url": BASE + url_rel if url_rel.startswith("/") else url_rel,
         "imagen": logo,
         "regiones": sorted(set(regs)),
+        "locales": locales_de(banner, comercio) if "presencial" in mod else [],
     }
 
 

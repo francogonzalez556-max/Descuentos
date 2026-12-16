@@ -32,6 +32,7 @@ Cada descuento:
 | url          | str                  | link a la ficha del beneficio |
 | imagen       | str                  | opcional, URL del logo |
 | regiones     | lista de str         | opcional; vacía = nacional / no especificado |
+| locales      | lista de {d, c, n?, ll?} | opcional; d = dirección, c = comuna, n = nombre del local, ll = [lat, lng] si la fuente ya trae coordenadas fijas (si no, geo.py las busca) |
 
 Reglas:
 - Script en Python 3 con `requests` (preferido: endpoints JSON públicos que usa el propio sitio).
