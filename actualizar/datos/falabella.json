@@ -1,8 +1,50 @@
 {
  "fuente": "falabella",
  "nombre": "Falabella CMR",
- "actualizado": "2026-12-15T04:26:51",
+ "actualizado": "2026-12-16T01:42:09",
  "items": [
+  {
+   "id": "promociones-fpuntos-navidad",
+   "comercio": "Promociones Fpuntos para regalar en Navidad",
+   "titulo": "Canjea tus Fpuntos por Regalos de Navidad (¡Tus Fpuntos valen oportunidades!)",
+   "pct": null,
+   "detalle": "¡Canjea tus Fpuntos por productos en promoción! ¿Hasta cuándo estarán disponibles las promociones Fpuntos? Podrás aprovechar las promociones Fpuntos hasta el 24 de diciembre o hasta agotar stock, lo que ocurra primero. Te recomendamos revisar los productos disponibles y realizar tu canje antes de que se agoten. ¿Cómo canjear mis Fpuntos por productos en promoción? Ingresa a la página de promociones Fpuntos y descubre los productos seleccionados que puedes canjear durante esta promoción navideña. Elige tus favoritos y revisa las opciones de canje disponibles. ¡Recuerda que esta promoción es...",
+   "categoria": "otros",
+   "subcategoria": "Fpuntos",
+   "dias": [],
+   "modalidad": [
+    "online"
+   ],
+   "medio": "CMR Mastercard, CMR Mastercard Premium, Tarjeta Débito Banco Falabella, CMR Mastercard Elite",
+   "tope": "",
+   "desde": "2026-12-14",
+   "hasta": "2026-12-23",
+   "url": "https://www.bancofalabella.cl/descuentos/detalle/promociones-fpuntos-navidad",
+   "imagen": "https://images.ctfassets.net/p6eyia4djstu/5ZocSr9Z9WXqdrOTQkYSsT/b2bfbf8f2af4b5c963dec8830c68306c/Cards_Fpuntos.webp",
+   "regiones": []
+  },
+  {
+   "id": "e-kart",
+   "comercio": "Entradas para Eliseo e-Karts en Santiago",
+   "titulo": "Entradas para Eliseo e-Karts en Santiago: 20% Descuento (Con tu CMR o Débito Banco Falabella)",
+   "pct": 20,
+   "detalle": "Venta Exclusiva hasta 31 de diciembre exclusivo con tu tarjeta de crédito CMR y Débito Banco Falabella ¡Compra tus entradas! https://eliseoekarts.cl/#precios. ¿Hasta cuándo puedo aprovechar el 20% de descuento en Eliseo E-Karts? ¡Aprovecha la oportunidad de vivir la adrenalina del karting por menos! El 20% de descuento con tu Tarjeta de Crédito CMR o Tarjeta de Débito Banco Falabella estará disponible hasta el 31 de diciembre del 2027. ¿Cuál es el precio de las entradas? En Eliseo E-Karts encontrarás distintas alternativas según la estatura de cada piloto: Pista Kids: $11.990, para niños...",
+   "categoria": "entretencion",
+   "subcategoria": "Entretención",
+   "dias": [],
+   "modalidad": [
+    "online"
+   ],
+   "medio": "CMR Mastercard, CMR Mastercard Premium, Tarjeta Débito Banco Falabella, CMR Mastercard Elite",
+   "tope": "",
+   "desde": null,
+   "hasta": "2027-12-30",
+   "url": "https://www.bancofalabella.cl/descuentos/detalle/e-kart",
+   "imagen": "https://images.ctfassets.net/p6eyia4djstu/3DR41OKJFAc9OOhyeGXt9S/997fc2a5d344844b6eb6d587c4be0910/elise-e-kart-logo.jpeg",
+   "regiones": [
+    "Región Metropolitana de Santiago"
+   ]
+  },
   {
    "id": "20-klimber-sodimac",
    "comercio": "Sodimac.cl",
@@ -1966,7 +2008,7 @@
    "comercio": "Dunkin",
    "titulo": "Dcto de Dunkin': 40% Sin Tope (Presencial y online)",
    "pct": 40,
-   "detalle": "Todos los Martes 40% de descuento en Dunkin Agrega tu tarjeta CMR o Débito Banco Falabella como medio de pago Ingresa los primeros 6 dígitos de tu tarjeta como cupón de descuento Condiciones: Excluye caja de 24 unidades, café de libras, merchandising y mug. Presencial y Online No acumulable sobre otras promociones | El pago con Tarjetas de Crédito puede tener costos asociados. Consultar al emisor para Diciembrer información. Oferta válida pagando con tarjetas CMR Falabella MasterCard o Débito Banco Falabella. Descuento se aplicará al momento del pago, cumpliendo con el método de pago...",
+   "detalle": "Todos los Martes 40% de descuento en Dunkin Agrega tu tarjeta CMR o Débito Banco Falabella como medio de pago Ingresa los primeros 6 dígitos de tu tarjeta como cupón de descuento Condiciones: Excluye caja de 24 unidades, café de libras, merchandising y mug. Presencial y Online No acumulable sobre otras promociones | El pago con Tarjetas de Crédito puede tener costos asociados. Consultar al emisor para más información. Oferta válida pagando con tarjetas CMR Falabella MasterCard o Débito Banco Falabella. Descuento se aplicará al momento del pago, cumpliendo con el método de pago establecido...",
    "categoria": "comida",
    "subcategoria": "Antojos",
    "dias": [
@@ -5331,11 +5373,11 @@
    ]
   },
   {
-   "id": "dias-d-20-carnes-de-vacuno",
+   "id": "carnes-vinos-cervezas",
    "comercio": "Tottus.cl",
-   "titulo": "Día D Carnes: 20% descuento (Todos los Miércoles)",
-   "pct": 20,
-   "detalle": "20% de descuento en carnes de vacuno pagando con tu tarjeta CMR y Débito Banco Falabella. | Válido hasta 31/12/2026 pagando con tarjeta CMR Falabella o Débito Banco Falabella en tottus.cl. Infórmese sobre la garantía estatal de los depósitos en su banco o en www.cmfchile.cl. Para revisar todas las promociones visitar https://www.tottus.cl/tottus-cl.",
+   "titulo": "Día D Carnes, Vinos y Cerveza: Hasta 40% descuento (Aprovecha todos los miércoles)",
+   "pct": 40,
+   "detalle": "¡Aprovecha estos increíbles descuentos! 🍷 30% de descuento en vinos Castillo de Molina Gran Reserva, variedades de 750 cc. 🍺 40% de descuento en todas las cervezas Royal Guard. 🥩 20% de descuento en carnes. Excluye carnes preparadas y procesadas en formatos molidas, bifes, escalopas, hamburguesas y albóndigas. | Válido hasta 31/12/2026 pagando con tarjeta CMR Falabella o Débito Banco Falabella en tottus.cl. Infórmese sobre la garantía estatal de los depósitos en su banco o en www.cmfchile.cl. Para revisar todas las promociones visitar https://www.tottus.cl/tottus-cl.",
    "categoria": "supermercado",
    "subcategoria": "Mercado",
    "dias": [
@@ -5348,7 +5390,7 @@
    "tope": "",
    "desde": "2026-10-20",
    "hasta": "2027-10-31",
-   "url": "https://www.bancofalabella.cl/descuentos/detalle/dias-d-20-carnes-de-vacuno",
+   "url": "https://www.bancofalabella.cl/descuentos/detalle/carnes-vinos-cervezas",
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/6mqOwdSG5Plk57tRyLTg0r/83af17bc0cea71adb383b7a240bc008c/Cards_Tottus_Logo_Tottus.webp",
    "regiones": []
   },
@@ -6422,51 +6464,24 @@
    "url": "https://www.bancofalabella.cl/descuentos/detalle/falabella-csi-segmentada-test",
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/5P1n5ucml9mZ7B3htSh0Sr/bfa82a7b70d2b16d9102107791ea5796/Logos_Cards_Sitio_Beneficios_Falabella.com.png",
    "regiones": [
-    "Región de La Araucanía",
-    "Región de Los Lagos",
-    "Región de Los Ríos"
+    "Región de Los Lagos"
    ]
   },
   {
-   "id": "canjea-ya",
-   "comercio": "Falabella.com",
-   "titulo": "Canjea ya Consola Switch Oled White Bu Nintendo: Prepárate 200.000 Fpuntos (Martes 15 de diciembre a las 11 am)",
-   "pct": null,
-   "detalle": "Prepárate para este Canjea Ya Producto: Consola Switch Oled White Bu Nintendo Canjéalo por 200.000 Fpuntos Fecha: 15 de diciembre a las 11 am. Hasta agotar stock de 500 unidades ¡y con despacho gratis! en falabella.com | Vigente desde las 11:00 horas del 15 de diciembre de 2026, hasta agotar stock de unidades disponibles de 500 unidades Consola Switch Oled White Bu Nintendo (SKU: 80627204) lo que ocurra primero. Canje disponible en falabella.com, máximo 01 unidad por cliente. No acumulable con otras ofertas, promociones o beneficios. Canje y acumulación de Fpuntos sujeto a los términos y...",
-   "categoria": "entretencion",
-   "subcategoria": "Otros",
-   "dias": [
-    2
-   ],
-   "modalidad": [
-    "online"
-   ],
-   "medio": "CMR Mastercard, CMR Mastercard Premium, CMR Mastercard Elite (exclusivo Elite)",
-   "tope": "",
-   "desde": "2026-12-10",
-   "hasta": "2026-12-15",
-   "url": "https://www.bancofalabella.cl/descuentos/detalle/canjea-ya",
-   "imagen": "https://images.ctfassets.net/p6eyia4djstu/2Z1exNeH0NKOZ3OSulNPCM/d5cf6ba7e4074e9ef87c9df9f21f334f/Canjea_Ya_Nintendo_Switch_Logo_OU.webp",
-   "regiones": []
-  },
-  {
-   "id": "calendario-adviento-15",
-   "comercio": "Calendario de Adviento",
-   "titulo": "50% Dcto Dunkin Donuts: Descubre un Beneficio Cada día (Con tu CMR y Débito Banco Falabella)",
-   "pct": 50,
-   "detalle": "Descubre una sorpresa nueva cada día Del 1 al 24 de diciembre encontrarás beneficios y descuentos especiales pensadas para acompañarte en una de las épocas más esperadas del año. ¡Entra cada día y sorpréndete con una nueva experiencia! | Promoción válida el 14 de Diciembre de 2026 con CMR o Débito Banco Falabella. Descuento se realizará al momento de pagar y es de exclusiva responsabilidad del comercio. Términos, condiciones y exclusiones en www. bancofalabella.cl/descuentos. No acumulable con otras promociones u ofertas. El pago con Tarjetas de Crédito puede tener costos asociados....",
-   "categoria": "otros",
-   "subcategoria": "Servicios",
+   "id": "calendario-adviento-16",
+   "comercio": "Calendario de Adviento 16",
+   "titulo": "20% dcto Perfumes de Falabella.com: Descubre un Beneficio Cada día (Vendidos por Falabella)",
+   "pct": 20,
+   "detalle": "",
+   "categoria": "viajes",
+   "subcategoria": "Viajes",
    "dias": [],
-   "modalidad": [
-    "presencial",
-    "online"
-   ],
+   "modalidad": [],
    "medio": "CMR Mastercard, CMR Mastercard Premium, Tarjeta Débito Banco Falabella, CMR Mastercard Elite",
    "tope": "",
-   "desde": "2026-12-14",
-   "hasta": "2026-12-15",
-   "url": "https://www.bancofalabella.cl/descuentos/detalle/calendario-adviento-15",
+   "desde": "2026-12-15",
+   "hasta": "2026-12-16",
+   "url": "https://www.bancofalabella.cl/descuentos/detalle/calendario-adviento-16",
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/2ZRExV84OX6QbhQtDCVZEc/0a8f1e1978b72011425ccbed31519394/18453611-b685-4e94-a705-b1c6c58ca849.webp",
    "regiones": []
   }

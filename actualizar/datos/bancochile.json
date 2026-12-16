@@ -1,7 +1,7 @@
 {
  "fuente": "bancochile",
  "nombre": "Banco de Chile",
- "actualizado": "2026-12-15T04:26:24",
+ "actualizado": "2026-12-16T01:41:31",
  "items": [
   {
    "id": "avis-rent-a-car",
@@ -9952,7 +9952,7 @@
    "medio": "Tarjetas de crédito y débito Banco de Chile / Edwards",
    "tope": "Tope de descuento $50.000 por mesa",
    "desde": null,
-   "hasta": "2026-12-31",
+   "hasta": "2027-04-30",
    "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/majestic",
    "imagen": "https://assets.bancochile.cl/uploads/000/100/687/d541c9de-8d5b-4d9b-91e7-30a94a041e4e/original/logo-web-majestic.jpg",
    "regiones": [
@@ -19118,6 +19118,28 @@
    "regiones": []
   },
   {
+   "id": "crocs-dto-online-40dto",
+   "comercio": "Crocs",
+   "titulo": "40% dto. miércoles online",
+   "pct": 40,
+   "detalle": "Genera tu código e ingrésalo como cupón en crocs.cl · Tope de dto. $35.000 · 2.500 códigos disponibles para esta promoción. · Descarga del código estará disponible el día que participe la marca, desde las 00:00 hrs. · No acumulable con otras promociones. · Descuento no aplica en Colaboraciones. · Descuento no aplica para el valor del despacho. · Revisa cobertura de despacho en crocs.cl · Descuento no aplica para compras con facturas y en cambios. · Descuento exclusivo pagando con tus Tarjetas del Chile. · Promoción válida miércoles 16 de diciembre de 2026.",
+   "categoria": "vestuario",
+   "subcategoria": "Vestuario y calzado",
+   "dias": [
+    3
+   ],
+   "modalidad": [
+    "online"
+   ],
+   "medio": "Tarjetas de crédito y débito Banco de Chile / Edwards",
+   "tope": "Tope de dto. $35.000",
+   "desde": null,
+   "hasta": "2026-12-16",
+   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/crocs-dto-online-40dto",
+   "imagen": "https://assets.bancochile.cl/uploads/000/055/606/102e4ee7-8420-4d46-aeee-2a4cee932f40/original/logo-web-Crocs.jpg",
+   "regiones": []
+  },
+  {
    "id": "crocs-dto-presencial",
    "comercio": "Crocs",
    "titulo": "20% dto. miércoles a viernes presencial",
@@ -19138,6 +19160,31 @@
    "desde": null,
    "hasta": "2026-12-31",
    "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/crocs-dto-presencial",
+   "imagen": "https://assets.bancochile.cl/uploads/000/055/606/102e4ee7-8420-4d46-aeee-2a4cee932f40/original/logo-web-Crocs.jpg",
+   "regiones": [
+    "Valparaíso",
+    "Metropolitana"
+   ]
+  },
+  {
+   "id": "crocs-dto-presencial-40dto",
+   "comercio": "Crocs",
+   "titulo": "40% dto. miércoles presencial",
+   "pct": 40,
+   "detalle": "Tope de dto. $35.000 · Genera tu código de descuento y preséntalo al momento de pagar. · 1.000 códigos disponibles para esta promoción. · Descarga del código estará disponible el día que participe la marca, desde las 00:00 hrs. · No acumulable con otras promociones. · Descuento no aplica en Colaboraciones. · Descuento no aplica para compras con facturas y en cambios. · Descuento exclusivo pagando con tus Tarjetas del Chile. · Promoción válida miércoles 16 de diciembre de 2026.",
+   "categoria": "vestuario",
+   "subcategoria": "Vestuario y calzado",
+   "dias": [
+    3
+   ],
+   "modalidad": [
+    "presencial"
+   ],
+   "medio": "Tarjetas de crédito y débito Banco de Chile / Edwards",
+   "tope": "Tope de dto. $35.000",
+   "desde": null,
+   "hasta": "2026-12-16",
+   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/crocs-dto-presencial-40dto",
    "imagen": "https://assets.bancochile.cl/uploads/000/055/606/102e4ee7-8420-4d46-aeee-2a4cee932f40/original/logo-web-Crocs.jpg",
    "regiones": [
     "Valparaíso",
@@ -19495,28 +19542,6 @@
    ]
   },
   {
-   "id": "hush-puppies-40dto-online",
-   "comercio": "Hush Puppies",
-   "titulo": "40% dto. martes online",
-   "pct": 40,
-   "detalle": "Genera tu código e ingrésalo como cupón en hushpuppies.cl · Tope de dto. $35.000 · 3.000 códigos disponibles para esta promoción. · Descarga del código estará disponible el día que participe la marca, desde las 00:00 hrs. · No acumulable con otras promociones. · Descuento no aplica para el valor del despacho. · Revisa cobertura de despacho en hushpuppies.cl · Descuento no aplica para compras con facturas y en cambios. · Descuento exclusivo pagando con tus Tarjetas del Chile. · Promoción válida martes 8 y 15 de diciembre de 2026.",
-   "categoria": "vestuario",
-   "subcategoria": "Vestuario y calzado",
-   "dias": [
-    2
-   ],
-   "modalidad": [
-    "online"
-   ],
-   "medio": "Tarjetas de crédito y débito Banco de Chile / Edwards",
-   "tope": "Tope de dto. $35.000",
-   "desde": "2026-12-08",
-   "hasta": "2026-12-15",
-   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/hush-puppies-40dto-online",
-   "imagen": "https://assets.bancochile.cl/uploads/000/027/439/24674c00-148d-43ad-b811-5fa67aab90b4/original/logo-web-HUSH-PUPPIES-v2.jpg",
-   "regiones": []
-  },
-  {
    "id": "hush-puppies-online",
    "comercio": "Hush Puppies",
    "titulo": "20% dto. miércoles, jueves y viernes en compra online",
@@ -19539,44 +19564,6 @@
    "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/hush-puppies-online",
    "imagen": "https://assets.bancochile.cl/uploads/000/027/439/24674c00-148d-43ad-b811-5fa67aab90b4/original/logo-web-HUSH-PUPPIES-v2.jpg",
    "regiones": []
-  },
-  {
-   "id": "hush-puppies-presencial",
-   "comercio": "Hush Puppies",
-   "titulo": "40% dto. martes presencial",
-   "pct": 40,
-   "detalle": "Tope de dto. $35.000 · Genera tu código de descuento y preséntalo al momento de pagar. · 3.900 códigos disponibles para esta promoción. · Descarga del código estará disponible el día que participe la marca, desde las 00:00 hrs. · No acumulable con otras promociones. · Descuento no aplica para compras con facturas y en cambios. · Descuento exclusivo pagando con tus Tarjetas del Chile. · Promoción válida martes 8 y 15 de diciembre de 2026.",
-   "categoria": "vestuario",
-   "subcategoria": "Vestuario y calzado",
-   "dias": [
-    2
-   ],
-   "modalidad": [
-    "presencial"
-   ],
-   "medio": "Tarjetas de crédito y débito Banco de Chile / Edwards (excepto Visa Infinite débito, Visa Signature débito)",
-   "tope": "Tope de dto. $35.000",
-   "desde": "2026-12-08",
-   "hasta": "2026-12-15",
-   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/hush-puppies-presencial",
-   "imagen": "https://assets.bancochile.cl/uploads/000/026/699/389394f2-bb44-48e4-9f63-48d14e38c341/original/logo-HP-presencial.jpg",
-   "regiones": [
-    "Tarapacá",
-    "Antofagasta",
-    "Atacama",
-    "Coquimbo",
-    "Valparaíso",
-    "Metropolitana",
-    "O'Higgins",
-    "Maule",
-    "Ñuble",
-    "Biobío",
-    "La Araucanía",
-    "Los Ríos",
-    "Los Lagos",
-    "Aysén",
-    "Magallanes"
-   ]
   },
   {
    "id": "hush-puppies-kids-20",
@@ -19616,7 +19603,7 @@
    "comercio": "Hush Puppies Kids",
    "titulo": "40% dto. martes online",
    "pct": 40,
-   "detalle": "Genera tu código e ingrésalo como cupón en hushpuppieskids.cl · Tope de dto. $35.000 · 1.000 códigos disponibles para esta promoción. · Descarga del código estará disponible el día que participe la marca, desde las 00:00 hrs. · No acumulable con otras promociones. · Descuento no aplica para el valor del despacho. · Revisa cobertura de despacho en hushpuppieskids.cl · Descuento no aplica para compras con facturas y en cambios. · Descuento exclusivo pagando con tus Tarjetas del Chile. · Promoción válida martes 8 y 15 de diciembre de 2026.",
+   "detalle": "Genera tu código e ingrésalo como cupón en hushpuppieskids.cl · Tope de dto. $35.000 · 1.000 códigos disponibles para esta promoción. · Descarga del código estará disponible el día que participe la marca, desde las 00:00 hrs. · No acumulable con otras promociones. · Descuento no aplica para el valor del despacho. · Revisa cobertura de despacho en hushpuppieskids.cl · Descuento no aplica para compras con facturas y en cambios. · Descuento exclusivo pagando con tus Tarjetas del Chile. · Promoción válida martes 08 y 15 de diciembre de 2026.",
    "categoria": "vestuario",
    "subcategoria": "Vestuario y calzado",
    "dias": [
@@ -19656,36 +19643,6 @@
    "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/hush-puppies-kids-online",
    "imagen": "https://assets.bancochile.cl/uploads/000/026/697/25816de8-ddfe-4e5c-9bc3-7c9323181b46/original/logo-web-HUSH-PUPPIES-KIDS.jpg",
    "regiones": []
-  },
-  {
-   "id": "hush-puppies-kids-presencial",
-   "comercio": "Hush Puppies Kids",
-   "titulo": "40% dto. martes presencial",
-   "pct": 40,
-   "detalle": "Tope de dto. $35.000 · Genera tu código de descuento y preséntalo al momento de pagar. · 1.150 códigos disponibles para esta promoción. · Descarga del código estará disponible el día que participe la marca, desde las 00:00 hrs. · No acumulable con otras promociones. · Descuento no aplica para compras con facturas y en cambios. · Descuento exclusivo pagando con tus Tarjetas del Chile. · Promoción válida martes 8 y 15 de diciembre de 2026.",
-   "categoria": "vestuario",
-   "subcategoria": "Vestuario y calzado",
-   "dias": [
-    2
-   ],
-   "modalidad": [
-    "presencial"
-   ],
-   "medio": "Tarjetas de crédito y débito Banco de Chile / Edwards",
-   "tope": "Tope de dto. $35.000",
-   "desde": "2026-12-08",
-   "hasta": "2026-12-15",
-   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/hush-puppies-kids-presencial",
-   "imagen": "https://assets.bancochile.cl/uploads/000/042/111/c4be15f1-6447-4549-b035-709970bd28c2/original/logo-web-Hush-puppies.jpg",
-   "regiones": [
-    "Antofagasta",
-    "Valparaíso",
-    "Metropolitana",
-    "Maule",
-    "Ñuble",
-    "La Araucanía",
-    "Los Lagos"
-   ]
   },
   {
    "id": "intime",
@@ -20564,6 +20521,61 @@
     "Los Lagos",
     "Aysén",
     "Magallanes"
+   ]
+  },
+  {
+   "id": "rockford-40dto-online",
+   "comercio": "Rockford",
+   "titulo": "40% dto. domingo online",
+   "pct": 40,
+   "detalle": "Genera tu código e ingrésalo como cupón en rkflife.com · Tope de dto. $45.000 · 5.000 códigos disponibles para esta promoción. · Descarga del código estará disponible el día que participe la marca, desde las 00:00 hrs. · No acumulable con otras promociones. · Descuento no aplica para el valor del despacho. · Revisa cobertura de despacho en rkflife.com · Descuento no aplica para compras con facturas y en cambios. · Descuento exclusivo pagando con tus Tarjetas del Chile. · Promoción válida domingo 20 de diciembre de 2026.",
+   "categoria": "vestuario",
+   "subcategoria": "Vestuario y calzado",
+   "dias": [
+    7
+   ],
+   "modalidad": [
+    "online"
+   ],
+   "medio": "Tarjetas de crédito y débito Banco de Chile / Edwards",
+   "tope": "Tope de dto. $45.000",
+   "desde": null,
+   "hasta": "2026-12-20",
+   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/rockford-40dto-online",
+   "imagen": "https://assets.bancochile.cl/uploads/000/026/874/55d203b0-c6a9-4f0d-92b9-8aa7a6565200/original/logo-web-ROCKFORD.jpg",
+   "regiones": []
+  },
+  {
+   "id": "rockford-40dto-presencial",
+   "comercio": "Rockford",
+   "titulo": "40% dto. domingo presencial",
+   "pct": 40,
+   "detalle": "Tope de dto. $45.000 · Genera tu código de descuento y preséntalo al momento de pagar. · 5.000 códigos disponibles para esta promoción. · Descarga del código estará disponible el día que participe la marca, desde las 00:00 hrs. · No acumulable con otras promociones. · Descuento no aplica para compras con facturas y en cambios. · Descuento exclusivo pagando con tus Tarjetas del Chile. · Promoción válida domingo 20 de diciembre de 2026.",
+   "categoria": "vestuario",
+   "subcategoria": "Vestuario y calzado",
+   "dias": [
+    7
+   ],
+   "modalidad": [
+    "presencial"
+   ],
+   "medio": "Tarjetas de crédito y débito Banco de Chile / Edwards",
+   "tope": "Tope de dto. $45.000",
+   "desde": null,
+   "hasta": "2026-12-20",
+   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/rockford-40dto-presencial",
+   "imagen": "https://assets.bancochile.cl/uploads/000/026/874/55d203b0-c6a9-4f0d-92b9-8aa7a6565200/original/logo-web-ROCKFORD.jpg",
+   "regiones": [
+    "Tarapacá",
+    "Antofagasta",
+    "Coquimbo",
+    "Valparaíso",
+    "Metropolitana",
+    "Maule",
+    "Ñuble",
+    "Biobío",
+    "Los Ríos",
+    "Los Lagos"
    ]
   },
   {

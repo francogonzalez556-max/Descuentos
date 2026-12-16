@@ -1,7 +1,7 @@
 {
  "fuente": "scotiabank",
  "nombre": "Scotiabank",
- "actualizado": "2026-12-15T04:26:33",
+ "actualizado": "2026-12-16T01:41:45",
  "items": [
   {
    "id": "d12196",
@@ -23,6 +23,26 @@
    "hasta": "2026-12-31",
    "url": "https://www.scotiarewards.cl/scclubfront/categoria/mundos/descuentos?beneficio=APPSHELLAON26",
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/banner/appshellaon261777603538.jpg",
+   "regiones": []
+  },
+  {
+   "id": "d12618",
+   "comercio": "Viajes Scotia: Hoteles",
+   "titulo": "Hasta $500.000 Dcto. en Hoteles Hilton y más",
+   "pct": null,
+   "detalle": "¡Prepara tus próximas vacaciones con descuentos imperdibles! / Obtén $500.000 de descuento en paquetes con hoteles de la cadena Hilton y $300.000 en paquetes con hoteles RIU, Hyatt, Princess y Bahía Príncipe, por compras superiores a $1.500.000. Descuento automático. / - Compra mínima: Superior a $1.500.000 por reserva (monto total, no por persona). / - Descuentos: $500.000 en paquetes con hoteles Hilton y $300.000 en paquetes con hoteles RIU, Hyatt, Princess y Bahía Príncipe. / - Hoteles participantes: Válido exclusivamente en hoteles seleccionados de cada cadena. / - Vigencia de compra: Del…",
+   "categoria": "viajes",
+   "subcategoria": "Viajes",
+   "dias": [],
+   "modalidad": [
+    "online"
+   ],
+   "medio": "Tarjetas de Crédito y/o Débito Scotiabank",
+   "tope": "",
+   "desde": "2026-12-15",
+   "hasta": "2026-12-31",
+   "url": "https://www.scotiarewards.cl/scclubfront/categoria/mundos/descuentos?beneficio=PROMOVIAJESSCOTIA",
+   "imagen": "https://www.scotiarewards.cl/scclubfront/resource/banner/VIAJESSCOTIA4SPOT26%20%281%291797362402.jpg",
    "regiones": []
   },
   {
@@ -187,6 +207,26 @@
    "hasta": "2026-12-31",
    "url": "https://www.scotiarewards.cl/scclubfront/categoria/mundos/descuentos?beneficio=EATTOUCHAONCOF",
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/banner/EATTOUCH18SPOT261788554042.jpg",
+   "regiones": []
+  },
+  {
+   "id": "d12576",
+   "comercio": "Samsung",
+   "titulo": "Hasta 50% Dcto.",
+   "pct": 50,
+   "detalle": "Disfruta hasta un 50% de descuento en productos seleccionados a través de Compra en samsung.com/cl/multistore/cl_scotiabank / Válido en productos seleccionados a través de samsung.com/cl/multistore/cl_scotiabank",
+   "categoria": "tecnologia",
+   "subcategoria": "",
+   "dias": [],
+   "modalidad": [
+    "online"
+   ],
+   "medio": "Tarjetas Scotiabank",
+   "tope": "",
+   "desde": "2026-12-01",
+   "hasta": "2026-12-31",
+   "url": "https://www.scotiarewards.cl/scclubfront/categoria/mundos/descuentos?beneficio=SAMSUNGNAV26",
+   "imagen": "https://www.scotiarewards.cl/scclubfront/resource/banner/samsung%20navidad1796406603.jpg",
    "regiones": []
   },
   {
@@ -1147,6 +1187,27 @@
    "regiones": []
   },
   {
+   "id": "d8454",
+   "comercio": "Samsung",
+   "titulo": "Hasta 24 Cuotas Sin Interés",
+   "pct": null,
+   "detalle": "Disfruta todos los días de diciembre de 2026 pagando en hasta 24 cuotas sin interés en Samsung con tus Tarjetas de Crédito Scotiabank. / - La promoción de Cuotas sin Interés consiste en que no se devengarán intereses por compras hasta 24 cuotas sin interés, cargándose sólo la comisión de administración mensual de la Tarjeta de Crédito. Cuotas afectadas al impuesto al crédito, el cual es de cargo del cliente. / - CAE 1,47%. Costo Total del Crédito: 604.752, Calculados por un monto de $600.000 en 24 cuotas. / - No acumulable con otras promociones y/o convenios. / - Promoción exclusiva para tien…",
+   "categoria": "tecnologia",
+   "subcategoria": "Tecnología",
+   "dias": [],
+   "modalidad": [
+    "presencial",
+    "online"
+   ],
+   "medio": "Tarjetas de Crédito Scotiabank",
+   "tope": "",
+   "desde": "2026-12-01",
+   "hasta": "2026-12-31",
+   "url": "https://www.scotiarewards.cl/scclubfront/categoria/mundos/cuotassininteres?beneficio=SAMSUNGCSIAON",
+   "imagen": "https://www.scotiarewards.cl/scclubfront/resource/banner/Samsung-Caluga1749128914.jpg",
+   "regiones": []
+  },
+  {
    "id": "d12581",
    "comercio": "Decathlon",
    "titulo": "3, 6 y 10 Cuotas Sin Interés",
@@ -1326,27 +1387,6 @@
    "hasta": "2026-12-31",
    "url": "https://www.scotiarewards.cl/scclubfront/categoria/mundos/cuotassininteres?beneficio=ENTELCSIAON",
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/banner/Entel-Caluga1749128700.jpg",
-   "regiones": []
-  },
-  {
-   "id": "d8454",
-   "comercio": "Samsung",
-   "titulo": "Hasta 24 Cuotas Sin Interés",
-   "pct": null,
-   "detalle": "Disfruta todos los días de diciembre de 2026 pagando en hasta 24 cuotas sin interés en Samsung con tus Tarjetas de Crédito Scotiabank. / - La promoción de Cuotas sin Interés consiste en que no se devengarán intereses por compras hasta 24 cuotas sin interés, cargándose sólo la comisión de administración mensual de la Tarjeta de Crédito. Cuotas afectadas al impuesto al crédito, el cual es de cargo del cliente. / - CAE 1,47%. Costo Total del Crédito: 604.752, Calculados por un monto de $600.000 en 24 cuotas. / - No acumulable con otras promociones y/o convenios. / - Promoción exclusiva para tien…",
-   "categoria": "tecnologia",
-   "subcategoria": "Tecnología",
-   "dias": [],
-   "modalidad": [
-    "presencial",
-    "online"
-   ],
-   "medio": "Tarjetas de Crédito Scotiabank",
-   "tope": "",
-   "desde": "2026-12-01",
-   "hasta": "2026-12-31",
-   "url": "https://www.scotiarewards.cl/scclubfront/categoria/mundos/cuotassininteres?beneficio=SAMSUNGCSIAON",
-   "imagen": "https://www.scotiarewards.cl/scclubfront/resource/banner/Samsung-Caluga1749128914.jpg",
    "regiones": []
   },
   {
