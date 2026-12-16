@@ -1,7 +1,7 @@
 {
  "fuente": "scotiabank",
  "nombre": "Scotiabank",
- "actualizado": "2026-12-16T16:49:50",
+ "actualizado": "2026-12-16T17:27:28",
  "items": [
   {
    "id": "d12196",
@@ -1536,6 +1536,12 @@
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/banner/casa%20las%20cujas%20-%20santiago1777914811.jpg",
    "regiones": [
     "Metropolitana"
+   ],
+   "locales": [
+    {
+     "d": "Alonso de Córdova 2467",
+     "c": "Vitacura"
+    }
    ]
   },
   {
@@ -1560,7 +1566,8 @@
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/images/PIEGARI1782769532.jpg",
    "regiones": [
     "Metropolitana"
-   ]
+   ],
+   "locales": []
   },
   {
    "id": "s359",
@@ -1584,7 +1591,8 @@
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/images/Pomeriggio1745882379.jpg",
    "regiones": [
     "Metropolitana"
-   ]
+   ],
+   "locales": []
   },
   {
    "id": "s847",
@@ -1608,6 +1616,12 @@
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/images/TheLoftSantiago1796136400.jpg",
    "regiones": [
     "Metropolitana"
+   ],
+   "locales": [
+    {
+     "d": "Mercado Urbano Tobalaba (MUT), piso 5",
+     "c": "Las Condes"
+    }
    ]
   },
   {
@@ -1632,6 +1646,12 @@
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/images/Karai-SA1796127624.jpg",
    "regiones": [
     "Metropolitana"
+   ],
+   "locales": [
+    {
+     "d": "Isidora Goyenechea 3000, piso 4, Hotel W Santiago",
+     "c": "Las Condes"
+    }
    ]
   },
   {
@@ -1656,6 +1676,12 @@
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/images/RED2ONE1793365649.jpg",
    "regiones": [
     "Metropolitana"
+   ],
+   "locales": [
+    {
+     "d": "Isidora Goyenechea 3000, piso 21, Hotel W",
+     "c": "Las Condes"
+    }
    ]
   },
   {
@@ -1680,6 +1706,12 @@
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/images/PositanoCafee%20%281%291796067949.jpg",
    "regiones": [
     "Metropolitana"
+   ],
+   "locales": [
+    {
+     "d": "Av. Chicureo 847",
+     "c": "Colina"
+    }
    ]
   },
   {
@@ -1704,6 +1736,12 @@
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/images/ROUTE661785534809.jpg",
    "regiones": [
     "Metropolitana"
+   ],
+   "locales": [
+    {
+     "d": "Isidora Goyenechea 2960",
+     "c": "Las Condes"
+    }
    ]
   },
   {
@@ -1728,6 +1766,12 @@
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/banner/ica%20restaurante1777914815.jpg",
    "regiones": [
     "Metropolitana"
+   ],
+   "locales": [
+    {
+     "d": "Isidora Goyenechea 2939",
+     "c": "Las Condes"
+    }
    ]
   },
   {
@@ -1752,6 +1796,12 @@
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/images/LACABRERA1795197072.jpg",
    "regiones": [
     "Metropolitana"
+   ],
+   "locales": [
+    {
+     "d": "Alonso de Córdova 4263",
+     "c": "Vitacura"
+    }
    ]
   },
   {
@@ -1776,6 +1826,12 @@
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/images/LACABRERA1795197091.jpg",
    "regiones": [
     "Metropolitana"
+   ],
+   "locales": [
+    {
+     "d": "Isidora Goyenechea 3275",
+     "c": "Las Condes"
+    }
    ]
   },
   {
@@ -1800,6 +1856,12 @@
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/images/LACABRERA1793369706.jpg",
    "regiones": [
     "Metropolitana"
+   ],
+   "locales": [
+    {
+     "d": "El Rodeo 13232",
+     "c": "Lo Barnechea"
+    }
    ]
   },
   {
@@ -1824,6 +1886,12 @@
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/images/Sicily-SA%20%281%291793628808.jpg",
    "regiones": [
     "Metropolitana"
+   ],
+   "locales": [
+    {
+     "d": "Alonso de Córdova 4226",
+     "c": "Vitacura"
+    }
    ]
   },
   {
@@ -1848,6 +1916,12 @@
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/banner/yma1777914818.jpg",
    "regiones": [
     "Metropolitana"
+   ],
+   "locales": [
+    {
+     "d": "Av. Nueva Costanera 3900 - Casacostanera",
+     "c": "Vitacura"
+    }
    ]
   },
   {
@@ -1872,6 +1946,12 @@
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/images/LEBISTROT1790825010.jpg",
    "regiones": [
     "Metropolitana"
+   ],
+   "locales": [
+    {
+     "d": "Padre Luis de Valdivia 327, Local 17, Galería Lastarria",
+     "c": "Santiago"
+    }
    ]
   },
   {
@@ -1896,6 +1976,12 @@
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/images/INCANTUM1793367071.jpg",
    "regiones": [
     "Metropolitana"
+   ],
+   "locales": [
+    {
+     "d": "Av. Pdte. Riesco 5330, Local 105, Centro Parque (Parque Araucano)",
+     "c": "Las Condes"
+    }
    ]
   },
   {
@@ -1920,6 +2006,12 @@
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/images/MAILLARD1796146825.jpg",
    "regiones": [
     "Metropolitana"
+   ],
+   "locales": [
+    {
+     "d": "Av. Nueva Costanera 3802",
+     "c": "Vitacura"
+    }
    ]
   },
   {
@@ -1944,6 +2036,12 @@
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/images/LOLABAR1785534248.jpg",
    "regiones": [
     "Metropolitana"
+   ],
+   "locales": [
+    {
+     "d": "Av. Francisco Bilbao 1315",
+     "c": "Providencia"
+    }
    ]
   },
   {
@@ -1968,6 +2066,12 @@
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/images/CAPOGROSSI1793396350.jpg",
    "regiones": [
     "Metropolitana"
+   ],
+   "locales": [
+    {
+     "d": "Alonso de Córdova 4225",
+     "c": "Vitacura"
+    }
    ]
   },
   {
@@ -1992,6 +2096,12 @@
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/images/LaSociedad%20%281%291796068324.jpg",
    "regiones": [
     "Metropolitana"
+   ],
+   "locales": [
+    {
+     "d": "Av. La Dehesa 1500",
+     "c": "Lo Barnechea"
+    }
    ]
   },
   {
@@ -2016,6 +2126,12 @@
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/images/NOWASCANTINA1788199700.jpg",
    "regiones": [
     "Metropolitana"
+   ],
+   "locales": [
+    {
+     "d": "Pdte. Riesco 5330, Loc 103",
+     "c": "Las Condes"
+    }
    ]
   },
   {
@@ -2040,6 +2156,12 @@
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/banner/caoba%20bar1777914820.jpg",
    "regiones": [
     "Metropolitana"
+   ],
+   "locales": [
+    {
+     "d": "Alonso de Córdova 4156",
+     "c": "Vitacura"
+    }
    ]
   },
   {
@@ -2064,6 +2186,12 @@
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/images/Cuerovaca21796155051.jpg",
    "regiones": [
     "Metropolitana"
+   ],
+   "locales": [
+    {
+     "d": "P.º Peatonal El Mañío 1659",
+     "c": "Vitacura"
+    }
    ]
   },
   {
@@ -2088,6 +2216,12 @@
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/banner/de%20pura%20madre1777914819.jpg",
    "regiones": [
     "Metropolitana"
+   ],
+   "locales": [
+    {
+     "d": "Av. Nueva Costanera 3900 - Casacostanera",
+     "c": "Vitacura"
+    }
    ]
   },
   {
@@ -2112,6 +2246,12 @@
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/images/DonCarlos1796127790.jpg",
    "regiones": [
     "Metropolitana"
+   ],
+   "locales": [
+    {
+     "d": "Isidora Goyenechea 2895",
+     "c": "Las Condes"
+    }
    ]
   },
   {
@@ -2136,6 +2276,12 @@
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/images/KROSSBAR-ORREGOLUCO1790826015.jpg",
    "regiones": [
     "Metropolitana"
+   ],
+   "locales": [
+    {
+     "d": "Orrego Luco 66",
+     "c": "Providencia"
+    }
    ]
   },
   {
@@ -2160,6 +2306,12 @@
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/images/KROSSBAR-FACTORIA1790826310.jpg",
    "regiones": [
     "Metropolitana"
+   ],
+   "locales": [
+    {
+     "d": "Av. Italia 830",
+     "c": "Providencia"
+    }
    ]
   },
   {
@@ -2184,6 +2336,12 @@
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/images/KROSSBAR-BORDERIO1790826515.jpg",
    "regiones": [
     "Metropolitana"
+   ],
+   "locales": [
+    {
+     "d": "Costanera Sur S.J.E. de Balaguer 6400, Local 2B",
+     "c": "Vitacura"
+    }
    ]
   },
   {
@@ -2208,7 +2366,8 @@
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/images/KROSSBAR-MALLSPORT1790826620.jpg",
    "regiones": [
     "Metropolitana"
-   ]
+   ],
+   "locales": []
   },
   {
    "id": "s850",
@@ -2232,6 +2391,12 @@
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/images/JERONIMO1796155632.jpg",
    "regiones": [
     "Metropolitana"
+   ],
+   "locales": [
+    {
+     "d": "Alonso de Córdova 4355",
+     "c": "Vitacura"
+    }
    ]
   },
   {
@@ -2256,6 +2421,12 @@
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/images/ELCAFEROSA1793375979.jpg",
    "regiones": [
     "Metropolitana"
+   ],
+   "locales": [
+    {
+     "d": "Dr. Barros Borgoño 24A",
+     "c": "Providencia"
+    }
    ]
   },
   {
@@ -2280,6 +2451,12 @@
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/images/ROOFBURGER1793378745.jpg",
    "regiones": [
     "Metropolitana"
+   ],
+   "locales": [
+    {
+     "d": "Av. El Valle 2700 Local 3",
+     "c": "Chicureo"
+    }
    ]
   },
   {
@@ -2304,6 +2481,12 @@
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/images/ROOFBURGER1793379151.jpg",
    "regiones": [
     "Metropolitana"
+   ],
+   "locales": [
+    {
+     "d": "Caletera Oriente Los Libertadores 21160 Local 18",
+     "c": "Colina"
+    }
    ]
   },
   {
@@ -2328,6 +2511,12 @@
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/images/ELCAFEROSA1793379493.jpg",
    "regiones": [
     "Metropolitana"
+   ],
+   "locales": [
+    {
+     "d": "Caletera Oriente Los Libertadores 21160 Local 18",
+     "c": "Colina"
+    }
    ]
   },
   {
@@ -2352,6 +2541,12 @@
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/images/ROOFBURGER1793380389.jpg",
    "regiones": [
     "Metropolitana"
+   ],
+   "locales": [
+    {
+     "d": "Av. Las Perdices 2990 Local 1",
+     "c": "Peñalolén"
+    }
    ]
   },
   {
@@ -2376,6 +2571,12 @@
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/images/ELCAFEROSA1793380680.jpg",
    "regiones": [
     "Metropolitana"
+   ],
+   "locales": [
+    {
+     "d": "Av. Las Perdices 2990 Local 1",
+     "c": "Peñalolén"
+    }
    ]
   },
   {
@@ -2400,6 +2601,12 @@
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/images/ROOFBURGER1793385318.jpg",
    "regiones": [
     "Metropolitana"
+   ],
+   "locales": [
+    {
+     "d": "Av. La Florida 8988 Local 1020",
+     "c": "La Florida"
+    }
    ]
   },
   {
@@ -2424,6 +2631,12 @@
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/images/ELCAFEROSA1793385565.jpg",
    "regiones": [
     "Metropolitana"
+   ],
+   "locales": [
+    {
+     "d": "Av. La Florida 8988 Local 1020",
+     "c": "La Florida"
+    }
    ]
   },
   {
@@ -2448,6 +2661,12 @@
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/images/ROOFBURGER1793385960.jpg",
    "regiones": [
     "Metropolitana"
+   ],
+   "locales": [
+    {
+     "d": "Av. Las Condes 9356",
+     "c": "Las Condes"
+    }
    ]
   },
   {
@@ -2472,6 +2691,12 @@
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/images/ROOFBURGER1793386144.jpg",
    "regiones": [
     "Metropolitana"
+   ],
+   "locales": [
+    {
+     "d": "Av. Vitacura 7125",
+     "c": "Vitacura"
+    }
    ]
   },
   {
@@ -2496,6 +2721,12 @@
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/images/ELCAFEROSA1793386614.jpg",
    "regiones": [
     "Metropolitana"
+   ],
+   "locales": [
+    {
+     "d": "Av. Vitacura 7125",
+     "c": "Vitacura"
+    }
    ]
   },
   {
@@ -2520,6 +2751,12 @@
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/images/Oh%20Bok%20Korean%20BBQ-SA%20%281%291793628863.jpg",
    "regiones": [
     "Metropolitana"
+   ],
+   "locales": [
+    {
+     "d": "Av. Vitacura 4085",
+     "c": "Vitacura"
+    }
    ]
   },
   {
@@ -2544,6 +2781,12 @@
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/images/Kato-SA%20%281%291793628901.jpg",
    "regiones": [
     "Metropolitana"
+   ],
+   "locales": [
+    {
+     "d": "Isidora Goyenechea 3275",
+     "c": "Las Condes"
+    }
    ]
   },
   {
@@ -2568,6 +2811,16 @@
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/images/PARRILLAJEREZ1795197379.jpg",
    "regiones": [
     "Metropolitana"
+   ],
+   "locales": [
+    {
+     "d": "Av. Padre Hurtado Nte 1460",
+     "c": "Vitacura"
+    },
+    {
+     "d": "El Rodeo 13453",
+     "c": "Lo Barnechea"
+    }
    ]
   },
   {
@@ -2592,6 +2845,12 @@
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/images/PASTAMORE1788203079.jpg",
    "regiones": [
     "Metropolitana"
+   ],
+   "locales": [
+    {
+     "d": "Las Tranqueras 1471",
+     "c": "Vitacura"
+    }
    ]
   },
   {
@@ -2616,6 +2875,12 @@
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/images/EMBARCADERO411793391062.jpg",
    "regiones": [
     "Metropolitana"
+   ],
+   "locales": [
+    {
+     "d": "Av. Apoquindo 2730",
+     "c": "Las Condes"
+    }
    ]
   },
   {
@@ -2640,6 +2905,12 @@
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/banner/mit%20burger%20-%20casacostanera1777914822.jpg",
    "regiones": [
     "Metropolitana"
+   ],
+   "locales": [
+    {
+     "d": "Av. Nueva Costanera 3900, Casacostanera",
+     "c": "Vitacura"
+    }
    ]
   },
   {
@@ -2664,6 +2935,12 @@
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/images/Doga%20%281%291796068640.jpg",
    "regiones": [
     "Metropolitana"
+   ],
+   "locales": [
+    {
+     "d": "Av. Vitacura 2908",
+     "c": "Las Condes"
+    }
    ]
   },
   {
@@ -2688,6 +2965,12 @@
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/images/CASASANTABRASA1788202613.jpg",
    "regiones": [
     "Metropolitana"
+   ],
+   "locales": [
+    {
+     "d": "Alonso de Córdova 4260",
+     "c": "Vitacura"
+    }
    ]
   },
   {
@@ -2712,6 +2995,12 @@
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/images/DONVITO%20%283%291790827195.jpg",
    "regiones": [
     "Metropolitana"
+   ],
+   "locales": [
+    {
+     "d": "Av. Vitacura 2892",
+     "c": "Las Condes"
+    }
    ]
   },
   {
@@ -2736,6 +3025,12 @@
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/images/PastaBasta1745881428.jpg",
    "regiones": [
     "Metropolitana"
+   ],
+   "locales": [
+    {
+     "d": "Isidora Goyenechea 2850",
+     "c": "Las Condes"
+    }
    ]
   },
   {
@@ -2760,6 +3055,12 @@
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/images/VICENZO%20%282%291790827542.jpg",
    "regiones": [
     "Metropolitana"
+   ],
+   "locales": [
+    {
+     "d": "Av. Apoquindo 6554",
+     "c": "Las Condes"
+    }
    ]
   },
   {
@@ -2784,6 +3085,12 @@
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/images/VINOLIA%20%281%291790827811.jpg",
    "regiones": [
     "Metropolitana"
+   ],
+   "locales": [
+    {
+     "d": "Alonso de Monroy 2869, Loc 5",
+     "c": "Vitacura"
+    }
    ]
   },
   {
@@ -2808,6 +3115,12 @@
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/images/ALPESTO%20%281%291790827931.jpg",
    "regiones": [
     "Metropolitana"
+   ],
+   "locales": [
+    {
+     "d": "Boulevard Los Ingleses, Av. Chicureo Km 2",
+     "c": "Colina"
+    }
    ]
   },
   {
@@ -2832,6 +3145,12 @@
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/images/PizzeriaPopular1764594621.jpg",
    "regiones": [
     "Metropolitana"
+   ],
+   "locales": [
+    {
+     "d": "Alonso de Cordova #4236",
+     "c": "Vitacura"
+    }
    ]
   },
   {
@@ -2856,6 +3175,12 @@
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/images/Soho%20Thai-SA%20%281%291793628952.jpg",
    "regiones": [
     "Metropolitana"
+   ],
+   "locales": [
+    {
+     "d": "Av. Las Condes 9373",
+     "c": "Las Condes"
+    }
    ]
   },
   {
@@ -2880,6 +3205,12 @@
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/images/Soho%20Thai-SA%20%281%291793628982.jpg",
    "regiones": [
     "Metropolitana"
+   ],
+   "locales": [
+    {
+     "d": "Carmen 93",
+     "c": "Santiago Centro"
+    }
    ]
   },
   {
@@ -2904,6 +3235,12 @@
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/images/Cosenza%20%281%291796069750.jpg",
    "regiones": [
     "Metropolitana"
+   ],
+   "locales": [
+    {
+     "d": "Av. Nueva Costanera 3900 - Casacostanera",
+     "c": "Vitacura"
+    }
    ]
   },
   {
@@ -2928,6 +3265,12 @@
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/images/La%20Sagrada-SA%20%281%291793629038.jpg",
    "regiones": [
     "Metropolitana"
+   ],
+   "locales": [
+    {
+     "d": "Av. Nueva Costanera 3900 - Casacostanera",
+     "c": "Vitacura"
+    }
    ]
   },
   {
@@ -2952,6 +3295,12 @@
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/banner/enebro1777914829.jpg",
    "regiones": [
     "Metropolitana"
+   ],
+   "locales": [
+    {
+     "d": "Ebro 2828",
+     "c": "Las Condes"
+    }
    ]
   },
   {
@@ -2976,6 +3325,12 @@
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/images/KIARA1785535216.jpg",
    "regiones": [
     "Metropolitana"
+   ],
+   "locales": [
+    {
+     "d": "El Rodeo 13332",
+     "c": "Lo Barnechea"
+    }
    ]
   },
   {
@@ -3000,6 +3355,12 @@
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/images/LADICHA%20%281%291790828358.jpg",
    "regiones": [
     "Metropolitana"
+   ],
+   "locales": [
+    {
+     "d": "Alonso de Córdova 4355",
+     "c": "Vitacura"
+    }
    ]
   },
   {
@@ -3024,6 +3385,12 @@
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/banner/r%C3%A91777914830.jpg",
    "regiones": [
     "Metropolitana"
+   ],
+   "locales": [
+    {
+     "d": "Manquehue Nte 656",
+     "c": "Las Condes"
+    }
    ]
   },
   {
@@ -3048,6 +3415,12 @@
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/images/JARDINSECRETO1778085445.jpg",
    "regiones": [
     "Metropolitana"
+   ],
+   "locales": [
+    {
+     "d": "Alonso de Córdova 2417",
+     "c": "Vitacura"
+    }
    ]
   },
   {
@@ -3072,6 +3445,12 @@
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/images/CasaVitalis1772230004.jpg",
    "regiones": [
     "Metropolitana"
+   ],
+   "locales": [
+    {
+     "d": "Av Vitacura 8133",
+     "c": "Vitacura"
+    }
    ]
   },
   {
@@ -3096,6 +3475,12 @@
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/images/Cascade-SA%20%281%291793629067.jpg",
    "regiones": [
     "Metropolitana"
+   ],
+   "locales": [
+    {
+     "d": "Costanera Sur S.J.E. de Balaguer 6400",
+     "c": "Vitacura"
+    }
    ]
   },
   {
@@ -3120,6 +3505,12 @@
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/images/PRISTINO1795197509.jpg",
    "regiones": [
     "Metropolitana"
+   ],
+   "locales": [
+    {
+     "d": "El Coihue 3807",
+     "c": "Vitacura"
+    }
    ]
   },
   {
@@ -3144,6 +3535,12 @@
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/images/SABORAROMA1788226876.jpg",
    "regiones": [
     "Metropolitana"
+   ],
+   "locales": [
+    {
+     "d": "Raúl labbe 12559",
+     "c": "Lo Barnechea"
+    }
    ]
   },
   {
@@ -3168,6 +3565,12 @@
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/images/Kechua1778079900.jpg",
    "regiones": [
     "Metropolitana"
+   ],
+   "locales": [
+    {
+     "d": "Costanera Sur S.J.E. de Balaguer 6400",
+     "c": "Vitacura"
+    }
    ]
   },
   {
@@ -3192,6 +3595,12 @@
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/images/Kechua1778080334.jpg",
    "regiones": [
     "Metropolitana"
+   ],
+   "locales": [
+    {
+     "d": "Constitución 241 local O (Terrazas San Cristobal)",
+     "c": "Providencia"
+    }
    ]
   },
   {
@@ -3216,6 +3625,12 @@
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/images/Kechua%20%281%291764781606.jpg",
    "regiones": [
     "Metropolitana"
+   ],
+   "locales": [
+    {
+     "d": "Alcaldesa Balbina Vera 3561, Local 102",
+     "c": "Ñuñoa"
+    }
    ]
   },
   {
@@ -3240,6 +3655,12 @@
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/images/VICENZO%20%282%291790831444.jpg",
    "regiones": [
     "Metropolitana"
+   ],
+   "locales": [
+    {
+     "d": "Av. Apoquindo 6554",
+     "c": "Las Condes"
+    }
    ]
   },
   {
@@ -3264,7 +3685,8 @@
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/images/COCINAJAVIER1788217412.jpg",
    "regiones": [
     "Metropolitana"
-   ]
+   ],
+   "locales": []
   },
   {
    "id": "s708",
@@ -3291,6 +3713,16 @@
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/images/ParrillaGuatonJerez1788217803.jpg",
    "regiones": [
     "Metropolitana"
+   ],
+   "locales": [
+    {
+     "d": "Av. Padre Hurtado Nte 1460",
+     "c": "Vitacura"
+    },
+    {
+     "d": "El Rodeo 13453",
+     "c": "Lo Barnechea"
+    }
    ]
   },
   {
@@ -3318,6 +3750,12 @@
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/images/PizzeriaPopular1785938058.jpg",
    "regiones": [
     "Metropolitana"
+   ],
+   "locales": [
+    {
+     "d": "Alonso de Cordova 4236",
+     "c": "Vitacura"
+    }
    ]
   },
   {
@@ -3344,6 +3782,12 @@
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/images/TEXASRIBS1788218441.jpg",
    "regiones": [
     "Metropolitana"
+   ],
+   "locales": [
+    {
+     "d": "vicuña mackena, Acceso Mall Florida Center 6100, Local 1117",
+     "c": "La Florida"
+    }
    ]
   },
   {
@@ -3368,6 +3812,12 @@
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/images/SANTABRASA-PARQUEARAUCO1788218680.jpg",
    "regiones": [
     "Metropolitana"
+   ],
+   "locales": [
+    {
+     "d": "Av. Presidente Kennedy 5413",
+     "c": "Las Condes"
+    }
    ]
   },
   {
@@ -3392,6 +3842,12 @@
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/images/SANTABRASA-TRAPENSES1788218974.jpg",
    "regiones": [
     "Metropolitana"
+   ],
+   "locales": [
+    {
+     "d": "Av. José Alcalde Délano 10494",
+     "c": "Lo Barnechea"
+    }
    ]
   },
   {
@@ -3416,6 +3872,12 @@
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/images/SANTABRASA-ALTOLASCONDES1788219647.jpg",
    "regiones": [
     "Metropolitana"
+   ],
+   "locales": [
+    {
+     "d": "Av. Presidente Kennedy Lateral 9001",
+     "c": "Las Condes"
+    }
    ]
   },
   {
@@ -3440,6 +3902,12 @@
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/images/SANTABRASA-EGANA1788220119.jpg",
    "regiones": [
     "Metropolitana"
+   ],
+   "locales": [
+    {
+     "d": "Av. Larraín 5862",
+     "c": "La Reina"
+    }
    ]
   },
   {
@@ -3464,6 +3932,12 @@
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/images/SaborAroma%20%281%291767354153.jpg",
    "regiones": [
     "Metropolitana"
+   ],
+   "locales": [
+    {
+     "d": "Av. Raúl Labbé 12559",
+     "c": "Lo Barnechea"
+    }
    ]
   },
   {
@@ -3489,6 +3963,12 @@
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/images/PRISTINO1788555092.jpg",
    "regiones": [
     "Metropolitana"
+   ],
+   "locales": [
+    {
+     "d": "El Coihue 3807",
+     "c": "Vitacura"
+    }
    ]
   },
   {
@@ -3514,6 +3994,12 @@
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/images/ALPESTO%20%281%291790831716.jpg",
    "regiones": [
     "Metropolitana"
+   ],
+   "locales": [
+    {
+     "d": "Boulevard Los Ingleses, Av. Chicureo Km 2",
+     "c": "Colina"
+    }
    ]
   },
   {
@@ -3538,6 +4024,12 @@
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/images/KROSSBAR-ORREGOLUCO1790829897.jpg",
    "regiones": [
     "Metropolitana"
+   ],
+   "locales": [
+    {
+     "d": "Orrego Luco 66",
+     "c": "Providencia"
+    }
    ]
   },
   {
@@ -3562,6 +4054,12 @@
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/images/KROSSBAR-FACTORIA1790830456.jpg",
    "regiones": [
     "Metropolitana"
+   ],
+   "locales": [
+    {
+     "d": "Av. Italia 830",
+     "c": "Providencia"
+    }
    ]
   },
   {
@@ -3586,6 +4084,12 @@
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/images/KROSSBAR-BORDERIO1790830608.jpg",
    "regiones": [
     "Metropolitana"
+   ],
+   "locales": [
+    {
+     "d": "Costanera Sur S.J.E. de Balaguer 6400, Local 2B",
+     "c": "Vitacura"
+    }
    ]
   },
   {
@@ -3610,7 +4114,8 @@
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/images/KROSSBAR-MALLSPORT1790830929.jpg",
    "regiones": [
     "Metropolitana"
-   ]
+   ],
+   "locales": []
   },
   {
    "id": "s649",
@@ -3634,6 +4139,12 @@
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/banner/la%20pasta%20de%20la%20nonna%20-%20concepci%C3%B3n1777903033.jpg",
    "regiones": [
     "Biobío"
+   ],
+   "locales": [
+    {
+     "d": "Caupolicán 255",
+     "c": "Concepción"
+    }
    ]
   },
   {
@@ -3658,6 +4169,12 @@
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/banner/la%20pasta%20de%20la%20nonna%20-%20san%20pedro%20de%20la%20paz1777903032.jpg",
    "regiones": [
     "Biobío"
+   ],
+   "locales": [
+    {
+     "d": "Pedro Aguirre Cerda 350 Local 13",
+     "c": "San Pedro de la Paz"
+    }
    ]
   },
   {
@@ -3682,6 +4199,12 @@
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/images/Tamago%20%281%291796070100.jpg",
    "regiones": [
     "Maule"
+   ],
+   "locales": [
+    {
+     "d": "Avenida Las Rastras, Av. 2 Nte.",
+     "c": "Talca"
+    }
    ]
   },
   {
@@ -3706,6 +4229,12 @@
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/images/Manka%20%281%291796070454.jpg",
    "regiones": [
     "Valparaíso"
+   ],
+   "locales": [
+    {
+     "d": "Av. Valparaíso 1190",
+     "c": "Villa Alemana"
+    }
    ]
   },
   {
@@ -3730,6 +4259,12 @@
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/images/INCAPECADOR11796070778.jpg",
    "regiones": [
     "Los Lagos"
+   ],
+   "locales": [
+    {
+     "d": "Diego Barros Arana 1030",
+     "c": "Osorno"
+    }
    ]
   },
   {
@@ -3754,6 +4289,12 @@
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/images/INCAPECADOR21796071275.jpg",
    "regiones": [
     "Los Lagos"
+   ],
+   "locales": [
+    {
+     "d": "Los Colonos 1005",
+     "c": "Puerto Varas"
+    }
    ]
   },
   {
@@ -3778,6 +4319,12 @@
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/images/LATRANQUERA1796160087.jpg",
    "regiones": [
     "Aysén"
+   ],
+   "locales": [
+    {
+     "d": "José de Moraleda #149",
+     "c": "coyhaique"
+    }
    ]
   },
   {
@@ -3802,6 +4349,12 @@
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/images/TRANQUERAS%20%281%291796071679.jpg",
    "regiones": [
     "Araucanía"
+   ],
+   "locales": [
+    {
+     "d": "Boulevard Casino Dreams 0945, 2° piso",
+     "c": "Temuco"
+    }
    ]
   },
   {
@@ -3826,6 +4379,12 @@
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/images/ANCLAMAR1788555111.jpg",
    "regiones": [
     "Magallanes"
+   ],
+   "locales": [
+    {
+     "d": "Armando Sanhueza 936",
+     "c": "Punta Arenas"
+    }
    ]
   },
   {
@@ -3850,6 +4409,12 @@
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/images/Don%20Camar%C3%B3n1777918331.jpg",
    "regiones": [
     "Araucanía"
+   ],
+   "locales": [
+    {
+     "d": "Rudecindo Ortega 01650",
+     "c": "Temuco"
+    }
    ]
   },
   {
@@ -3874,6 +4439,12 @@
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/images/Gaia1768911290.jpg",
    "regiones": [
     "Tarapacá"
+   ],
+   "locales": [
+    {
+     "d": "Playa Brava #3322",
+     "c": "Iquique"
+    }
    ]
   },
   {
@@ -3898,6 +4469,12 @@
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/images/DeLechonaSalmon1761330825.jpg",
    "regiones": [
     "Araucanía"
+   ],
+   "locales": [
+    {
+     "d": "Hochstetter 1019",
+     "c": "Temuco"
+    }
    ]
   },
   {
@@ -3922,6 +4499,12 @@
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/images/TUNGULU%20%281%291796071976.jpg",
    "regiones": [
     "Los Lagos"
+   ],
+   "locales": [
+    {
+     "d": "Camino a Chinquihue km 7",
+     "c": "Puerto Montt"
+    }
    ]
   },
   {
@@ -3946,6 +4529,12 @@
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/banner/tololo%20beef1777903038.jpg",
    "regiones": [
     "Coquimbo"
+   ],
+   "locales": [
+    {
+     "d": "Av. Costanera 5425",
+     "c": "La Serena"
+    }
    ]
   },
   {
@@ -3970,6 +4559,12 @@
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/images/BARROCO1782791292.jpg",
    "regiones": [
     "Biobío"
+   ],
+   "locales": [
+    {
+     "d": "Luis Acevedo 200",
+     "c": "San Pedro de la Paz"
+    }
    ]
   },
   {
@@ -3994,6 +4589,12 @@
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/images/RESTAURANTELG%20%281%291783377041.jpg",
    "regiones": [
     "Biobío"
+   ],
+   "locales": [
+    {
+     "d": "Mariano Latorre 65, Laraquete",
+     "c": "Arauco"
+    }
    ]
   },
   {
@@ -4018,6 +4619,12 @@
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/images/KROSSBAR-ANTOFAGASTA1790828879.jpg",
    "regiones": [
     "Antofagasta"
+   ],
+   "locales": [
+    {
+     "d": "Av. República de Croacia 0738",
+     "c": "Antofagasta"
+    }
    ]
   },
   {
@@ -4042,6 +4649,12 @@
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/images/KROSSBAR-CONCEPCION1790829042.jpg",
    "regiones": [
     "Biobío"
+   ],
+   "locales": [
+    {
+     "d": "Trinitarias 160",
+     "c": "Concepción"
+    }
    ]
   },
   {
@@ -4066,6 +4679,12 @@
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/images/SECRETOSDELMAR1788215631.jpg",
    "regiones": [
     "Antofagasta"
+   ],
+   "locales": [
+    {
+     "d": "Av. Balmaceda 2705",
+     "c": "Antofagasta"
+    }
    ]
   },
   {
@@ -4090,6 +4709,12 @@
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/banner/tololo%20beach1777903041.jpg",
    "regiones": [
     "Coquimbo"
+   ],
+   "locales": [
+    {
+     "d": "Av. del Mar 5200",
+     "c": "La Serena"
+    }
    ]
   },
   {
@@ -4114,6 +4739,12 @@
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/images/WINECAINA1793405911.jpg",
    "regiones": [
     "Valparaíso"
+   ],
+   "locales": [
+    {
+     "d": "Av. Borgoño 22900",
+     "c": "Concón"
+    }
    ]
   },
   {
@@ -4138,6 +4769,12 @@
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/images/ELCAFEROSA1793406285.jpg",
    "regiones": [
     "Valparaíso"
+   ],
+   "locales": [
+    {
+     "d": "1 Poniente 820",
+     "c": "Viña del Mar"
+    }
    ]
   },
   {
@@ -4162,6 +4799,12 @@
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/images/ELCAFEROSA1793407266.jpg",
    "regiones": [
     "Valparaíso"
+   ],
+   "locales": [
+    {
+     "d": "Av. Valparaíso 1015",
+     "c": "Villa Alemana"
+    }
    ]
   },
   {
@@ -4186,6 +4829,12 @@
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/images/ROOFBURGER1793407489.jpg",
    "regiones": [
     "Valparaíso"
+   ],
+   "locales": [
+    {
+     "d": "4 Poniente 506",
+     "c": "Viña del Mar"
+    }
    ]
   },
   {
@@ -4210,6 +4859,12 @@
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/images/ROOFBURGER1793408966.jpg",
    "regiones": [
     "Valparaíso"
+   ],
+   "locales": [
+    {
+     "d": "Av. Cardenal Samoré 2290, local 10",
+     "c": "Curauma"
+    }
    ]
   },
   {
@@ -4234,6 +4889,12 @@
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/images/ROOFBURGER1793409210.jpg",
    "regiones": [
     "Valparaíso"
+   ],
+   "locales": [
+    {
+     "d": "Santa Rosa 617",
+     "c": "Los Andes"
+    }
    ]
   },
   {
@@ -4258,6 +4919,12 @@
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/images/ELCAFEROSA1793409412.jpg",
    "regiones": [
     "Valparaíso"
+   ],
+   "locales": [
+    {
+     "d": "Santa Rosa 617",
+     "c": "Los Andes"
+    }
    ]
   },
   {
@@ -4282,6 +4949,16 @@
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/images/ROOFBURGER1793410042.jpg",
    "regiones": [
     "Biobío"
+   ],
+   "locales": [
+    {
+     "d": "Av. Gabriela Mistral 1268",
+     "c": "Los Ángeles"
+    },
+    {
+     "d": "Los Canelos 79 Local 4B",
+     "c": "San Pedro de la Paz"
+    }
    ]
   },
   {
@@ -4306,6 +4983,12 @@
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/images/ROOFBURGER1793410191.jpg",
    "regiones": [
     "Valparaíso"
+   ],
+   "locales": [
+    {
+     "d": "La Concepción 267",
+     "c": "Quillota"
+    }
    ]
   },
   {
@@ -4330,6 +5013,12 @@
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/images/ELCAFEROSA1793410370.jpg",
    "regiones": [
     "Valparaíso"
+   ],
+   "locales": [
+    {
+     "d": "La Concepción 267",
+     "c": "Quillota"
+    }
    ]
   },
   {
@@ -4354,6 +5043,12 @@
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/images/ROOFBURGER1793410595.jpg",
    "regiones": [
     "Antofagasta"
+   ],
+   "locales": [
+    {
+     "d": "Maipú 374",
+     "c": "Antofagasta"
+    }
    ]
   },
   {
@@ -4378,6 +5073,12 @@
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/images/ELCAFEROSA1793410842.jpg",
    "regiones": [
     "Antofagasta"
+   ],
+   "locales": [
+    {
+     "d": "Maipú 374",
+     "c": "Antofagasta"
+    }
    ]
   },
   {
@@ -4402,6 +5103,12 @@
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/images/ELCAFEROSA1793412536.jpg",
    "regiones": [
     "Biobío"
+   ],
+   "locales": [
+    {
+     "d": "Los Canelos 79 Local 4B",
+     "c": "San Pedro de la Paz"
+    }
    ]
   },
   {
@@ -4426,6 +5133,16 @@
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/images/ROOFBURGER1793414500.jpg",
    "regiones": [
     "Valparaíso"
+   ],
+   "locales": [
+    {
+     "d": "Doce Febrero 26",
+     "c": "Valparaíso"
+    },
+    {
+     "d": "Av. Valparaíso 355 Local 101",
+     "c": "Valparaíso"
+    }
    ]
   },
   {
@@ -4450,6 +5167,12 @@
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/images/ELCAFEROSA1793414828.jpg",
    "regiones": [
     "Valparaíso"
+   ],
+   "locales": [
+    {
+     "d": "Av. Las Pelargonias 842 Local 1 y 2",
+     "c": "Concón"
+    }
    ]
   },
   {
@@ -4474,6 +5197,12 @@
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/images/ELCAFEROSA1793415107.jpg",
    "regiones": [
     "Valparaíso"
+   ],
+   "locales": [
+    {
+     "d": "Av. Cardenal Samoré 2290 Stripcenter Tottus",
+     "c": "Curauma"
+    }
    ]
   },
   {
@@ -4498,6 +5227,12 @@
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/images/ROOFBURGER1793416513.jpg",
    "regiones": [
     "Valparaíso"
+   ],
+   "locales": [
+    {
+     "d": "Carrera 1977",
+     "c": "Calera"
+    }
    ]
   },
   {
@@ -4522,6 +5257,12 @@
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/images/ELCAFEROSA1793416877.jpg",
    "regiones": [
     "Valparaíso"
+   ],
+   "locales": [
+    {
+     "d": "Carrera 1977",
+     "c": "Calera"
+    }
    ]
   },
   {
@@ -4546,6 +5287,12 @@
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/images/ROOFBURGER1793417879.jpg",
    "regiones": [
     "Valparaíso"
+   ],
+   "locales": [
+    {
+     "d": "Av. Concón Reñaca 122",
+     "c": "Concon"
+    }
    ]
   },
   {
@@ -4570,6 +5317,12 @@
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/images/ROOFBURGER1793418076.jpg",
    "regiones": [
     "Los Lagos"
+   ],
+   "locales": [
+    {
+     "d": "Av. Monseñor Ramón Munita 1600 Local 8 9 y 10",
+     "c": "Puerto Montt"
+    }
    ]
   },
   {
@@ -4594,6 +5347,12 @@
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/images/ELCAFEROSA1793418297.jpg",
    "regiones": [
     "Los Lagos"
+   ],
+   "locales": [
+    {
+     "d": "Av. Monseñor Ramón Munita 1600 Local 8 9 y 10",
+     "c": "Puerto Montt"
+    }
    ]
   },
   {
@@ -4618,6 +5377,12 @@
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/images/ROOFBURGER1793418461.jpg",
    "regiones": [
     "Valparaíso"
+   ],
+   "locales": [
+    {
+     "d": "Camilo Henríquez 476",
+     "c": "Quilpué"
+    }
    ]
   },
   {
@@ -4642,6 +5407,12 @@
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/images/ROOFBURGER1793418643.jpg",
    "regiones": [
     "Valparaíso"
+   ],
+   "locales": [
+    {
+     "d": "Av. Borgoño 14575",
+     "c": "Reñaca"
+    }
    ]
   },
   {
@@ -4666,6 +5437,12 @@
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/images/ROOFBURGER1793418775.jpg",
    "regiones": [
     "Valparaíso"
+   ],
+   "locales": [
+    {
+     "d": "Arturo Prat 1041",
+     "c": "San Felipe"
+    }
    ]
   },
   {
@@ -4690,6 +5467,12 @@
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/images/ELCAFEROSA1793419019.jpg",
    "regiones": [
     "Valparaíso"
+   ],
+   "locales": [
+    {
+     "d": "Arturo Prat 1041",
+     "c": "San Felipe"
+    }
    ]
   },
   {
@@ -4714,6 +5497,12 @@
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/images/ALMA1793419150.jpg",
    "regiones": [
     "Maule"
+   ],
+   "locales": [
+    {
+     "d": "Camino a San Miguel 4943",
+     "c": "Talca"
+    }
    ]
   },
   {
@@ -4738,6 +5527,12 @@
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/images/CLUBTERRAZACOSTANERA%20%281%291790829251.jpg",
    "regiones": [
     "Antofagasta"
+   ],
+   "locales": [
+    {
+     "d": "Av. Croacia 0520",
+     "c": "Antofagasta"
+    }
    ]
   },
   {
@@ -4762,6 +5557,12 @@
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/images/CLUBTERRAZACENTRO%20%281%291790829407.jpg",
    "regiones": [
     "Antofagasta"
+   ],
+   "locales": [
+    {
+     "d": "Espacio Urbano, Zenteno 21, local 3088 - 3º piso",
+     "c": "Antofagasta"
+    }
    ]
   },
   {
@@ -4786,6 +5587,12 @@
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/images/CLUBTERRAZANORTE%20%281%291790829595.jpg",
    "regiones": [
     "Antofagasta"
+   ],
+   "locales": [
+    {
+     "d": "Mall Paseo La Portada",
+     "c": "Antofagasta"
+    }
    ]
   },
   {
@@ -4810,6 +5617,12 @@
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/images/LONUESTRO1788216131.jpg",
    "regiones": [
     "Valparaíso"
+   ],
+   "locales": [
+    {
+     "d": "Av. Los Carrera 1765, Loc N° 8",
+     "c": "Quilpué"
+    }
    ]
   },
   {
@@ -4834,6 +5647,12 @@
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/banner/boreal%20bar1777903048.jpg",
    "regiones": [
     "O'Higgins"
+   ],
+   "locales": [
+    {
+     "d": "Av. Miguel Ramírez 715",
+     "c": "Rancagua"
+    }
    ]
   },
   {
@@ -4858,6 +5677,12 @@
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/banner/kanpai1777903042.jpg",
    "regiones": [
     "O'Higgins"
+   ],
+   "locales": [
+    {
+     "d": "Eugenio Díaz Lira 139",
+     "c": "Pichilemu"
+    }
    ]
   },
   {
@@ -4882,6 +5707,12 @@
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/images/LAHACIENDA1782792903.jpg",
    "regiones": [
     "Maule"
+   ],
+   "locales": [
+    {
+     "d": "Av. Pehuenche Norte 1143",
+     "c": "Talca"
+    }
    ]
   },
   {
@@ -4906,6 +5737,12 @@
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/banner/novu%20-%20curic%C3%B31777903046.jpg",
    "regiones": [
     "Maule"
+   ],
+   "locales": [
+    {
+     "d": "Carrera 301, Plaza San Francisco",
+     "c": "Curicó"
+    }
    ]
   },
   {
@@ -4930,6 +5767,12 @@
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/banner/novu%20-%20santa%20cruz1777903047.jpg",
    "regiones": [
     "O'Higgins"
+   ],
+   "locales": [
+    {
+     "d": "Díaz Besoain 176",
+     "c": "Santa Cruz"
+    }
    ]
   },
   {
@@ -4954,6 +5797,12 @@
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/images/UMAMIBARNIKKEI%20%281%291782851074.jpg",
    "regiones": [
     "Los Ríos"
+   ],
+   "locales": [
+    {
+     "d": "A 6 Torobayo - RUTA T- 350 1800 LT 2, Locales 22 y 23",
+     "c": "Valdivia"
+    }
    ]
   },
   {
@@ -4978,6 +5827,12 @@
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/images/LEBOL1793419993.jpg",
    "regiones": [
     "Biobío"
+   ],
+   "locales": [
+    {
+     "d": "Ramón Carrasco 99, Local 19, Strip Center Open Lomas",
+     "c": "Concepción"
+    }
    ]
   },
   {
@@ -5002,6 +5857,12 @@
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/images/RUSTICOPIZZA1793420167.jpg",
    "regiones": [
     "Biobío"
+   ],
+   "locales": [
+    {
+     "d": "Ramón Carrasco 99, Strip Center Open Lomas",
+     "c": "Concepción"
+    }
    ]
   },
   {
@@ -5026,6 +5887,12 @@
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/banner/parrilla%20el%20galp%C3%B3n1777903034.jpg",
    "regiones": [
     "Los Lagos"
+   ],
+   "locales": [
+    {
+     "d": "Cochrane 816",
+     "c": "Osorno"
+    }
    ]
   },
   {
@@ -5050,6 +5917,12 @@
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/banner/los%20volcanes1777903051.jpg",
    "regiones": [
     "Los Lagos"
+   ],
+   "locales": [
+    {
+     "d": "Imperial 633",
+     "c": "Puerto Varas"
+    }
    ]
   },
   {
@@ -5074,6 +5947,12 @@
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/images/SANTABRASA-CONCON1788220786.jpg",
    "regiones": [
     "Valparaíso"
+   ],
+   "locales": [
+    {
+     "d": "Santa Elena 671",
+     "c": "Concon"
+    }
    ]
   },
   {
@@ -5098,6 +5977,12 @@
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/images/SANTABRASA-VINADELMAR1788221069.jpg",
    "regiones": [
     "Valparaíso"
+   ],
+   "locales": [
+    {
+     "d": "San Martín 435",
+     "c": "Viña del Mar"
+    }
    ]
   },
   {
@@ -5122,6 +6007,12 @@
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/images/KROSSBAR-ANTOFAGASTA1790831121.jpg",
    "regiones": [
     "Antofagasta"
+   ],
+   "locales": [
+    {
+     "d": "Av. República de Croacia 0738",
+     "c": "Antofagasta"
+    }
    ]
   },
   {
@@ -5146,6 +6037,12 @@
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/images/KROSSBAR-CONCEPCION1790831312.jpg",
    "regiones": [
     "Biobío"
+   ],
+   "locales": [
+    {
+     "d": "Trinitarias 160",
+     "c": "Concepción"
+    }
    ]
   },
   {
@@ -5166,7 +6063,8 @@
    "hasta": "2026-12-31",
    "url": "https://www.scotiarewards.cl/scclubfront/categoria/platosycomida/rutainternacional?beneficio=737",
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/images/GUAPPA-Inter1796071406.jpg",
-   "regiones": []
+   "regiones": [],
+   "locales": []
   },
   {
    "id": "s731",
@@ -5186,7 +6084,8 @@
    "hasta": "2026-12-31",
    "url": "https://www.scotiarewards.cl/scclubfront/categoria/platosycomida/rutainternacional?beneficio=731",
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/banner/ragazza-inter1796070095.jpg",
-   "regiones": []
+   "regiones": [],
+   "locales": []
   },
   {
    "id": "s736",
@@ -5206,7 +6105,8 @@
    "hasta": "2026-12-31",
    "url": "https://www.scotiarewards.cl/scclubfront/categoria/platosycomida/rutainternacional?beneficio=736",
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/images/CHILLOUT-Inter1796071482.jpg",
-   "regiones": []
+   "regiones": [],
+   "locales": []
   },
   {
    "id": "s734",
@@ -5226,7 +6126,8 @@
    "hasta": "2026-12-31",
    "url": "https://www.scotiarewards.cl/scclubfront/categoria/platosycomida/rutainternacional?beneficio=734",
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/images/ABASTO-Inter1796071430.jpg",
-   "regiones": []
+   "regiones": [],
+   "locales": []
   },
   {
    "id": "s735",
@@ -5246,7 +6147,8 @@
    "hasta": "2026-12-31",
    "url": "https://www.scotiarewards.cl/scclubfront/categoria/platosycomida/rutainternacional?beneficio=735",
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/images/PURAVIDA-Inter1796071539.jpg",
-   "regiones": []
+   "regiones": [],
+   "locales": []
   },
   {
    "id": "s726",
@@ -5266,7 +6168,8 @@
    "hasta": "2026-12-31",
    "url": "https://www.scotiarewards.cl/scclubfront/categoria/platosycomida/rutainternacional?beneficio=726",
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/banner/chicha-inter1796070101.jpg",
-   "regiones": []
+   "regiones": [],
+   "locales": []
   },
   {
    "id": "s727",
@@ -5286,7 +6189,8 @@
    "hasta": "2026-12-31",
    "url": "https://www.scotiarewards.cl/scclubfront/categoria/platosycomida/rutainternacional?beneficio=727",
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/images/PACHAPAPA-Inter1796071289.jpg",
-   "regiones": []
+   "regiones": [],
+   "locales": []
   },
   {
    "id": "s728",
@@ -5306,7 +6210,8 @@
    "hasta": "2026-12-31",
    "url": "https://www.scotiarewards.cl/scclubfront/categoria/platosycomida/rutainternacional?beneficio=728",
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/banner/senorlimon-inter1796070105.jpg",
-   "regiones": []
+   "regiones": [],
+   "locales": []
   },
   {
    "id": "s729",
@@ -5326,7 +6231,8 @@
    "hasta": "2026-12-31",
    "url": "https://www.scotiarewards.cl/scclubfront/categoria/platosycomida/rutainternacional?beneficio=729",
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/banner/shinua-inter1796070107.jpg",
-   "regiones": []
+   "regiones": [],
+   "locales": []
   },
   {
    "id": "s733",
@@ -5346,7 +6252,8 @@
    "hasta": "2026-12-31",
    "url": "https://www.scotiarewards.cl/scclubfront/categoria/platosycomida/rutainternacional?beneficio=733",
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/banner/cuadrasalvador-inter1796070108.jpg",
-   "regiones": []
+   "regiones": [],
+   "locales": []
   },
   {
    "id": "s820",
@@ -5366,7 +6273,8 @@
    "hasta": "2026-12-31",
    "url": "https://www.scotiarewards.cl/scclubfront/categoria/platosycomida/rutainternacional?beneficio=820",
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/banner/paquito1795556110.jpg",
-   "regiones": []
+   "regiones": [],
+   "locales": []
   },
   {
    "id": "s280",
@@ -5386,7 +6294,8 @@
    "hasta": "2026-12-31",
    "url": "https://www.scotiarewards.cl/scclubfront/categoria/platosycomida/rutainternacional?beneficio=280",
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/banner/bargrandanzon-inter1796070125.jpg",
-   "regiones": []
+   "regiones": [],
+   "locales": []
   },
   {
    "id": "s732",
@@ -5406,7 +6315,8 @@
    "hasta": "2026-12-31",
    "url": "https://www.scotiarewards.cl/scclubfront/categoria/platosycomida/rutainternacional?beneficio=732",
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/banner/regal-inter1796070128.jpg",
-   "regiones": []
+   "regiones": [],
+   "locales": []
   },
   {
    "id": "s833",
@@ -5426,7 +6336,8 @@
    "hasta": "2026-12-31",
    "url": "https://www.scotiarewards.cl/scclubfront/categoria/platosycomida/rutainternacional?beneficio=833",
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/banner/casalascujas-inter21796070085.jpg",
-   "regiones": []
+   "regiones": [],
+   "locales": []
   },
   {
    "id": "s821",
@@ -5446,7 +6357,8 @@
    "hasta": "2026-12-31",
    "url": "https://www.scotiarewards.cl/scclubfront/categoria/platosycomida/rutainternacional?beneficio=821",
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/banner/piegari-inter1795556480.jpg",
-   "regiones": []
+   "regiones": [],
+   "locales": []
   },
   {
    "id": "s838",
@@ -5466,7 +6378,8 @@
    "hasta": "2026-12-31",
    "url": "https://www.scotiarewards.cl/scclubfront/categoria/platosycomida/rutainternacional?beneficio=838",
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/banner/pomeriggio-inter1796070914.jpg",
-   "regiones": []
+   "regiones": [],
+   "locales": []
   },
   {
    "id": "s638",
@@ -5486,7 +6399,8 @@
    "hasta": "2026-12-31",
    "url": "https://www.scotiarewards.cl/scclubfront/categoria/platosycomida/rutainternacional?beneficio=638",
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/banner/theloft-inter1796070110.jpg",
-   "regiones": []
+   "regiones": [],
+   "locales": []
   },
   {
    "id": "s839",
@@ -5506,7 +6420,8 @@
    "hasta": "2026-12-31",
    "url": "https://www.scotiarewards.cl/scclubfront/categoria/platosycomida/rutainternacional?beneficio=839",
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/banner/karai-inter1796070915.jpg",
-   "regiones": []
+   "regiones": [],
+   "locales": []
   },
   {
    "id": "s823",
@@ -5526,7 +6441,8 @@
    "hasta": "2026-12-31",
    "url": "https://www.scotiarewards.cl/scclubfront/categoria/platosycomida/rutainternacional?beneficio=823",
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/banner/ica-inter1796070111.jpg",
-   "regiones": []
+   "regiones": [],
+   "locales": []
   },
   {
    "id": "s835",
@@ -5546,7 +6462,8 @@
    "hasta": "2026-12-31",
    "url": "https://www.scotiarewards.cl/scclubfront/categoria/platosycomida/rutainternacional?beneficio=835",
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/banner/yma-inter1796070113.jpg",
-   "regiones": []
+   "regiones": [],
+   "locales": []
   },
   {
    "id": "s825",
@@ -5566,7 +6483,8 @@
    "hasta": "2026-12-31",
    "url": "https://www.scotiarewards.cl/scclubfront/categoria/platosycomida/rutainternacional?beneficio=825",
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/banner/maillard-inter1795556485.jpg",
-   "regiones": []
+   "regiones": [],
+   "locales": []
   },
   {
    "id": "s826",
@@ -5586,7 +6504,8 @@
    "hasta": "2026-12-31",
    "url": "https://www.scotiarewards.cl/scclubfront/categoria/platosycomida/rutainternacional?beneficio=826",
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/banner/caoba-inter1796070116.jpg",
-   "regiones": []
+   "regiones": [],
+   "locales": []
   },
   {
    "id": "s827",
@@ -5606,7 +6525,8 @@
    "hasta": "2026-12-31",
    "url": "https://www.scotiarewards.cl/scclubfront/categoria/platosycomida/rutainternacional?beneficio=827",
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/banner/cuerovaca-inter1795556488.jpg",
-   "regiones": []
+   "regiones": [],
+   "locales": []
   },
   {
    "id": "s840",
@@ -5626,7 +6546,8 @@
    "hasta": "2026-12-31",
    "url": "https://www.scotiarewards.cl/scclubfront/categoria/platosycomida/rutainternacional?beneficio=840",
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/banner/doncarlos-inter1796070916.jpg",
-   "regiones": []
+   "regiones": [],
+   "locales": []
   },
   {
    "id": "s828",
@@ -5646,7 +6567,8 @@
    "hasta": "2026-12-31",
    "url": "https://www.scotiarewards.cl/scclubfront/categoria/platosycomida/rutainternacional?beneficio=828",
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/banner/jeronimo-inter1795556488.jpg",
-   "regiones": []
+   "regiones": [],
+   "locales": []
   },
   {
    "id": "s841",
@@ -5666,7 +6588,8 @@
    "hasta": "2026-12-31",
    "url": "https://www.scotiarewards.cl/scclubfront/categoria/platosycomida/rutainternacional?beneficio=841",
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/banner/pastabasta-inter1796070918.jpg",
-   "regiones": []
+   "regiones": [],
+   "locales": []
   },
   {
    "id": "s829",
@@ -5686,7 +6609,8 @@
    "hasta": "2026-12-31",
    "url": "https://www.scotiarewards.cl/scclubfront/categoria/platosycomida/rutainternacional?beneficio=829",
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/banner/ladicha-inter1795556489.jpg",
-   "regiones": []
+   "regiones": [],
+   "locales": []
   },
   {
    "id": "s819",
@@ -5706,7 +6630,8 @@
    "hasta": "2026-12-31",
    "url": "https://www.scotiarewards.cl/scclubfront/categoria/platosycomida/rutainternacional?beneficio=819",
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/banner/jardinsecreto-inter1795556109.jpg",
-   "regiones": []
+   "regiones": [],
+   "locales": []
   },
   {
    "id": "d12030",

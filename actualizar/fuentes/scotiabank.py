@@ -432,6 +432,8 @@ def item_sitio(st, pagina, anio):
         "url": f"{BASE}/categoria/{pagina}?beneficio={st.get('id_sitio')}",
         "imagen": abs_url(st.get("imagen") or ""),
         "regiones": [region] if region else [],
+        "locales": [] if internacional else [
+            {"d": d.rsplit(",", 1)[0].strip(), "c": d.rsplit(",", 1)[1].strip(" .")} for d in dirs if "," in d],
     }
 
 

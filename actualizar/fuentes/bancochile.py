@@ -530,6 +530,34 @@ def calcular_tope(lineas: list[str], f: dict):
     return None
 
 
+
+def calcular_locales(f: dict) -> list[dict]:
+    """Sucursales: '<nombre|VACIO>; <dirección>; <región>; <comuna>; <horario>[; lat; lng]'.
+    A veces la dirección viene en el 1er campo y el 2º es un complemento (Of, Local)."""
+    out, vistos = [], set()
+    for li in re.findall(r"(?is)<li[^>]*>(.*?)</li>", f.get("Sucursales") or ""):
+        c = [limpiar(re.sub(r"<[^>]+>", " ", x)) for x in li.split(";")]
+        c = [("" if x.upper() == "VACIO" else x) for x in c] + [""] * 5
+        nombre, direc = c[0], c[1]
+        calle = r"^(av\.?|avda\.?|avenida|calle|camino|cam\.|pasaje|psje\.?)\s|[a-záéíóúñ.]\s+\d{1,5}\b"
+        complemento = r"^(local|loc\.?|bodega|of\.?|oficina|piso|depto|dpto|torre|stand|isla|módulo|modulo)\b"
+        if nombre and re.search(r"\d", nombre) and (not direc or not re.search(r"\d", direc)
+                                                   or (re.search(calle, nombre, re.I) and re.search(complemento, direc, re.I))):
+            nombre, direc = "", nombre  # el 1er campo era la dirección (el 2º, un complemento)
+        direc = re.sub(r"#\s*", "", direc).strip(" ,")
+        comuna = c[3].strip(" .")
+        if not direc or not comuna:
+            continue
+        k = (direc.lower(), comuna.lower())
+        if k in vistos:
+            continue
+        vistos.add(k)
+        loc = {"d": direc, "c": comuna}
+        if nombre:
+            loc["n"] = nombre[:60]
+        out.append(loc)
+    return out
+
 def transformar(e: dict) -> dict:
     meta, f = e["meta"], e["fields"]
     tags = [t for t in (meta.get("tags") or [])]
@@ -557,6 +585,7 @@ def transformar(e: dict) -> dict:
         "url": DETALLE.format(slug=meta["slug"]),
         "imagen": ((f.get("Logo") or {}).get("url") or ""),
         "regiones": calcular_regiones(f, tags),
+        "locales": calcular_locales(f),
     }
     # cuotas sin interés / 2x1 no son % de descuento
     if item["pct"] is not None and re.search(r"cuotas sin inter", norm(titulo)) and "%" not in titulo:

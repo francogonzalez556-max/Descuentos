@@ -31,26 +31,38 @@
 </header>
 
 <div class="fila" id="fDias" role="group" aria-label="Día"></div>
-<div id="vistaInicio">
+<div id="filtros">
   <div class="fila" id="fCat" role="group" aria-label="Categoría"></div>
-  <div class="barra">
+  <div class="barra" id="barraMod">
     <div class="seg v" id="fMod" role="group" aria-label="Dónde">
       <button data-mod="">Todo</button><button data-mod="presencial">En el local</button><button data-mod="online">Online</button>
     </div>
   </div>
+</div>
+<div id="vistaInicio">
   <main id="contenido"></main>
   <div id="centinela"></div>
 </div>
+<main id="vistaMapa" hidden>
+  <div class="mapaCaja v"><div id="mapa"></div>
+    <button class="btnUbic v" id="btnUbic" aria-label="Mi ubicación">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/></svg>
+    </button>
+  </div>
+  <p class="nota" id="notaMapa"></p>
+  <div id="cercanos"></div>
+</main>
 <main id="vistaSemana" hidden></main>
 <div class="pad"></div>
 
 <nav class="nav v" id="nav">
-  <button data-nav="hoy" class="on">Hoy</button><button data-nav="semana">Semana</button><button data-nav="fav">Favoritos</button><button data-nav="bancos">Bancos</button>
+  <button data-nav="hoy" class="on">Hoy</button><button data-nav="semana">Semana</button><button data-nav="mapa">Mapa</button><button data-nav="fav">Favoritos</button><button data-nav="bancos">Bancos</button>
 </nav>
 
 <div class="velo" id="velo" hidden></div>
 <section class="hoja" id="hoja" hidden role="dialog" aria-modal="true"></section>
 
 <script src="app.js"></script>
+<script src="mapa.js"></script>
 </body>
 </html>

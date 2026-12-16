@@ -21,7 +21,7 @@ NOMBRES = {"bancochile": "Banco de Chile", "scotiabank": "Scotiabank", "falabell
 CATEGORIAS = {"comida", "vestuario", "entretencion", "viajes", "belleza_salud", "hogar", "supermercado",
               "tecnologia", "auto", "educacion", "mascotas", "servicios", "otros"}
 CAMPOS = ["id", "comercio", "titulo", "pct", "detalle", "categoria", "subcategoria", "dias", "modalidad",
-          "medio", "tope", "desde", "hasta", "url", "imagen", "regiones"]
+          "medio", "tope", "desde", "hasta", "url", "imagen", "regiones", "locales"]
 
 
 def correr(fuente):
@@ -161,6 +161,11 @@ def main():
                         "total": len(propios), **({"error": errores[f]} if f in errores else {})})
 
     logos_locales(items)
+    try:
+        import geo
+        print("  " + geo.ubicar(items))
+    except Exception as e:  # el mapa nunca debe impedir publicar los descuentos
+        print(f"  (no se pudieron ubicar locales: {e})")
     salida = {"generado": datetime.now().isoformat(timespec="seconds"), "fuentes": fuentes, "items": items}
     destino = BASE.parent / "docs" / "data.json"
     destino.write_text(json.dumps(salida, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")

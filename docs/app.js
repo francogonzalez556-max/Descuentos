@@ -1,5 +1,5 @@
 'use strict';
-const VERSION = '2.0';
+const VERSION = '2.1';
 
 const CATS = [
   ['comida', 'Comida'], ['supermercado', 'Súper'], ['vestuario', 'Vestuario'], ['entretencion', 'Entretención'],
@@ -73,6 +73,7 @@ const pasaCat = it => S.cat === 'fav' ? S.favs.includes(it.uid) : !S.cat || it.c
 
 function ordenar(a, b) {
   if (S.orden === 'az') return a.comercio.localeCompare(b.comercio, 'es');
+  if (S.orden === 'cerca' && window.POS) return (distItem(a) ?? 1e9) - (distItem(b) ?? 1e9) || (b.pct || 0) - (a.pct || 0);
   if (S.orden === 'vence') return (a.hasta || '9999').localeCompare(b.hasta || '9999') || (b.pct || 0) - (a.pct || 0);
   return (b.pct || 0) - (a.pct || 0) || (todosLosDias(a) - todosLosDias(b)) || esHasta(a) - esHasta(b);
 }
@@ -104,6 +105,7 @@ function pintarCabecera() {
   $('#fecha').textContent = `${DIAS_L[DOW_HOY][0].toUpperCase() + DIAS_L[DOW_HOY].slice(1)} ${hoyD.getDate()} de ${MESES[hoyD.getMonth()]}`;
   let t;
   if (S.vista === 'semana') t = 'Tu semana de<br><em>descuentos</em>';
+  else if (S.vista === 'mapa') t = 'Descuentos<br>cerca de <em>ti</em>';
   else if (S.cat === 'fav') t = 'Tus<br><em>favoritos</em>';
   else if (d === 'todos') t = 'Todos los<br><em>descuentos</em>';
   else if (S.dia === 'hoy') t = `Descuentos para<br>este <em>${DIAS_L[d]}</em>`;
@@ -114,13 +116,16 @@ function pintarCabecera() {
   $('#fDias').hidden = S.vista === 'semana';
   document.querySelectorAll('#fMod button').forEach(b => b.classList.toggle('on', b.dataset.mod === S.mod));
   document.querySelectorAll('#nav button').forEach(b => b.classList.toggle('on',
-    b.dataset.nav === (S.vista === 'semana' ? 'semana' : S.cat === 'fav' ? 'fav' : 'hoy')));
+    b.dataset.nav === (S.vista !== 'hoy' ? S.vista : S.cat === 'fav' ? 'fav' : 'hoy')));
 }
 
 function render() {
   pintarCabecera();
-  $('#vistaInicio').hidden = S.vista === 'semana';
+  $('#vistaInicio').hidden = S.vista !== 'hoy';
   $('#vistaSemana').hidden = S.vista !== 'semana';
+  $('#vistaMapa').hidden = S.vista !== 'mapa';
+  $('#filtros').hidden = S.vista === 'semana';
+  $('#barraMod').hidden = S.vista === 'mapa';
   if (S.vista === 'semana') return renderSemana();
 
   const d = diaSel();
@@ -133,6 +138,7 @@ function render() {
     + cats.map(([k, n]) => `<button class="chip ${S.cat === k ? 'on' : ''}" data-cat="${k}">${n}<small>${cuenta[k]}</small></button>`).join('');
 
   const filtrados = base.filter(pasaCat).sort(ordenar);
+  if (S.vista === 'mapa') return renderMapa(filtrados.filter(i => !i.modalidad || !i.modalidad.length || i.modalidad.includes('presencial')));
   const c = $('#contenido');
   mostrados = 0; lista = [];
 
@@ -157,9 +163,9 @@ function render() {
   lista = filtrados;
   const titulo = S.q ? `${lista.length} resultado${lista.length === 1 ? '' : 's'}` : `${lista.length} descuento${lista.length === 1 ? '' : 's'}`;
   c.innerHTML = `<div class="res"><span>${titulo}</span>
-    <select class="v" id="orden" aria-label="Orden"><option value="pct">Mayor %</option><option value="vence">Vence antes</option><option value="az">A–Z</option></select></div>
+    <select class="v" id="orden" aria-label="Orden"><option value="pct">Mayor %</option><option value="vence">Vence antes</option><option value="az">A–Z</option>${window.POS ? '<option value="cerca">Más cerca</option>' : ''}</select></div>
     ${lista.length ? '<div class="grid" id="grid"></div>' : `<p class="vacio">${S.cat === 'fav' ? 'Aún no tienes favoritos. Toca la ☆ de un descuento para guardarlo aquí.' : 'No hay descuentos con estos filtros.'}</p>`}`;
-  $('#orden').value = S.orden;
+  $('#orden').value = S.orden === 'cerca' && !window.POS ? 'pct' : S.orden;
   pintarMas();
 }
 
@@ -208,6 +214,7 @@ function detalle(uid) {
     <dl>${fila('Días', textoDias(it.dias))}${fila('Dónde', mod)}${fila('Con', it.medio)}${fila('Tope', it.tope)}${fila('Vigencia', vig)}
     ${fila('Categoría', (CATN[it.categoria] || 'Otros') + (it.subcategoria ? ' · ' + it.subcategoria : ''))}${fila('Regiones', (it.regiones || []).join(', '))}</dl>
     ${it.detalle ? `<div class="det">${esc(it.detalle)}</div>` : ''}
+    ${window.localesHTML ? localesHTML(it) : ''}
     ${it.url ? `<a class="btn pri" href="${esc(it.url)}" target="_blank" rel="noopener">Ver condiciones en el sitio</a>` : ''}
     <button class="btn" data-fav="${esc(uid)}">${fav ? '★ Quitar de favoritos' : '☆ Guardar en favoritos'}</button>`);
 }
@@ -264,6 +271,7 @@ document.addEventListener('click', e => {
     if (n === 'bancos') return ajustes();
     if (n === 'hoy') Object.assign(S, { vista: 'hoy', dia: 'hoy', cat: '', q: '' });
     if (n === 'semana') Object.assign(S, { vista: 'semana', q: '' });
+    if (n === 'mapa') Object.assign(S, { vista: 'mapa', cat: S.cat === 'fav' ? '' : S.cat });
     if (n === 'fav') Object.assign(S, { vista: 'hoy', cat: 'fav', dia: 'todos' });
     $('#q').value = S.q;
     cambio(); return alInicio();
