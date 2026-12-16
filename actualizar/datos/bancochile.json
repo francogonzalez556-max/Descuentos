@@ -1,7 +1,7 @@
 {
  "fuente": "bancochile",
  "nombre": "Banco de Chile",
- "actualizado": "2026-12-16T01:41:31",
+ "actualizado": "2026-12-16T16:49:37",
  "items": [
   {
    "id": "avis-rent-a-car",
@@ -5161,7 +5161,7 @@
    "comercio": "BUKA",
    "titulo": "30% dto. en compra online",
    "pct": 30,
-   "detalle": "Encuentra todo lo que necesitas para disfrutar un rico aperitivo o darte el gustito que tanto buscas, porque con BUKA Dan Ganas de Pasarlo Bien. Visítanos y descubre todas nuestras categorías. · 30% dto. en www.buka.cl. · Obtén tu dcto ingresando los 6 primeros dígitos de tu Tarjeta como código de dcto. · No acumulable con otras promociones. · Instagram: @bukaoficial · Promoción válida hasta el 31 de diciembre de 2026.",
+   "detalle": "Encuentra todo lo que necesitas para disfrutar un rico aperitivo o darte el gustito que tanto buscas, porque con BUKA Dan Ganas de Pasarlo Bien. Visítanos y descubre todas nuestras categorías. · 30% dto. en www.buka.cl. · Obtén tu dcto ingresando los 6 primeros dígitos de tu Tarjeta como código de dcto. · No acumulable con otras promociones. · Instagram: @bukaoficial · Promoción válida hasta el 31 de diciembre de 2027.",
    "categoria": "comida",
    "subcategoria": "Sabores Gourmet",
    "dias": [],
@@ -5171,7 +5171,7 @@
    "medio": "Tarjetas de crédito y débito Banco de Chile / Edwards",
    "tope": null,
    "desde": null,
-   "hasta": "2026-12-31",
+   "hasta": "2027-12-31",
    "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/buka",
    "imagen": "https://assets.bancochile.cl/uploads/000/042/501/83d63aa0-3db8-40ea-8734-8d8de9ca7feb/original/logo-web-buka.jpg",
    "regiones": []
@@ -17539,6 +17539,26 @@
    "regiones": []
   },
   {
+   "id": "turbo-solar",
+   "comercio": "Turbo Solar",
+   "titulo": "Paga hasta en 36 cuotas sin interés",
+   "pct": null,
+   "detalle": "Turbo Solar diseña e instala sistemas solares con baterías a la medida de tu consumo. Ahorra en tu cuenta de luz y paga hasta en 36 cuotas sin interés. · Exclusivo para Tarjetas de Crédito Banco de Chile. · Consideraciones · Válido en turbosolar.cl · Ejemplo referencial · Compra de $5.000.000 · 36 cuotas de $138.889 · CAE de 0,52% · Costo total del crédito de $5.040.000 · Promoción válida hasta el 30 de junio de 2027.",
+   "categoria": "hogar",
+   "subcategoria": "Cuotas sin interés",
+   "dias": [],
+   "modalidad": [],
+   "medio": "Tarjetas de crédito Banco de Chile / Edwards (cuotas sin interés)",
+   "tope": null,
+   "desde": null,
+   "hasta": "2027-06-30",
+   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/turbo-solar",
+   "imagen": "https://assets.bancochile.cl/uploads/000/125/686/07c049ef-ad52-44d0-947e-8ecf47309fab/original/logo-web-Turbo-Solar.jpg",
+   "regiones": [
+    "Magallanes"
+   ]
+  },
+  {
    "id": "varvacoa",
    "comercio": "Varvacoa",
    "titulo": "Hasta 20% dto. todos los días en compra presencial y online",
@@ -18298,6 +18318,26 @@
    "hasta": "2026-12-31",
    "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/gaes",
    "imagen": "https://assets.bancochile.cl/uploads/000/058/408/f57e3bfa-e4d1-40af-8996-4fd79003878e/original/logo-web-GAES.jpg",
+   "regiones": []
+  },
+  {
+   "id": "maconline-apple-dto",
+   "comercio": "MacOnline - Apple",
+   "titulo": "20% dto. todos los días online",
+   "pct": 20,
+   "detalle": "Válido en el sitio web exclusivo de MacOnline. · Ingresa el código BANCODECHILE como cupón de dto. al momento de pagar. · Tope de descuento $100.000. · Incluye iPad y AirPods (también sus últimas versiones), productos Beats y una selección de Marshall, Sonos y Bose. · Un uso por RUT. · Stock de 700 códigos usados. · No acumulable con otras promociones o descuentos. · Con Tus Tarjetas de Crédito del Chile paga en 3, 6, 12, 18 o 24 cuotas sin interés. · Aplica para todas las compras excepto para Apple Watch, Audio Apple y compras menores a $999.999 que acceden a 3, 6 y 12 cuotas sin interés. ...",
+   "categoria": "tecnologia",
+   "subcategoria": "Cuotas sin interés",
+   "dias": [],
+   "modalidad": [
+    "online"
+   ],
+   "medio": "Tarjetas de crédito Banco de Chile / Edwards (cuotas sin interés)",
+   "tope": "Tope de descuento $100.000.",
+   "desde": "2026-12-16",
+   "hasta": "2026-12-18",
+   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/maconline-apple-dto",
+   "imagen": "https://assets.bancochile.cl/uploads/000/126/627/739fb4bc-0beb-4267-b771-de2de19da35c/original/logo-web-Maconline.jpg",
    "regiones": []
   },
   {
@@ -19196,7 +19236,7 @@
    "comercio": "DESI AVOCCO",
    "titulo": "30% dto. todos los días presencial y online",
    "pct": 30,
-   "detalle": "30% dto. todos los días presencial y en desi.cl · Para compra presencial solicita tu descuento al momento de pagar. · Para compra online ingresa los 6 primeros dígitos de tu Tarjeta como cupón de descuento. · Descuento no aplica para valor del despacho. · Revisa cobertura de despacho en desi.cl · No acumulable con otras promociones. · Descuento exclusivo pagando con tus Tarjetas del Chile. · Promoción válida hasta el 31 de diciembre del 2026.",
+   "detalle": "30% dto. todos los días presencial y en desi.cl · Para compra presencial solicita tu descuento al momento de pagar. · Para compra online ingresa los 6 primeros dígitos de tu Tarjeta como cupón de descuento. · Descuento no aplica para valor del despacho. · Revisa cobertura de despacho en desi.cl · No acumulable con otras promociones. · Descuento exclusivo pagando con tus Tarjetas del Chile. · Promoción válida hasta el 31 de diciembre del 2027.",
    "categoria": "vestuario",
    "subcategoria": "Vestuario y calzado",
    "dias": [],
@@ -19207,7 +19247,7 @@
    "medio": "Tarjetas de crédito y débito Banco de Chile / Edwards",
    "tope": null,
    "desde": null,
-   "hasta": "2026-12-31",
+   "hasta": "2027-12-31",
    "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/desi-avocco",
    "imagen": "https://assets.bancochile.cl/uploads/000/096/007/8eb2af5b-88ae-43b5-885e-e2f0f0ad0f96/original/logo-web-DESI-AVOCCO.jpg",
    "regiones": [
@@ -19542,6 +19582,28 @@
    ]
   },
   {
+   "id": "hush-puppies-40dto-online",
+   "comercio": "Hush Puppies",
+   "titulo": "40% dto. domingo online",
+   "pct": 40,
+   "detalle": "Genera tu código e ingrésalo como cupón en hushpuppies.cl · Tope de dto. $45.000 · 5.000 códigos disponibles para esta promoción. · Descarga del código estará disponible el día que participe la marca, desde las 00:00 hrs. · No acumulable con otras promociones. · Descuento no aplica para el valor del despacho. · Revisa cobertura de despacho en hushpuppies.cl · Descuento no aplica para compras con facturas y en cambios. · Descuento exclusivo pagando con tus Tarjetas del Chile. · Promoción válida domingo 20 de diciembre de 2026.",
+   "categoria": "vestuario",
+   "subcategoria": "Vestuario y calzado",
+   "dias": [
+    7
+   ],
+   "modalidad": [
+    "online"
+   ],
+   "medio": "Tarjetas de crédito y débito Banco de Chile / Edwards",
+   "tope": "Tope de dto. $45.000",
+   "desde": null,
+   "hasta": "2026-12-20",
+   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/hush-puppies-40dto-online",
+   "imagen": "https://assets.bancochile.cl/uploads/000/027/439/24674c00-148d-43ad-b811-5fa67aab90b4/original/logo-web-HUSH-PUPPIES-v2.jpg",
+   "regiones": []
+  },
+  {
    "id": "hush-puppies-online",
    "comercio": "Hush Puppies",
    "titulo": "20% dto. miércoles, jueves y viernes en compra online",
@@ -19564,6 +19626,44 @@
    "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/hush-puppies-online",
    "imagen": "https://assets.bancochile.cl/uploads/000/027/439/24674c00-148d-43ad-b811-5fa67aab90b4/original/logo-web-HUSH-PUPPIES-v2.jpg",
    "regiones": []
+  },
+  {
+   "id": "hush-puppies-presencial",
+   "comercio": "Hush Puppies",
+   "titulo": "40% dto. domingo presencial",
+   "pct": 40,
+   "detalle": "Tope de dto. $45.000 · Genera tu código de descuento y preséntalo al momento de pagar. · 5.000 códigos disponibles para esta promoción. · Descarga del código estará disponible el día que participe la marca, desde las 00:00 hrs. · No acumulable con otras promociones. · Descuento no aplica para compras con facturas y en cambios. · Descuento exclusivo pagando con tus Tarjetas del Chile. · Promoción válida domingo 20 de diciembre de 2026.",
+   "categoria": "vestuario",
+   "subcategoria": "Vestuario y calzado",
+   "dias": [
+    7
+   ],
+   "modalidad": [
+    "presencial"
+   ],
+   "medio": "Tarjetas de crédito y débito Banco de Chile / Edwards (excepto Visa Infinite débito, Visa Signature débito)",
+   "tope": "Tope de dto. $45.000",
+   "desde": null,
+   "hasta": "2026-12-20",
+   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/hush-puppies-presencial",
+   "imagen": "https://assets.bancochile.cl/uploads/000/026/699/389394f2-bb44-48e4-9f63-48d14e38c341/original/logo-HP-presencial.jpg",
+   "regiones": [
+    "Tarapacá",
+    "Antofagasta",
+    "Atacama",
+    "Coquimbo",
+    "Valparaíso",
+    "Metropolitana",
+    "O'Higgins",
+    "Maule",
+    "Ñuble",
+    "Biobío",
+    "La Araucanía",
+    "Los Ríos",
+    "Los Lagos",
+    "Aysén",
+    "Magallanes"
+   ]
   },
   {
    "id": "hush-puppies-kids-20",
@@ -19601,21 +19701,21 @@
   {
    "id": "hush-puppies-kids-dto-online",
    "comercio": "Hush Puppies Kids",
-   "titulo": "40% dto. martes online",
+   "titulo": "40% dto. domingo online",
    "pct": 40,
-   "detalle": "Genera tu código e ingrésalo como cupón en hushpuppieskids.cl · Tope de dto. $35.000 · 1.000 códigos disponibles para esta promoción. · Descarga del código estará disponible el día que participe la marca, desde las 00:00 hrs. · No acumulable con otras promociones. · Descuento no aplica para el valor del despacho. · Revisa cobertura de despacho en hushpuppieskids.cl · Descuento no aplica para compras con facturas y en cambios. · Descuento exclusivo pagando con tus Tarjetas del Chile. · Promoción válida martes 08 y 15 de diciembre de 2026.",
+   "detalle": "Genera tu código e ingrésalo como cupón en hushpuppieskids.cl · Tope de dto. $45.000 · 1.000 códigos disponibles para esta promoción. · Descarga del código estará disponible el día que participe la marca, desde las 00:00 hrs. · No acumulable con otras promociones. · Descuento no aplica para el valor del despacho. · Revisa cobertura de despacho en hushpuppieskids.cl · Descuento no aplica para compras con facturas y en cambios. · Descuento exclusivo pagando con tus Tarjetas del Chile. · Promoción válida domingo 20 de diciembre de 2026.",
    "categoria": "vestuario",
    "subcategoria": "Vestuario y calzado",
    "dias": [
-    2
+    7
    ],
    "modalidad": [
     "online"
    ],
    "medio": "Tarjetas de crédito y débito Banco de Chile / Edwards",
-   "tope": "Tope de dto. $35.000",
-   "desde": "2026-12-08",
-   "hasta": "2026-12-15",
+   "tope": "Tope de dto. $45.000",
+   "desde": null,
+   "hasta": "2026-12-20",
    "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/hush-puppies-kids-dto-online",
    "imagen": "https://assets.bancochile.cl/uploads/000/055/418/48018f54-32a2-4d14-9d00-7969727b3098/original/logo-web-HP-kids.jpg",
    "regiones": []
@@ -19643,6 +19743,36 @@
    "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/hush-puppies-kids-online",
    "imagen": "https://assets.bancochile.cl/uploads/000/026/697/25816de8-ddfe-4e5c-9bc3-7c9323181b46/original/logo-web-HUSH-PUPPIES-KIDS.jpg",
    "regiones": []
+  },
+  {
+   "id": "hush-puppies-kids-presencial",
+   "comercio": "Hush Puppies Kids",
+   "titulo": "40% dto. domingo presencial",
+   "pct": 40,
+   "detalle": "Tope de dto. $45.000 · Genera tu código de descuento y preséntalo al momento de pagar. · 1.000 códigos disponibles para esta promoción. · Descarga del código estará disponible el día que participe la marca, desde las 00:00 hrs. · No acumulable con otras promociones. · Descuento no aplica para compras con facturas y en cambios. · Descuento exclusivo pagando con tus Tarjetas del Chile. · Promoción válida domingo 20 de diciembre de 2026.",
+   "categoria": "vestuario",
+   "subcategoria": "Vestuario y calzado",
+   "dias": [
+    7
+   ],
+   "modalidad": [
+    "presencial"
+   ],
+   "medio": "Tarjetas de crédito y débito Banco de Chile / Edwards",
+   "tope": "Tope de dto. $45.000",
+   "desde": null,
+   "hasta": "2026-12-20",
+   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/hush-puppies-kids-presencial",
+   "imagen": "https://assets.bancochile.cl/uploads/000/042/111/c4be15f1-6447-4549-b035-709970bd28c2/original/logo-web-Hush-puppies.jpg",
+   "regiones": [
+    "Antofagasta",
+    "Valparaíso",
+    "Metropolitana",
+    "Maule",
+    "Ñuble",
+    "La Araucanía",
+    "Los Lagos"
+   ]
   },
   {
    "id": "intime",

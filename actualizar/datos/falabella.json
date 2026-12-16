@@ -1,8 +1,29 @@
 {
  "fuente": "falabella",
  "nombre": "Falabella CMR",
- "actualizado": "2026-12-16T01:42:09",
+ "actualizado": "2026-12-16T16:50:18",
  "items": [
+  {
+   "id": "calendario-adviento-16",
+   "comercio": "Calendario de Adviento",
+   "titulo": "20% dcto Perfumes de Falabella.com: Descubre un Beneficio Cada día (Vendidos por Falabella)",
+   "pct": 20,
+   "detalle": "Descubre una sorpresa nueva cada día 16 de Diciembre: 20% descuento en perfumes de Falabella.com vendidos por Falabella Del 1 al 24 de diciembre encontrarás beneficios y descuentos especiales pensadas para acompañarte en una de las épocas más esperadas del año. ¡Entra cada día y sorpréndete con una nueva experiencia! | Válido solo el 16 de diciembre 2026 pagando con la CMR Falabella en Falabella.com. Solo en productos de vestuario vendidos por Falabella, excluye MarketF. Infórmese sobre la garantía estatal de los depósitos en su banco o en www.cmfchile.cl. Para revisar todas las...",
+   "categoria": "otros",
+   "subcategoria": "Servicios",
+   "dias": [],
+   "modalidad": [
+    "presencial",
+    "online"
+   ],
+   "medio": "CMR Mastercard, CMR Mastercard Premium, Tarjeta Débito Banco Falabella, CMR Mastercard Elite",
+   "tope": "",
+   "desde": "2026-12-15",
+   "hasta": "2026-12-16",
+   "url": "https://www.bancofalabella.cl/descuentos/detalle/calendario-adviento-16",
+   "imagen": "https://images.ctfassets.net/p6eyia4djstu/2ZRExV84OX6QbhQtDCVZEc/0a8f1e1978b72011425ccbed31519394/18453611-b685-4e94-a705-b1c6c58ca849.webp",
+   "regiones": []
+  },
   {
    "id": "promociones-fpuntos-navidad",
    "comercio": "Promociones Fpuntos para regalar en Navidad",
@@ -44,6 +65,28 @@
    "regiones": [
     "Región Metropolitana de Santiago"
    ]
+  },
+  {
+   "id": "carnes-vinos-cervezas",
+   "comercio": "Tottus.cl",
+   "titulo": "Día D Carnes, Vinos y Cerveza: Hasta 40% descuento (Aprovecha todos los miércoles)",
+   "pct": 40,
+   "detalle": "¡Aprovecha estos increíbles descuentos! 🍷 30% de descuento en vinos Castillo de Molina Gran Reserva, variedades de 750 cc. 🍺 40% de descuento en todas las cervezas Royal Guard. 🥩 20% de descuento en carnes. Excluye carnes preparadas y procesadas en formatos molidas, bifes, escalopas, hamburguesas y albóndigas. | Válido hasta 31/12/2026 pagando con tarjeta CMR Falabella o Débito Banco Falabella en tottus.cl. Infórmese sobre la garantía estatal de los depósitos en su banco o en www.cmfchile.cl. Para revisar todas las promociones visitar https://www.tottus.cl/tottus-cl.",
+   "categoria": "supermercado",
+   "subcategoria": "Mercado",
+   "dias": [
+    3
+   ],
+   "modalidad": [
+    "online"
+   ],
+   "medio": "CMR Mastercard, CMR Mastercard Premium, CMR Mastercard Elite, Tarjeta Débito Banco Falabella",
+   "tope": "",
+   "desde": "2026-10-20",
+   "hasta": "2027-10-31",
+   "url": "https://www.bancofalabella.cl/descuentos/detalle/carnes-vinos-cervezas",
+   "imagen": "https://images.ctfassets.net/p6eyia4djstu/6mqOwdSG5Plk57tRyLTg0r/83af17bc0cea71adb383b7a240bc008c/Cards_Tottus_Logo_Tottus.webp",
+   "regiones": []
   },
   {
    "id": "20-klimber-sodimac",
@@ -106,27 +149,6 @@
    "hasta": "2026-12-25",
    "url": "https://www.bancofalabella.cl/descuentos/detalle/calendario-adviento",
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/2ZRExV84OX6QbhQtDCVZEc/0a8f1e1978b72011425ccbed31519394/18453611-b685-4e94-a705-b1c6c58ca849.webp",
-   "regiones": []
-  },
-  {
-   "id": "navidad-sodimac",
-   "comercio": "Sodimac.cl",
-   "titulo": "Navidad Sodimac: 50% de ahorro (Sólo pagando con CMR)",
-   "pct": 50,
-   "detalle": "Todo Navidad 50% de ahorro pagando con tu CMR | Promoción de 6 cuotas sin interés en productos seleccionados exclusiva pagando con tarjeta CMR Falabella S.A en Sodimac.cl. El pago en 6 cuotas considera CAE 1,44% calculado por un monto referencial de compra de $100.000 en 6 cuotas de $16.667. Costo total del crédito: $100.398. Operación sujeta al Impuesto de Timbres y Estampillas (ITE). El pago con Tarjetas de Crédito puede tener costos asociados. Consultar al emisor para mayor información. Infórmese sobre la garantía estatal de los depósitos en su banco o www.cmfchile.cl",
-   "categoria": "hogar",
-   "subcategoria": "Hogar",
-   "dias": [],
-   "modalidad": [
-    "presencial",
-    "online"
-   ],
-   "medio": "CMR Mastercard, CMR Mastercard Premium, CMR Mastercard Elite",
-   "tope": "",
-   "desde": "2026-09-23",
-   "hasta": "2026-12-16",
-   "url": "https://www.bancofalabella.cl/descuentos/detalle/navidad-sodimac",
-   "imagen": "https://images.ctfassets.net/p6eyia4djstu/7yNcgdKPwItUDExxJsPM6v/54c9922c74b2b7b6bbd1b6d2aad06663/Cards_Logo_Sodimac_2.webp",
    "regiones": []
   },
   {
@@ -511,7 +533,7 @@
    "comercio": "Exò Nuit",
    "titulo": "Dcto en Restaurante: Hasta 40% Sin tope (Exclusivo presencial)",
    "pct": 40,
-   "detalle": "Has tu reserva en EXO Candelaria Goyenechea 3868, 7630315 Vitacura, Región Metropolitana Condiciones: Exclusivo presencial y online No acumulable sobre otras promociones Hotarios Miercoles a sabado 13:00 a 01:00 hrs Domingo 13:00 a 18:00 hrs | El pago con Tarjetas de Crédito puede tener costos asociados. Consultar al emisor para Diciembrer información. Oferta válida pagando con tarjetas CMR Falabella MasterCard o Débito Banco Falabella. Descuento se aplicará al momento del pago, cumpliendo con el método de pago establecido y el día estipulado de la oferta. Términos, condiciones y...",
+   "detalle": "Has tu reserva en EXO Candelaria Goyenechea 3868, 7630315 Vitacura, Región Metropolitana Condiciones: 40% de dcto sin tome con la CMR y 30% de dcto sin tope con Débito Banco Falabella Exclusivo presencial y online No acumulable sobre otras promociones Hotarios Miercoles a sabado 13:00 a 01:00 hrs Domingo 13:00 a 18:00 hrs | El pago con Tarjetas de Crédito puede tener costos asociados. Consultar al emisor para Diciembrer información. Oferta válida pagando con tarjetas CMR Falabella MasterCard o Débito Banco Falabella. Descuento se aplicará al momento del pago, cumpliendo con el método de...",
    "categoria": "comida",
    "subcategoria": "Restaurantes",
    "dias": [
@@ -3694,7 +3716,7 @@
    "pct": 40,
    "detalle": "Ingresa al sitio web de Flores de Ocoa Selecciona tus ramos y arreglos Ingresa los 6 primeros dígitos de tu tarjeta como cupón de descuento. Paga con tu CMR Elite y obtén un 40% dcto sin tope en arreglos y ramos! Todos los martes Condiciones: Válido solo en arreglos y ramos Descuento Online a través de floresdeocoa.cl Todos los Martes No acumulable sobre otras promociones | El pago con Tarjetas de Crédito puede tener costos asociados. Consultar al emisor para Diciembrer información. Oferta válida pagando con tarjetas CMR Falabella MasterCard o Débito Banco Falabella. Descuento se aplicará...",
    "categoria": "otros",
-   "subcategoria": "Elite",
+   "subcategoria": "Tiendas",
    "dias": [
     2
    ],
@@ -3820,7 +3842,7 @@
    "pct": 40,
    "detalle": "Conoce el detalle Descuento: 40% dcto sin tope con tu tarjeta CMR Elite todos los jueves Ingresa a Carpintero Negro Ingresa los 6 primeros dígitos de tu CMR Elite como código de descuento Paga con tu tarjeta CMR Elite Listo! Obtienes tu 40% de dcto en Carpintero Negro | El pago con Tarjetas de Crédito puede tener costos asociados. Consultar al emisor para Diciembrer información. Oferta válida pagando con tarjeta CMR Elite Banco Falabella. Descuento se aplicará al momento del pago, cumpliendo con el método de pago establecido y el día estipulado de la oferta. Términos, condiciones y...",
    "categoria": "otros",
-   "subcategoria": "Elite",
+   "subcategoria": "Tiendas",
    "dias": [
     4
    ],
@@ -4297,28 +4319,6 @@
    "regiones": []
   },
   {
-   "id": "primeclass-elite",
-   "comercio": "Primeclass Elite",
-   "titulo": "Beneficio en VIP Primeclass: 2 ingresos gratis al año (Exclusivo CMR Elite)",
-   "pct": null,
-   "detalle": "Muestra tu CMR Elite en cualquier Salón Primeclass Pacífico Y listo! Tienes tu ingreso gratuito Condiciones: Exclusivo presentando CMR Elite Exclusivo Presencial y 2 usos al año Todos los días | El pago con Tarjetas de Crédito puede tener costos asociados. Consultar al emisor para mayor información. Oferta válida pagando con tarjeta CMR Elite Banco Falabella. Descuento se aplicará al momento del pago, cumpliendo con el método de pago establecido y el día estipulado de la oferta. Términos, condiciones y exclusiones de los descuentos y de las oportunidades únicas en www.bancofalabella.cl....",
-   "categoria": "viajes",
-   "subcategoria": "Viajes",
-   "dias": [],
-   "modalidad": [
-    "presencial"
-   ],
-   "medio": "CMR Mastercard Elite (exclusivo Elite)",
-   "tope": "",
-   "desde": "2026-01-01",
-   "hasta": "2026-12-31",
-   "url": "https://www.bancofalabella.cl/descuentos/detalle/primeclass-elite",
-   "imagen": "https://images.ctfassets.net/p6eyia4djstu/2XIkgfqCXZCpPSv14v0yxO/547fec69a622d98517d80591176f818b/Logos_Cards_Sitio_Beneficios_Primeclass_Pacifico.png",
-   "regiones": [
-    "Región Metropolitana de Santiago"
-   ]
-  },
-  {
    "id": "vip-pacific-club",
    "comercio": "Salones vip Pacific club",
    "titulo": "Ingreso en Pacific Club: 2 Ingresos Dobles Al Año (En Salón VIP Nacional)",
@@ -4591,6 +4591,41 @@
     "Región de Valparaíso",
     "Región del Biobío",
     "Región del Maule"
+   ]
+  },
+  {
+   "id": "cinemark",
+   "comercio": "Cinemark Entradas",
+   "titulo": "Dcto en Cinemark: Desde $3.600 En Entradas (En entradas)",
+   "pct": null,
+   "detalle": "De lunes a miércoles. PLAY 2D $ 3.600 2D $ 3.600 2D XD $ 4.300 IMAX 2D $ 4.300 PLAY 3D $ 4.700 3D $ 4.700 Palco $ 4.800 IMAX 3D $ 5.600 3D XD $ 5.600 Premier $ 5.700 DBOX 2D $ 6.000 DBOX 3D XD $ 7.400 DBOX 3D $ 7.400 DBOX 2D XD $ 6.000 | Oferta válida para funciones de lunes a miércoles hasta el 31 de Diciembre de 2026, pagando con tarjetas CMR Falabella Mastercard o Tarjeta de Débito Banco Falabella. Valido únicamente para la sala y formato indicado. No válido para eventos especiales ni preestrenos. No válido para cajeros de auto atención. No valido para salas premier, palco, DBOX, IMAX....",
+   "categoria": "entretencion",
+   "subcategoria": "Entretención",
+   "dias": [
+    1,
+    2,
+    3
+   ],
+   "modalidad": [
+    "presencial",
+    "online"
+   ],
+   "medio": "CMR Mastercard, CMR Mastercard Premium, CMR Mastercard Elite, Tarjeta Débito Banco Falabella",
+   "tope": "",
+   "desde": "2026-01-01",
+   "hasta": "2026-12-31",
+   "url": "https://www.bancofalabella.cl/descuentos/detalle/cinemark",
+   "imagen": "https://images.ctfassets.net/p6eyia4djstu/22r9GC966DplrQ6OHi1ZxC/f62e057c327abfd075c60eb6284e4317/Logos_Cards_Sitio_Beneficios_Cinemark.png",
+   "regiones": [
+    "Región Metropolitana de Santiago",
+    "Región de Arica y Parinacota",
+    "Región de Coquimbo",
+    "Región de Los Lagos",
+    "Región de Los Ríos",
+    "Región de O'Higgins",
+    "Región de Tarapacá",
+    "Región de Valparaíso",
+    "Región del Biobío"
    ]
   },
   {
@@ -5282,7 +5317,7 @@
    "comercio": "Barbazul",
    "titulo": "Dcto en Restaurante: Hasta 20% (Exclusivo presencial)",
    "pct": 20,
-   "detalle": "Usa tu tarjeta CMR o Débito Banco Falabella como medio de pago Y listo! Ya tienes tu 20% dcto con CMR con Débito Banco Falabella con tope $200.000 Condiciones: Revisa Barbazul Nueva Apoquindo (Avenida Apoquindo 7741): domingo a miércoles Barbazul Beach Garden Apoquindo (Av Apoquindo 7581) : domingo a miércoles Barbazul Plaza Ñuñoa (Jorge Washington 58 ) : domingo a miércoles Barbazul Barrio Italia (Avenida Italia 1034) : domingo a miércoles Barbazul Bellavista (Constitución 241) : todos los días Barbazul General Holley (General Holley 2285 2285) : todos los días Barbazul Pedro de Valdivia...",
+   "detalle": "Usa tu tarjeta CMR o Débito Banco Falabella como medio de pago Y listo! Ya tienes tu 20% dcto con CMR con Débito Banco Falabella con tope $200.000 Condiciones: Revisa Barbazul Nueva Apoquindo (Avenida Apoquindo 7741) Barbazul Beach Garden Apoquindo (Av Apoquindo 7581) Barbazul Plaza Ñuñoa (Jorge Washington 58 ) Barbazul Barrio Italia (Avenida Italia 1034) Barbazul Bellavista (Constitución 241) Barbazul General Holley (General Holley 2285 2285) Barbazul Pedro de Valdivia (Plaza Pedro de Valdivia 1738) Barbazul Providencia (Avenida Tobalaba 175) Barbazul Tobalaba (Avenida Tobalaba 1115)...",
    "categoria": "comida",
    "subcategoria": "Restaurantes",
    "dias": [
@@ -5355,7 +5390,7 @@
    "comercio": "Transporte Público Gran Concepción MasterCard",
    "titulo": "Transporte Público Gran Concepción: Recibe 50% De Cashback (Con CMR Mastercard)",
    "pct": 50,
-   "detalle": "Como Funciona: Acerca y paga con tu MasterCard débito o prepago, sin contacto, sea física, desde tu reloj o desde tu celular. Al pagar se realizará un cargo temporal, al tercer día verás el cobro total de los viajes. A la semana siguiente verás reflejado en tu estado de cuenta la devolución del cashback. Válido en; Penco, Concepción, Chiguayante, Hualqui, Hualpén, San Pedro de La Paz, Talcahuano, Tomé, Lota, Coronel, Santa Juana. Del 1 de diciembre al 15 de diciembre. | La Promoción consiste en otorgar un 50% de devolución del valor del pasaje pagado por concepto de viajes diarios...",
+   "detalle": "Como Funciona: Acerca y paga con tu MasterCard débito o prepago, sin contacto, sea física, desde tu reloj o desde tu celular. Al pagar se realizará un cargo temporal, al tercer día verás el cobro total de los viajes. A la semana siguiente verás reflejado en tu estado de cuenta la devolución del cashback. Válido en; Penco, Concepción, Chiguayante, Hualqui, Hualpén, San Pedro de La Paz, Talcahuano, Tomé, Lota, Coronel, Santa Juana. Del 1 de diciembre al 31 de diciembre. | La Promoción consiste en otorgar un 50% de devolución del valor del pasaje pagado por concepto de viajes diarios...",
    "categoria": "viajes",
    "subcategoria": "Viajes",
    "dias": [],
@@ -5373,35 +5408,13 @@
    ]
   },
   {
-   "id": "carnes-vinos-cervezas",
-   "comercio": "Tottus.cl",
-   "titulo": "Día D Carnes, Vinos y Cerveza: Hasta 40% descuento (Aprovecha todos los miércoles)",
-   "pct": 40,
-   "detalle": "¡Aprovecha estos increíbles descuentos! 🍷 30% de descuento en vinos Castillo de Molina Gran Reserva, variedades de 750 cc. 🍺 40% de descuento en todas las cervezas Royal Guard. 🥩 20% de descuento en carnes. Excluye carnes preparadas y procesadas en formatos molidas, bifes, escalopas, hamburguesas y albóndigas. | Válido hasta 31/12/2026 pagando con tarjeta CMR Falabella o Débito Banco Falabella en tottus.cl. Infórmese sobre la garantía estatal de los depósitos en su banco o en www.cmfchile.cl. Para revisar todas las promociones visitar https://www.tottus.cl/tottus-cl.",
-   "categoria": "supermercado",
-   "subcategoria": "Mercado",
-   "dias": [
-    3
-   ],
-   "modalidad": [
-    "online"
-   ],
-   "medio": "CMR Mastercard, CMR Mastercard Premium, CMR Mastercard Elite, Tarjeta Débito Banco Falabella",
-   "tope": "",
-   "desde": "2026-10-20",
-   "hasta": "2027-10-31",
-   "url": "https://www.bancofalabella.cl/descuentos/detalle/carnes-vinos-cervezas",
-   "imagen": "https://images.ctfassets.net/p6eyia4djstu/6mqOwdSG5Plk57tRyLTg0r/83af17bc0cea71adb383b7a240bc008c/Cards_Tottus_Logo_Tottus.webp",
-   "regiones": []
-  },
-  {
    "id": "dias-d-20-pollo-y-pavo",
    "comercio": "Tottus.cl",
    "titulo": "Día D Pollo y Pavo: 20% descuento (Todos los Martes)",
    "pct": 20,
    "detalle": "20% de descuento en pollo y pavo pagando con tu tarjeta CMR y Débito Banco Falabella. | Válido hasta 31/12/2026 pagando con tarjeta CMR Falabella o Débito Banco Falabella en tottus.cl. Infórmese sobre la garantía estatal de los depósitos en su banco o en www.cmfchile.cl. Para revisar todas las promociones visitar https://www.tottus.cl/tottus-cl.",
    "categoria": "supermercado",
-   "subcategoria": "Mercado",
+   "subcategoria": "Tiendas",
    "dias": [
     2
    ],
@@ -5635,7 +5648,7 @@
    "pct": 6,
    "detalle": "¡Aprovecha un 6% de descuento en el total de tu boleta pagando con tu CMR o Débito Banco Falabella! Excluye Electrohogar. | Válido hasta 31/12/2027 pagando con tarjeta CMR Falabella o Débito Banco Falabella en tottus.cl. Infórmese sobre la garantía estatal de los depósitos en su banco o en www.cmfchile.cl. Para revisar todas las promociones visitar https://www.tottus.cl/tottus-cl.",
    "categoria": "supermercado",
-   "subcategoria": "Mercado",
+   "subcategoria": "Tiendas",
    "dias": [
     1
    ],
@@ -5900,7 +5913,7 @@
    "pct": 30,
    "detalle": "Conoce el detalle Descuento: 30% dcto sin tope con CMR Elite los martes presencial y online En compras presencial y online exclusivo clientes CMR Elite en El Iglu Para compras online ingresa los 6 primeros dígitos de tu tarjeta como cupón de descuento y selecciona como método de pago: Tarjeta de Crédito CMR Elite Condiciones: No acumulable sobre otras promociones | El pago con Tarjetas de Crédito puede tener costos asociados. Consultar al emisor para Diciembrer información. Oferta válida pagando con tarjeta CMR Elite Banco Falabella. Descuento se aplicará al momento del pago, cumpliendo...",
    "categoria": "otros",
-   "subcategoria": "Elite",
+   "subcategoria": "Tiendas",
    "dias": [
     2
    ],
@@ -6306,7 +6319,7 @@
   {
    "id": "experiencia-futbol",
    "comercio": "Experiencia Futbol",
-   "titulo": "Dcto en Experiencia Futbol: 40% Sin Tope (Exclusivo Presencial)",
+   "titulo": "Dcto en Experiencia Futbol: 40% Sin Tope (Presencial y online)",
    "pct": 40,
    "detalle": "Todos los martes, aprovecha el 40% con tu tarjeta CMR o débito Banco Falabella en Expriencia Futbol Mall Plaza Oeste, Nivel 2, Sector ProSport (Local 208), Cerrillos, Región Metropolitana. | Oferta válida hasta el 31 de Diciembre de 2026 pagando con tarjetas CMR Falabella Mastercard o Tarjeta de Débito Banco Falabella. Promoción no considera el valor de la tarjeta. Revisa los horarios y días abiertos en www.chuckecheese.cl. El pago con Tarjetas de Crédito puede tener costos asociados. Consultar al emisor para Diciembrer información. Infórmese sobre la garantía estatal de los depósitos en...",
    "categoria": "entretencion",
@@ -6315,12 +6328,13 @@
     2
    ],
    "modalidad": [
-    "presencial"
+    "presencial",
+    "online"
    ],
    "medio": "CMR Mastercard, CMR Mastercard Premium, CMR Mastercard Elite, Tarjeta Débito Banco Falabella",
    "tope": "Sin tope",
    "desde": "2026-01-01",
-   "hasta": "2027-12-30",
+   "hasta": "2026-12-30",
    "url": "https://www.bancofalabella.cl/descuentos/detalle/experiencia-futbol",
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/7GBSDeWt2JzX6dRkpSjoFB/2685868b456d56d9a3ad59e066e99673/__experencia_futbol-logo-web.webp",
    "regiones": [
@@ -6330,7 +6344,7 @@
   {
    "id": "experiencia-king",
    "comercio": "Experiencia King",
-   "titulo": "Dcto en Experiencia King: 40% Sin Tope (Exclusivo Presencial)",
+   "titulo": "Dcto en Experiencia King: 40% Sin Tope (Presencial y online)",
    "pct": 40,
    "detalle": "Todos los martes, aprovecha el 40% con tu tarjeta CMR o débito Banco Falabella en Expriencia King Mall Plaza Oeste, Nivel 2, Sector ProSport (Local 208), Cerrillos, Región Metropolitana. | Oferta válida hasta el 31 de Diciembre de 2026 pagando con tarjetas CMR Falabella Mastercard o Tarjeta de Débito Banco Falabella. Promoción no considera el valor de la tarjeta. Revisa los horarios y días abiertos en www.chuckecheese.cl. El pago con Tarjetas de Crédito puede tener costos asociados. Consultar al emisor para Diciembrer información. Infórmese sobre la garantía estatal de los depósitos en su...",
    "categoria": "entretencion",
@@ -6339,12 +6353,13 @@
     2
    ],
    "modalidad": [
-    "presencial"
+    "presencial",
+    "online"
    ],
    "medio": "CMR Mastercard, CMR Mastercard Premium, CMR Mastercard Elite, Tarjeta Débito Banco Falabella",
    "tope": "Sin tope",
    "desde": "2026-01-01",
-   "hasta": "2027-12-30",
+   "hasta": "2026-12-30",
    "url": "https://www.bancofalabella.cl/descuentos/detalle/experiencia-king",
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/54OlUQuc0PsmD4Kb2z85B7/29570b189e46d1f0e2a1c190d2f5fdbe/__experencia_king-logo-web.webp",
    "regiones": [
@@ -6451,7 +6466,7 @@
    "titulo": "-: 10 Cuotas Sin Interés (10 cuotas sin interés)",
    "pct": null,
    "detalle": "TestData Detalle 1 | Promoción de 10 cuotas sin interés en todo Falabella.com exclusivo en productos vendidos por Falabella o Marketplace, pagando con tarjeta CMR desde el 15 al 26 de noviembre de 2025 inclusive. El pago en 10 cuotas considera CAE 1,56% calculado por un monto referencial de compra de $100.000 en 10 cuotas de $10.000. Costo total del crédito: $100.660. Operación sujeta al Impuesto de Timbres y Estampillas (ITE). El pago con Tarjetas de Crédito puede tener costos asociados. Consultar al emisor para mayor información. Infórmese sobre la garantía estatal de los depósitos en su...",
-   "categoria": "otros",
+   "categoria": "comida",
    "subcategoria": "Otros",
    "dias": [
     4
@@ -6466,24 +6481,6 @@
    "regiones": [
     "Región de Los Lagos"
    ]
-  },
-  {
-   "id": "calendario-adviento-16",
-   "comercio": "Calendario de Adviento 16",
-   "titulo": "20% dcto Perfumes de Falabella.com: Descubre un Beneficio Cada día (Vendidos por Falabella)",
-   "pct": 20,
-   "detalle": "",
-   "categoria": "viajes",
-   "subcategoria": "Viajes",
-   "dias": [],
-   "modalidad": [],
-   "medio": "CMR Mastercard, CMR Mastercard Premium, Tarjeta Débito Banco Falabella, CMR Mastercard Elite",
-   "tope": "",
-   "desde": "2026-12-15",
-   "hasta": "2026-12-16",
-   "url": "https://www.bancofalabella.cl/descuentos/detalle/calendario-adviento-16",
-   "imagen": "https://images.ctfassets.net/p6eyia4djstu/2ZRExV84OX6QbhQtDCVZEc/0a8f1e1978b72011425ccbed31519394/18453611-b685-4e94-a705-b1c6c58ca849.webp",
-   "regiones": []
   }
  ]
 }
