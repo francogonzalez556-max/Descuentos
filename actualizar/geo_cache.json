@@ -3276,6 +3276,10 @@
 -70.54613
 ],
 "av. zenteno 21|calama": null,
+"av.alemania 0671 loc 3518|temuco": [
+-38.73346,
+-72.61097
+],
 "av.alemania 0671 local 3514 nivel 3|temuco": [
 -38.73387,
 -72.61065
@@ -3408,6 +3412,7 @@
 -32.78533,
 -70.55148
 ],
+"av.sargento jose bernardo cuevas 483, loc 202|rancagua": null,
 "av.sargento jose bernardo cuevas 483, local 204|rancagua": null,
 "av.vicuna mackena 6100 local 3503|la florida": [
 -33.53592,
@@ -5692,6 +5697,7 @@
 "calle ignacio serrano 574|puerto montt": null,
 "calle illapel 10, local 301|puerto montt": null,
 "calle illapel n10|puerto montt": null,
+"calle illapel nro10 local 308|puerto montt": null,
 "calle independencia 550|valdivia": null,
 "calle isabel riquelme nro709-745|chillan": null,
 "calle isidora goyenechea 3162|las condes": null,
@@ -8230,6 +8236,10 @@
 "manuel montt 455|curico": [
 -34.98224,
 -71.24128
+],
+"manuel montt 765 loc 3530|temuco": [
+-38.73992,
+-72.57989
 ],
 "manuel montt 765 nivel 4 local 6|temuco": null,
 "manuel montt 765, l.3502|temuco": null,

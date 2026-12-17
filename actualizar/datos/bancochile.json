@@ -1,7 +1,7 @@
 {
  "fuente": "bancochile",
  "nombre": "Banco de Chile",
- "actualizado": "2026-12-16T20:48:00",
+ "actualizado": "2026-12-17T13:21:09",
  "items": [
   {
    "id": "avis-rent-a-car",
@@ -18,7 +18,7 @@
    "medio": "Tarjetas de crédito y débito Banco de Chile / Edwards",
    "tope": null,
    "desde": null,
-   "hasta": "2026-12-31",
+   "hasta": "2027-12-31",
    "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/avis-rent-a-car",
    "imagen": "https://assets.bancochile.cl/uploads/000/108/754/ed274015-8ff5-4c32-bcf6-fa54fbf02637/original/logo-web-AVIS.jpg",
    "regiones": [],
@@ -741,7 +741,7 @@
    "comercio": "Rosselot Rent a Car",
    "titulo": "Hasta 30% dto. todos los días",
    "pct": 30,
-   "detalle": "Para obtener dto presencial solicita tu descuento al momento de pagar con las Tarjetas del Banco. · 30% dto. Sobre tarifa neta día base en todas las categorías de automóviles. · 20% dto. Sobre tarifa neta día en todas las categorías de camionetas, Jeep y Van (Los descuentos son aplicables en la tarifa full del arriendo). · Cliente beneficiario debe respetar las políticas de ROSSELOT para la prestación del servicio de arriendo. · Promoción válida hasta el 31 de diciembre de 2026.",
+   "detalle": "Para obtener dto presencial solicita tu descuento al momento de pagar con las Tarjetas del Banco. · 30% dto. Sobre tarifa neta día base en todas las categorías de automóviles. · 20% dto. Sobre tarifa neta día en todas las categorías de camionetas, Jeep y Van (Los descuentos son aplicables en la tarifa full del arriendo). · Cliente beneficiario debe respetar las políticas de ROSSELOT para la prestación del servicio de arriendo. · Promoción válida hasta el 31 de diciembre de 2027.",
    "categoria": "auto",
    "subcategoria": "Servicios",
    "dias": [],
@@ -752,7 +752,7 @@
    "medio": "Tarjetas de crédito y débito Banco de Chile / Edwards",
    "tope": null,
    "desde": null,
-   "hasta": "2026-12-31",
+   "hasta": "2027-12-31",
    "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/rosselot-rent-a-car",
    "imagen": "https://assets.bancochile.cl/uploads/000/108/766/30d6a51c-1371-45cf-a0d2-4f6c2febbbec/original/logo-web-Rosselot-Rent-a-Car.jpg",
    "regiones": [
@@ -9400,7 +9400,7 @@
    "comercio": "Yoga Studio Chile",
    "titulo": "Hasta 40% dto. todos los días",
    "pct": 40,
-   "detalle": "Nuestro enfoque como estudio es mantener la tradición de la practica, integrando de la mejor manera a cada nuevo practicante que decida aprender de esta hermosa y sanadora disciplina. · Solicita tu descuento al momento de pagar con tus Tarjetas del Chile. · 40% dto. en la primera clase. · 30% dto. en planes M´LTISEDE sobre 8 clases (descuento exclusivo para alumnos nuevos. · 15% dto. en todos los planes M´LTISEDE sobre 8 clases. (sin restricciones de uso) · Promoción válida hasta el 31 de diciembre de 2026.",
+   "detalle": "Nuestro enfoque como estudio es mantener la tradición de la practica, integrando de la mejor manera a cada nuevo practicante que decida aprender de esta hermosa y sanadora disciplina. · Solicita tu descuento al momento de pagar con tus Tarjetas del Chile. · 40% dto. en la primera clase. · 30% dto. en planes M´LTISEDE sobre 8 clases (descuento exclusivo para alumnos nuevos. · 15% dto. en todos los planes M´LTISEDE sobre 8 clases. (sin restricciones de uso) · Promoción válida hasta el 31 de diciembre de 2027.",
    "categoria": "belleza_salud",
    "subcategoria": "Deportes",
    "dias": [],
@@ -9410,7 +9410,7 @@
    "medio": "Tarjetas de crédito y débito Banco de Chile / Edwards",
    "tope": null,
    "desde": null,
-   "hasta": "2026-12-31",
+   "hasta": "2027-12-31",
    "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/yoga-studio-chile",
    "imagen": "https://assets.bancochile.cl/uploads/000/055/590/e47a7978-7be0-41a8-9462-7bbfe9dec631/original/logo-web-Yoga-Studio-Chile.jpg",
    "regiones": [
@@ -36377,29 +36377,6 @@
    "locales": []
   },
   {
-   "id": "crocs-dto-online-40dto",
-   "comercio": "Crocs",
-   "titulo": "40% dto. miércoles online",
-   "pct": 40,
-   "detalle": "Genera tu código e ingrésalo como cupón en crocs.cl · Tope de dto. $35.000 · 2.500 códigos disponibles para esta promoción. · Descarga del código estará disponible el día que participe la marca, desde las 00:00 hrs. · No acumulable con otras promociones. · Descuento no aplica en Colaboraciones. · Descuento no aplica para el valor del despacho. · Revisa cobertura de despacho en crocs.cl · Descuento no aplica para compras con facturas y en cambios. · Descuento exclusivo pagando con tus Tarjetas del Chile. · Promoción válida miércoles 16 de diciembre de 2026.",
-   "categoria": "vestuario",
-   "subcategoria": "Vestuario y calzado",
-   "dias": [
-    3
-   ],
-   "modalidad": [
-    "online"
-   ],
-   "medio": "Tarjetas de crédito y débito Banco de Chile / Edwards",
-   "tope": "Tope de dto. $35.000",
-   "desde": null,
-   "hasta": "2026-12-16",
-   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/crocs-dto-online-40dto",
-   "imagen": "https://assets.bancochile.cl/uploads/000/055/606/102e4ee7-8420-4d46-aeee-2a4cee932f40/original/logo-web-Crocs.jpg",
-   "regiones": [],
-   "locales": []
-  },
-  {
    "id": "crocs-dto-presencial",
    "comercio": "Crocs",
    "titulo": "20% dto. miércoles a viernes presencial",
@@ -36448,41 +36425,6 @@
      "d": "CALLE SAN IGNACIO 300",
      "c": "Quilicura",
      "n": "Crocs - Outlet Buenaventura LOCAL 133"
-    }
-   ]
-  },
-  {
-   "id": "crocs-dto-presencial-40dto",
-   "comercio": "Crocs",
-   "titulo": "40% dto. miércoles presencial",
-   "pct": 40,
-   "detalle": "Tope de dto. $35.000 · Genera tu código de descuento y preséntalo al momento de pagar. · 1.000 códigos disponibles para esta promoción. · Descarga del código estará disponible el día que participe la marca, desde las 00:00 hrs. · No acumulable con otras promociones. · Descuento no aplica en Colaboraciones. · Descuento no aplica para compras con facturas y en cambios. · Descuento exclusivo pagando con tus Tarjetas del Chile. · Promoción válida miércoles 16 de diciembre de 2026.",
-   "categoria": "vestuario",
-   "subcategoria": "Vestuario y calzado",
-   "dias": [
-    3
-   ],
-   "modalidad": [
-    "presencial"
-   ],
-   "medio": "Tarjetas de crédito y débito Banco de Chile / Edwards",
-   "tope": "Tope de dto. $35.000",
-   "desde": null,
-   "hasta": "2026-12-16",
-   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/crocs-dto-presencial-40dto",
-   "imagen": "https://assets.bancochile.cl/uploads/000/055/606/102e4ee7-8420-4d46-aeee-2a4cee932f40/original/logo-web-Crocs.jpg",
-   "regiones": [
-    "Valparaíso",
-    "Metropolitana"
-   ],
-   "locales": [
-    {
-     "d": "AV PRESIDENTE KENNEDY 9001",
-     "c": "Las Condes"
-    },
-    {
-     "d": "AV. LIBERTAD 1348",
-     "c": "Viña del Mar"
     }
    ]
   },
@@ -40632,7 +40574,7 @@
    "comercio": "Puma",
    "titulo": "Hasta 30% dto. lunes a miércoles online",
    "pct": 30,
-   "detalle": "Hasta 30% dto. lunes a miércoles online · 30% dto. en productos sin descuento. · 15% dto. en productos con descuento. · Exclusivo en cl.puma.com/alianzas.html ingresando tu código descargado. · Descuento no aplica para valor del despacho. · Beneficio no aplica para cyber. · Revisa cobertura de despacho en cl.puma.com/alianzas.html · Descuento exclusivo pagando con tus Tarjetas del Chile. · Promoción válida hasta el 31 de diciembre de 2026.",
+   "detalle": "Hasta 30% dto. lunes a miércoles online · 30% dto. en productos sin descuento. · 15% dto. en productos con descuento. · Exclusivo en cl.puma.com/alianzas ingresando tu código descargado. · Descuento no aplica para valor del despacho. · Beneficio no aplica para cyber. · Revisa cobertura de despacho en cl.puma.com/alianzas · Descuento exclusivo pagando con tus Tarjetas del Chile. · Promoción válida hasta el 31 de diciembre de 2026.",
    "categoria": "vestuario",
    "subcategoria": "Vestuario y calzado",
    "dias": [

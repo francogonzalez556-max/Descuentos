@@ -1,30 +1,8 @@
 {
  "fuente": "falabella",
  "nombre": "Falabella CMR",
- "actualizado": "2026-12-16T20:48:33",
+ "actualizado": "2026-12-17T13:21:45",
  "items": [
-  {
-   "id": "calendario-adviento-16",
-   "comercio": "Calendario de Adviento",
-   "titulo": "20% dcto Perfumes de Falabella.com: Descubre un Beneficio Cada día (Vendidos por Falabella)",
-   "pct": 20,
-   "detalle": "Descubre una sorpresa nueva cada día 16 de Diciembre: 20% descuento en perfumes de Falabella.com vendidos por Falabella Del 1 al 24 de diciembre encontrarás beneficios y descuentos especiales pensadas para acompañarte en una de las épocas más esperadas del año. ¡Entra cada día y sorpréndete con una nueva experiencia! | Válido solo el 16 de diciembre 2026 pagando con la CMR Falabella en Falabella.com. Solo en productos de vestuario vendidos por Falabella, excluye MarketF. Infórmese sobre la garantía estatal de los depósitos en su banco o en www.cmfchile.cl. Para revisar todas las...",
-   "categoria": "otros",
-   "subcategoria": "Servicios",
-   "dias": [],
-   "modalidad": [
-    "presencial",
-    "online"
-   ],
-   "medio": "CMR Mastercard, CMR Mastercard Premium, Tarjeta Débito Banco Falabella, CMR Mastercard Elite",
-   "tope": "",
-   "desde": "2026-12-15",
-   "hasta": "2026-12-16",
-   "url": "https://www.bancofalabella.cl/descuentos/detalle/calendario-adviento-16",
-   "imagen": "https://images.ctfassets.net/p6eyia4djstu/2ZRExV84OX6QbhQtDCVZEc/0a8f1e1978b72011425ccbed31519394/18453611-b685-4e94-a705-b1c6c58ca849.webp",
-   "regiones": [],
-   "locales": []
-  },
   {
    "id": "promociones-fpuntos-navidad",
    "comercio": "Promociones Fpuntos para regalar en Navidad",
@@ -116,27 +94,6 @@
    "locales": []
   },
   {
-   "id": "concierto-luis-miguel-chile",
-   "comercio": "Preventa Concierto de Luis Miguel en Chile 2027",
-   "titulo": "Preventa Exclusiva de Luis Miguel en Chile: 20% Descuento (Con tu CMR o Débito Banco Falabella)",
-   "pct": 20,
-   "detalle": "Preventa Exclusiva 16 de diciembre, a las 11:00 hrs, exclusivo con tu tarjeta de crédito CMR y Débito Banco Falabella ¿Cuándo es el concierto de Luis Miguel en Chile? La fecha de concierto de Luis Miguel en chile para este 2027 es el próximo 18 de Diciembre en el Estadio Nacional. ¡No te lo pierdas! ¿Cuál es el precio de las entradas para el concierto? En la venta entradas para Luis Miguel, los clientes de Banco Falabella tendrán un 20% de descuento exclusivo pagando con tarjeta de débito o tarjeta de crédito CMR desde el 16 de diciembre de 2026 a las 11:00 hrs en Punto Ticket. ¿Aún no...",
-   "categoria": "entretencion",
-   "subcategoria": "Entretención",
-   "dias": [],
-   "modalidad": [
-    "online"
-   ],
-   "medio": "CMR Mastercard, CMR Mastercard Premium, Tarjeta Débito Banco Falabella, CMR Mastercard Elite",
-   "tope": "",
-   "desde": "2026-12-06",
-   "hasta": "2027-12-18",
-   "url": "https://www.bancofalabella.cl/descuentos/detalle/concierto-luis-miguel-chile",
-   "imagen": "https://images.ctfassets.net/p6eyia4djstu/7iSrd8ylE5dfDG4nVuhluL/33eedbb30d05b424b9c48a209be07343/Luis_miguel_-_152x48.webp",
-   "regiones": [],
-   "locales": []
-  },
-  {
    "id": "calendario-adviento",
    "comercio": "Calendario de Adviento",
    "titulo": "Calendario de Adviento: Descubre un Beneficio Cada día (Prepara la Navidad con Beneficios)",
@@ -151,7 +108,7 @@
    ],
    "medio": "CMR Mastercard, CMR Mastercard Premium, Tarjeta Débito Banco Falabella, CMR Mastercard Elite",
    "tope": "",
-   "desde": "2026-12-01",
+   "desde": "2026-11-30",
    "hasta": "2026-12-25",
    "url": "https://www.bancofalabella.cl/descuentos/detalle/calendario-adviento",
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/2ZRExV84OX6QbhQtDCVZEc/0a8f1e1978b72011425ccbed31519394/18453611-b685-4e94-a705-b1c6c58ca849.webp",
@@ -6878,27 +6835,6 @@
    "locales": []
   },
   {
-   "id": "6-csi-herramientas-automovil-motores-de-porton",
-   "comercio": "Sodimac.cl",
-   "titulo": "Herramientas, Automóvil y Motores de portón: 6 CUOTAS SIN INTERÉS (Hasta 16 de diciembre)",
-   "pct": null,
-   "detalle": "¡Aprovecha 6 cuotas sin interés en Herramientas, Automóvil y Motores de Portón pagando con tu CMR! | Promoción de 6 cuotas sin interés en productos seleccionados exclusiva pagando con tarjeta CMR Falabella S.A en Sodimac.cl. El pago en 6 cuotas considera CAE 1,44% calculado por un monto referencial de compra de $100.000 en 6 cuotas de $16.667. Costo total del crédito: $100.398. Operación sujeta al Impuesto de Timbres y Estampillas (ITE). El pago con Tarjetas de Crédito puede tener costos asociados. Consultar al emisor para mayor información. Infórmese sobre la garantía estatal de los...",
-   "categoria": "hogar",
-   "subcategoria": "Hogar",
-   "dias": [],
-   "modalidad": [
-    "online"
-   ],
-   "medio": "CMR Mastercard, CMR Mastercard Premium, CMR Mastercard Elite, Tarjeta Débito Banco Falabella",
-   "tope": "",
-   "desde": "2026-11-17",
-   "hasta": "2026-12-16",
-   "url": "https://www.bancofalabella.cl/descuentos/detalle/6-csi-herramientas-automovil-motores-de-porton",
-   "imagen": "https://images.ctfassets.net/p6eyia4djstu/7yNcgdKPwItUDExxJsPM6v/54c9922c74b2b7b6bbd1b6d2aad06663/Cards_Logo_Sodimac_2.webp",
-   "regiones": [],
-   "locales": []
-  },
-  {
    "id": "vina-casa-del-bosque",
    "comercio": "Viña Casa del Bosque",
    "titulo": "Viña Casa del Bosque: Hasta 25% Dcto (Pagando con Mastercard)",
@@ -7888,6 +7824,28 @@
    "regiones": [
     "Región de Los Lagos"
    ],
+   "locales": []
+  },
+  {
+   "id": "calendario-adviento-17",
+   "comercio": "Calendario de Adviento",
+   "titulo": "65.000 Fpuntos Perfume Dior Savage Hombre: Descubre un Beneficio Cada día (En Falabella.com)",
+   "pct": null,
+   "detalle": "Descubre una sorpresa nueva cada día Del 1 al 24 de diciembre encontrarás beneficios y descuentos especiales pensadas para acompañarte en una de las épocas más esperadas del año. ¡Entra cada día y sorpréndete con una nueva experiencia! | Promoción válida solo por el 17 de diciembre de 2026, hasta agotar stock de 300 unidades SKU: 80043416 de producto: Perfume Hombre Sauvage Eau Forte - 60 ML Lo que ocurra primero exclusivo en falabella.com. Canje y acumulación de Fpuntos sujeto a los términos y condiciones establecidos en el Reglamento vigente disponible en www.fpuntos.cl",
+   "categoria": "belleza_salud",
+   "subcategoria": "Servicios",
+   "dias": [],
+   "modalidad": [
+    "presencial",
+    "online"
+   ],
+   "medio": "CMR Mastercard, CMR Mastercard Premium, Tarjeta Débito Banco Falabella, CMR Mastercard Elite",
+   "tope": "",
+   "desde": "2026-12-16",
+   "hasta": "2026-12-17",
+   "url": "https://www.bancofalabella.cl/descuentos/detalle/calendario-adviento-17",
+   "imagen": "https://images.ctfassets.net/p6eyia4djstu/2ZRExV84OX6QbhQtDCVZEc/0a8f1e1978b72011425ccbed31519394/18453611-b685-4e94-a705-b1c6c58ca849.webp",
+   "regiones": [],
    "locales": []
   }
  ]
