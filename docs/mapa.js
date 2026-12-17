@@ -36,7 +36,44 @@ window.localesHTML = it => {
 
 function pinIcono(it, l) {
   const txt = it.pct ? `${it.pct}%` : '★';
-  return L.divIcon({ className: 'pin' + (l.a ? ' aprox' : ''), html: `<span style="--c:${COLORES[it.f] || '#777'}">${txt}</span>`, iconSize: null });
+  return L.divIcon({ className: 'pin' + (l.a ? ' aprox' : ''), iconSize: null,
+    html: `<span style="--c:${COLORES[it.f] || '#777'}"><b>${txt}</b><em>${esc(it.comercio)}</em></span>` });
+}
+
+// Grupo de pines: cantidad + el mejor descuento del grupo ("Muu grill 40% y 11 más")
+function grupoIcono(c) {
+  const its = itemsDe(c.getAllChildMarkers());
+  const top = its[0], n = its.length;
+  const pie = top ? `<em>${esc(top.comercio)}${top.pct ? ` ${top.pct}%` : ''}${n > 1 ? ` <i>y ${n - 1} más</i>` : ''}</em>` : '';
+  return L.divIcon({ html: `<span>${c.getChildCount()}</span>${pie}`, className: 'clu', iconSize: [40, 40] });
+}
+
+// Descuentos distintos de un grupo de pines, mejor % primero
+function itemsDe(marcas) {
+  const vistos = new Map();
+  marcas.forEach(m => { const it = m.options.it; if (it && !vistos.has(it.uid)) vistos.set(it.uid, it); });
+  return [...vistos.values()].sort((a, b) => (b.pct || 0) - (a.pct || 0));
+}
+
+function filaCerca(it, k) {
+  return `<div class="cerca v" data-uid="${esc(it.uid)}" role="button" tabindex="0" style="--c:${COLORES[it.f] || '#777'}">
+      <div class="lg">${logo(it)}</div>
+      <div class="x"><b>${esc(it.comercio)}</b><small>${esc(it.titulo)}</small><small class="f"><i></i>${esc(nombreCorto(it.f))}</small></div>
+      <div class="d">${it.pct ? `<b>${it.pct}%</b>` : ''}<span>${k != null ? fmtDist(k) : ''}</span></div></div>`;
+}
+
+// Al tocar un grupo que está en un mismo lugar (un mall) o ya muy cerca: lista de lo que hay ahí
+function abrirGrupo(c) {
+  const marcas = c.getAllChildMarkers();
+  const lls = marcas.map(m => m.getLatLng());
+  const mismoLugar = lls.every(p => distKm([p.lat, p.lng], [lls[0].lat, lls[0].lng]) < 0.15);
+  if (!mismoLugar && MAPA.getZoom() < 17) { c.zoomToBounds({ padding: [30, 30] }); return; }
+  const its = itemsDe(marcas);
+  const lugar = marcas.map(m => m.options.l && m.options.l.n).find(n => n && /mall|plaza|center|arauco|kennedy|isidora|portal|vivo|mercado|borde/i.test(n));
+  const k = POS ? distKm(POS, [lls[0].lat, lls[0].lng]) : null;
+  abrirHoja(`<h2 style="margin:0 0 2px">${esc(lugar || 'En este lugar')}</h2>
+    <p class="sub" style="margin:0 0 14px">${its.length} descuento${its.length === 1 ? '' : 's'}${k != null ? ' · a ' + fmtDist(k) : ''}</p>
+    ${its.map(it => filaCerca(it, null)).join('')}`);
 }
 
 window.renderMapa = async filtrados => {
@@ -61,11 +98,12 @@ window.renderMapa = async filtrados => {
   if (CAPA) MAPA.removeLayer(CAPA);
   CAPA = L.markerClusterGroup({
     showCoverageOnHover: false, maxClusterRadius: 48, chunkedLoading: true,
-    iconCreateFunction: c => L.divIcon({ html: `<span>${c.getChildCount()}</span>`, className: 'clu', iconSize: [40, 40] }),
+    zoomToBoundsOnClick: false, spiderfyOnMaxZoom: false, iconCreateFunction: grupoIcono,
   });
+  CAPA.on('clusterclick', e => abrirGrupo(e.layer));
   const pins = [];
   conLoc.forEach(it => it.locales.forEach(l => {
-    const m = L.marker(l.ll, { icon: pinIcono(it, l) });
+    const m = L.marker(l.ll, { icon: pinIcono(it, l), it, l });
     m.on('click', () => detalle(it.uid));
     pins.push(m);
   }));
@@ -82,11 +120,7 @@ function renderCercanos(conLoc) {
     return;
   }
   const arr = conLoc.map(it => ({ it, k: distItem(it) })).sort((a, b) => a.k - b.k).slice(0, 30);
-  c.innerHTML = `<h2 style="margin:18px 0 10px">Más cerca de ti</h2>` + (arr.length ? arr.map(({ it, k }) => `
-    <div class="cerca v" data-uid="${esc(it.uid)}" role="button" tabindex="0" style="--c:${COLORES[it.f] || '#777'}">
-      <div class="lg">${logo(it)}</div>
-      <div class="x"><b>${esc(it.comercio)}</b><small>${esc(it.titulo)}</small><small class="f"><i></i>${esc(nombreCorto(it.f))}</small></div>
-      <div class="d">${it.pct ? `<b>${it.pct}%</b>` : ''}<span>${fmtDist(k)}</span></div></div>`).join('')
+  c.innerHTML = `<h2 style="margin:18px 0 10px">Más cerca de ti</h2>` + (arr.length ? arr.map(({ it, k }) => filaCerca(it, k)).join('')
     : '<p class="vacio">No hay locales con estos filtros.</p>');
 }
 

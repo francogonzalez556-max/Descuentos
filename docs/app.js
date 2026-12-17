@@ -1,5 +1,5 @@
 'use strict';
-const VERSION = '2.1';
+const VERSION = '2.2';
 
 const CATS = [
   ['comida', 'Comida'], ['supermercado', 'Súper'], ['vestuario', 'Vestuario'], ['entretencion', 'Entretención'],
