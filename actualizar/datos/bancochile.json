@@ -1,7 +1,7 @@
 {
  "fuente": "bancochile",
  "nombre": "Banco de Chile",
- "actualizado": "2026-12-17T13:21:09",
+ "actualizado": "2026-12-18T13:06:40",
  "items": [
   {
    "id": "avis-rent-a-car",
@@ -20914,8 +20914,8 @@
   {
    "id": "majestic",
    "comercio": "Majestic",
-   "titulo": "25% dto. todos los días",
-   "pct": 25,
+   "titulo": "30% dto. todos los días",
+   "pct": 30,
    "detalle": "Solicita tu descuento al momento de pagar en forma presencial. · No válido en menú, happy hour y fechas especiales como día de los enamorados, día de la madre, Navidad y Año Nuevo. · Tope de descuento $50.000 por mesa. · Si eres Plan Océano obtén 20% dto. adicional Solicita tu dto. al momento de pagar en el restaurant y te devolveremos 20% de dto. adicional (Tope $20.000 por compra) como abono en tu siguiente o subsiguiente estado de cuenta de la Tarjeta con que pagaste. · Si eres Plan Cordillera obtén 10% dto. adicional Solicita tu dto. al momento de pagar en el restaurant y te devolveremo...",
    "categoria": "comida",
    "subcategoria": "Restaurantes y bares",

@@ -1,7 +1,7 @@
 {
  "fuente": "scotiabank",
  "nombre": "Scotiabank",
- "actualizado": "2026-12-17T13:21:26",
+ "actualizado": "2026-12-18T13:07:00",
  "items": [
   {
    "id": "d12196",
@@ -39,7 +39,7 @@
    ],
    "medio": "Tarjetas de Crédito y/o Débito Scotiabank",
    "tope": "",
-   "desde": "2026-12-15",
+   "desde": "2026-12-14",
    "hasta": "2026-12-31",
    "url": "https://www.scotiarewards.cl/scclubfront/categoria/mundos/descuentos?beneficio=PROMOVIAJESSCOTIA",
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/banner/VIAJESSCOTIA4SPOT26%20%281%291797362402.jpg",
