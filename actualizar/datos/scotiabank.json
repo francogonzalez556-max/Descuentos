@@ -1,7 +1,7 @@
 {
  "fuente": "scotiabank",
  "nombre": "Scotiabank",
- "actualizado": "2026-12-18T13:07:00",
+ "actualizado": "2026-12-19T12:24:44",
  "items": [
   {
    "id": "d12196",
@@ -297,26 +297,6 @@
    "regiones": []
   },
   {
-   "id": "d12572",
-   "comercio": "Construyendo Movimiento",
-   "titulo": "20% Dcto",
-   "pct": 20,
-   "detalle": "Disfruta un 20% de descuento en el programa Reinicia tu cuerpo / Reinicia Tu Cuerpo es un programa online de ejercicio con enfoque kinesiológico, diseñado por una kinesióloga para construir progresivamente las bases del movimiento. / Durante 8 semanas, podrás realizar desde casa sesiones autogestionadas de aproximadamente 30 minutos, 5 días por semana, con ejercicios de movilidad, fuerza y estabilidad. / Obtén un 20% de descuento: precio regular $119.000; precio promocional $95.200, pago único, usando el código SCOTIA20. Máximo 350 usos totales. / Solo programa online Reinicia Tu Cuerpo. / Vá…",
-   "categoria": "entretencion",
-   "subcategoria": "Deportes y Wellness, Apps",
-   "dias": [],
-   "modalidad": [
-    "online"
-   ],
-   "medio": "Tarjetas Scotiabank",
-   "tope": "",
-   "desde": "2026-12-01",
-   "hasta": "2026-12-31",
-   "url": "https://www.scotiarewards.cl/scclubfront/categoria/mundos/descuentos?beneficio=CMOVIMIENTO26",
-   "imagen": "https://www.scotiarewards.cl/scclubfront/resource/banner/CONSTRUYENDOMOV1796059125.jpg",
-   "regiones": []
-  },
-  {
    "id": "d11436",
    "comercio": "Gasco",
    "titulo": "40% Dcto.",
@@ -336,6 +316,26 @@
    "hasta": "2026-12-31",
    "url": "https://www.scotiarewards.cl/scclubfront/categoria/mundos/descuentos?beneficio=GASCOAON2025",
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/banner/GASCOSPOT261792619817.jpg",
+   "regiones": []
+  },
+  {
+   "id": "d12572",
+   "comercio": "Construyendo Movimiento",
+   "titulo": "20% Dcto",
+   "pct": 20,
+   "detalle": "Disfruta un 20% de descuento en el programa Reinicia tu cuerpo / Reinicia Tu Cuerpo es un programa online de ejercicio con enfoque kinesiológico, diseñado por una kinesióloga para construir progresivamente las bases del movimiento. / Durante 8 semanas, podrás realizar desde casa sesiones autogestionadas de aproximadamente 30 minutos, 5 días por semana, con ejercicios de movilidad, fuerza y estabilidad. / Obtén un 20% de descuento: precio regular $119.000; precio promocional $95.200, pago único, usando el código SCOTIA20. Máximo 350 usos totales. / Solo programa online Reinicia Tu Cuerpo. / Vá…",
+   "categoria": "entretencion",
+   "subcategoria": "Deportes y Wellness, Apps",
+   "dias": [],
+   "modalidad": [
+    "online"
+   ],
+   "medio": "Tarjetas Scotiabank",
+   "tope": "",
+   "desde": "2026-12-01",
+   "hasta": "2026-12-31",
+   "url": "https://www.scotiarewards.cl/scclubfront/categoria/mundos/descuentos?beneficio=CMOVIMIENTO26",
+   "imagen": "https://www.scotiarewards.cl/scclubfront/resource/banner/CONSTRUYENDOMOV1796059125.jpg",
    "regiones": []
   },
   {
@@ -1077,27 +1077,6 @@
    "hasta": "2026-12-31",
    "url": "https://www.scotiarewards.cl/scclubfront/categoria/mundos/descuentos?beneficio=CALYPTRAAON",
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/banner/Calyptra1748620410.jpg",
-   "regiones": []
-  },
-  {
-   "id": "d11440",
-   "comercio": "Hotel Sheraton Miramar",
-   "titulo": "Tarifa Preferencial",
-   "pct": null,
-   "detalle": "Disfruta de tarifa preferencial todos los días en estadías en Hotel Sheraton Miramar para 2 personas . / - Categoría clásica / - Desayuno buffet para 2 personas en Restaurant Travesía / - Amenidad de bienvenida / - Estacionamiento. / - Incluye upgrade sujeto a disponibilidad. / - Late check out sujeto a disponibilidad. / - Promoción válida para estadías hasta el 18 de diciembre 2026. / - Se deberá garantizar con Tarjeta de Crédito Scotiabank para poder confirmar cada reserva. / - No acumulable con otras promociones y/o descuentos.",
-   "categoria": "viajes",
-   "subcategoria": "Viajes, Regiones",
-   "dias": [],
-   "modalidad": [
-    "presencial",
-    "online"
-   ],
-   "medio": "Tarjetas de crédito Scotiabank",
-   "tope": "",
-   "desde": null,
-   "hasta": "2026-12-18",
-   "url": "https://www.scotiarewards.cl/scclubfront/categoria/mundos/descuentos?beneficio=HOTELSHERATONMIRAMARAON",
-   "imagen": "https://www.scotiarewards.cl/scclubfront/resource/banner/CARDSHERATONSPOT261788266346.jpg",
    "regiones": []
   },
   {

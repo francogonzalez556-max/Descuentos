@@ -1,7 +1,7 @@
 {
  "fuente": "falabella",
  "nombre": "Falabella CMR",
- "actualizado": "2026-12-18T13:07:29",
+ "actualizado": "2026-12-19T12:25:10",
  "items": [
   {
    "id": "hoteles-del-mes",
@@ -132,6 +132,27 @@
    "hasta": "2026-12-31",
    "url": "https://www.bancofalabella.cl/descuentos/detalle/20-klimber-sodimac",
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/7yNcgdKPwItUDExxJsPM6v/54c9922c74b2b7b6bbd1b6d2aad06663/Cards_Logo_Sodimac_2.webp",
+   "regiones": [],
+   "locales": []
+  },
+  {
+   "id": "concierto-luis-miguel-chile",
+   "comercio": "Preventa Exclusiva de Luis Miguel en Chile 2027",
+   "titulo": "Preventa Exclusiva de Luis Miguel en Chile (Concierto 19 de diciembre)",
+   "pct": null,
+   "detalle": "Preventa Exclusiva para Concierto 19 de diciembre de Luis Miguel con tu CMR y Débito Banco Falabella ¡Compra tus entradas! en https://www.puntoticket.com/luis-miguel-tour-2027 ¿Cuándo es el concierto de Luis Miguel en Chile? Las fechas de los conciertos de Luis Miguel en Chile para este 2027 son próximo 18 y 19 de diciembre en el Estadio Nacional. Las entradas para Luis Miguel en Chile del día 18 de diciembre 2027 ya están agotadas donde nuestros clientes tuvieron un 20% de descuento en estás entradas. Si no alcanzaste a conseguir tu entrada para el 18 de diciembre, podrás obtener tu...",
+   "categoria": "entretencion",
+   "subcategoria": "Entretención",
+   "dias": [],
+   "modalidad": [
+    "online"
+   ],
+   "medio": "CMR Mastercard, CMR Mastercard Premium, Tarjeta Débito Banco Falabella, CMR Mastercard Elite",
+   "tope": "",
+   "desde": "2026-12-06",
+   "hasta": "2027-12-18",
+   "url": "https://www.bancofalabella.cl/descuentos/detalle/concierto-luis-miguel-chile",
+   "imagen": "https://images.ctfassets.net/p6eyia4djstu/7iSrd8ylE5dfDG4nVuhluL/33eedbb30d05b424b9c48a209be07343/Luis_miguel_-_152x48.webp",
    "regiones": [],
    "locales": []
   },
@@ -7846,12 +7867,12 @@
    "locales": []
   },
   {
-   "id": "calendario-adviento-18",
+   "id": "calendario-adviento-19",
    "comercio": "Calendario de Adviento",
-   "titulo": "40% dcto Estacionamiento Mallplaza: Descubre un Beneficio Cada día (Enrolando Patente en la APP BF)",
-   "pct": 40,
-   "detalle": "Descubre una sorpresa nueva cada día 18 de Diciembre: 40% dcto para estacionar en Mallplaza enrolando la patente en la app Banco Falabella Del 1 al 24 de diciembre encontrarás beneficios y descuentos especiales pensadas para acompañarte en una de las épocas más esperadas del año. ¡Entra cada día y sorpréndete con una nueva experiencia! | Disponible en los centros comerciales Mall Plaza, utilizando la funcionalidad Parking Digital de la aplicación Banco Falabella. El descuento se calcula sobre el monto final del estacionamiento, según la tarifa vigente. Descuento de exclusiva...",
-   "categoria": "auto",
+   "titulo": "30% dcto en Inflables Sodimac: Descubre un Beneficio Cada día (Pagando con CMR)",
+   "pct": 30,
+   "detalle": "Descubre una sorpresa nueva cada día 19 de Diciembre: 30% Inflables Sodimac con tu CMR Del 1 al 24 de diciembre encontrarás beneficios y descuentos especiales pensadas para acompañarte en una de las épocas más esperadas del año. ¡Entra cada día y sorpréndete con una nueva experiencia! | Válido sólo el 19/12/2026 pagando con tarjeta CMR Falabella en sodimac.cl o App Sodimac. Infórmese sobre la garantía estatal de los depósitos en su banco o en www.cmfchile.cl. Para revisar todas las promociones visitar https://www.sodimac.cl/sodimac-cl",
+   "categoria": "hogar",
    "subcategoria": "Servicios",
    "dias": [],
    "modalidad": [
@@ -7860,9 +7881,9 @@
    ],
    "medio": "CMR Mastercard, CMR Mastercard Premium, Tarjeta Débito Banco Falabella, CMR Mastercard Elite",
    "tope": "",
-   "desde": "2026-12-17",
-   "hasta": "2026-12-18",
-   "url": "https://www.bancofalabella.cl/descuentos/detalle/calendario-adviento-18",
+   "desde": "2026-12-18",
+   "hasta": "2026-12-19",
+   "url": "https://www.bancofalabella.cl/descuentos/detalle/calendario-adviento-19",
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/2ZRExV84OX6QbhQtDCVZEc/0a8f1e1978b72011425ccbed31519394/18453611-b685-4e94-a705-b1c6c58ca849.webp",
    "regiones": [],
    "locales": []

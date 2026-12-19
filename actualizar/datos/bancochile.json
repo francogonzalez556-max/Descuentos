@@ -1,7 +1,7 @@
 {
  "fuente": "bancochile",
  "nombre": "Banco de Chile",
- "actualizado": "2026-12-18T13:06:40",
+ "actualizado": "2026-12-19T12:24:29",
  "items": [
   {
    "id": "avis-rent-a-car",
@@ -33762,27 +33762,6 @@
      "c": "Vitacura"
     }
    ]
-  },
-  {
-   "id": "maconline-apple-dto",
-   "comercio": "MacOnline - Apple",
-   "titulo": "20% dto. todos los días online",
-   "pct": 20,
-   "detalle": "Válido en el sitio web exclusivo de MacOnline. · Ingresa el código BANCODECHILE como cupón de dto. al momento de pagar. · Tope de descuento $100.000. · Incluye iPad y AirPods (también sus últimas versiones), productos Beats y una selección de Marshall, Sonos y Bose. · Un uso por RUT. · Stock de 700 códigos usados. · No acumulable con otras promociones o descuentos. · Con Tus Tarjetas de Crédito del Chile paga en 3, 6, 12, 18 o 24 cuotas sin interés. · Aplica para todas las compras excepto para Apple Watch, Audio Apple y compras menores a $999.999 que acceden a 3, 6 y 12 cuotas sin interés. ...",
-   "categoria": "tecnologia",
-   "subcategoria": "Cuotas sin interés",
-   "dias": [],
-   "modalidad": [
-    "online"
-   ],
-   "medio": "Tarjetas de crédito Banco de Chile / Edwards (cuotas sin interés)",
-   "tope": "Tope de descuento $100.000.",
-   "desde": "2026-12-16",
-   "hasta": "2026-12-18",
-   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/maconline-apple-dto",
-   "imagen": "https://assets.bancochile.cl/uploads/000/126/627/739fb4bc-0beb-4267-b771-de2de19da35c/original/logo-web-Maconline.jpg",
-   "regiones": [],
-   "locales": []
   },
   {
    "id": "movistar",
