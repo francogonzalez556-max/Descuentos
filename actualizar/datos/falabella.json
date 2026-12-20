@@ -1,7 +1,7 @@
 {
  "fuente": "falabella",
  "nombre": "Falabella CMR",
- "actualizado": "2026-12-20T00:56:59",
+ "actualizado": "2026-12-20T12:36:37",
  "items": [
   {
    "id": "hoteles-del-mes",
@@ -7863,6 +7863,28 @@
    "hasta": "2026-12-24",
    "url": "https://www.bancofalabella.cl/descuentos/detalle/falabella-regalables-fpuntos",
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/1jN0IYzJZEHbj3PmtxjriL/92088145a4df6a1dd9df3e77e7e8f419/ultra_rebajado.webp",
+   "regiones": [],
+   "locales": []
+  },
+  {
+   "id": "calendario-adviento-20",
+   "comercio": "Calendario de Adviento",
+   "titulo": "20% dcto Toallas y accesorios de Playa: Descubre un Beneficio Cada día (Vendidos por Falabella)",
+   "pct": 20,
+   "detalle": "Descubre una sorpresa nueva cada día 20 de Diciembre: 20% descuento en toallas y accesorios de playa Falabella y Falabella.com *vendidos por Falabella Del 1 al 24 de diciembre encontrarás beneficios y descuentos especiales pensadas para acompañarte en una de las épocas más esperadas del año. ¡Entra cada día y sorpréndete con una nueva experiencia! | Válido solo el 20 de diciembre 2026 pagando con la CMR Falabella en Falabella.com y tiendas Falabella. Solo en productos de vestuario vendidos por Falabella, excluye MarketF. Infórmese sobre la garantía estatal de los depósitos en su banco o en...",
+   "categoria": "otros",
+   "subcategoria": "Servicios",
+   "dias": [],
+   "modalidad": [
+    "presencial",
+    "online"
+   ],
+   "medio": "CMR Mastercard, CMR Mastercard Premium, Tarjeta Débito Banco Falabella, CMR Mastercard Elite",
+   "tope": "",
+   "desde": "2026-12-19",
+   "hasta": "2026-12-20",
+   "url": "https://www.bancofalabella.cl/descuentos/detalle/calendario-adviento-20",
+   "imagen": "https://images.ctfassets.net/p6eyia4djstu/2ZRExV84OX6QbhQtDCVZEc/0a8f1e1978b72011425ccbed31519394/18453611-b685-4e94-a705-b1c6c58ca849.webp",
    "regiones": [],
    "locales": []
   }
