@@ -1,5 +1,5 @@
 'use strict';
-const VERSION = '2.2';
+const VERSION = '3.0';
 
 const CATS = [
   ['comida', 'Comida'], ['supermercado', 'Súper'], ['vestuario', 'Vestuario'], ['entretencion', 'Entretención'],
@@ -106,6 +106,7 @@ function pintarCabecera() {
   let t;
   if (S.vista === 'semana') t = 'Tu semana de<br><em>descuentos</em>';
   else if (S.vista === 'mapa') t = 'Descuentos<br>cerca de <em>ti</em>';
+  else if (S.vista === 'super') t = 'Cotiza tu<br><em>supermercado</em>';
   else if (S.cat === 'fav') t = 'Tus<br><em>favoritos</em>';
   else if (d === 'todos') t = 'Todos los<br><em>descuentos</em>';
   else if (S.dia === 'hoy') t = `Descuentos para<br>este <em>${DIAS_L[d]}</em>`;
@@ -113,7 +114,8 @@ function pintarCabecera() {
   $('#titulo').innerHTML = t;
   const dias = [['hoy', `Hoy · ${DIAS[DOW_HOY]}`], ...[1, 2, 3, 4, 5, 6, 7].filter(x => x !== DOW_HOY).map(x => [x, DIAS[x]]), ['todos', 'Cualquier día']];
   $('#fDias').innerHTML = dias.map(([v, t]) => `<button class="chip ${String(S.dia) === String(v) ? 'on' : ''}" data-dia="${v}">${t}</button>`).join('');
-  $('#fDias').hidden = S.vista === 'semana';
+  $('#fDias').hidden = S.vista === 'semana' || S.vista === 'super';
+  $('#buscaDesc').hidden = S.vista === 'super';
   document.querySelectorAll('#fMod button').forEach(b => b.classList.toggle('on', b.dataset.mod === S.mod));
   document.querySelectorAll('#nav button').forEach(b => b.classList.toggle('on',
     b.dataset.nav === (S.vista !== 'hoy' ? S.vista : S.cat === 'fav' ? 'fav' : 'hoy')));
@@ -124,7 +126,9 @@ function render() {
   $('#vistaInicio').hidden = S.vista !== 'hoy';
   $('#vistaSemana').hidden = S.vista !== 'semana';
   $('#vistaMapa').hidden = S.vista !== 'mapa';
-  $('#filtros').hidden = S.vista === 'semana';
+  $('#vistaSuper').hidden = S.vista !== 'super';
+  $('#filtros').hidden = S.vista === 'semana' || S.vista === 'super';
+  if (S.vista === 'super') return renderSuper();
   $('#barraMod').hidden = S.vista === 'mapa';
   if (S.vista === 'semana') return renderSemana();
 
@@ -269,6 +273,7 @@ document.addEventListener('click', e => {
   if (b.dataset.nav) {
     const n = b.dataset.nav;
     if (n === 'bancos') return ajustes();
+    if (n === 'super') Object.assign(S, { vista: 'super', q: '' });
     if (n === 'hoy') Object.assign(S, { vista: 'hoy', dia: 'hoy', cat: '', q: '' });
     if (n === 'semana') Object.assign(S, { vista: 'semana', q: '' });
     if (n === 'mapa') Object.assign(S, { vista: 'mapa', cat: S.cat === 'fav' ? '' : S.cat });

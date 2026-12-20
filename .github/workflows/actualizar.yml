@@ -18,7 +18,7 @@ concurrency:
 jobs:
   actualizar:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 60
     env:
       TZ: America/Santiago
       PYTHONUTF8: "1"
@@ -35,11 +35,15 @@ jobs:
         # si una fuente falla se conservan sus datos anteriores; igual se publica el resto
         run: python actualizar/actualizar.py || echo "::warning::Una o más fuentes fallaron (ver arriba)"
 
+      - name: Precios de supermercados
+        # cada tienda por separado: si una falla se conserva su archivo anterior
+        run: python actualizar/super/actualizar_super.py || echo "::warning::Uno o más supermercados fallaron (ver arriba)"
+
       - name: Publicar si hay cambios
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A docs/data.json docs/logos actualizar/datos actualizar/geo_cache.json
+          git add -A docs/data.json docs/logos docs/super actualizar/datos actualizar/geo_cache.json
           if git diff --cached --quiet; then
             echo "Sin cambios"
           else
