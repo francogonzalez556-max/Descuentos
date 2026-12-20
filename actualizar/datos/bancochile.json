@@ -1,7 +1,7 @@
 {
  "fuente": "bancochile",
  "nombre": "Banco de Chile",
- "actualizado": "2026-12-19T12:24:29",
+ "actualizado": "2026-12-20T00:56:16",
  "items": [
   {
    "id": "avis-rent-a-car",
@@ -29722,25 +29722,6 @@
    "desde": null,
    "hasta": "2027-11-05",
    "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/faith-no-more-and-alice-in-chains",
-   "imagen": "",
-   "regiones": [],
-   "locales": []
-  },
-  {
-   "id": "fede-vigevani-19-de-diciembre",
-   "comercio": "Fede Vigevani - 19 de diciembre",
-   "titulo": "Compra tus entradas con los mejores beneficios de tus Tarjetas",
-   "pct": null,
-   "detalle": "",
-   "categoria": "entretencion",
-   "subcategoria": "Música",
-   "dias": [],
-   "modalidad": [],
-   "medio": "Tarjetas de crédito y débito Banco de Chile / Edwards",
-   "tope": null,
-   "desde": null,
-   "hasta": "2026-12-20",
-   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/fede-vigevani-19-de-diciembre",
    "imagen": "",
    "regiones": [],
    "locales": []
