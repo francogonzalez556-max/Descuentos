@@ -1,7 +1,7 @@
 {
  "fuente": "entel",
  "nombre": "Club Entel",
- "actualizado": "2026-12-20T12:36:50",
+ "actualizado": "2026-12-21T16:43:28",
  "items": [
   {
    "id": "dunkin",
@@ -1707,7 +1707,7 @@
    "regiones": []
   },
   {
-   "id": "eventos-nos-juntamos-en-la-torre-ano-nuevo-2027",
+   "id": "eventos-evento-torre-entel-2027",
    "comercio": "Año Nuevo 2027",
    "titulo": "Preventa/venta exclusiva clientes Entel: Año Nuevo 2027 31 12 2026",
    "pct": null,
@@ -1722,7 +1722,7 @@
    "tope": "",
    "desde": null,
    "hasta": null,
-   "url": "https://www.entel.cl/beneficios/eventos/nos-juntamos-en-la-torre-ano-nuevo-2027",
+   "url": "https://www.entel.cl/beneficios/eventos/evento-torre-entel-2027",
    "imagen": "https://entel.cdn.modyo.com/uploads/266d5de0-d181-4585-8917-2822ff26b7cc/original/card_general.webp",
    "regiones": []
   },

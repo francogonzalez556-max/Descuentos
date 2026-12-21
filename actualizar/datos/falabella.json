@@ -1,7 +1,7 @@
 {
  "fuente": "falabella",
  "nombre": "Falabella CMR",
- "actualizado": "2026-12-20T12:36:37",
+ "actualizado": "2026-12-21T16:43:14",
  "items": [
   {
    "id": "hoteles-del-mes",
@@ -7867,12 +7867,12 @@
    "locales": []
   },
   {
-   "id": "calendario-adviento-20",
+   "id": "calendario-adviento-21",
    "comercio": "Calendario de Adviento",
-   "titulo": "20% dcto Toallas y accesorios de Playa: Descubre un Beneficio Cada día (Vendidos por Falabella)",
-   "pct": 20,
-   "detalle": "Descubre una sorpresa nueva cada día 20 de Diciembre: 20% descuento en toallas y accesorios de playa Falabella y Falabella.com *vendidos por Falabella Del 1 al 24 de diciembre encontrarás beneficios y descuentos especiales pensadas para acompañarte en una de las épocas más esperadas del año. ¡Entra cada día y sorpréndete con una nueva experiencia! | Válido solo el 20 de diciembre 2026 pagando con la CMR Falabella en Falabella.com y tiendas Falabella. Solo en productos de vestuario vendidos por Falabella, excluye MarketF. Infórmese sobre la garantía estatal de los depósitos en su banco o en...",
-   "categoria": "otros",
+   "titulo": "$$150000 dcto Viajes Falabella pagando con tu CMR: Descubre un Beneficio Cada día (En Paquetes Internacionales)",
+   "pct": null,
+   "detalle": "Descubre una sorpresa nueva cada día 21 de Diciembre: $$150.000 de dcto Viajes Falabella en paquetes internacionales pagando con CMR. Del 1 al 24 de diciembre encontrarás beneficios y descuentos especiales pensadas para acompañarte en una de las épocas más esperadas del año. ¡Entra cada día y sorpréndete con una nueva experiencia! | Promoción CMR válida para reservas de paquetes intercionales, efectuadas a través de todos los canales de Viajes Falabella. Vigencia desde el 21 de Diciembre hasta el 27 de Diciembre del 2026 o hasta agotar stock de 40 cupos, lo que suceda primero. Las tarifas...",
+   "categoria": "viajes",
    "subcategoria": "Servicios",
    "dias": [],
    "modalidad": [
@@ -7881,9 +7881,9 @@
    ],
    "medio": "CMR Mastercard, CMR Mastercard Premium, Tarjeta Débito Banco Falabella, CMR Mastercard Elite",
    "tope": "",
-   "desde": "2026-12-19",
-   "hasta": "2026-12-20",
-   "url": "https://www.bancofalabella.cl/descuentos/detalle/calendario-adviento-20",
+   "desde": "2026-12-20",
+   "hasta": "2026-12-21",
+   "url": "https://www.bancofalabella.cl/descuentos/detalle/calendario-adviento-21",
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/2ZRExV84OX6QbhQtDCVZEc/0a8f1e1978b72011425ccbed31519394/18453611-b685-4e94-a705-b1c6c58ca849.webp",
    "regiones": [],
    "locales": []

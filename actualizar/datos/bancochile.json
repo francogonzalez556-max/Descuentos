@@ -1,7 +1,7 @@
 {
  "fuente": "bancochile",
  "nombre": "Banco de Chile",
- "actualizado": "2026-12-20T12:35:54",
+ "actualizado": "2026-12-21T16:42:34",
  "items": [
   {
    "id": "avis-rent-a-car",
@@ -342,7 +342,7 @@
    "comercio": "LUCANO RENT A CAR",
    "titulo": "20% dto. todos los días online",
    "pct": 20,
-   "detalle": "Obtén descuento al reservar ingresando los 6 primeros dígitos de tu tarjeta en lucanorent.cl · No acumulable con otras promociones. · Descuento no aplica para compras con factura y es válido solo para personas naturales. · El descuento es sobre la tarifa T+K no incluye TAG, gastos administrativos autopistas, coberturas adicionales, coberturas de cancelación, conductor adicional, despachos y retiros a domicilio y adicionales como Cadenas para la nieve, alzadores, sillas de niños etc. · Beneficio exclusivo pagando con tus Tarjetas del Chile. · Promoción válida hasta el 31 de diciembre de 2026.",
+   "detalle": "Obtén descuento al reservar ingresando los 6 primeros dígitos de tu tarjeta en lucanorent.cl · No acumulable con otras promociones. · Descuento no aplica para compras con factura y es válido solo para personas naturales. · El descuento es sobre la tarifa T+K no incluye TAG, gastos administrativos autopistas, coberturas adicionales, coberturas de cancelación, conductor adicional, despachos y retiros a domicilio y adicionales como Cadenas para la nieve, alzadores, sillas de niños etc. · Beneficio exclusivo pagando con tus Tarjetas del Chile. · Promoción válida hasta el 31 de diciembre de 2027.",
    "categoria": "auto",
    "subcategoria": "Servicios",
    "dias": [],
@@ -352,7 +352,7 @@
    "medio": "Tarjetas de crédito y débito Banco de Chile / Edwards",
    "tope": null,
    "desde": null,
-   "hasta": "2026-12-31",
+   "hasta": "2027-12-31",
    "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/lucano-rent-a-car",
    "imagen": "https://assets.bancochile.cl/uploads/000/113/374/45ac6d8d-3a6f-4b65-bb9e-bbdea27a5c1b/original/logo-web-Lucano-Rent-a-Car.png",
    "regiones": [
@@ -2479,7 +2479,7 @@
    "medio": "Tarjetas de crédito y débito Banco de Chile / Edwards",
    "tope": null,
    "desde": null,
-   "hasta": "2026-12-31",
+   "hasta": "2027-12-31",
    "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/clinica-kiprosport",
    "imagen": "https://assets.bancochile.cl/uploads/000/042/355/35391ad8-3076-4d6c-8ba4-8726bfd51b97/original/logo-web-Cl_nica-Kiprosport.jpg",
    "regiones": [
@@ -6591,7 +6591,7 @@
    "medio": "Tarjetas de crédito y débito Banco de Chile / Edwards",
    "tope": null,
    "desde": null,
-   "hasta": "2026-12-31",
+   "hasta": "2027-12-31",
    "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/gimnasios-sportlife",
    "imagen": "https://assets.bancochile.cl/uploads/000/041/645/c09c6b86-5f8d-4e7f-bc09-dcc01d1ef3ca/original/logo-web-Gimnasios-Sportlife.jpg",
    "regiones": [],
@@ -8102,7 +8102,7 @@
    "comercio": "Pichara",
    "titulo": "Hasta 40% dto. en compra online",
    "pct": 40,
-   "detalle": "Pichara, desde siempre inspirando tu belleza, con más de 100 locales en todo Chile y que ofrece productos de calidad para profesionales de la belleza y uso personal. · 40% dto. los jueves en maquillaje. · 20% dto. los martes en el resto de la tienda online. · Obtén dto. ingresando los 6 primeros dígitos de tu tarjeta al momento de finalizar compra en pichara.cl · No acumulable con otras promociones. · Excluye productos eléctricos y muebles. · Promoción válida hasta el 31 de diciembre de 2027.",
+   "detalle": "Pichara, desde siempre inspirando tu belleza, con más de 100 locales en todo Chile y que ofrece productos de calidad para profesionales de la belleza y uso personal. · 40% dto. los jueves en maquillaje. · 20% dto. los martes en el resto de la tienda online. · Obtén dto. ingresando los 6 primeros dígitos de tu tarjeta al momento de finalizar compra en pichara.cl · Excluye la marca Balmain. · No acumulable con otras promociones. · Excluye productos eléctricos y muebles. · Promoción válida hasta el 31 de diciembre de 2027.",
    "categoria": "belleza_salud",
    "subcategoria": "Belleza",
    "dias": [
@@ -21815,27 +21815,6 @@
    ]
   },
   {
-   "id": "micoca-cola-cl",
-   "comercio": "miCoca-Cola.cl",
-   "titulo": "30% dto. en miCoca-Cola.cl más despacho gratis",
-   "pct": 30,
-   "detalle": "¿Cómo obtener tu descuento? · Ingresa a miCoca-Cola.cl · Elige tu ciudad. · Agrega al carrito de compras los productos que quieras. · Luego, ingresa los 6 primeros dígitos de tu Tarjeta como código de descuento. · Recibe tu pedido y disfruta. · Importante: · Despacho gratis por compras sobre $30.000 después de aplicado el dto. · Beneficio exclusivo pagando con tus Tarjetas del Chile. · Beneficio no acumulable con otras promociones. · Tope de descuento $30.000 por compra. · Válido para 2 compras por cliente. · Un código de descuento válido por pedido. · No aplica en compras con Gift Cards. ·...",
-   "categoria": "comida",
-   "subcategoria": "Sabores Gourmet",
-   "dias": [],
-   "modalidad": [
-    "online"
-   ],
-   "medio": "Tarjetas de crédito y débito Banco de Chile / Edwards",
-   "tope": "Tope de descuento $30.000 por compra",
-   "desde": "2026-12-14",
-   "hasta": "2026-12-20",
-   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/micoca-cola-cl",
-   "imagen": "https://assets.bancochile.cl/uploads/000/043/299/02581ef7-a116-49ac-8717-74f5f9e39140/original/logo2_micocacola_1_.jpg",
-   "regiones": [],
-   "locales": []
-  },
-  {
    "id": "minami-sushi-justo",
    "comercio": "Minami Sushi – Justo",
    "titulo": "30% dto. todos los días online",
@@ -33040,7 +33019,7 @@
    "medio": "Tarjetas de crédito y débito Banco de Chile / Edwards",
    "tope": null,
    "desde": null,
-   "hasta": "2026-12-31",
+   "hasta": "2027-12-31",
    "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/puppies-and-kittens",
    "imagen": "https://assets.bancochile.cl/uploads/000/079/040/0d670bc4-54f8-483f-9ee1-71746899d903/original/logo-web-Kittens.jpg",
    "regiones": [],
@@ -33064,7 +33043,7 @@
    "comercio": "Sense",
    "titulo": "30% dto. todos los días en compra online",
    "pct": 30,
-   "detalle": "Sense es una marca de alimentación holística para perros y gatos, con una receta 100% libre de granos, hipoalergénica y hecha en Europa a base de carnes, frutas y verduras frescas disponible en formatos seco y húmedo. · 30% dto. todos los días en sense.cl · Obtén tu descuento ingresando SENSEBCH como código de dto. · Descuento no aplica para valor del despacho. · No acumulable con otras promociones. · Revisa cobertura de despacho en sense.cl · Descuento exclusivo pagando con tus Tarjetas del Chile. · Promoción válida hasta el 31 de diciembre de 2026.",
+   "detalle": "Sense es una marca de alimentación holística para perros y gatos, con una receta 100% libre de granos, hipoalergénica y hecha en Europa a base de carnes, frutas y verduras frescas disponible en formatos seco y húmedo. · 30% dto. todos los días en sense.cl · Obtén tu descuento ingresando SENSEBCH como código de dto. · Descuento no aplica para valor del despacho. · No acumulable con otras promociones. · Revisa cobertura de despacho en sense.cl · Descuento exclusivo pagando con tus Tarjetas del Chile. · Promoción válida hasta el 31 de diciembre de 2027.",
    "categoria": "mascotas",
    "subcategoria": "Mascotas",
    "dias": [],
@@ -33074,7 +33053,7 @@
    "medio": "Tarjetas de crédito y débito Banco de Chile / Edwards",
    "tope": null,
    "desde": null,
-   "hasta": "2026-12-31",
+   "hasta": "2027-12-31",
    "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/sense",
    "imagen": "https://assets.bancochile.cl/uploads/000/027/508/c62617e1-2014-4f27-9963-2c20bd698b20/original/logo-sense.jpg",
    "regiones": [],
@@ -34198,7 +34177,7 @@
    "comercio": "ASICS",
    "titulo": "20% dto. lunes y martes presencial y online",
    "pct": 20,
-   "detalle": "20% dto. lunes y martes en compra presencial y en asics.cl · Para compra presencial solicita tu descuento al momento de pagar. · Para compra online obtén tu descuento ingresando BCHILE20 como código de dto. · Descuento no aplica para valor del despacho. · Revisa cobertura de despacho en asics.cl · No acumulable con otras promociones. · Beneficio excluye la línea Metaspeed, lanzamientos, productos de colaboraciones especiales y tiendas outlet. · Descuento exclusivo pagando con tus Tarjetas del Chile. · Promoción válida hasta el 31 de diciembre de 2026.",
+   "detalle": "20% dto. lunes y martes en compra presencial y en asics.cl · Para compra presencial solicita tu descuento al momento de pagar. · Para compra online obtén tu descuento ingresando BCHILE20 como código de dto. · Descuento no aplica para valor del despacho. · Revisa cobertura de despacho en asics.cl · No acumulable con otras promociones. · Beneficio excluye la línea Metaspeed, lanzamientos, productos de colaboraciones especiales y tiendas outlet. · Descuento exclusivo pagando con tus Tarjetas del Chile. · Promoción válida hasta el 31 de diciembre de 2027.",
    "categoria": "vestuario",
    "subcategoria": "Deportes",
    "dias": [
@@ -34212,7 +34191,7 @@
    "medio": "Tarjetas de crédito y débito Banco de Chile / Edwards",
    "tope": null,
    "desde": null,
-   "hasta": "2026-12-31",
+   "hasta": "2027-12-31",
    "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/asics",
    "imagen": "https://assets.bancochile.cl/uploads/000/097/377/b8943dbd-ecaf-427d-835b-e3c6d32ee8ed/original/logo-web-ASICS.jpg",
    "regiones": [],
@@ -35631,7 +35610,7 @@
    "comercio": "Calcetines Bacanes",
    "titulo": "20% dto. en compra online todos los días",
    "pct": 20,
-   "detalle": "Calcetines Bacanes es una marca chilena que ofrece calcetines creativos y entretenidos con diseños únicos, desde animales y comida hasta opciones formales, combinando estilo y calidad para cualquier ocasión. Celebra tu estilo único con Calcetines Bacanes, la marca chilena que transforma tus pies en una declaración de creatividad y diversión con diseños innovadores y calidad superior. · Obtén tu dto ingresando el código calcetinesBCH al momento de finalizar compra en calcetinesbacanes.com · No acumulable con otras promociones · Promoción válida hasta el 31 de diciembre de 2026.",
+   "detalle": "Calcetines Bacanes es una marca chilena que ofrece calcetines creativos y entretenidos con diseños únicos, desde animales y comida hasta opciones formales, combinando estilo y calidad para cualquier ocasión. Celebra tu estilo único con Calcetines Bacanes, la marca chilena que transforma tus pies en una declaración de creatividad y diversión con diseños innovadores y calidad superior. · Obtén tu dto ingresando el código calcetinesBCH al momento de finalizar compra en calcetinesbacanes.com · No acumulable con otras promociones · Promoción válida hasta el 31 de diciembre de 2027.",
    "categoria": "vestuario",
    "subcategoria": "Vestuario y calzado",
    "dias": [],
@@ -35641,7 +35620,7 @@
    "medio": "Tarjetas de crédito y débito Banco de Chile / Edwards",
    "tope": null,
    "desde": null,
-   "hasta": "2026-12-31",
+   "hasta": "2027-12-31",
    "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/calcetines-bacanes",
    "imagen": "https://assets.bancochile.cl/uploads/000/042/689/6329a2f1-cf56-43fe-a6bb-b7b04e87a001/original/logo-web-Calcetines-Bacanes.jpg",
    "regiones": [],
@@ -36604,7 +36583,7 @@
    "comercio": "EVERLAST",
    "titulo": "30% dto. lunes en compra presencial",
    "pct": 30,
-   "detalle": "30% dto. lunes en compra presencial. · Tope de dto. $70.000. · Beneficio excluye Box, calzado y nueva colección. · Beneficio no aplica para compras con factura, en cambios, no es valido para compras mayoristas. · Solicita tu descuento al momento de pagar. · No acumulable con otras promociones. · Descuento exclusivo pagando con tus Tarjetas del Chile. · Promoción válida hasta el 31 de diciembre de 2026.",
+   "detalle": "30% dto. lunes en compra presencial. · Tope de dto. $70.000. · Beneficio excluye Box, calzado y nueva colección. · Beneficio no aplica para compras con factura, en cambios, no es valido para compras mayoristas. · Solicita tu descuento al momento de pagar. · No acumulable con otras promociones. · Descuento exclusivo pagando con tus Tarjetas del Chile. · Promoción válida hasta el 31 de diciembre de 2027.",
    "categoria": "vestuario",
    "subcategoria": "Vestuario y calzado",
    "dias": [
@@ -36616,7 +36595,7 @@
    "medio": "Tarjetas de crédito y débito Banco de Chile / Edwards",
    "tope": "Tope de dto. $70.000",
    "desde": null,
-   "hasta": "2026-12-31",
+   "hasta": "2027-12-31",
    "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/everlast",
    "imagen": "https://assets.bancochile.cl/uploads/000/041/651/a4ab7b1d-b243-4fe9-b6f0-02ea958846c7/original/everlast_1_.jpg",
    "regiones": [
@@ -37990,29 +37969,6 @@
    ]
   },
   {
-   "id": "hush-puppies-40dto-online",
-   "comercio": "Hush Puppies",
-   "titulo": "40% dto. domingo online",
-   "pct": 40,
-   "detalle": "Genera tu código e ingrésalo como cupón en hushpuppies.cl · Tope de dto. $45.000 · 5.000 códigos disponibles para esta promoción. · Descarga del código estará disponible el día que participe la marca, desde las 00:00 hrs. · No acumulable con otras promociones. · Descuento no aplica para el valor del despacho. · Revisa cobertura de despacho en hushpuppies.cl · Descuento no aplica para compras con facturas y en cambios. · Descuento exclusivo pagando con tus Tarjetas del Chile. · Promoción válida domingo 20 de diciembre de 2026.",
-   "categoria": "vestuario",
-   "subcategoria": "Vestuario y calzado",
-   "dias": [
-    7
-   ],
-   "modalidad": [
-    "online"
-   ],
-   "medio": "Tarjetas de crédito y débito Banco de Chile / Edwards",
-   "tope": "Tope de dto. $45.000",
-   "desde": null,
-   "hasta": "2026-12-20",
-   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/hush-puppies-40dto-online",
-   "imagen": "https://assets.bancochile.cl/uploads/000/027/439/24674c00-148d-43ad-b811-5fa67aab90b4/original/logo-web-HUSH-PUPPIES-v2.jpg",
-   "regiones": [],
-   "locales": []
-  },
-  {
    "id": "hush-puppies-online",
    "comercio": "Hush Puppies",
    "titulo": "20% dto. miércoles, jueves y viernes en compra online",
@@ -38036,242 +37992,6 @@
    "imagen": "https://assets.bancochile.cl/uploads/000/027/439/24674c00-148d-43ad-b811-5fa67aab90b4/original/logo-web-HUSH-PUPPIES-v2.jpg",
    "regiones": [],
    "locales": []
-  },
-  {
-   "id": "hush-puppies-presencial",
-   "comercio": "Hush Puppies",
-   "titulo": "40% dto. domingo presencial",
-   "pct": 40,
-   "detalle": "Tope de dto. $45.000 · Genera tu código de descuento y preséntalo al momento de pagar. · 5.000 códigos disponibles para esta promoción. · Descarga del código estará disponible el día que participe la marca, desde las 00:00 hrs. · No acumulable con otras promociones. · Descuento no aplica para compras con facturas y en cambios. · Descuento exclusivo pagando con tus Tarjetas del Chile. · Promoción válida domingo 20 de diciembre de 2026.",
-   "categoria": "vestuario",
-   "subcategoria": "Vestuario y calzado",
-   "dias": [
-    7
-   ],
-   "modalidad": [
-    "presencial"
-   ],
-   "medio": "Tarjetas de crédito y débito Banco de Chile / Edwards (excepto Visa Infinite débito, Visa Signature débito)",
-   "tope": "Tope de dto. $45.000",
-   "desde": null,
-   "hasta": "2026-12-20",
-   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/hush-puppies-presencial",
-   "imagen": "https://assets.bancochile.cl/uploads/000/026/699/389394f2-bb44-48e4-9f63-48d14e38c341/original/logo-HP-presencial.jpg",
-   "regiones": [
-    "Tarapacá",
-    "Antofagasta",
-    "Atacama",
-    "Coquimbo",
-    "Valparaíso",
-    "Metropolitana",
-    "O'Higgins",
-    "Maule",
-    "Ñuble",
-    "Biobío",
-    "La Araucanía",
-    "Los Ríos",
-    "Los Lagos",
-    "Aysén",
-    "Magallanes"
-   ],
-   "locales": [
-    {
-     "d": "AV. LOS HEROES DE LA CONCEPCION 2555",
-     "c": "IQUIQUE",
-     "n": "Local 012"
-    },
-    {
-     "d": "AV. BALMACEDA 3242",
-     "c": "CALAMA",
-     "n": "Local 134-133 1ER NIVEL"
-    },
-    {
-     "d": "CORDOVEZ 590",
-     "c": "LA SERENA"
-    },
-    {
-     "d": "AV. ALBERTO SOLARI 1400",
-     "c": "LA SERENA",
-     "n": "Local C 109-113"
-    },
-    {
-     "d": "VICUNA MACKENNA 161",
-     "c": "OVALLE"
-    },
-    {
-     "d": "AV BALMACEDA N 2355",
-     "c": "ANTOFAGASTA",
-     "n": "Local 130- 132"
-    },
-    {
-     "d": "CALLE MAIPU N0110",
-     "c": "COPIAPO",
-     "n": "Local A-1084 / A-1088"
-    },
-    {
-     "d": "15 NORTE 871",
-     "c": "VIÑA DEL MAR",
-     "n": "Local 15-17"
-    },
-    {
-     "d": "AV. LA DEHESA 1445",
-     "c": "SANTIAGO",
-     "n": "Local 1072"
-    },
-    {
-     "d": "AV. KENNEDY 9001",
-     "c": "SANTIAGO",
-     "n": "Local 2064"
-    },
-    {
-     "d": "AV. KENNEDY 5413",
-     "c": "SANTIAGO",
-     "n": "Local 245-246"
-    },
-    {
-     "d": "AV. ANDRES BELLO 2447",
-     "c": "SANTIAGO",
-     "n": "Local 3157 PISO 4"
-    },
-    {
-     "d": "AV. PADRE HURTADO SUR N875",
-     "c": "SANTIAGO",
-     "n": "Local A1012-A1016"
-    },
-    {
-     "d": "AV. AMERICO VESPUCIO 1501",
-     "c": "SANTIAGO",
-     "n": "Local B 109-113"
-    },
-    {
-     "d": "AV. V. MACKENNA 7110",
-     "c": "SANTIAGO",
-     "n": "Local 258-259"
-    },
-    {
-     "d": "VICUNA MACKENNA 6100",
-     "c": "SANTIAGO",
-     "n": "Local 1082"
-    },
-    {
-     "d": "SERRANO 395",
-     "c": "MELIPILLA",
-     "n": "Local 109"
-    },
-    {
-     "d": "AV AMERICO VESPUCIO 399",
-     "c": "SANTIAGO",
-     "n": "Local 359"
-    },
-    {
-     "d": "AV. JOSE PEDRO ALESSANDRI 1166",
-     "c": "SANTIAGO",
-     "n": "Local 2017"
-    },
-    {
-     "d": "CALLE SAN IGNACIO 300",
-     "c": "SANTIAGO",
-     "n": "Local 133"
-    },
-    {
-     "d": "EL ROBLE 770",
-     "c": "CHILLAN",
-     "n": "Local 238"
-    },
-    {
-     "d": "J. ALESSANDRI 3.177",
-     "c": "TALCAHUANO",
-     "n": "Local C 101-105"
-    },
-    {
-     "d": "COLON 515",
-     "c": "LOS ANGELES"
-    },
-    {
-     "d": "VALDIVIA 440",
-     "c": "LOS ANGELES",
-     "n": "Local 209-210"
-    },
-    {
-     "d": "AV BDO OHIGGINS 201",
-     "c": "CURICO",
-     "n": "Local 13"
-    },
-    {
-     "d": "RAFAEL CASANOVA 158 - C",
-     "c": "SANTA CRUZ"
-    },
-    {
-     "d": "LOS CARRERAS PONIENTE 301",
-     "c": "CONCEPCION",
-     "n": "Local A-1021 / A1025"
-    },
-    {
-     "d": "BARROS ARANA 1038",
-     "c": "CONCEPCION",
-     "n": "Local 17-01"
-    },
-    {
-     "d": "AV. BERNARDO OHIGGINS 701",
-     "c": "SAN FERNANDO",
-     "n": "Local 1236-1240"
-    },
-    {
-     "d": "CARRETERA EL COBRE PRESIDENTE FREI N750",
-     "c": "RANCAGUA",
-     "n": "Local 1003"
-    },
-    {
-     "d": "CALLE UNO SUR N1537",
-     "c": "TALCA",
-     "n": "Local 116 A"
-    },
-    {
-     "d": "BULNES 466",
-     "c": "TEMUCO"
-    },
-    {
-     "d": "CAMILO HENRIQUEZ 446",
-     "c": "VILLARRICA"
-    },
-    {
-     "d": "LETELIER 202",
-     "c": "VALDIVIA"
-    },
-    {
-     "d": "RAMIREZ 1007",
-     "c": "OSORNO"
-    },
-    {
-     "d": "URMENETA 582",
-     "c": "PUERTO MONTT",
-     "n": "Local 117-118"
-    },
-    {
-     "d": "AV ALEMANIA 671",
-     "c": "TEMUCO",
-     "n": "Local 1018"
-    },
-    {
-     "d": "ILLAPEL 10",
-     "c": "PUERTO MONTT",
-     "n": "Local 220 A"
-    },
-    {
-     "d": "AV EDO FREI MONTALVA 1110",
-     "c": "PUNTA ARENAS",
-     "n": "Local 144 - 146"
-    },
-    {
-     "d": "CALLE 21 DE MAYO 419",
-     "c": "COYHAIQUE"
-    },
-    {
-     "d": "CALLE SAN FRANCISCO N666",
-     "c": "PUERTO VARAS",
-     "n": "Local 115"
-    }
-   ]
   },
   {
    "id": "hush-puppies-kids-20",
@@ -38367,29 +38087,6 @@
    ]
   },
   {
-   "id": "hush-puppies-kids-dto-online",
-   "comercio": "Hush Puppies Kids",
-   "titulo": "40% dto. domingo online",
-   "pct": 40,
-   "detalle": "Genera tu código e ingrésalo como cupón en hushpuppieskids.cl · Tope de dto. $45.000 · 1.000 códigos disponibles para esta promoción. · Descarga del código estará disponible el día que participe la marca, desde las 00:00 hrs. · No acumulable con otras promociones. · Descuento no aplica para el valor del despacho. · Revisa cobertura de despacho en hushpuppieskids.cl · Descuento no aplica para compras con facturas y en cambios. · Descuento exclusivo pagando con tus Tarjetas del Chile. · Promoción válida domingo 20 de diciembre de 2026.",
-   "categoria": "vestuario",
-   "subcategoria": "Vestuario y calzado",
-   "dias": [
-    7
-   ],
-   "modalidad": [
-    "online"
-   ],
-   "medio": "Tarjetas de crédito y débito Banco de Chile / Edwards",
-   "tope": "Tope de dto. $45.000",
-   "desde": null,
-   "hasta": "2026-12-20",
-   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/hush-puppies-kids-dto-online",
-   "imagen": "https://assets.bancochile.cl/uploads/000/055/418/48018f54-32a2-4d14-9d00-7969727b3098/original/logo-web-HP-kids.jpg",
-   "regiones": [],
-   "locales": []
-  },
-  {
    "id": "hush-puppies-kids-online",
    "comercio": "Hush Puppies Kids",
    "titulo": "20% dto. miércoles, jueves y viernes en compra online",
@@ -38413,96 +38110,6 @@
    "imagen": "https://assets.bancochile.cl/uploads/000/026/697/25816de8-ddfe-4e5c-9bc3-7c9323181b46/original/logo-web-HUSH-PUPPIES-KIDS.jpg",
    "regiones": [],
    "locales": []
-  },
-  {
-   "id": "hush-puppies-kids-presencial",
-   "comercio": "Hush Puppies Kids",
-   "titulo": "40% dto. domingo presencial",
-   "pct": 40,
-   "detalle": "Tope de dto. $45.000 · Genera tu código de descuento y preséntalo al momento de pagar. · 1.000 códigos disponibles para esta promoción. · Descarga del código estará disponible el día que participe la marca, desde las 00:00 hrs. · No acumulable con otras promociones. · Descuento no aplica para compras con facturas y en cambios. · Descuento exclusivo pagando con tus Tarjetas del Chile. · Promoción válida domingo 20 de diciembre de 2026.",
-   "categoria": "vestuario",
-   "subcategoria": "Vestuario y calzado",
-   "dias": [
-    7
-   ],
-   "modalidad": [
-    "presencial"
-   ],
-   "medio": "Tarjetas de crédito y débito Banco de Chile / Edwards",
-   "tope": "Tope de dto. $45.000",
-   "desde": null,
-   "hasta": "2026-12-20",
-   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/hush-puppies-kids-presencial",
-   "imagen": "https://assets.bancochile.cl/uploads/000/042/111/c4be15f1-6447-4549-b035-709970bd28c2/original/logo-web-Hush-puppies.jpg",
-   "regiones": [
-    "Antofagasta",
-    "Valparaíso",
-    "Metropolitana",
-    "Maule",
-    "Ñuble",
-    "La Araucanía",
-    "Los Lagos"
-   ],
-   "locales": [
-    {
-     "d": "PLAZA YUNGAY 609",
-     "c": "OSORNO",
-     "n": "Local 2078"
-    },
-    {
-     "d": "AV.BALMACEDA Nro 2355",
-     "c": "ANTOFAGASTA",
-     "n": "Local 147-149"
-    },
-    {
-     "d": "13 NORTE 871",
-     "c": "VIÑA DEL MAR",
-     "n": "Local 14"
-    },
-    {
-     "d": "AV. KENNEDY 9001",
-     "c": "SANTIAGO",
-     "n": "Local 1069"
-    },
-    {
-     "d": "AV. KENNEDY 5413",
-     "c": "SANTIAGO",
-     "n": "Local 303-30"
-    },
-    {
-     "d": "VICU?A MACKENNA 6100",
-     "c": "SANTIAGO",
-     "n": "Local 1098"
-    },
-    {
-     "d": "AV. AMERICO VESPUCIO N399",
-     "c": "SANTIAGO",
-     "n": "Local 359 - A"
-    },
-    {
-     "d": "J. ALESSANDRI 3.177",
-     "c": "TALCAHUANO",
-     "n": "Local E221-223"
-    },
-    {
-     "d": "AV. BDO O HIGGINS Nro 201",
-     "c": "CURICO",
-     "n": "Local 30"
-    },
-    {
-     "d": "CALLE ISABEL RIQUELME Nro709-745",
-     "c": "CHILLAN",
-     "n": "Local 359"
-    },
-    {
-     "d": "BULNES Nro472",
-     "c": "TEMUCO"
-    },
-    {
-     "d": "AV. ALEMANIA 0671 L1034",
-     "c": "TEMUCO"
-    }
-   ]
   },
   {
    "id": "intime",
@@ -40722,139 +40329,6 @@
     "Los Lagos",
     "Aysén",
     "Magallanes"
-   ],
-   "locales": [
-    {
-     "d": "Av. Andrés Bello 2447",
-     "c": "Providencia",
-     "n": "Local 4196 Costanera Center"
-    },
-    {
-     "d": "Av. Kennedy 9001",
-     "c": "Las Condes",
-     "n": "Local 3045 Alto Las Condes"
-    },
-    {
-     "d": "Av. La Dehesa 1445",
-     "c": "La Dehesa",
-     "n": "Local 2068 Portal La Dehesa"
-    },
-    {
-     "d": "Av. Kennedy 5413",
-     "c": "Vitacura",
-     "n": "Local 391 Boulevard del Parque Arauco"
-    },
-    {
-     "d": "Av. Vicuña Mackenna 6100",
-     "c": "La Florida",
-     "n": "Local 1085 Florida Center"
-    },
-    {
-     "d": "Av. Américo Vespucio 399",
-     "c": "Maipú",
-     "n": "Local 381 Arauco Maipú"
-    },
-    {
-     "d": "Av. Larraín 5862",
-     "c": "La Reina",
-     "n": "Local B3032 - B3036 Plaza Egaña"
-    },
-    {
-     "d": "Av. Vicuña Mackenna 7100",
-     "c": "La Florida",
-     "n": "Local BA-217A - BA-221A Plaza Vespucio"
-    },
-    {
-     "d": "Av. Alberto Solari 1400",
-     "c": "La Serena",
-     "n": "Mall Plaza La Serena Local C114"
-    },
-    {
-     "d": "Libertad 1348",
-     "c": "Viña del Mar",
-     "n": "Mall Marina Arauco Local 6"
-    },
-    {
-     "d": "Germán Riesco 49",
-     "c": "Zapallar",
-     "n": "Local 3-4"
-    },
-    {
-     "d": "Av. Bernardo OHiggins 201",
-     "c": "Curicó",
-     "n": "Mall Curicó Local 201"
-    },
-    {
-     "d": "Av. José Alessandri 3177",
-     "c": "Talcahuano",
-     "n": "Mall Plaza El Trébol Local E109-E111"
-    },
-    {
-     "d": "El Roble 770",
-     "c": "Chillán",
-     "n": "Mall Plaza El Roble Local 235"
-    },
-    {
-     "d": "Valdivia 440",
-     "c": "Los Ángeles",
-     "n": "Mall Plaza Los Ángeles Local 204"
-    }
-   ]
-  },
-  {
-   "id": "rockford-40dto-online",
-   "comercio": "Rockford",
-   "titulo": "40% dto. domingo online",
-   "pct": 40,
-   "detalle": "Genera tu código e ingrésalo como cupón en rkflife.com · Tope de dto. $45.000 · 5.000 códigos disponibles para esta promoción. · Descarga del código estará disponible el día que participe la marca, desde las 00:00 hrs. · No acumulable con otras promociones. · Descuento no aplica para el valor del despacho. · Revisa cobertura de despacho en rkflife.com · Descuento no aplica para compras con facturas y en cambios. · Descuento exclusivo pagando con tus Tarjetas del Chile. · Promoción válida domingo 20 de diciembre de 2026.",
-   "categoria": "vestuario",
-   "subcategoria": "Vestuario y calzado",
-   "dias": [
-    7
-   ],
-   "modalidad": [
-    "online"
-   ],
-   "medio": "Tarjetas de crédito y débito Banco de Chile / Edwards",
-   "tope": "Tope de dto. $45.000",
-   "desde": null,
-   "hasta": "2026-12-20",
-   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/rockford-40dto-online",
-   "imagen": "https://assets.bancochile.cl/uploads/000/026/874/55d203b0-c6a9-4f0d-92b9-8aa7a6565200/original/logo-web-ROCKFORD.jpg",
-   "regiones": [],
-   "locales": []
-  },
-  {
-   "id": "rockford-40dto-presencial",
-   "comercio": "Rockford",
-   "titulo": "40% dto. domingo presencial",
-   "pct": 40,
-   "detalle": "Tope de dto. $45.000 · Genera tu código de descuento y preséntalo al momento de pagar. · 5.000 códigos disponibles para esta promoción. · Descarga del código estará disponible el día que participe la marca, desde las 00:00 hrs. · No acumulable con otras promociones. · Descuento no aplica para compras con facturas y en cambios. · Descuento exclusivo pagando con tus Tarjetas del Chile. · Promoción válida domingo 20 de diciembre de 2026.",
-   "categoria": "vestuario",
-   "subcategoria": "Vestuario y calzado",
-   "dias": [
-    7
-   ],
-   "modalidad": [
-    "presencial"
-   ],
-   "medio": "Tarjetas de crédito y débito Banco de Chile / Edwards",
-   "tope": "Tope de dto. $45.000",
-   "desde": null,
-   "hasta": "2026-12-20",
-   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/rockford-40dto-presencial",
-   "imagen": "https://assets.bancochile.cl/uploads/000/026/874/55d203b0-c6a9-4f0d-92b9-8aa7a6565200/original/logo-web-ROCKFORD.jpg",
-   "regiones": [
-    "Tarapacá",
-    "Antofagasta",
-    "Coquimbo",
-    "Valparaíso",
-    "Metropolitana",
-    "Maule",
-    "Ñuble",
-    "Biobío",
-    "Los Ríos",
-    "Los Lagos"
    ],
    "locales": [
     {
