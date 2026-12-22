@@ -1,7 +1,7 @@
 {
  "fuente": "scotiabank",
  "nombre": "Scotiabank",
- "actualizado": "2026-12-21T16:42:47",
+ "actualizado": "2026-12-22T14:27:18",
  "items": [
   {
    "id": "d12196",
@@ -166,6 +166,28 @@
    "hasta": "2026-12-31",
    "url": "https://www.scotiarewards.cl/scclubfront/categoria/mundos/descuentos?beneficio=PEDIDOSYA30",
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/banner/PEDIDOSYASPOT261784321409.jpg",
+   "regiones": []
+  },
+  {
+   "id": "d11835",
+   "comercio": "Hotel Intercontinental Año Nuevo",
+   "titulo": "20% Dcto.",
+   "pct": 20,
+   "detalle": "Reserva hoy! / ¡Celebra el Año Nuevo con un 20% Dcto. en el Hotel Intercontinental! Disfruta de una noche especial con cóctel, cena buffet, open bar, orquesta, DJ y cotillón. / Cupos limitados. / - Promoción válida el jueves 31 de diciembre de 2026, desde las 20:30 horas, o hasta agotar los 100 cupos disponibles, lo que ocurra primero. / - Promoción consiste en un 20% de descuento en la celebración de Año Nuevo en el Hotel Intercontinental, Salón Las Américas. / - El evento incluye cóctel, cena buffet, open bar, orquesta, DJ y cotillón. / - Valor referencial por adulto: $245.000 y por niño: $…",
+   "categoria": "entretencion",
+   "subcategoria": "Entretención",
+   "dias": [
+    4
+   ],
+   "modalidad": [
+    "online"
+   ],
+   "medio": "Tarjetas de Crédito Visa: Signature, Singular by Scotiabank Signature, Infinite Air, Singular by Scotiabank Infinite, ScotiaSingular y Wealth Management emitidas",
+   "tope": "",
+   "desde": "2026-12-01",
+   "hasta": "2026-12-31",
+   "url": "https://www.scotiarewards.cl/scclubfront/categoria/mundos/descuentos?beneficio=INTERCONTINENTAL26",
+   "imagen": "https://www.scotiarewards.cl/scclubfront/resource/banner/Intercontinental1765399059.jpg",
    "regiones": []
   },
   {

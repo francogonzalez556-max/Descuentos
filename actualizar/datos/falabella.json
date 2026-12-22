@@ -1,8 +1,30 @@
 {
  "fuente": "falabella",
  "nombre": "Falabella CMR",
- "actualizado": "2026-12-21T16:43:14",
+ "actualizado": "2026-12-22T14:27:43",
  "items": [
+  {
+   "id": "zapatillas-on-90000-fpuntos",
+   "comercio": "¡Canjea tus zapatillas On por 90.000 Fpuntos!",
+   "titulo": "¡Canjea tus zapatillas On por 90.000 Fpuntos! (Canjea en falabella.com y tiendas.)",
+   "pct": null,
+   "detalle": "¡Renueva tus zapatillas con Fpuntos ahora! Aprovecha el beneficio y canjea Zapatillas On de mujer y hombre por 90.000 Fpuntos en falabella.com y tiendas. | Canjes válidos hasta el 24 de diciembre, hasta agotar stock de unidades disponibles para los SKU seleccionados asociados a la campaña. No acumulable con otras ofertas, promociones o beneficios. Máximo 01 producto por boleta. Canje y acumulación de Fpuntos sujeto a los términos y condiciones establecidos en el Reglamento del Programa de Fpuntos vigente disponible en www.fpuntos.cl.",
+   "categoria": "vestuario",
+   "subcategoria": "CMR Puntos",
+   "dias": [],
+   "modalidad": [
+    "presencial",
+    "online"
+   ],
+   "medio": "CMR Mastercard, CMR Mastercard Premium, Tarjeta Débito Banco Falabella, CMR Mastercard Elite",
+   "tope": "",
+   "desde": "2026-12-20",
+   "hasta": "2026-12-24",
+   "url": "https://www.bancofalabella.cl/descuentos/detalle/zapatillas-on-90000-fpuntos",
+   "imagen": "https://images.ctfassets.net/p6eyia4djstu/5mTJ2gXZWuiZ5RoWjiZFGQ/de9ff904cac30e090fa0b9bec7e2bb92/on-falabella-logo-web.webp",
+   "regiones": [],
+   "locales": []
+  },
   {
    "id": "hoteles-del-mes",
    "comercio": "Hoteles del mes",
@@ -3220,7 +3242,7 @@
   {
    "id": "easycancha",
    "comercio": "easycancha",
-   "titulo": "Dcto en easycancha: 30% Sin Tope (Clubs Seleccionados)",
+   "titulo": "Dcto en easycancha: 30% Sin Tope (Solo clubs adheridos a la campaña)",
    "pct": 30,
    "detalle": "¡Aprovecha un 30% de descuento en tus reservas a través de easycancha! Haz tu reserva para jugar los días lunes en los clubes adheridos pagando con tu tarjeta CMR o Débito Banco Falabella y obtén un 30% de descuento. ¿Cómo obtener tu beneficio? Entra a la app easycancha y elige un club adherido. Reserva pagando con tu tarjeta CMR o Débito Banco Falabella. ¡Listo! El descuento se aplicará de forma automática al pagar. Clubes adheridos Tenis Puerto Varas Padel Club Puerto Montt Arena Maipú Patagonia Padel Portal Club de Tenis Concón Match Padel L.A Club de Pádel Huayquique · Iquique Club El...",
    "categoria": "belleza_salud",
@@ -7867,12 +7889,12 @@
    "locales": []
   },
   {
-   "id": "calendario-adviento-21",
+   "id": "calendario-adviento-22",
    "comercio": "Calendario de Adviento",
-   "titulo": "$$150000 dcto Viajes Falabella pagando con tu CMR: Descubre un Beneficio Cada día (En Paquetes Internacionales)",
-   "pct": null,
-   "detalle": "Descubre una sorpresa nueva cada día 21 de Diciembre: $$150.000 de dcto Viajes Falabella en paquetes internacionales pagando con CMR. Del 1 al 24 de diciembre encontrarás beneficios y descuentos especiales pensadas para acompañarte en una de las épocas más esperadas del año. ¡Entra cada día y sorpréndete con una nueva experiencia! | Promoción CMR válida para reservas de paquetes intercionales, efectuadas a través de todos los canales de Viajes Falabella. Vigencia desde el 21 de Diciembre hasta el 27 de Diciembre del 2026 o hasta agotar stock de 40 cupos, lo que suceda primero. Las tarifas...",
-   "categoria": "viajes",
+   "titulo": "50% dcto Papa Jonhs: Descubre un Beneficio Cada día (Con tu CMR y Débito Banco Falabella)",
+   "pct": 50,
+   "detalle": "Descubre una sorpresa nueva cada día 22 de Diciembre: 50% dcto en Papa Jonhs con tu CMR y Débito Banco Falabella (online con los primeros 6 digitos de la tarjeta como cupon y presencial) Del 1 al 24 de diciembre encontrarás beneficios y descuentos especiales pensadas para acompañarte en una de las épocas más esperadas del año. ¡Entra cada día y sorpréndete con una nueva experiencia!",
+   "categoria": "otros",
    "subcategoria": "Servicios",
    "dias": [],
    "modalidad": [
@@ -7881,9 +7903,9 @@
    ],
    "medio": "CMR Mastercard, CMR Mastercard Premium, Tarjeta Débito Banco Falabella, CMR Mastercard Elite",
    "tope": "",
-   "desde": "2026-12-20",
-   "hasta": "2026-12-21",
-   "url": "https://www.bancofalabella.cl/descuentos/detalle/calendario-adviento-21",
+   "desde": "2026-12-21",
+   "hasta": "2026-12-22",
+   "url": "https://www.bancofalabella.cl/descuentos/detalle/calendario-adviento-22",
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/2ZRExV84OX6QbhQtDCVZEc/0a8f1e1978b72011425ccbed31519394/18453611-b685-4e94-a705-b1c6c58ca849.webp",
    "regiones": [],
    "locales": []

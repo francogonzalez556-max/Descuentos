@@ -1,7 +1,7 @@
 {
  "fuente": "bancochile",
  "nombre": "Banco de Chile",
- "actualizado": "2026-12-21T16:42:34",
+ "actualizado": "2026-12-22T14:27:02",
  "items": [
   {
    "id": "avis-rent-a-car",
@@ -1624,7 +1624,7 @@
    "comercio": "CIRCUS BARBER SHOP",
    "titulo": "20% dto. lunes a miércoles",
    "pct": 20,
-   "detalle": "Saca a relucir tu lado más atractivo con nuestros servicios de BARBERIA Y PELUQUERIA. Somos especialistas en el cuidado del cabello, barba y cutis, incorporamos en los servicios productos adecuados según las necesidades de cada cliente. Contamos con 3 locales en Santiago. · 20% dto en todos los servicios y productos los días Lunes, Martes y Miércoles pagando con tus tarjetas del Chile. · No acumulable con otras promociones. · Promoción válida hasta el 31 de diciembre de 2026.",
+   "detalle": "Saca a relucir tu lado más atractivo con nuestros servicios de BARBERIA Y PELUQUERIA. Somos especialistas en el cuidado del cabello, barba y cutis, incorporamos en los servicios productos adecuados según las necesidades de cada cliente. Contamos con 3 locales en Santiago. · 20% dto en todos los servicios y productos los días Lunes, Martes y Miércoles pagando con tus tarjetas del Chile. · No acumulable con otras promociones. · Promoción válida hasta el 30 de junio de 2027.",
    "categoria": "belleza_salud",
    "subcategoria": "Belleza",
    "dias": [
@@ -1638,7 +1638,7 @@
    "medio": "Tarjetas de crédito y débito Banco de Chile / Edwards — solo clientes seleccionados",
    "tope": null,
    "desde": null,
-   "hasta": "2026-12-31",
+   "hasta": "2027-06-30",
    "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/circus-barber-shop",
    "imagen": "https://assets.bancochile.cl/uploads/000/047/572/cfb05579-f7b6-46cd-a18e-2dd54df174f8/original/logo-web-CIRCUS-BARBER-SHOP.jpg",
    "regiones": [
@@ -1675,7 +1675,7 @@
    "medio": "Tarjetas de crédito y débito Banco de Chile / Edwards — solo clientes seleccionados",
    "tope": null,
    "desde": null,
-   "hasta": "2026-12-31",
+   "hasta": "2027-06-30",
    "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/clinica-estetica-mi-mantra",
    "imagen": "https://assets.bancochile.cl/uploads/000/042/839/a249a2fc-f961-4a30-b589-e65d4fff0689/original/logo-web-mantra.jpg",
    "regiones": [
@@ -2327,6 +2327,35 @@
     {
      "d": "Av. Pdte. Kennedy Lateral 5488",
      "c": "Vitacura"
+    }
+   ]
+  },
+  {
+   "id": "clinica-esden",
+   "comercio": "Clínica Esden",
+   "titulo": "20% dto. todos los días presencial",
+   "pct": 20,
+   "detalle": "Clínica Dental y Estética Esden, ubicada en Concepción, ofrece servicios odontológicos y tratamientos de estética facial, brindando una atención profesional, integral y personalizada · 20% dto. todos los días en compra presencial. · Beneficio válido para todos los procedimientos. · Solicita tu descuento al momento de pagar. · No acumulable con otras promociones. · Descuento exclusivo pagando con tus Tarjetas del Chile. · Promoción válida hasta el 30 de noviembre de 2027.",
+   "categoria": "belleza_salud",
+   "subcategoria": "Salud",
+   "dias": [],
+   "modalidad": [
+    "presencial"
+   ],
+   "medio": "Tarjetas de crédito y débito Banco de Chile / Edwards",
+   "tope": null,
+   "desde": null,
+   "hasta": "2027-11-30",
+   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/clinica-esden",
+   "imagen": "https://assets.bancochile.cl/uploads/000/125/934/510de5b0-e99a-4bf3-b652-2c1c0d0fda26/original/logo-web-Cli_nica-Esden.jpg",
+   "regiones": [
+    "Biobío"
+   ],
+   "locales": [
+    {
+     "d": "Edificio Futuro Fenter oficina 801",
+     "c": "Concepción",
+     "n": "O´Higgins Poniente #77"
     }
    ]
   },
@@ -31314,7 +31343,7 @@
    "comercio": "Inspect Home",
    "titulo": "20% dto. en Plan Full y Vivienda Usada en Inspect Home",
    "pct": 20,
-   "detalle": "Ingresa los 6 primeros dígitos de tu tarjeta en Código de Descuento; al momento de cotizar o pagar con tus Tarjetas del Banco de Chile en www.inspecthome.cl · Contáctanos al teléfono +56222250137 o escríbenos a servicio.cliente@inspecthome.cl para programar tu servicio de inspección, conforme a disponibilidad Inspect Home. · No acumulable con otras ofertas y promociones. · No aplicable para control de reparaciones. · Inspección en regiones, tienen cargo adicional por concepto de traslado de inspector. · Promoción válida hasta el 31 de diciembre de 2026.",
+   "detalle": "Ingresa los 6 primeros dígitos de tu tarjeta en Código de Descuento; al momento de cotizar o pagar con tus Tarjetas del Banco de Chile en www.inspecthome.cl · Contáctanos al teléfono +56222250137 o escríbenos a servicio.cliente@inspecthome.cl para programar tu servicio de inspección, conforme a disponibilidad Inspect Home. · No acumulable con otras ofertas y promociones. · No aplicable para control de reparaciones. · Inspección en regiones, tienen cargo adicional por concepto de traslado de inspector. · Promoción válida hasta el 30 de junio de 2027.",
    "categoria": "hogar",
    "subcategoria": "Hogar",
    "dias": [],
@@ -31324,7 +31353,7 @@
    "medio": "Tarjetas de crédito y débito Banco de Chile / Edwards",
    "tope": null,
    "desde": null,
-   "hasta": "2026-12-31",
+   "hasta": "2027-06-30",
    "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/inspect-home",
    "imagen": "https://assets.bancochile.cl/uploads/000/026/964/1922ce5d-83d4-4f45-8591-2ae11af3b41c/original/logo-web-inspect-home.jpg",
    "regiones": [],
@@ -39412,7 +39441,7 @@
    "comercio": "Marathon",
    "titulo": "20% dto. adicional miércoles presencial y online en categoría zapatillas",
    "pct": 20,
-   "detalle": "20% dto. adicional miércoles presencial y online en categoría zapatillas. · Para compras presenciales solicita tu descuento al momento de pagar con tus Tarjetas Banco de Chile. · Para compras online, obtén descuento ingresando los seis primeros dígitos de tu tarjeta al momento de finalizar compra en marathon.cl · Descuento no aplica sobre el valor del despacho. · Beneficio no es válido para el Outlet de Estación Central. · Promoción válida hasta el 31 de diciembre de 2027.",
+   "detalle": "20% dto. adicional miércoles presencial y online en categoría zapatillas. · Para compras presenciales solicita tu descuento al momento de pagar con tus Tarjetas Banco de Chile. · Para compras online, obtén descuento ingresando los seis primeros dígitos de tu tarjeta al momento de finalizar compra en marathon.cl · Descuento no aplica sobre el valor del despacho. · Beneficio no es válido para el Outlet de Estación Central. · Promoción válida hasta el 31 de enero de 2027.",
    "categoria": "vestuario",
    "subcategoria": "Vestuario y calzado",
    "dias": [
@@ -39425,7 +39454,7 @@
    "medio": "Tarjetas de crédito y débito Banco de Chile / Edwards",
    "tope": null,
    "desde": null,
-   "hasta": "2027-12-31",
+   "hasta": "2027-01-31",
    "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/marathon-20-dto",
    "imagen": "https://assets.bancochile.cl/uploads/000/045/654/5b4b55ff-b98a-4d23-83ba-c0ddbb746640/original/LOGO-MARATHON.jpg",
    "regiones": [],
