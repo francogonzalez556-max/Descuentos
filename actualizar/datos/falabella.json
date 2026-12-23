@@ -1,7 +1,7 @@
 {
  "fuente": "falabella",
  "nombre": "Falabella CMR",
- "actualizado": "2026-12-22T14:27:43",
+ "actualizado": "2026-12-23T14:06:04",
  "items": [
   {
    "id": "zapatillas-on-90000-fpuntos",
@@ -154,27 +154,6 @@
    "hasta": "2026-12-31",
    "url": "https://www.bancofalabella.cl/descuentos/detalle/20-klimber-sodimac",
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/7yNcgdKPwItUDExxJsPM6v/54c9922c74b2b7b6bbd1b6d2aad06663/Cards_Logo_Sodimac_2.webp",
-   "regiones": [],
-   "locales": []
-  },
-  {
-   "id": "concierto-luis-miguel-chile",
-   "comercio": "Preventa Exclusiva de Luis Miguel en Chile 2027",
-   "titulo": "Preventa Exclusiva de Luis Miguel en Chile (Concierto 19 de diciembre)",
-   "pct": null,
-   "detalle": "Preventa Exclusiva para Concierto 19 de diciembre de Luis Miguel con tu CMR y Débito Banco Falabella ¡Compra tus entradas! en https://www.puntoticket.com/luis-miguel-tour-2027 ¿Cuándo es el concierto de Luis Miguel en Chile? Las fechas de los conciertos de Luis Miguel en Chile para este 2027 son próximo 18 y 19 de diciembre en el Estadio Nacional. Las entradas para Luis Miguel en Chile del día 18 de diciembre 2027 ya están agotadas donde nuestros clientes tuvieron un 20% de descuento en estás entradas. Si no alcanzaste a conseguir tu entrada para el 18 de diciembre, podrás obtener tu...",
-   "categoria": "entretencion",
-   "subcategoria": "Entretención",
-   "dias": [],
-   "modalidad": [
-    "online"
-   ],
-   "medio": "CMR Mastercard, CMR Mastercard Premium, Tarjeta Débito Banco Falabella, CMR Mastercard Elite",
-   "tope": "",
-   "desde": "2026-12-06",
-   "hasta": "2027-12-18",
-   "url": "https://www.bancofalabella.cl/descuentos/detalle/concierto-luis-miguel-chile",
-   "imagen": "https://images.ctfassets.net/p6eyia4djstu/7iSrd8ylE5dfDG4nVuhluL/33eedbb30d05b424b9c48a209be07343/Luis_miguel_-_152x48.webp",
    "regiones": [],
    "locales": []
   },
@@ -7889,11 +7868,11 @@
    "locales": []
   },
   {
-   "id": "calendario-adviento-22",
+   "id": "calendario-adviento-23",
    "comercio": "Calendario de Adviento",
-   "titulo": "50% dcto Papa Jonhs: Descubre un Beneficio Cada día (Con tu CMR y Débito Banco Falabella)",
-   "pct": 50,
-   "detalle": "Descubre una sorpresa nueva cada día 22 de Diciembre: 50% dcto en Papa Jonhs con tu CMR y Débito Banco Falabella (online con los primeros 6 digitos de la tarjeta como cupon y presencial) Del 1 al 24 de diciembre encontrarás beneficios y descuentos especiales pensadas para acompañarte en una de las épocas más esperadas del año. ¡Entra cada día y sorpréndete con una nueva experiencia!",
+   "titulo": "40% dcto en GifCards Fpuntos para Victoria Secret: Descubre un Beneficio Cada día (En fpuntos.cl)",
+   "pct": 40,
+   "detalle": "Descubre una sorpresa nueva cada día 23 de Diciembre: 40% en Giftcards de Fpuntos para Victoria Secret en fpuntos.cl Del 1 al 24 de diciembre encontrarás beneficios y descuentos especiales pensadas para acompañarte en una de las épocas más esperadas del año. ¡Entra cada día y sorpréndete con una nueva experiencia!",
    "categoria": "otros",
    "subcategoria": "Servicios",
    "dias": [],
@@ -7903,10 +7882,31 @@
    ],
    "medio": "CMR Mastercard, CMR Mastercard Premium, Tarjeta Débito Banco Falabella, CMR Mastercard Elite",
    "tope": "",
-   "desde": "2026-12-21",
-   "hasta": "2026-12-22",
-   "url": "https://www.bancofalabella.cl/descuentos/detalle/calendario-adviento-22",
+   "desde": "2026-12-22",
+   "hasta": "2026-12-23",
+   "url": "https://www.bancofalabella.cl/descuentos/detalle/calendario-adviento-23",
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/2ZRExV84OX6QbhQtDCVZEc/0a8f1e1978b72011425ccbed31519394/18453611-b685-4e94-a705-b1c6c58ca849.webp",
+   "regiones": [],
+   "locales": []
+  },
+  {
+   "id": "beneficios-viajeros-mastercard",
+   "comercio": "Beneficios Viajeros Mastercard",
+   "titulo": "Beneficios Viajeros Mastercard: Conoce Todos Los Beneficios (Con CMR Mastercard)",
+   "pct": null,
+   "detalle": "Beneficios Viajeros: 01. Acceso y Asistencia Mastercard Global Service: Asistencia en todo el mundo 24/7 para brindar información. Concierge Mastercard: Asistente personal y de viajes que te ayuda a organizar cada detalle. Traslado al Aeropuerto: 50% de dcto en traslados desde y hacia al Aeropuerto Arturo Benítez, pagando con tu Mastercard Black en Despegar.com o App Despegar. 02. Seguro de Viajes MasterAssist Black, MasterAssits Platinium: Programa médico integral para viajes ante emergencia. Master Rental Black, Master Rental Platinium: Cobertura por daños al vehículo arrendado....",
+   "categoria": "viajes",
+   "subcategoria": "Viajes",
+   "dias": [],
+   "modalidad": [
+    "online"
+   ],
+   "medio": "CMR Mastercard, CMR Mastercard Premium, CMR Mastercard Elite",
+   "tope": "",
+   "desde": "2026-12-01",
+   "hasta": "2027-12-31",
+   "url": "https://www.bancofalabella.cl/descuentos/detalle/beneficios-viajeros-mastercard",
+   "imagen": "https://images.ctfassets.net/p6eyia4djstu/3V9sZ5GeScBWYAwnGzoMP2/5fc2f5a4753c5deb67cd295e10c4a161/Cards_Diciembre_LOGO_Master_Card_Priceless.webp",
    "regiones": [],
    "locales": []
   }

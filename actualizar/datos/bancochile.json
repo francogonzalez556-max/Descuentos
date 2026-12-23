@@ -1,7 +1,7 @@
 {
  "fuente": "bancochile",
  "nombre": "Banco de Chile",
- "actualizado": "2026-12-22T14:27:02",
+ "actualizado": "2026-12-23T14:05:24",
  "items": [
   {
    "id": "avis-rent-a-car",
@@ -10357,6 +10357,41 @@
    ]
   },
   {
+   "id": "au-restaurant",
+   "comercio": "Au Restaurant",
+   "titulo": "20% dto. lunes a sábado",
+   "pct": 20,
+   "detalle": "La tendencia de Au Restaurante es la comida Italiana e Internacional, como Pastas de elaboración propia, Risottos y Pizzas, además de pescados y carnes. Tenemos exquisitos postres, todos los cuales los acompañamos con helados caseros. La ambientación es cálida, ya que está diseñado con maderas, mimbres y coloridos telares .Cuenta con una exquisita terraza, para nuestros clientes que prefieren un ambiente más relajado . · 20% dto. lunes a sábado horario de almuerzo · Solicita el descuento al momento de pagar en el restaurant. · Descuento es exclusivo pagando con tu Tarjeta de Crédito o Débit...",
+   "categoria": "comida",
+   "subcategoria": "Restaurantes y bares",
+   "dias": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "modalidad": [
+    "presencial"
+   ],
+   "medio": "Tarjetas de crédito y débito Banco de Chile / Edwards",
+   "tope": "Tope de descuento máximo $50.000 por mesa",
+   "desde": null,
+   "hasta": "2027-05-31",
+   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/au-restaurant",
+   "imagen": "https://assets.bancochile.cl/uploads/000/042/723/8fb5bb0c-064d-4a11-ba7c-1e508d7ecaa4/original/logo-au.jpg",
+   "regiones": [
+    "Biobío"
+   ],
+   "locales": [
+    {
+     "d": "Obispo Hipólito Salas 135",
+     "c": "Concepción"
+    }
+   ]
+  },
+  {
    "id": "au-restaurant-40visa",
    "comercio": "Au Restaurant",
    "titulo": "40% dto. jueves de diciembre",
@@ -11963,6 +11998,34 @@
     {
      "d": "1 Oriente 1264",
      "c": "Viña del Mar"
+    }
+   ]
+  },
+  {
+   "id": "cantina-meraki",
+   "comercio": "Cantina Meraki",
+   "titulo": "20% dto. todos los días",
+   "pct": 20,
+   "detalle": "Espacio joven y fresco donde nacen nuevos sabores, cocteles creativos, buena cerveza artesanal y la mejor música. De eso se trata, simplemente compartir un buen momento con amigos en un ambiente relajado, seguro y lleno de pura buena onda. · 20% dto todos los días pagando con tus Tarjetas del Chile. · No acumulable con otras ofertas, menú y/o promociones. · Promoción válida hasta el 31 de mayo de 2027.",
+   "categoria": "comida",
+   "subcategoria": "Restaurantes y bares",
+   "dias": [],
+   "modalidad": [
+    "presencial"
+   ],
+   "medio": "Tarjetas de crédito y débito Banco de Chile / Edwards",
+   "tope": null,
+   "desde": null,
+   "hasta": "2027-05-31",
+   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/cantina-meraki",
+   "imagen": "https://assets.bancochile.cl/uploads/000/054/885/47f4c58f-fb9d-45ab-a034-2b48cb26f841/original/logo-web-Cantina-Meraki.jpg",
+   "regiones": [
+    "Valparaíso"
+   ],
+   "locales": [
+    {
+     "d": "Cumming 168",
+     "c": "Valparaíso"
     }
    ]
   },
@@ -15938,6 +16001,36 @@
    ]
   },
   {
+   "id": "fuente-talquina-dto",
+   "comercio": "Fuente Talquina",
+   "titulo": "20% dto. miércoles",
+   "pct": 20,
+   "detalle": "Ubicado en el kilómetro 251 de la Ruta 5 Sur, es el lugar perfecto para hacer una pausa y disfrutar de un sándwich de gran tamaño antes de continuar tu viaje. · Al llegar, te recibe una acogedora terraza con techo de madera, ideal para relajarse en un ambiente fresco. En el interior, un amplio comedor te espera, y si tienes suerte, podrías encontrarte con el mismísimo Hacedor de Hambre. · 20% de dto. miércoles pagando con tus Tarjetas del Chile. · No acumulable con otras ofertas, menú y/o promociones. · Promoción válida hasta el 31 de mayo de 2027.",
+   "categoria": "comida",
+   "subcategoria": "Restaurantes y bares",
+   "dias": [
+    3
+   ],
+   "modalidad": [
+    "presencial"
+   ],
+   "medio": "Tarjetas de crédito y débito Banco de Chile / Edwards",
+   "tope": "Tope de descuento máximo $50.000 por mesa",
+   "desde": null,
+   "hasta": "2027-05-31",
+   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/fuente-talquina-dto",
+   "imagen": "https://assets.bancochile.cl/uploads/000/042/096/2802a3f6-06c3-4c7f-be9d-66c8f696b02b/original/logo-web-fuentetalquina.jpg",
+   "regiones": [
+    "Maule"
+   ],
+   "locales": [
+    {
+     "d": "Perquilauquén 80",
+     "c": "Talca"
+    }
+   ]
+  },
+  {
    "id": "fundo-sofruco",
    "comercio": "Fundo Sofruco",
    "titulo": "25% dto. jueves presencial y online",
@@ -16002,6 +16095,36 @@
     {
      "d": "Alonso de Córdova 2337",
      "c": "Vitacura"
+    }
+   ]
+  },
+  {
+   "id": "galway",
+   "comercio": "Galway",
+   "titulo": "30% dto. martes presencial",
+   "pct": 30,
+   "detalle": "Inspirado en los pubs irlandeses, Galway Bar & Restaurant tiene el espíritu de un bar de barrio en Concón. Su carta reúne cortes de carne nacionales e importados, pescados y mariscos, acompañados de una propuesta de coctelería de autor. · 30% dto. martes en compra presencial. · Solicita tu descuento al momento de pagar. · No acumulable con otras promociones. · Descuento exclusivo pagando con tus Tarjetas del Chile. · Promoción válida hasta el 17 de junio de 2027.",
+   "categoria": "comida",
+   "subcategoria": "Restaurantes y bares",
+   "dias": [
+    2
+   ],
+   "modalidad": [
+    "presencial"
+   ],
+   "medio": "Tarjetas de crédito y débito Banco de Chile / Edwards",
+   "tope": null,
+   "desde": null,
+   "hasta": "2027-06-17",
+   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/galway",
+   "imagen": "https://assets.bancochile.cl/uploads/000/126/991/f9b15c83-6b50-4df9-9b11-9ef1d80a2ed4/original/logo-web-Galway.jpg",
+   "regiones": [
+    "Valparaíso"
+   ],
+   "locales": [
+    {
+     "d": "Av. Gastón Hamel Nieto 527",
+     "c": "Concón"
     }
    ]
   },
@@ -16823,6 +16946,36 @@
    ]
   },
   {
+   "id": "hidden-bar-dto",
+   "comercio": "Hidden Bar",
+   "titulo": "20% dto. martes en compra presencial",
+   "pct": 20,
+   "detalle": "Inspirado en los bares clandestinos de la Ley Seca, Hidden combina una atmósfera íntima, música envolvente y una carta de cócteles clásicos reinterpretados con técnicas modernas, ingredientes de autor y un servicio personalizado. · 20% dto. martes en compra presencial. · Solicita tu descuento al momento de pagar. · No acumulable con otras promociones. · Descuento exclusivo pagando con tus Tarjetas del Chile. · Promoción válida hasta el 31 de mayo de 2027.",
+   "categoria": "comida",
+   "subcategoria": "Restaurantes y bares",
+   "dias": [
+    2
+   ],
+   "modalidad": [
+    "presencial"
+   ],
+   "medio": "Tarjetas de crédito y débito Banco de Chile / Edwards",
+   "tope": null,
+   "desde": null,
+   "hasta": "2027-05-31",
+   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/hidden-bar-dto",
+   "imagen": "https://assets.bancochile.cl/uploads/000/083/025/4fa81757-74cc-4c4b-9929-92a6d04ada0a/original/logo-web-Hidden-Bar.jpg",
+   "regiones": [
+    "Metropolitana"
+   ],
+   "locales": [
+    {
+     "d": "Baron Pierre de Coubertin 62",
+     "c": "Santiago"
+    }
+   ]
+  },
+  {
    "id": "hocha-justo",
    "comercio": "Hocha – Justo",
    "titulo": "30% dto. todos los días online",
@@ -16984,6 +17137,38 @@
     },
     {
      "d": "Francisco Bilbao 1185",
+     "c": "Providencia"
+    }
+   ]
+  },
+  {
+   "id": "impasto-30dto",
+   "comercio": "Impasto",
+   "titulo": "30% dto. martes, miércoles y viernes presencial",
+   "pct": 30,
+   "detalle": "Impasto Restobar no es solo “un lugar donde comer”: es un espacio pensado para disfrutar de momentos simples pero memorables. Queremos que cada visita se sienta natural, sin pretensiones, con buena onda, sabor y flexibilidad: ya sea una cena entre amigos, una salida improvisada o un plan relajado. · 30% dto. martes, miércoles y viernes presencial. · Solicita tu descuento al momento de pagar. · No acumulable con otras promociones. · Descuento exclusivo pagando con tus Tarjetas del Chile. · Promoción válida hasta el 31 de mayo de 2027.",
+   "categoria": "comida",
+   "subcategoria": "Restaurantes y bares",
+   "dias": [
+    2,
+    3,
+    5
+   ],
+   "modalidad": [
+    "presencial"
+   ],
+   "medio": "Tarjetas de crédito y débito Banco de Chile / Edwards",
+   "tope": null,
+   "desde": null,
+   "hasta": "2027-05-31",
+   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/impasto-30dto",
+   "imagen": "https://assets.bancochile.cl/uploads/000/094/805/52c89c04-8e83-4988-83d5-bd913d1a459c/original/logo-web-impasto.jpg",
+   "regiones": [
+    "Metropolitana"
+   ],
+   "locales": [
+    {
+     "d": "Alférez Real 1485",
      "c": "Providencia"
     }
    ]
@@ -20693,6 +20878,36 @@
    ]
   },
   {
+   "id": "los-hornitos",
+   "comercio": "Los Hornitos",
+   "titulo": "30% dto. miércoles",
+   "pct": 30,
+   "detalle": "En la Ruta 68, a la altura de Curacaví, hay un lugar que es una clásica parada de carretera, \"\"Los Hornitos de Cuaracaví\"\". Es una parada obligada para probar clásicos de cocina chilena y que ahora tiene varias novedades, como un local hermano donde la especialidad son las carnes ahumadas a leña en el mismo lugar. · 30% dto miércoles pagando con tus tarjetas del Chile. · No acumulable con otras promociones, menús ni happy hour. · Promoción válida hasta el 31 de mayo de 2027.",
+   "categoria": "comida",
+   "subcategoria": "Restaurantes y bares",
+   "dias": [
+    3
+   ],
+   "modalidad": [
+    "presencial"
+   ],
+   "medio": "Tarjetas de crédito y débito Banco de Chile / Edwards",
+   "tope": null,
+   "desde": null,
+   "hasta": "2027-05-31",
+   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/los-hornitos",
+   "imagen": "https://assets.bancochile.cl/uploads/000/042/662/b3eff889-809d-420a-bc85-9579146ab3f5/original/logo-web-Los-Hornitos.jpg",
+   "regiones": [
+    "Metropolitana"
+   ],
+   "locales": [
+    {
+     "d": "Ruta 68 Km 48,5",
+     "c": "Curacaví"
+    }
+   ]
+  },
+  {
    "id": "loston-burger",
    "comercio": "Loston Burger",
    "titulo": "20% dto. miércoles presencial",
@@ -21724,6 +21939,36 @@
    ]
   },
   {
+   "id": "mediterran",
+   "comercio": "Mediterran",
+   "titulo": "15% dto. miércoles",
+   "pct": 15,
+   "detalle": "Inspirada en los sabores del Mediterraneo, recoge de la gran despensa chilota productos locales con sabores del mundo y recetas tradicionales. Rescatando los nobles oficios en la gastronomía, brillan en nuestra mesa la charcutería, ostiones y ostras de cultivo local . Acompañado de un bar con macerados de maqui , murta y otros frutos locales ofrece una experiencia inolvidable contemplando el fiordo de Castro. · 15% dto. miércoles pagando con tus Tarjetas del Chile. · No acumulable con otras promociones, menús ni happy hour. · Promoción válida hasta el 31 de mayo de 2027.",
+   "categoria": "comida",
+   "subcategoria": "Restaurantes y bares",
+   "dias": [
+    3
+   ],
+   "modalidad": [
+    "presencial"
+   ],
+   "medio": "Tarjetas de crédito y débito Banco de Chile / Edwards",
+   "tope": null,
+   "desde": null,
+   "hasta": "2027-05-31",
+   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/mediterran",
+   "imagen": "https://assets.bancochile.cl/uploads/000/042/678/88e84461-4578-410c-961d-fc1d6e8defed/original/logo-web-MEDITERRAN.jpg",
+   "regiones": [
+    "Los Lagos"
+   ],
+   "locales": [
+    {
+     "d": "Ruta 5 Sur 2053",
+     "c": "Castro"
+    }
+   ]
+  },
+  {
    "id": "meli-melo-30dolares-premio",
    "comercio": "Meli Melo",
    "titulo": "Canje Dólares-Premio: Consumo por $30.000",
@@ -21810,6 +22055,37 @@
     {
      "d": "Av. Borgoño 13955",
      "c": "Reñaca"
+    }
+   ]
+  },
+  {
+   "id": "meraki-coffee",
+   "comercio": "MERAKI COFFEE",
+   "titulo": "20% dto. lunes y jueves",
+   "pct": 20,
+   "detalle": "MERAKI COFFEE & HOSTEL Somos una cafetería clásica vegan y petfriendly. Ubicada en el corazón de cerro Alegre, con una vista increíble al mar y hermosos cerros de Valparaíso. Además contamos con un rico café italiano y pastelería muy rica para los vecinos y turistas que nos visitan. · 20% de dto. de lunes y jueves pagando con tus Tarjetas del Chile. · No acumulable con otras ofertas, menú y/o promociones. · Promoción válida hasta el 31 de mayo de 2027.",
+   "categoria": "comida",
+   "subcategoria": "Cafeterías",
+   "dias": [
+    1,
+    4
+   ],
+   "modalidad": [
+    "presencial"
+   ],
+   "medio": "Tarjetas de crédito y débito Banco de Chile / Edwards",
+   "tope": null,
+   "desde": null,
+   "hasta": "2027-05-31",
+   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/meraki-coffee",
+   "imagen": "https://assets.bancochile.cl/uploads/000/055/242/5ac21cf6-85b8-4aec-8304-b4a655d7f461/original/logo-web-meraki.gif",
+   "regiones": [
+    "Valparaíso"
+   ],
+   "locales": [
+    {
+     "d": "Avenida Alemania 4839",
+     "c": "Cerro Alegre"
     }
    ]
   },
@@ -22639,6 +22915,41 @@
    ]
   },
   {
+   "id": "novu",
+   "comercio": "Novu",
+   "titulo": "20% dto. lunes",
+   "pct": 20,
+   "detalle": "Ven a vivir la experiencia NOVU: Restaurante • Bar • Terrazas · 20% dto. lunes pagando con tus Tarjetas del Chile. · No acumulable con otras promociones. · Si eres Plan Océano obtén 20% dto. adicional Solicita tu dto. al momento de pagar en el restaurant y te devolveremos 20% de dto. adicional (Tope $20.000 por compra) como abono en tu siguiente o subsiguiente estado de cuenta de la Tarjeta con que pagaste. · Si eres Plan Cordillera obtén 10% dto. adicional Solicita tu dto. al momento de pagar en el restaurant y te devolveremos 10% de dto. adicional (Tope $10.000 por compra) como abono en t...",
+   "categoria": "comida",
+   "subcategoria": "Restaurantes y bares",
+   "dias": [
+    1
+   ],
+   "modalidad": [
+    "presencial"
+   ],
+   "medio": "Tarjetas de crédito y débito Banco de Chile / Edwards",
+   "tope": "Tope $20.000 por compra) como abono en tu siguiente",
+   "desde": null,
+   "hasta": "2027-05-31",
+   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/novu",
+   "imagen": "https://assets.bancochile.cl/uploads/000/026/739/28050900-3883-4f95-91bc-553f7a0e0e47/original/logo-web-onu.jpg",
+   "regiones": [
+    "O'Higgins",
+    "Maule"
+   ],
+   "locales": [
+    {
+     "d": "Carrera 301",
+     "c": "Curicó"
+    },
+    {
+     "d": "Díaz Besoain 176",
+     "c": "Santa Cruz"
+    }
+   ]
+  },
+  {
    "id": "novu-40visa",
    "comercio": "Novu",
    "titulo": "40% dto. miércoles de diciembre",
@@ -22814,6 +23125,34 @@
     {
      "d": "Alvaro Casanova 594",
      "c": "Peñalolén"
+    }
+   ]
+  },
+  {
+   "id": "olivia-cuccina-italiana",
+   "comercio": "Olivia Cuccina Italiana",
+   "titulo": "20% dto. todos los días presencial",
+   "pct": 20,
+   "detalle": "Olivia Cucina Italiana – Un rincón de Italia en Providencia En Olivia, cada plato celebra la auténtica cocina italiana, con ingredientes frescos y preparaciones artesanales. Desde pastas al dente hasta paninis crujientes, te esperamos en un ambiente moderno y acogedor dentro del Hotel Ibis Providencia. Disfruta clásicos como el osobuco, gnocchi caseros o nuestro tiramisú, junto a una cuidada carta de vinos y opciones vegetarianas. Vive una experiencia italiana, perfecta para cualquier ocasión. · 20% dto. toda la semana, excluye promociones, menú y happy hour. · Solicita tu descuento al mome...",
+   "categoria": "comida",
+   "subcategoria": "Restaurantes y bares",
+   "dias": [],
+   "modalidad": [
+    "presencial"
+   ],
+   "medio": "Tarjetas de crédito y débito Banco de Chile / Edwards",
+   "tope": null,
+   "desde": null,
+   "hasta": "2027-05-31",
+   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/olivia-cuccina-italiana",
+   "imagen": "https://assets.bancochile.cl/uploads/000/084/013/25f81114-4432-4f52-95f4-2524d8d70632/original/logo-web-Olivia-Trattori_a-Providencia.jpg",
+   "regiones": [
+    "Metropolitana"
+   ],
+   "locales": [
+    {
+     "d": "Av. Providencia 1187",
+     "c": "Providencia"
     }
    ]
   },
@@ -23322,6 +23661,61 @@
     {
      "d": "Uribe 407",
      "c": "Antofagasta"
+    }
+   ]
+  },
+  {
+   "id": "pasteleria-riesco",
+   "comercio": "Pastelería Riesco",
+   "titulo": "25% dto. miércoles presencial y online",
+   "pct": 25,
+   "detalle": "25% dto. miércoles presencial y online. · Para compra presencial solicita tu descuento indicando tu nombre y rut al momento de pagar. · Para compra online www.tpriesco.cl ingresa los 6 primeros dígitos de tu Tarjeta como cupón de descuento. · Tope de dto. $25.000 por compra · Beneficio aplica para productos de marca Riesco, se excluye productos de la marca NAT, Bocanboca, Amelia Donoso, Heléne de Fleurac, Le Banquet, Los Nietitos y otras marcas que se incorporen a las tiendas · Descuento no aplica para valor del despacho. · Revisa cobertura de despacho en www.tpriesco.cl · No acumulable con...",
+   "categoria": "comida",
+   "subcategoria": "Cafeterías",
+   "dias": [
+    3
+   ],
+   "modalidad": [
+    "presencial",
+    "online"
+   ],
+   "medio": "Tarjetas de crédito y débito Banco de Chile / Edwards",
+   "tope": "Tope de dto. $25.000 por compra",
+   "desde": null,
+   "hasta": "2027-06-30",
+   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/pasteleria-riesco",
+   "imagen": "https://assets.bancochile.cl/uploads/000/086/593/eb054f61-206f-433f-b13d-553e664da6b2/original/logo-web-PasteleriaRiesco.jpg",
+   "regiones": [
+    "Metropolitana"
+   ],
+   "locales": [
+    {
+     "d": "Avenida Presidennte Rieesco 3471",
+     "c": "Las Condes"
+    },
+    {
+     "d": "Avenida Padre Hurtado Norte 1631",
+     "c": "Vitacura"
+    },
+    {
+     "d": "Camino los Trapenses 3023",
+     "c": "Lo Barnechea"
+    },
+    {
+     "d": "Avenida Luis Pasteur 6288",
+     "c": "Vitacura"
+    },
+    {
+     "d": "Camino las Flores 12640",
+     "c": "Las Condes"
+    },
+    {
+     "d": "Santa Blanca 1969",
+     "c": "Lo Barnechea"
+    },
+    {
+     "d": "Avenida Chicureo 2300 Local 2A",
+     "c": "Colina"
     }
    ]
   },
@@ -23981,6 +24375,36 @@
    ]
   },
   {
+   "id": "puerto-caliche-dto",
+   "comercio": "Puerto Caliche",
+   "titulo": "20% dto. miércoles presencial",
+   "pct": 20,
+   "detalle": "Puerto Caliche, un verdadero clásico de Antofagasta. Este encantador restaurante está situado junto al mar, lo que le da un ambiente único y especial. Con una rica historia que lo respalda, es el lugar perfecto para disfrutar de una comida en familia. Nos especializamos en pescados y mariscos frescos, ofreciendo una experiencia gourmet que deleitará tu paladar. Además, para hacer tu visita aún más memorable, contamos con un talentoso pianista que ambienta el lugar con melodías suaves. · 20% dto. miércoles presencial · No acumulable con otras ofertas, menú y/o promociones Beneficio. · Exclus...",
+   "categoria": "comida",
+   "subcategoria": "Restaurantes y bares",
+   "dias": [
+    3
+   ],
+   "modalidad": [
+    "presencial"
+   ],
+   "medio": "Tarjetas de crédito y débito Banco de Chile / Edwards — solo clientes seleccionados",
+   "tope": null,
+   "desde": null,
+   "hasta": "2027-05-31",
+   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/puerto-caliche-dto",
+   "imagen": "https://assets.bancochile.cl/uploads/000/073/866/b9055b04-5ef9-4ef3-8d2f-f879fab8fc18/original/logo-web-puerto-caliche.jpg",
+   "regiones": [
+    "Antofagasta"
+   ],
+   "locales": [
+    {
+     "d": "Av. República de Croacia 809",
+     "c": "Antofagasta"
+    }
+   ]
+  },
+  {
    "id": "puerto-colono",
    "comercio": "Puerto Colono",
    "titulo": "20% dto. miércoles presencial",
@@ -24203,6 +24627,40 @@
    "locales": []
   },
   {
+   "id": "raza-inca",
+   "comercio": "Raza Inca",
+   "titulo": "20% dto. lunes a viernes",
+   "pct": 20,
+   "detalle": "Especialidad de la casa: El pollo a la brasa con papas fritas y más opciones de acompañamientos, Contamos con los sabores auténticos peruanos , lomo saltado ,ají de gallina, ceviches, parrilladas, pescados mariscos etc. para deleitar, y llevarse una experiencia inolvidable! · 20% dto. lunes a viernes pagando con tus Tarjetas del Chile. · No acumulable con otras promociones, menús ni happy hour. · Promoción válida hasta el 31 de mayo de 2027.",
+   "categoria": "comida",
+   "subcategoria": "Restaurantes y bares",
+   "dias": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "modalidad": [
+    "presencial"
+   ],
+   "medio": "Tarjetas de crédito y débito Banco de Chile / Edwards",
+   "tope": null,
+   "desde": null,
+   "hasta": "2027-05-31",
+   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/raza-inca",
+   "imagen": "https://assets.bancochile.cl/uploads/000/042/607/4cac622d-e03c-455d-84fc-9fe150d96ee1/original/logo-web-RAZA-INCA.jpg",
+   "regiones": [
+    "Valparaíso"
+   ],
+   "locales": [
+    {
+     "d": "13 Norte 872",
+     "c": "Viña del Mar"
+    }
+   ]
+  },
+  {
    "id": "relativo-justo",
    "comercio": "Relativo – Justo",
    "titulo": "30% dto. todos los días online",
@@ -24269,6 +24727,67 @@
     {
      "d": "Calle 6 Norte 119",
      "c": "Viña del Mar"
+    }
+   ]
+  },
+  {
+   "id": "restaurant-buho-nomada",
+   "comercio": "Restaurant Buho Nomada",
+   "titulo": "30% dto. lunes presencial",
+   "pct": 30,
+   "detalle": "En la emblemática Casa Pauly de Puerto Montt, esta cafetería ofrece café de especialidad, repostería y preparaciones dulces y saladas. También cuenta con una tienda de artesanía local y regalos inspirados en el sur de Chile. · 30% dto. lunes en compra presencial. · Solicita tu descuento al momento de pagar. · No acumulable con otras promociones. · Descuento exclusivo pagando con tus Tarjetas del Chile. · Promoción válida hasta el 06 de diciembre 2027.",
+   "categoria": "comida",
+   "subcategoria": "Restaurantes y bares",
+   "dias": [
+    1
+   ],
+   "modalidad": [
+    "presencial"
+   ],
+   "medio": "Tarjetas de crédito y débito Banco de Chile / Edwards",
+   "tope": null,
+   "desde": null,
+   "hasta": "2027-12-06",
+   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/restaurant-buho-nomada",
+   "imagen": "https://assets.bancochile.cl/uploads/000/127/057/4aeffee4-d2f1-4221-8c83-76c38d88037e/original/logo-web-Nomada.jpg",
+   "regiones": [
+    "Los Lagos"
+   ],
+   "locales": [
+    {
+     "d": "Rancagua 210",
+     "c": "Puerto Montt"
+    }
+   ]
+  },
+  {
+   "id": "restaurant-cafeteria-casa-pauly-by-buho-nomada",
+   "comercio": "Restaurant Cafetería Casa Pauly By Búho Nómada",
+   "titulo": "30% dto. sábado y domingo presencial",
+   "pct": 30,
+   "detalle": "Búho Nómada reúne café de especialidad y artesanía del sur de Chile en la histórica Casa Pauly, en Puerto Montt. Además de su carta dulce y salada, la cafetería ofrece una selección de regalos y productos locales. · 30% dto. sábado y domingo en compra presencial. · Solicita tu descuento al momento de pagar. · No acumulable con otras promociones. · Descuento exclusivo pagando con tus Tarjetas del Chile. · Promoción válida hasta el 06 de diciembre 2027.",
+   "categoria": "comida",
+   "subcategoria": "Restaurantes y bares",
+   "dias": [
+    6,
+    7
+   ],
+   "modalidad": [
+    "presencial"
+   ],
+   "medio": "Tarjetas de crédito y débito Banco de Chile / Edwards",
+   "tope": null,
+   "desde": null,
+   "hasta": "2027-12-06",
+   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/restaurant-cafeteria-casa-pauly-by-buho-nomada",
+   "imagen": "https://assets.bancochile.cl/uploads/000/126/592/0697a90d-bff3-496d-be5d-81483af78fce/original/logo-web-Casa-Pauly.jpg",
+   "regiones": [
+    "Los Lagos"
+   ],
+   "locales": [
+    {
+     "d": "Rancagua 210 (entrada por Benavente)",
+     "c": "Puerto Montt"
     }
    ]
   },
@@ -24404,6 +24923,38 @@
     {
      "d": "Avenida San Martín 667",
      "c": "Viña del Mar"
+    }
+   ]
+  },
+  {
+   "id": "restaurant-urbano-136",
+   "comercio": "Restaurant Urbano 136",
+   "titulo": "20% dto. sábado a lunes",
+   "pct": 20,
+   "detalle": "En sus orígenes, nuestra cocina se cimentó en las bases clásicas de las técnicas francesas, pero con el tiempo ha evolucionado hacia una propuesta más contemporánea, en la que se refleja el espíritu dinámico de Santiago y su renacimiento como un destino gastroturístico. A través de nuestra carta, buscamos contar una historia; un relato culinario que, al igual que la ciudad, se nutre de influencias externas para dar forma a algo original, innovador y profundamente conectado con el entorno. · 20% dto de sábado a lunes pagando con tus Tarjetas del Chile. · No acumulable con otras ofertas, menú...",
+   "categoria": "comida",
+   "subcategoria": "Restaurantes y bares",
+   "dias": [
+    1,
+    6,
+    7
+   ],
+   "modalidad": [
+    "presencial"
+   ],
+   "medio": "Tarjetas de crédito y débito Banco de Chile / Edwards",
+   "tope": null,
+   "desde": null,
+   "hasta": "2027-05-31",
+   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/restaurant-urbano-136",
+   "imagen": "https://assets.bancochile.cl/uploads/000/055/281/0dfb76e8-83e7-4a9b-b2f1-642a68cdb3c4/original/logo-web-Restaurant-Urbano-136.jpg",
+   "regiones": [
+    "Metropolitana"
+   ],
+   "locales": [
+    {
+     "d": "Libertador Bernardo OHiggins 136",
+     "c": "Santiago"
     }
    ]
   },
@@ -24727,6 +25278,36 @@
     {
      "d": "Baquedano 771",
      "c": "Tomé"
+    }
+   ]
+  },
+  {
+   "id": "rocker-burger",
+   "comercio": "Rocker Burger",
+   "titulo": "20% dto. lunes",
+   "pct": 20,
+   "detalle": "En Rocker Burger nos caracterizamos por entregar la mejor Burger con la mejor atención y buena música. Todas nuestras preparaciones están hechas con ingredientes frescos y de calidad. Ven y pruébanos; estamos ubicados en 42 Oriente 1284. Talca · 20% dto lunes pagando con tus Tarjetas del Chile. · No acumulable con otras ofertas, menú y/o promociones. · Tope de descuento de $20.000 · Promoción válida hasta el 31 de mayo de 2027.",
+   "categoria": "comida",
+   "subcategoria": "Restaurantes y bares",
+   "dias": [
+    1
+   ],
+   "modalidad": [
+    "presencial"
+   ],
+   "medio": "Tarjetas de crédito y débito Banco de Chile / Edwards",
+   "tope": "Tope de descuento de $20.000",
+   "desde": null,
+   "hasta": "2027-05-31",
+   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/rocker-burger",
+   "imagen": "https://assets.bancochile.cl/uploads/000/042/770/440388f2-0750-4286-bd6b-49536673a6f4/original/logo-web-Rocker-Burger.jpg",
+   "regiones": [
+    "Maule"
+   ],
+   "locales": [
+    {
+     "d": "Cuarenta y dos Oriente 1284",
+     "c": "Talca"
     }
    ]
   },
@@ -29221,6 +29802,25 @@
    ]
   },
   {
+   "id": "angine-de-poitrine-15-de-marzo",
+   "comercio": "Angine de Poitrine - 15 de marzo",
+   "titulo": "Compra tus entradas con los mejores beneficios de tus Tarjetas",
+   "pct": null,
+   "detalle": "",
+   "categoria": "entretencion",
+   "subcategoria": "Música",
+   "dias": [],
+   "modalidad": [],
+   "medio": "Tarjetas de crédito y débito Banco de Chile / Edwards",
+   "tope": null,
+   "desde": null,
+   "hasta": "2027-03-15",
+   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/angine-de-poitrine-15-de-marzo",
+   "imagen": "",
+   "regiones": [],
+   "locales": []
+  },
+  {
    "id": "bioparque-buinzoo",
    "comercio": "Bioparque Buinzoo",
    "titulo": "20% dto. todos los días en entradas presencial y online",
@@ -29764,6 +30364,25 @@
    ]
   },
   {
+   "id": "geese-16-de-marzo",
+   "comercio": "Geese - 16 de marzo",
+   "titulo": "Compra tus entradas con los mejores beneficios de tus Tarjetas",
+   "pct": null,
+   "detalle": "",
+   "categoria": "entretencion",
+   "subcategoria": "Música",
+   "dias": [],
+   "modalidad": [],
+   "medio": "Tarjetas de crédito y débito Banco de Chile / Edwards",
+   "tope": null,
+   "desde": null,
+   "hasta": "2027-03-16",
+   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/geese-16-de-marzo",
+   "imagen": "",
+   "regiones": [],
+   "locales": []
+  },
+  {
    "id": "geforce-now",
    "comercio": "GeForce NOW",
    "titulo": "50% dto. en los primeros 4 meses de suscripción",
@@ -29926,6 +30545,25 @@
    ]
   },
   {
+   "id": "lola-young-11-de-marzo",
+   "comercio": "Lola Young - 11 de marzo",
+   "titulo": "Compra tus entradas con los mejores beneficios de tus Tarjetas",
+   "pct": null,
+   "detalle": "",
+   "categoria": "entretencion",
+   "subcategoria": "Música",
+   "dias": [],
+   "modalidad": [],
+   "medio": "Tarjetas de crédito y débito Banco de Chile / Edwards",
+   "tope": null,
+   "desde": null,
+   "hasta": "2027-03-11",
+   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/lola-young-11-de-marzo",
+   "imagen": "",
+   "regiones": [],
+   "locales": []
+  },
+  {
    "id": "lolla-2027",
    "comercio": "Lollapalooza - 12, 13 y 14 de marzo 2027",
    "titulo": "Compra tus entradas con los mejores beneficios de tus Tarjetas",
@@ -29959,6 +30597,25 @@
    "desde": null,
    "hasta": "2027-03-10",
    "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/ludovico-einaudi",
+   "imagen": "",
+   "regiones": [],
+   "locales": []
+  },
+  {
+   "id": "malcolm-todd-16-de-marzo",
+   "comercio": "Malcolm Todd - 16 de marzo",
+   "titulo": "Compra tus entradas con los mejores beneficios de tus Tarjetas",
+   "pct": null,
+   "detalle": "",
+   "categoria": "entretencion",
+   "subcategoria": "Música",
+   "dias": [],
+   "modalidad": [],
+   "medio": "Tarjetas de crédito y débito Banco de Chile / Edwards",
+   "tope": null,
+   "desde": null,
+   "hasta": "2027-03-16",
+   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/malcolm-todd-16-de-marzo",
    "imagen": "",
    "regiones": [],
    "locales": []
@@ -30320,6 +30977,25 @@
    ]
   },
   {
+   "id": "santos-bravos-16-de-marzo",
+   "comercio": "Santos Bravos - 16 de marzo",
+   "titulo": "Compra tus entradas con los mejores beneficios de tus Tarjetas",
+   "pct": null,
+   "detalle": "",
+   "categoria": "entretencion",
+   "subcategoria": "Música",
+   "dias": [],
+   "modalidad": [],
+   "medio": "Tarjetas de crédito y débito Banco de Chile / Edwards",
+   "tope": null,
+   "desde": null,
+   "hasta": "2027-03-16",
+   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/santos-bravos-16-de-marzo",
+   "imagen": "",
+   "regiones": [],
+   "locales": []
+  },
+  {
    "id": "simple-plan",
    "comercio": "Simple Plan - 08 de mayo de 2027",
    "titulo": "Compra con los mejores beneficios de tus tarjetas",
@@ -30372,6 +31048,25 @@
      "n": "Ruta V-69"
     }
    ]
+  },
+  {
+   "id": "tomora-11-de-marzo",
+   "comercio": "Tomora - 11 de marzo",
+   "titulo": "Compra tus entradas con los mejores beneficios de tus Tarjetas",
+   "pct": null,
+   "detalle": "",
+   "categoria": "entretencion",
+   "subcategoria": "Música",
+   "dias": [],
+   "modalidad": [],
+   "medio": "Tarjetas de crédito y débito Banco de Chile / Edwards",
+   "tope": null,
+   "desde": null,
+   "hasta": "2027-03-11",
+   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/tomora-11-de-marzo",
+   "imagen": "",
+   "regiones": [],
+   "locales": []
   },
   {
    "id": "trayecto-editorial",
@@ -35633,6 +36328,44 @@
    "imagen": "https://assets.bancochile.cl/uploads/000/055/162/ec78e057-209d-41d1-b3bd-445a1e724482/original/logo-web-Caktus.jpg",
    "regiones": [],
    "locales": []
+  },
+  {
+   "id": "calafate-austral",
+   "comercio": "Calafate Austral",
+   "titulo": "15% dto. martes, jueves y viernes presencial y online",
+   "pct": 15,
+   "detalle": "15% dto. martes en compra presencial. · 15% dto. jueves y viernes en calafateaustral.cl · Para compra presencial solicita tu descuento al momento de pagar. · Para compra online ingresa los 6 primeros dígitos de tu Tarjeta como cupón de descuento. · Tope de dto. $25.000 por compra. · Descuento no aplica para valor del despacho. · Revisa cobertura de despacho en calafateaustral.cl · No acumulable con otras promociones. · Descuento exclusivo pagando con tus Tarjetas del Chile. · Promoción válida hasta el 30 de noviembre de 2027.",
+   "categoria": "vestuario",
+   "subcategoria": "Vestuario y calzado",
+   "dias": [
+    2,
+    4,
+    5
+   ],
+   "modalidad": [
+    "presencial",
+    "online"
+   ],
+   "medio": "Tarjetas de crédito y débito Banco de Chile / Edwards",
+   "tope": "Tope de dto. $25.000 por compra",
+   "desde": null,
+   "hasta": "2027-11-30",
+   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/calafate-austral",
+   "imagen": "https://assets.bancochile.cl/uploads/000/126/597/be48f49a-e682-4c45-b694-8bea76cefad9/original/logo-web-Calafate-Austral-v2.jpg",
+   "regiones": [
+    "Metropolitana",
+    "La Araucanía"
+   ],
+   "locales": [
+    {
+     "d": "Roberto Bravo 77 B",
+     "c": "Melipilla Pomaire"
+    },
+    {
+     "d": "Av. Bernardo O´Higgins 772",
+     "c": "Pucón"
+    }
+   ]
   },
   {
    "id": "calcetines-bacanes",
@@ -42452,8 +43185,8 @@
    "id": "sky-plus",
    "comercio": "TRAVEL SKY PLUS",
    "titulo": "Accede a los beneficios de la alianza",
-   "pct": 47,
-   "detalle": "Adquiere con beneficios el nivel Platino del nuevo Programa de Fidelidad de SKY. · Además, te recordamos que con tus Tarjetas de Crédito y Débito del Chile puedes pagar tus pasajes a través del Botón de Pago Banco de Chile en SKY. Con tus Tarjetas de Crédito puedes acceder a: 3, 6, ó 12 cuotas sin interés Para compras de $100.000 en 12 cuotas de $8.333; CAE: 1,47%. Costo Total del Crédito:$ 100.792. · vigencia al 31/12/2025 · > · Promoción válida hasta el 31 de diciembre de 2026.",
+   "pct": null,
+   "detalle": "La alianza Travel SKY Plus es para todos los clientes. Con tus Tarjetas Banco de Chile podrás acceder a increíbles beneficios y canjear Dólares-Premios en pasajes a través de los Puntos SKY Plus · Promoción válida hasta el 31 de diciembre de 2026.",
    "categoria": "viajes",
    "subcategoria": "Viajes",
    "dias": [],

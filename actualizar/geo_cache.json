@@ -51,6 +51,10 @@
 -33.01138,
 -71.54084
 ],
+"13 norte 872|vina del mar": [
+-33.01138,
+-71.54084
+],
 "14 de febrero 2065|antofagasta": [
 -23.65518,
 -70.39876
@@ -2040,6 +2044,10 @@
 -34.58503,
 -70.98422
 ],
+"av. bernardo ohiggins 772|pucon": [
+-39.2744,
+-71.97011
+],
 "av. bernardo ohiggins 774|pucon": [
 -39.27478,
 -71.97006
@@ -2660,6 +2668,7 @@
 -72.34556
 ],
 "av. gaston hamel nieto 527, l.u.c 125 1piso, local 4, renaca bajo|vina del mar": null,
+"av. gaston hamel nieto 527|concon": null,
 "av. gaston hamel nieto 527|vina del mar": [
 -32.95842,
 -71.53973
@@ -4117,6 +4126,10 @@
 -70.53495
 ],
 "av. prolongacion benavente 1075, local 2030|ovalle": null,
+"av. providencia 1187|providencia": [
+-33.42958,
+-70.62105
+],
 "av. providencia 1208|providencia": [
 -33.42908,
 -70.62151
@@ -4276,6 +4289,10 @@
 "av. republica de croacia 0738|antofagasta": [
 -23.67822,
 -70.41291
+],
+"av. republica de croacia 809|antofagasta": [
+-23.67658,
+-70.41271
 ],
 "av. republica n 20 local 1|santiago": [
 -33.44827,
@@ -5125,6 +5142,7 @@
 -38.73003,
 -72.62465
 ],
+"avenida alemania 4839|cerro alegre": null,
 "avenida alemania 671 local 3093|temuco": [
 -38.73265,
 -72.61016
@@ -5522,6 +5540,10 @@
 "avenida chamisero 9790|colina": [
 -33.32164,
 -70.62494
+],
+"avenida chicureo 2300 local 2a|colina": [
+-33.27926,
+-70.6321
 ],
 "avenida chicureo 2300|colina": [
 -33.28587,
@@ -6322,6 +6344,10 @@
 -33.39248,
 -70.58052
 ],
+"avenida luis pasteur 6288|vitacura": [
+-33.38445,
+-70.57411
+],
 "avenida luis pasteur 6625|vitacura": [
 -33.381,
 -70.57067
@@ -6473,6 +6499,10 @@
 -33.42951,
 -70.53912
 ],
+"avenida padre hurtado norte 1631|vitacura": [
+-33.38961,
+-70.5485
+],
 "avenida padre hurtado sur 1621|las condes": [
 -33.42346,
 -70.53883
@@ -6618,6 +6648,7 @@
 -70.63532
 ],
 "avenida prat s/n sector playa|arauco": null,
+"avenida presidennte rieesco 3471|las condes": null,
 "avenida presidente arturo alessandri 1117|coquimbo": [
 -29.97219,
 -71.33629
@@ -7165,6 +7196,10 @@
 "barcelona 2095|providencia": [
 -33.4251,
 -70.61077
+],
+"baron pierre de coubertin 62|santiago": [
+-33.44054,
+-70.63546
 ],
 "barro arana 1068 local 8|concepcion": null,
 "barros aarana 1068 local 73|concepcion": null,
@@ -7796,6 +7831,10 @@
 -33.35529,
 -70.53977
 ],
+"camino los trapenses 3023|lo barnechea": [
+-33.34766,
+-70.54226
+],
 "camino los trapenses 3145|lo barnechea": [
 -33.34661,
 -70.54295
@@ -8425,6 +8464,7 @@
 -35.33167,
 -72.4099
 ],
+"cuarenta y dos oriente 1284|talca": null,
 "cuevas 405 local 2085|rancagua": [
 -34.16883,
 -70.74076
@@ -8436,6 +8476,10 @@
 "cuevas n 483|rancagua": [
 -34.17022,
 -70.73272
+],
+"cumming 168|valparaiso": [
+-33.04543,
+-71.3758
 ],
 "curali 930|san fernando": [
 -34.59067,
@@ -10125,6 +10169,10 @@
 -33.00884,
 -71.5473
 ],
+"libertador bernardo ohiggins 136|santiago": [
+-33.43844,
+-70.63692
+],
 "libertador general bernardo ohiggins 1102|concepcion": null,
 "libertador gral. bernardo ohiggins 1102|concepcion": null,
 "limache 3865|vina del mar": [
@@ -11603,6 +11651,10 @@
 -36.72761,
 -73.10822
 ],
+"perquilauquen 80|talca": [
+-35.39339,
+-71.61391
+],
 "piacavi 284|concepcion": null,
 "pilpilco 800 barrio industrial|puerto montt": null,
 "pio xi 1615|vitacura": [
@@ -11941,6 +11993,14 @@
 -33.58443,
 -70.4507
 ],
+"rancagua 210 (entrada por benavente)|puerto montt": [
+-41.47081,
+-72.94098
+],
+"rancagua 210|puerto montt": [
+-41.47081,
+-72.94098
+],
 "rancagua 693|providencia": [
 -33.43966,
 -70.62366
@@ -12006,6 +12066,10 @@
 "rio itata 9654|pudahuel": [
 -33.43106,
 -70.77357
+],
+"roberto bravo 77 b|melipilla pomaire": [
+-33.6473,
+-71.14955
 ],
 "roberto espinoza 718|santiago": [
 -33.45475,
@@ -12091,6 +12155,10 @@
 -71.56254
 ],
 "ruta 68 km 45.500 km 45,5|curacavi": null,
+"ruta 68 km 48,5|curacavi": [
+-33.3876,
+-71.26486
+],
 "ruta f 30 e|puchuncavi": [
 -32.76794,
 -71.29749
@@ -12409,6 +12477,10 @@
 "santa beatriz 22|providencia": [
 -33.42741,
 -70.61758
+],
+"santa blanca 1969|lo barnechea": [
+-33.35546,
+-70.53197
 ],
 "santa catalina anibal pinto 436|buin": [
 -33.73455,
@@ -13198,6 +13270,10 @@
 -33.49872,
 -70.72404
 ],
+"|cerro alegre": [
+-30.87635,
+-71.00379
+],
 "|cerro navia": [
 -33.42528,
 -70.74615
@@ -13550,6 +13626,10 @@
 "|melipilla": [
 -33.68551,
 -71.21458
+],
+"|melipilla pomaire": [
+-33.64994,
+-71.15095
 ],
 "|molina": [
 -35.11397,
