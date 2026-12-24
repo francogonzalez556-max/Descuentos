@@ -1,7 +1,7 @@
 {
  "fuente": "bancochile",
  "nombre": "Banco de Chile",
- "actualizado": "2026-12-23T14:05:24",
+ "actualizado": "2026-12-24T14:06:24",
  "items": [
   {
    "id": "avis-rent-a-car",
@@ -18926,6 +18926,29 @@
    ]
   },
   {
+   "id": "kuna-foods",
+   "comercio": "Kuna Foods",
+   "titulo": "20% dto. miércoles online",
+   "pct": 20,
+   "detalle": "Kuna Foods es una empresa chilena dedicada a la creación de snacks infantiles de etiqueta limpia, ricos para familias con niños que les importa entregar amor y cariño a través de alimentos saludables y que necesiten disfrutar la crianza sin culpa en una era de sobreexigencia. · 20% dto. miércoles online kunafoods.cl · Obtén tu descuento ingresando los 6 primeros dígitos de tus Tarjetas del Chile como código de dto. · Descuento no aplica para valor del despacho. · No acumulable con otras promociones. · Revisa cobertura de despacho en kunafoods.cl · Descuento exclusivo pagando con tus Tarjeta...",
+   "categoria": "comida",
+   "subcategoria": "Sabores Gourmet",
+   "dias": [
+    3
+   ],
+   "modalidad": [
+    "online"
+   ],
+   "medio": "Tarjetas de crédito y débito Banco de Chile / Edwards",
+   "tope": null,
+   "desde": null,
+   "hasta": "2027-05-31",
+   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/kuna-foods",
+   "imagen": "https://assets.bancochile.cl/uploads/000/097/423/dffc01f0-ca49-4d6f-921c-55a49bd5e1d6/original/logo-web-Kuna-Foods.jpg",
+   "regiones": [],
+   "locales": []
+  },
+  {
    "id": "la-barquera",
    "comercio": "La Barquera",
    "titulo": "20% dto. martes a jueves presencial",
@@ -19428,6 +19451,36 @@
    "hasta": "2026-12-31",
    "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/cocina-de-javier-50dp",
    "imagen": "https://assets.bancochile.cl/uploads/000/056/718/4f387b14-15f0-4592-9dc1-8ced41c44bc1/original/logo-web-La-Cocina-de-Javier.jpg",
+   "regiones": [
+    "Metropolitana"
+   ],
+   "locales": [
+    {
+     "d": "VITACURA 7482",
+     "c": "VITACURA"
+    }
+   ]
+  },
+  {
+   "id": "la-cocina-de-javier",
+   "comercio": "La Cocina de Javier",
+   "titulo": "30% dto. martes",
+   "pct": 30,
+   "detalle": "Son amantes de la gastronomía Española, La Cocina de Javier es el lugar ideal para que disfruten de los mejores platos de la cocina Española Un prestigioso restaurante que se ha ganado su reconocimiento gracias a sus exquisitas paellas, platos, tapas y sangrías típicas del sabor de España. · 30% dto. martes pagando con tus tarjetas del Chile. · No acumulable con otras promociones, menús ni happy hour. · Tope de descuento de $30.000 pesos. · Promoción válida hasta el 31 de mayo de 2027.",
+   "categoria": "comida",
+   "subcategoria": "Restaurantes y bares",
+   "dias": [
+    2
+   ],
+   "modalidad": [
+    "presencial"
+   ],
+   "medio": "Tarjetas de crédito y débito Banco de Chile / Edwards",
+   "tope": "Tope de descuento de $30.000 pesos",
+   "desde": null,
+   "hasta": "2027-05-31",
+   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/la-cocina-de-javier",
+   "imagen": "https://assets.bancochile.cl/uploads/000/055/285/68be8da0-a204-44ae-9aaf-63334f09291b/original/logo-web-La-Cocina-de-Javier.jpg",
    "regiones": [
     "Metropolitana"
    ],
@@ -21692,7 +21745,7 @@
    "comercio": "MARLEY COFFEE",
    "titulo": "35% dto. martes online y presencial",
    "pct": 35,
-   "detalle": "35% dto en marleycoffee.cl ingresando el código MARLEYBCH como cupón de descuento y pagando con tus Tarjetas del Chile. · 35% dto presencial exclusivo en bebidas frías o calientes en base a té o café pagando con tus Tarjetas del Chile. · Tope de descuento $60.000 por transacción. · Excluye máquina de café Espresso Rise Up. · No acumulable con otras promociones. · No aplica para el valor del despacho. · Promoción válida todos los martes hasta el 29 de diciembre de 20‍26.",
+   "detalle": "35% dto en marleycoffee.cl ingresando el código MARLEYBCH como cupón de descuento y pagando con tus Tarjetas del Chile. · 35% dto presencial exclusivo en bebidas frías o calientes en base a té o café pagando con tus Tarjetas del Chile. · Tope de descuento $60.000 por transacción. · Excluye máquina de café Espresso Rise Up. · No acumulable con otras promociones. · No aplica para el valor del despacho. · Promoción válida hasta el 30 de junio de 2027.",
    "categoria": "comida",
    "subcategoria": "Cafeterías",
    "dias": [
@@ -21705,7 +21758,7 @@
    "medio": "Tarjetas de crédito y débito Banco de Chile / Edwards",
    "tope": "Tope de descuento $60.000 por transacción",
    "desde": null,
-   "hasta": "2026-12-31",
+   "hasta": "2027-06-30",
    "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/marley-coffee",
    "imagen": "https://assets.bancochile.cl/uploads/000/054/675/ac5d1e16-9ed7-410f-910a-c62349cb289e/original/logo-web-marley.jpg",
    "regiones": [],
@@ -23665,61 +23718,6 @@
    ]
   },
   {
-   "id": "pasteleria-riesco",
-   "comercio": "Pastelería Riesco",
-   "titulo": "25% dto. miércoles presencial y online",
-   "pct": 25,
-   "detalle": "25% dto. miércoles presencial y online. · Para compra presencial solicita tu descuento indicando tu nombre y rut al momento de pagar. · Para compra online www.tpriesco.cl ingresa los 6 primeros dígitos de tu Tarjeta como cupón de descuento. · Tope de dto. $25.000 por compra · Beneficio aplica para productos de marca Riesco, se excluye productos de la marca NAT, Bocanboca, Amelia Donoso, Heléne de Fleurac, Le Banquet, Los Nietitos y otras marcas que se incorporen a las tiendas · Descuento no aplica para valor del despacho. · Revisa cobertura de despacho en www.tpriesco.cl · No acumulable con...",
-   "categoria": "comida",
-   "subcategoria": "Cafeterías",
-   "dias": [
-    3
-   ],
-   "modalidad": [
-    "presencial",
-    "online"
-   ],
-   "medio": "Tarjetas de crédito y débito Banco de Chile / Edwards",
-   "tope": "Tope de dto. $25.000 por compra",
-   "desde": null,
-   "hasta": "2027-06-30",
-   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/pasteleria-riesco",
-   "imagen": "https://assets.bancochile.cl/uploads/000/086/593/eb054f61-206f-433f-b13d-553e664da6b2/original/logo-web-PasteleriaRiesco.jpg",
-   "regiones": [
-    "Metropolitana"
-   ],
-   "locales": [
-    {
-     "d": "Avenida Presidennte Rieesco 3471",
-     "c": "Las Condes"
-    },
-    {
-     "d": "Avenida Padre Hurtado Norte 1631",
-     "c": "Vitacura"
-    },
-    {
-     "d": "Camino los Trapenses 3023",
-     "c": "Lo Barnechea"
-    },
-    {
-     "d": "Avenida Luis Pasteur 6288",
-     "c": "Vitacura"
-    },
-    {
-     "d": "Camino las Flores 12640",
-     "c": "Las Condes"
-    },
-    {
-     "d": "Santa Blanca 1969",
-     "c": "Lo Barnechea"
-    },
-    {
-     "d": "Avenida Chicureo 2300 Local 2A",
-     "c": "Colina"
-    }
-   ]
-  },
-  {
    "id": "peaky-nuts",
    "comercio": "Peaky Nuts",
    "titulo": "25% dto. martes presencial y online",
@@ -24147,6 +24145,37 @@
    "desde": "2026-12-01",
    "hasta": "2026-12-31",
    "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/pistacho",
+   "imagen": "https://assets.bancochile.cl/uploads/000/075/257/60e5e147-37ad-4f2e-b3b8-32bc6f33a9bf/original/logo-web-Pistacho.jpg",
+   "regiones": [
+    "Valparaíso",
+    "Los Lagos"
+   ],
+   "locales": [
+    {
+     "d": "Strip Center Portal Las Quemas local 15 y 16",
+     "c": "Los Lagos"
+    }
+   ]
+  },
+  {
+   "id": "pistacho-20dto",
+   "comercio": "Pistacho",
+   "titulo": "20% dto. miércoles presencial",
+   "pct": 20,
+   "detalle": "En el corazón de la ciudad, Pistacho es el punto de encuentro para quienes buscan disfrutar de una experiencia gastronómica variada y con sabor. Desde el 2014, nos especializamos en ofrecer lo mejor de la cocina urbana: pizzas artesanales, hamburguesas jugosas, ensaladas frescas, picoteos ideales para compartir, además de una amplia selección de cervezas y cócteles que hacen de cada visita un buen motivo para brindar. · 20% dto. miércoles presencial · No acumulable con otras ofertas, menú y/o promociones. · Beneficio exclusivo pagando con tus Tarjetas del Chile. · Promoción válida hasta el ...",
+   "categoria": "comida",
+   "subcategoria": "Restaurantes y bares",
+   "dias": [
+    3
+   ],
+   "modalidad": [
+    "presencial"
+   ],
+   "medio": "Tarjetas de crédito y débito Banco de Chile / Edwards",
+   "tope": null,
+   "desde": null,
+   "hasta": "2027-05-31",
+   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/pistacho-20dto",
    "imagen": "https://assets.bancochile.cl/uploads/000/075/257/60e5e147-37ad-4f2e-b3b8-32bc6f33a9bf/original/logo-web-Pistacho.jpg",
    "regiones": [
     "Valparaíso",
@@ -25177,6 +25206,39 @@
    ]
   },
   {
+   "id": "puerto-seco-radisson-curico",
+   "comercio": "Restaurante Puerto Seco, Hotel Radisson Curicó",
+   "titulo": "20% dto. jueves a domingo presencial",
+   "pct": 20,
+   "detalle": "Ven a vivir una experiencia gastronómica distinta en un ambiente acogedor y moderno. Ya sea para un desayuno de trabajo, un almuerzo en familia o una cena especial, Puerto Seco es tu mejor elección en Curicó. · 20% dto. jueves a domingo presencial · Solicita tu descuento al momento de pagar. · No acumulable con otras promociones. · Descuento exclusivo pagando con tus Tarjetas del Chile. · Promoción válida hasta el 31 de mayo de 2027.",
+   "categoria": "comida",
+   "subcategoria": "Restaurantes y bares",
+   "dias": [
+    4,
+    5,
+    6,
+    7
+   ],
+   "modalidad": [
+    "presencial"
+   ],
+   "medio": "Tarjetas de crédito y débito Banco de Chile / Edwards",
+   "tope": null,
+   "desde": null,
+   "hasta": "2027-05-31",
+   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/puerto-seco-radisson-curico",
+   "imagen": "https://assets.bancochile.cl/uploads/000/078/010/9a627887-d588-46d7-b0f6-8d999b0f2c8d/original/logo-web-radisson.jpg",
+   "regiones": [
+    "Maule"
+   ],
+   "locales": [
+    {
+     "d": "San Francisco 35",
+     "c": "Curicó"
+    }
+   ]
+  },
+  {
    "id": "rishtedar",
    "comercio": "Rishtedar",
    "titulo": "40% dto. jueves de diciembre",
@@ -25308,6 +25370,63 @@
     {
      "d": "Cuarenta y dos Oriente 1284",
      "c": "Talca"
+    }
+   ]
+  },
+  {
+   "id": "roggendorf",
+   "comercio": "Roggendorf",
+   "titulo": "15% dto. lunes a miércoles presencial",
+   "pct": 15,
+   "detalle": "Pastelería Roggendorf es una empresa familiar fundada en 1955 en Concepción por inmigrantes alemanes. Con más de 70 años de tradición, destaca por sus recetas originales, calidad y sabor, consolidándose como una de las pastelerías más reconocidas del sur de Chile. · 15% dto. lunes a miércoles compra presencial. · Solicita tu descuento al momento de pagar. · No acumulable con otras promociones. · Descuento exclusivo pagando con tus Tarjetas del Chile. · Promoción válida hasta el 31 de mayo de 2027.",
+   "categoria": "comida",
+   "subcategoria": "Restaurantes y bares",
+   "dias": [
+    1,
+    2,
+    3
+   ],
+   "modalidad": [
+    "presencial"
+   ],
+   "medio": "Tarjetas de crédito y débito Banco de Chile / Edwards",
+   "tope": null,
+   "desde": null,
+   "hasta": "2027-05-31",
+   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/roggendorf",
+   "imagen": "https://assets.bancochile.cl/uploads/000/108/050/407dc845-47c2-4209-b8e2-eb361ba6c282/original/logo-web-Roggendorf.jpg",
+   "regiones": [
+    "Metropolitana",
+    "Biobío"
+   ],
+   "locales": [
+    {
+     "d": "Avenida Los Carrera 1985",
+     "c": "Concepción"
+    },
+    {
+     "d": "O´Higgins 832",
+     "c": "Concepción"
+    },
+    {
+     "d": "Av. Los Aromos 1461",
+     "c": "San Pedro de la Paz"
+    },
+    {
+     "d": "Av. Pedro de Valdivia 721",
+     "c": "Concepción"
+    },
+    {
+     "d": "Arturo Junge 137",
+     "c": "Concepción"
+    },
+    {
+     "d": "Av. Francesa 97",
+     "c": "Concepción"
+    },
+    {
+     "d": "Rosario Sur 95",
+     "c": "Las Condes"
     }
    ]
   },
@@ -28297,6 +28416,40 @@
    ]
   },
   {
+   "id": "umai-sushi-fusion-nikkei",
+   "comercio": "Umai Sushi Fusion & Nikkei",
+   "titulo": "20% dto. miércoles presencial",
+   "pct": 20,
+   "detalle": "Disfruta de una deliciosa experiencia gastronómica inspirada en la cocina japonesa y Nikkei, con una variedad de rolls, combinaciones irresistibles y sabores pensados para conquistar tu paladar. En Umai Fusion encontrarás el lugar perfecto para compartir con amigos y familiares, disfrutar en pareja o darte un gusto con algo rico. · 20% dto. miércoles en compra presencial. · Solicita tu descuento al momento de pagar. · No acumulable con otras promociones. · Descuento exclusivo pagando con tus Tarjetas del Chile. · Promoción válida hasta el 31 de diciembre de 2027.",
+   "categoria": "comida",
+   "subcategoria": "Restaurantes y bares",
+   "dias": [
+    3
+   ],
+   "modalidad": [
+    "presencial"
+   ],
+   "medio": "Tarjetas de crédito y débito Banco de Chile / Edwards",
+   "tope": null,
+   "desde": null,
+   "hasta": "2027-12-31",
+   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/umai-sushi-fusion-nikkei",
+   "imagen": "https://assets.bancochile.cl/uploads/000/127/207/1a41f476-134d-479b-a34e-bdd8b2ed59be/original/logo-web-Umai-Sushi.jpg",
+   "regiones": [
+    "Metropolitana"
+   ],
+   "locales": [
+    {
+     "d": "Av. General Baquedano 1052",
+     "c": "Paine"
+    },
+    {
+     "d": "Miraflores 230 Alto Jahuel",
+     "c": "Buin"
+    }
+   ]
+  },
+  {
    "id": "umami-bar-nikkei",
    "comercio": "UMAMI Bar Nikkei",
    "titulo": "20% dto. lunes y martes presencial",
@@ -28625,6 +28778,38 @@
     {
      "d": "Maipu 295",
      "c": "Antofagasta"
+    }
+   ]
+  },
+  {
+   "id": "wayk-u",
+   "comercio": "Wayk´U",
+   "titulo": "20% dto. lunes y martes",
+   "pct": 20,
+   "detalle": "Wayk´U es un restaurante que destaca por su excelente gastronomía, ambiente acogedor y servicio de alta calidad. Sus platos combinan tradición e innovación, ofreciendo sabores únicos. Además, su atención amable y profesional hace que cada visita sea una experiencia memorable, lo que lo convierte en un lugar altamente recomendado por sus clientes. · 20% dto. lunes y martes presencial pagando con tus Tarjetas del Chile · No acumulable con otras promociones, menús ni happy hour. · Beneficio exclusivo pagando con tus Tarjetas del Chile. · Promoción válida hasta el 31 de mayo de 2027.",
+   "categoria": "comida",
+   "subcategoria": "Restaurantes y bares",
+   "dias": [
+    1,
+    2
+   ],
+   "modalidad": [
+    "presencial"
+   ],
+   "medio": "Tarjetas de crédito y débito Banco de Chile / Edwards",
+   "tope": null,
+   "desde": null,
+   "hasta": "2027-05-31",
+   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/wayk-u",
+   "imagen": "https://assets.bancochile.cl/uploads/000/105/241/c1f0f33e-f062-4096-aba4-264fd8d85913/original/logo-web-Wayku.jpg",
+   "regiones": [
+    "Metropolitana"
+   ],
+   "locales": [
+    {
+     "d": "Las Perdices 2990",
+     "c": "Peñalolén",
+     "n": "local 16"
     }
    ]
   },

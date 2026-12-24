@@ -898,6 +898,7 @@
 -53.1588,
 -70.90931
 ],
+"arturo junge 137|concepcion": null,
 "arturo prat 1041|san felipe": [
 -32.75018,
 -70.72493
@@ -2611,6 +2612,10 @@
 -41.44236,
 -72.91105
 ],
+"av. francesa 97|concepcion": [
+-36.84526,
+-73.05128
+],
 "av. francisco bilbao 1315|providencia": [
 -33.4412,
 -70.62477
@@ -2672,6 +2677,10 @@
 "av. gaston hamel nieto 527|vina del mar": [
 -32.95842,
 -71.53973
+],
+"av. general baquedano 1052|paine": [
+-33.81705,
+-70.74316
 ],
 "av. general baquedano 86|coquimbo": [
 -29.9095,
@@ -3461,6 +3470,10 @@
 -33.13262,
 -71.56414
 ],
+"av. los aromos 1461|san pedro de la paz": [
+-36.85092,
+-73.0933
+],
 "av. los carrera 1765, loc n 8|quilpue": null,
 "av. los carrera 301|concepcion": [
 -36.82968,
@@ -3977,6 +3990,10 @@
 "av. pedro de valdivia 611|concepcion": [
 -36.84612,
 -73.05158
+],
+"av. pedro de valdivia 721|concepcion": [
+-36.84286,
+-73.05286
 ],
 "av. pedro fontova 6651|huechuraba": [
 -33.3621,
@@ -6259,6 +6276,10 @@
 "avenida lircay 2455|talca": [
 -35.4051,
 -71.64193
+],
+"avenida los carrera 1985|concepcion": [
+-36.81684,
+-73.03657
 ],
 "avenida los carrera 2242|copiapo": [
 -27.37812,
@@ -11044,6 +11065,10 @@
 -33.44014,
 -70.64539
 ],
+"miraflores 230 alto jahuel|buin": [
+-33.73044,
+-70.68414
+],
 "miraflores 358|santiago": [
 -33.43848,
 -70.64566
@@ -11261,6 +11286,10 @@
 "ohiggins 801|concepcion": [
 -36.82665,
 -73.04797
+],
+"ohiggins 832|concepcion": [
+-36.82677,
+-73.04748
 ],
 "ohiggins 857|copiapo": [
 -27.3755,
@@ -12091,6 +12120,10 @@
 -33.40758,
 -70.57182
 ],
+"rosario sur 95|las condes": [
+-33.41037,
+-70.5703
+],
 "rudecindo ortega 01650|temuco": [
 -38.71686,
 -72.56506
@@ -12262,6 +12295,10 @@
 "san francisco 320|puerto varas": [
 -41.31684,
 -72.98476
+],
+"san francisco 35|curico": [
+-34.98626,
+-71.23321
 ],
 "san francisco 400|puerto varas": [
 -41.31732,
