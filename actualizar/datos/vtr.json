@@ -1,7 +1,7 @@
 {
  "fuente": "vtr",
  "nombre": "VTR (Claro Club)",
- "actualizado": "2026-12-24T14:06:56",
+ "actualizado": "2026-12-25T14:09:13",
  "items": [
   {
    "id": "6a32c3d87599dc4d28cebaba",
@@ -458,26 +458,6 @@
    "regiones": []
   },
   {
-   "id": "6a569d23072bee2b5beeb0a2",
-   "comercio": "Lipigas",
-   "titulo": "Hasta 6.000 Dcto. en Lipigas",
-   "pct": null,
-   "detalle": "¡Ahorra en tu carga de gas con Claro Club! Con LipiApp MiCilindro accede a descuentos exclusivos en la compra de cilindros Lipigas: $1.000 de descuento en cilindros de 5 kg. $3.000 de descuento en cilindros de 11 kg y 11 kg Plus. $6.000 de descuento en cilindros de 45 kg. Válido hasta el 31 de diciembre de 2027, o hasta agotar el stock de 3.000 cupones para cada mes durante la vigencia de la promoción. ¿Cómo obtener tu beneficio? Haz clic en \"Obtener cupón\". Encuentra tu código en la sección Mis cupones. Descarga o ingresa a LipiApp MiCilindro. Ingresa el código al momento de realizar tu comp…",
-   "categoria": "hogar",
-   "subcategoria": "Servicios",
-   "dias": [],
-   "modalidad": [
-    "online"
-   ],
-   "medio": "Clientes VTR / Claro (cupón en Claro Club)",
-   "tope": "",
-   "desde": null,
-   "hasta": "2026-12-31",
-   "url": "https://www.clarochile.cl/personas/servicios/claro-club/?beneficio=6a569d23072bee2b5beeb0a2",
-   "imagen": "https://clarofanspromo.clarochile.cl/files/1788291605411L.jpg",
-   "regiones": []
-  },
-  {
    "id": "6b102ec362c67a5bbcdf6c49",
    "comercio": "Laura Pausini Wolrd Tour",
    "titulo": "Laura Pausini: 20% Dcto.",
@@ -515,6 +495,26 @@
    "hasta": "2027-11-01",
    "url": "https://www.clarochile.cl/personas/servicios/claro-club/?beneficio=6a3154c0d5c94393b92efe9e",
    "imagen": "https://clarofanspromo.clarochile.cl/files/1788187907570L.jpg",
+   "regiones": []
+  },
+  {
+   "id": "6a569d23072bee2b5beeb0a2",
+   "comercio": "Lipigas",
+   "titulo": "Hasta 6.000 Dcto. en Lipigas",
+   "pct": null,
+   "detalle": "¡Ahorra en tu carga de gas con Claro Club! Con LipiApp MiCilindro accede a descuentos exclusivos en la compra de cilindros Lipigas: $1.000 de descuento en cilindros de 5 kg. $3.000 de descuento en cilindros de 11 kg y 11 kg Plus. $6.000 de descuento en cilindros de 45 kg. Válido hasta el 31 de diciembre de 2027, o hasta agotar el stock de 3.000 cupones para cada mes durante la vigencia de la promoción. ¿Cómo obtener tu beneficio? Haz clic en \"Obtener cupón\". Encuentra tu código en la sección Mis cupones. Descarga o ingresa a LipiApp MiCilindro. Ingresa el código al momento de realizar tu comp…",
+   "categoria": "hogar",
+   "subcategoria": "Servicios",
+   "dias": [],
+   "modalidad": [
+    "online"
+   ],
+   "medio": "Clientes VTR / Claro (cupón en Claro Club)",
+   "tope": "",
+   "desde": null,
+   "hasta": "2026-12-31",
+   "url": "https://www.clarochile.cl/personas/servicios/claro-club/?beneficio=6a569d23072bee2b5beeb0a2",
+   "imagen": "https://clarofanspromo.clarochile.cl/files/1788291605411L.jpg",
    "regiones": []
   },
   {
@@ -891,24 +891,6 @@
    "regiones": []
   },
   {
-   "id": "6ad0dc76f4d48606a9289660",
-   "comercio": "Smartfit",
-   "titulo": "Smarfit: Plan Black a $29.990",
-   "pct": null,
-   "detalle": "Obtén inscripción gratis y accede al Plan Black por $29.900 mensuales en Smart Fit. ¿Cómo obtener tu beneficio? Ingresa a la App Claro Club. Descarga tu cupón de beneficio. Acércate a un club Smart Fit y presenta tu cupón al momento de la inscripción. Activa tu beneficio y comienza a disfrutar tu entrenamiento. Condiciones Vigencia: Válido hasta el 31 de diciembre de 2026. Beneficio exclusivo para clientes Claro. Inscripción gratis, valor referencial $29.900. Plan Black por $29.900 mensuales durante 12 meses, precio lista $34.900 mensuales. Valor de matrícula anual: $26.800. Beneficio extensi…",
-   "categoria": "belleza_salud",
-   "subcategoria": "Belleza",
-   "dias": [],
-   "modalidad": [],
-   "medio": "Clientes VTR / Claro (cupón en Claro Club)",
-   "tope": "",
-   "desde": null,
-   "hasta": "2026-12-31",
-   "url": "https://www.clarochile.cl/personas/servicios/claro-club/?beneficio=6ad0dc76f4d48606a9289660",
-   "imagen": "https://clarofanspromo.clarochile.cl/files/1792073019755L.jpg",
-   "regiones": []
-  },
-  {
    "id": "67ffd44f10b8e907e3f04a72",
    "comercio": "Flixbus",
    "titulo": "15% Dcto. en Flixbus",
@@ -926,6 +908,24 @@
    "hasta": "2026-12-31",
    "url": "https://www.clarochile.cl/personas/servicios/claro-club/?beneficio=67ffd44f10b8e907e3f04a72",
    "imagen": "https://clarofanspromo.clarochile.cl/files/1787939889238L.jpg",
+   "regiones": []
+  },
+  {
+   "id": "6ad0dc76f4d48606a9289660",
+   "comercio": "Smartfit",
+   "titulo": "Smarfit: Plan Black a $29.990",
+   "pct": null,
+   "detalle": "Obtén inscripción gratis y accede al Plan Black por $29.900 mensuales en Smart Fit. ¿Cómo obtener tu beneficio? Ingresa a la App Claro Club. Descarga tu cupón de beneficio. Acércate a un club Smart Fit y presenta tu cupón al momento de la inscripción. Activa tu beneficio y comienza a disfrutar tu entrenamiento. Condiciones Vigencia: Válido hasta el 31 de diciembre de 2026. Beneficio exclusivo para clientes Claro. Inscripción gratis, valor referencial $29.900. Plan Black por $29.900 mensuales durante 12 meses, precio lista $34.900 mensuales. Valor de matrícula anual: $26.800. Beneficio extensi…",
+   "categoria": "belleza_salud",
+   "subcategoria": "Belleza",
+   "dias": [],
+   "modalidad": [],
+   "medio": "Clientes VTR / Claro (cupón en Claro Club)",
+   "tope": "",
+   "desde": null,
+   "hasta": "2026-12-31",
+   "url": "https://www.clarochile.cl/personas/servicios/claro-club/?beneficio=6ad0dc76f4d48606a9289660",
+   "imagen": "https://clarofanspromo.clarochile.cl/files/1792073019755L.jpg",
    "regiones": []
   },
   {

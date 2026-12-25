@@ -1,7 +1,7 @@
 {
  "fuente": "bancochile",
  "nombre": "Banco de Chile",
- "actualizado": "2026-12-24T14:06:24",
+ "actualizado": "2026-12-25T14:07:58",
  "items": [
   {
    "id": "avis-rent-a-car",
@@ -575,6 +575,108 @@
      "d": "Ruta 226",
      "c": "Puerto Montt",
      "n": "Camino el Tepual km 10.787"
+    }
+   ]
+  },
+  {
+   "id": "mallplaza-parking",
+   "comercio": "ParkFloü y Mallplaza",
+   "titulo": "Enrola tu patente en ParkFloü y disfruta 4 estadías gratis en Mallplaza",
+   "pct": null,
+   "detalle": "Exclusivo para nuevos usuarios de ParkFloü. · Consideraciones · Válido en todos los Mallplaza de Chile, excepto Arica y Copiapó. · No acumulable con otras promociones. · ¿Cómo obtener mi beneficio? · En la App Mi Banco, selecciona “Más” > “Pagar y girar dinero” > “Parking digital”. · Enrola tu patente, selecciona tu medio de pago y ¡listo! · Obtén más información aquí . · Promoción válida hasta el 31 de diciembre de 2026.",
+   "categoria": "auto",
+   "subcategoria": "Servicios",
+   "dias": [
+    1,
+    2,
+    3
+   ],
+   "modalidad": [
+    "presencial"
+   ],
+   "medio": "Tarjetas de crédito y débito Banco de Chile / Edwards",
+   "tope": null,
+   "desde": null,
+   "hasta": "2026-12-31",
+   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/mallplaza-parking",
+   "imagen": "https://assets.bancochile.cl/uploads/000/124/316/ebfb107f-4a09-44b6-921c-7ffdacc2321a/original/logo-web-parking-v2.jpg",
+   "regiones": [
+    "Tarapacá",
+    "Antofagasta",
+    "Coquimbo",
+    "Metropolitana",
+    "Biobío"
+   ],
+   "locales": [
+    {
+     "d": "Alameda 3470",
+     "c": "Santiago",
+     "n": "Mallplaza Alameda"
+    },
+    {
+     "d": "Av. José Manuel Balmaceda 2355 p3",
+     "c": "Antofagasta",
+     "n": "Mallplaza Antofagasta"
+    },
+    {
+     "d": "Balmaceda 3242 p3",
+     "c": "Calama",
+     "n": "Mallplaza Calama"
+    },
+    {
+     "d": "Av. Heroes de la Concepción 2555 p3",
+     "c": "iquique",
+     "n": "Mallplaza Iquique"
+    },
+    {
+     "d": "Valdivia 440",
+     "c": "Los Ángeles",
+     "n": "Mallplaza Los Ángeles"
+    },
+    {
+     "d": "Av. Alberto Solari 1400 p2",
+     "c": "La Serena",
+     "n": "MMallplaza La Serena"
+    },
+    {
+     "d": "Av.Padre Hurtado Sur 875",
+     "c": "Las Condes",
+     "n": "Mallplaza Los Dominicos"
+    },
+    {
+     "d": "Av. los Carrera Poniente 301",
+     "c": "Concepción",
+     "n": "Mall Plaza Mirador Biobío"
+    },
+    {
+     "d": "Av. Americo Vespucio 1737",
+     "c": "Huechuraba",
+     "n": "Mall Plaza Norte"
+    },
+    {
+     "d": "Av.Americo Vespucio 1501",
+     "c": "Cerrillos",
+     "n": "Mall Plaza Oeste"
+    },
+    {
+     "d": "Pdte Jorge Alessandri Rodríguez 20040",
+     "c": "San Bernardo",
+     "n": "Mall Plaza Sur"
+    },
+    {
+     "d": "Camilo Henríquez 3692 piso 2",
+     "c": "Puente Alto",
+     "n": "Mall Plaza Tobalaba"
+    },
+    {
+     "d": "Jorge Alessandri 3177",
+     "c": "Talcahuano",
+     "n": "Mall Plaza Trébol"
+    },
+    {
+     "d": "Av. Vicuña Mackenna 7110 piso 2",
+     "c": "La Florida",
+     "n": "Mall Plaza Vespucio"
     }
    ]
   },
@@ -19647,13 +19749,15 @@
   {
    "id": "la-fete",
    "comercio": "La Fête Chocolat",
-   "titulo": "20% dto. lunes presencial y online",
+   "titulo": "20% dto. lunes a miércoles presencial y online",
    "pct": 20,
-   "detalle": "20% dto. los lunes en tiendas y online pagando con tus Tarjetas del Chile. · En compra online ingresa los 6 primeros dígitos de tu Tarjeta como código de descuento y en compra presencial indícalos al momento de pagar · Uso de un cupón diario por cliente. · Tope de descuento $20.000 por compra. · No válido en Clínica Las Condes, Puerto Natales. · Obtén despacho express gratis por compras sobre $30.000 en productos. · Promoción válida hasta el 31 de diciembre de 2026.",
+   "detalle": "20% dto. lunes a miércoles en tiendas y online pagando con tus Tarjetas del Chile. · En compra online ingresa los 6 primeros dígitos de tu Tarjeta como código de descuento y en compra presencial indícalos al momento de pagar · Uso de un cupón diario por cliente. · Tope de descuento $20.000 por compra. · No válido en Clínica Las Condes, Puerto Natales. · Obtén despacho express gratis por compras sobre $30.000 en productos. · Promoción válida hasta el 30 de diciembre de 2026.",
    "categoria": "comida",
    "subcategoria": "Sabores Gourmet",
    "dias": [
-    1
+    1,
+    2,
+    3
    ],
    "modalidad": [
     "presencial",
@@ -19662,7 +19766,7 @@
    "medio": "Tarjetas de crédito y débito Banco de Chile / Edwards",
    "tope": "Tope de descuento $20.000 por compra",
    "desde": null,
-   "hasta": "2026-12-31",
+   "hasta": "2026-12-30",
    "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/la-fete",
    "imagen": "https://assets.bancochile.cl/uploads/000/026/836/130402ec-40da-463b-a7f4-55101e798020/original/lafete_1_.jpg",
    "regiones": [],
@@ -38134,49 +38238,6 @@
    ]
   },
   {
-   "id": "gnomo",
-   "comercio": "Gnomo",
-   "titulo": "20% dto. todos los días presencial y online",
-   "pct": 20,
-   "detalle": "20% dto. todos los días en compra presencial y en gnomowear.cl/pages/banco-de-chile · Para compra presencial solicita tu descuento al momento de pagar. · Para compra online ingresa los 6 primeros dígitos de tu Tarjeta como cupón de descuento. · Descuento válido para compras sobre $25.000 · Descuento no aplica para valor del despacho. · Revisa cobertura de despacho en gnomowear.cl · Descuento exclusivo pagando con tus Tarjetas del Chile. · Promoción válida hasta el 24 de diciembre de 2026.",
-   "categoria": "vestuario",
-   "subcategoria": "Marcas",
-   "dias": [],
-   "modalidad": [
-    "presencial",
-    "online"
-   ],
-   "medio": "Tarjetas de crédito y débito Banco de Chile / Edwards",
-   "tope": null,
-   "desde": null,
-   "hasta": "2026-12-24",
-   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/gnomo",
-   "imagen": "https://assets.bancochile.cl/uploads/000/104/072/c22dcf9e-8c12-445c-84be-4262b73b3e6a/original/logo-web-Gnomo.jpg",
-   "regiones": [],
-   "locales": [
-    {
-     "d": "Enrique Foster Norte 80",
-     "c": "Las Condes"
-    },
-    {
-     "d": "Av. Nueva Costanera 3900",
-     "c": "Vitacura"
-    },
-    {
-     "d": "Av. Pdte. Jorge Alessandri Rodriguez 3177",
-     "c": "Talcahuano"
-    },
-    {
-     "d": "Plaza Yungay 609",
-     "c": "Osorno"
-    },
-    {
-     "d": "Av. Vicente Méndez 1545",
-     "c": "Ñuble"
-    }
-   ]
-  },
-  {
    "id": "guess",
    "comercio": "Guess",
    "titulo": "20% dto. adicional lunes presencial y online",
@@ -39380,97 +39441,6 @@
    "locales": []
   },
   {
-   "id": "kaya-unite",
-   "comercio": "Kaya Unite",
-   "titulo": "30% dto. martes presencial y online",
-   "pct": 30,
-   "detalle": "30% dto. martes 8, 15 y 22 de diciembre en compra presencial y en kayaunite.com · Para compra presencial solicita tu descuento al momento de pagar. · Para compra online ingresa los 6 primeros dígitos de tu Tarjeta como código de dto. en kayaunite.com · Descuento no aplica para valor del despacho. · Revisa cobertura de despacho en kayaunite.com · No acumulable con otras promociones. · Descuento exclusivo pagando con tus Tarjetas del Chile. · Promoción válida hasta el 24 de diciembre de 2026.",
-   "categoria": "vestuario",
-   "subcategoria": "Vestuario y calzado",
-   "dias": [
-    2
-   ],
-   "modalidad": [
-    "presencial",
-    "online"
-   ],
-   "medio": "Tarjetas de crédito y débito Banco de Chile / Edwards",
-   "tope": null,
-   "desde": null,
-   "hasta": "2026-12-24",
-   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/kaya-unite",
-   "imagen": "https://assets.bancochile.cl/uploads/000/126/425/38fb9e2e-7ca4-41fe-af70-fb3d51dcd713/original/logo-web-Kaya-Unite.jpg",
-   "regiones": [
-    "Valparaíso",
-    "Metropolitana",
-    "O'Higgins",
-    "Biobío",
-    "Los Lagos"
-   ],
-   "locales": [
-    {
-     "d": "Av. Jorge Alessandri 3177 Local C-113",
-     "c": "Concepción",
-     "n": "Mall plaza El Trébol"
-    },
-    {
-     "d": "Av. Apoquindo 4411 Local 177",
-     "c": "Santiago",
-     "n": "Galería Sub Centro"
-    },
-    {
-     "d": "Av. Comercio 2241 Local 3",
-     "c": "Pichilemu",
-     "n": "Pichilemu"
-    },
-    {
-     "d": "Av. Presidente Kennedy 5413 Local S232",
-     "c": "Las Condes",
-     "n": "Mall Parque Arauco"
-    },
-    {
-     "d": "Av. José Alcalde Délano 10492, Local 1008",
-     "c": "Lo Barnechea",
-     "n": "Mall Vivo Los Trapenses"
-    },
-    {
-     "d": "Av. Andrés Bello 2425, Local 4113",
-     "c": "Providencia",
-     "n": "Mall Costanera Center"
-    },
-    {
-     "d": "San José 114",
-     "c": "Puerto Varas",
-     "n": "Puerto Varas"
-    },
-    {
-     "d": "14 Nte. 976, Local 330",
-     "c": "Viña del Mar",
-     "n": "Mall Marina Arauco"
-    },
-    {
-     "d": "Av. Padre Sergio Correa 14500",
-     "c": "Colina",
-     "n": "Mall Piedra Roja"
-    },
-    {
-     "d": "Camino El Alba 11969, Local 209",
-     "c": "Las Condes",
-     "n": "Mall Paseo Los Dominicos"
-    },
-    {
-     "d": "Av. Nueva Costanera 3900, Local 2060, Nivel 3",
-     "c": "Vitacura",
-     "n": "Mall Casa Costanera"
-    },
-    {
-     "d": "Av. Pdte. Kennedy Lateral, 9001 Las Condes",
-     "c": "Las Condes",
-     "n": "Mall Alto Las Condes"
-    }
-   ]
-  },
-  {
    "id": "keds-20",
    "comercio": "Keds",
    "titulo": "20% dto. miércoles, jueves y viernes en compra online",
@@ -40403,55 +40373,6 @@
    ]
   },
   {
-   "id": "marathon-zapatillas-20dto",
-   "comercio": "Marathon",
-   "titulo": "20% dto. adicional viernes a domingo presencial y online",
-   "pct": 20,
-   "detalle": "20% dto. adicional de viernes a domingo. · Para compras presenciales solicita tu descuento al momento de pagar con tus Tarjetas Banco de Chile. · Para compras online, obtén descuento ingresando los seis primeros dígitos de tu tarjeta al momento de finalizar compra en marathon.cl · Descuento no aplica para valor del despacho. · Revisa cobertura de despacho en marathon.cl · Beneficio no es válido para el Outlet de Estación Central. · No acumulable con otras promociones. · Descuento exclusivo pagando con tus Tarjetas del Chile. · Promoción válida hasta el 24 de diciembre de 2026.",
-   "categoria": "vestuario",
-   "subcategoria": "Vestuario y calzado",
-   "dias": [
-    5,
-    6,
-    7
-   ],
-   "modalidad": [
-    "presencial",
-    "online"
-   ],
-   "medio": "Tarjetas de crédito y débito Banco de Chile / Edwards",
-   "tope": null,
-   "desde": null,
-   "hasta": "2026-12-24",
-   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/marathon-zapatillas-20dto",
-   "imagen": "https://assets.bancochile.cl/uploads/000/045/654/5b4b55ff-b98a-4d23-83ba-c0ddbb746640/original/LOGO-MARATHON.jpg",
-   "regiones": [],
-   "locales": [
-    {
-     "d": "Avenida Presidente Kennedy 5413",
-     "c": "Las Condes",
-     "n": "Parque Arauco Nivel 1"
-    },
-    {
-     "d": "Avenida Andrés Bello 2425",
-     "c": "Providencia",
-     "n": "Costanera Center Nivel 3"
-    },
-    {
-     "d": "Avenida Vicuña Mackena Oriente 6100",
-     "c": "La Florida"
-    },
-    {
-     "d": "Av. Américo Vespucio 399",
-     "c": "Maipú"
-    },
-    {
-     "d": "Benidorm 961 Local 278 - 280",
-     "c": "Viña del Mar"
-    }
-   ]
-  },
-  {
    "id": "maria-la-biyux",
    "comercio": "Maria La Biyux",
    "titulo": "15% dto. todos los días online",
@@ -41019,31 +40940,6 @@
      "c": "Vitacura"
     }
    ]
-  },
-  {
-   "id": "nike",
-   "comercio": "NIKE",
-   "titulo": "30% dto. adicional lunes, miércoles y viernes online",
-   "pct": 30,
-   "detalle": "Revisa los productos con descuentos en nike.cl/bancodechile · Tu descuento se verá reflejado al momento de ingresar tu Tarjeta del Chile al realizar el pago. · Antes de pagar confirma que estas en el sitio nike.cl/bancodechile y que el descuento esté aplicado. · Revisa cobertura de despacho en Nike.cl · Descuento no aplica al valor del despacho. · Tope de dto. $60.000 · Descuento exclusivo pagando con tus Tarjetas del Chile. · Promoción válida hasta el 24 de diciembre de 2026.",
-   "categoria": "vestuario",
-   "subcategoria": "Vestuario y calzado",
-   "dias": [
-    1,
-    3,
-    5
-   ],
-   "modalidad": [
-    "online"
-   ],
-   "medio": "Tarjetas de crédito y débito Banco de Chile / Edwards",
-   "tope": "Tope de dto. $60.000",
-   "desde": null,
-   "hasta": "2026-12-24",
-   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/nike",
-   "imagen": "https://assets.bancochile.cl/uploads/000/042/341/833342a7-77f0-4fb2-b6b7-d6e3cabe6de5/original/logo-web-nike.jpg",
-   "regiones": [],
-   "locales": []
   },
   {
    "id": "north-star",

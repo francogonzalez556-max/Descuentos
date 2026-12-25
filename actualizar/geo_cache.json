@@ -393,6 +393,10 @@
 -33.45296,
 -70.68221
 ],
+"alameda 3470|santiago": [
+-33.45296,
+-70.68221
+],
 "alameda bdo ohiggins 3470|santiago": null,
 "alberto le blanc 1750|lo barnechea": [
 -33.35685,
@@ -1400,6 +1404,7 @@
 -29.91267,
 -71.25821
 ],
+"av. alberto solari 1400 p2|la serena": null,
 "av. alberto solari 1400, local 134c y 138c|la serena": [
 -29.91267,
 -71.25821
@@ -2700,6 +2705,7 @@
 -20.24053,
 -70.14476
 ],
+"av. heroes de la concepcion 2555 p3|iquique": null,
 "av. heroes de la concepcion 2555, l: fc-2032|iquique": null,
 "av. heroes de la concepcion 2555|iquique": [
 -20.24053,
@@ -2915,6 +2921,7 @@
 -32.78279,
 -71.19064
 ],
+"av. jose manuel balmaceda 2355 p3|antofagasta": null,
 "av. jose manuel balmaceda 2355, local a106 - a110|antofagasta": [
 -23.64693,
 -70.40315
@@ -4608,6 +4615,10 @@
 -70.58627
 ],
 "av. vicuna mackenna 7110 mp1045|la florida": null,
+"av. vicuna mackenna 7110 piso 2|la florida": [
+-33.51755,
+-70.59837
+],
 "av. vicuna mackenna 7110|la florida": [
 -33.5229,
 -70.59869
@@ -4745,6 +4756,10 @@
 -71.51305
 ],
 "av.americo vespucio 1501 nivel 3 l:b-337|cerrillos": null,
+"av.americo vespucio 1501|cerrillos": [
+-33.51731,
+-70.71743
+],
 "av.americo vespucio 1737 local d14|huechuraba": [
 -33.36584,
 -70.67986
@@ -4879,6 +4894,10 @@
 "av.nueva las condes 12265|las condes": [
 -33.40398,
 -70.57259
+],
+"av.padre hurtado sur 875|las condes": [
+-33.4152,
+-70.5408
 ],
 "av.pajaritos 4500 dpto 11|maipu": [
 -33.48038,
@@ -7124,6 +7143,7 @@
 -29.92848,
 -71.25893
 ],
+"balmaceda 3242 p3|calama": null,
 "balmaceda 3242|calama": [
 -22.44986,
 -68.92142
@@ -7684,6 +7704,10 @@
 "camilo henriquez 3296|puente alto": [
 -33.56945,
 -70.55759
+],
+"camilo henriquez 3692 piso 2|puente alto": [
+-33.5699,
+-70.55709
 ],
 "camilo henriquez 379|valdivia": [
 -39.81879,
@@ -11528,6 +11552,10 @@
 "pb local 261|providencia": [
 -33.42922,
 -70.61129
+],
+"pdte jorge alessandri rodriguez 20040|san bernardo": [
+-33.63237,
+-70.7079
 ],
 "pdte jorge alessandri rodriguez 22008|san bernardo": [
 -33.55423,
