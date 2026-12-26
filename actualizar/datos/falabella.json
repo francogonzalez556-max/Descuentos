@@ -1,27 +1,48 @@
 {
  "fuente": "falabella",
  "nombre": "Falabella CMR",
- "actualizado": "2026-12-23T14:06:04",
+ "actualizado": "2026-12-26T13:05:38",
  "items": [
   {
-   "id": "zapatillas-on-90000-fpuntos",
-   "comercio": "¡Canjea tus zapatillas On por 90.000 Fpuntos!",
-   "titulo": "¡Canjea tus zapatillas On por 90.000 Fpuntos! (Canjea en falabella.com y tiendas.)",
-   "pct": null,
-   "detalle": "¡Renueva tus zapatillas con Fpuntos ahora! Aprovecha el beneficio y canjea Zapatillas On de mujer y hombre por 90.000 Fpuntos en falabella.com y tiendas. | Canjes válidos hasta el 24 de diciembre, hasta agotar stock de unidades disponibles para los SKU seleccionados asociados a la campaña. No acumulable con otras ofertas, promociones o beneficios. Máximo 01 producto por boleta. Canje y acumulación de Fpuntos sujeto a los términos y condiciones establecidos en el Reglamento del Programa de Fpuntos vigente disponible en www.fpuntos.cl.",
-   "categoria": "vestuario",
-   "subcategoria": "CMR Puntos",
+   "id": "tottus-40-dcto-la-pizka",
+   "comercio": "Tottus",
+   "titulo": "La Pizka: 40% dcto (Cócteles La Pizka de 1 litro)",
+   "pct": 40,
+   "detalle": "🥂 ¡Celebra el Año Nuevo con Tottus! Aprovecha un 40% de descuento pagando con CMR en cócteles La Pizka de 1 litro. | ofertas válidas pagando con tarjeta CMR o Débito Banco Falabella. Términos, condiciones y exclusiones de los descuentos y de las oportunidades únicas en www.bancofalabella.cl. El descuento se realizará al momento de pagar y es de exclusiva responsabilidad del comercio. No acumulable con otras promociones u ofertas.El pago con tarjetas de crédito puede tener costos asociados. Consultar al emisor para mayor información. Infórmese sobre la garantía estatal de los depósitos en...",
+   "categoria": "supermercado",
+   "subcategoria": "Otros",
    "dias": [],
    "modalidad": [
     "presencial",
     "online"
    ],
-   "medio": "CMR Mastercard, CMR Mastercard Premium, Tarjeta Débito Banco Falabella, CMR Mastercard Elite",
+   "medio": "CMR Mastercard, CMR Mastercard Premium, CMR Mastercard Elite, Tarjeta Débito Banco Falabella",
    "tope": "",
-   "desde": "2026-12-20",
-   "hasta": "2026-12-24",
-   "url": "https://www.bancofalabella.cl/descuentos/detalle/zapatillas-on-90000-fpuntos",
-   "imagen": "https://images.ctfassets.net/p6eyia4djstu/5mTJ2gXZWuiZ5RoWjiZFGQ/de9ff904cac30e090fa0b9bec7e2bb92/on-falabella-logo-web.webp",
+   "desde": "2026-12-23",
+   "hasta": "2027-01-02",
+   "url": "https://www.bancofalabella.cl/descuentos/detalle/tottus-40-dcto-la-pizka",
+   "imagen": "https://images.ctfassets.net/p6eyia4djstu/7BnV2SRZ0LDhgXAYGgJkmJ/2d053173bdb8a7a2e485332379269f11/Cards_La_Pizka_Logo_Tottus_horizontal.webp",
+   "regiones": [],
+   "locales": []
+  },
+  {
+   "id": "beneficios-viajeros-mastercard",
+   "comercio": "Beneficios Viajeros Mastercard",
+   "titulo": "Beneficios Viajeros Mastercard: Conoce Todos Los Beneficios (Con CMR Mastercard)",
+   "pct": null,
+   "detalle": "Beneficios Viajeros: 01. Acceso y Asistencia Mastercard Global Service: Asistencia en todo el mundo 24/7 para brindar información. Concierge Mastercard: Asistente personal y de viajes que te ayuda a organizar cada detalle. Traslado al Aeropuerto: 50% de dcto en traslados desde y hacia al Aeropuerto Arturo Benítez, pagando con tu Mastercard Black en Despegar.com o App Despegar. 02. Seguro de Viajes MasterAssist Black, MasterAssits Platinium: Programa médico integral para viajes ante emergencia. Master Rental Black, Master Rental Platinium: Cobertura por daños al vehículo arrendado....",
+   "categoria": "viajes",
+   "subcategoria": "Viajes",
+   "dias": [],
+   "modalidad": [
+    "online"
+   ],
+   "medio": "CMR Mastercard, CMR Mastercard Premium, CMR Mastercard Elite",
+   "tope": "",
+   "desde": "2026-12-01",
+   "hasta": "2027-12-31",
+   "url": "https://www.bancofalabella.cl/descuentos/detalle/beneficios-viajeros-mastercard",
+   "imagen": "https://images.ctfassets.net/p6eyia4djstu/3V9sZ5GeScBWYAwnGzoMP2/5fc2f5a4753c5deb67cd295e10c4a161/Cards_Diciembre_LOGO_Master_Card_Priceless.webp",
    "regiones": [],
    "locales": []
   },
@@ -64,27 +85,6 @@
    "hasta": "2026-12-27",
    "url": "https://www.bancofalabella.cl/descuentos/detalle/destino-del-mes",
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/5IvvxHvBVnJBpnc1MvDpqX/75b05994f9d05497530ed82d3fe51087/Piezas_Destino_del_Mes_Fpuntos_Logo_OU.webp",
-   "regiones": [],
-   "locales": []
-  },
-  {
-   "id": "promociones-fpuntos-navidad",
-   "comercio": "Promociones Fpuntos para regalar en Navidad",
-   "titulo": "Canjea tus Fpuntos por Regalos de Navidad (¡Tus Fpuntos valen oportunidades!)",
-   "pct": null,
-   "detalle": "¡Canjea tus Fpuntos por productos en promoción! ¿Hasta cuándo estarán disponibles las promociones Fpuntos? Podrás aprovechar las promociones Fpuntos hasta el 24 de diciembre o hasta agotar stock, lo que ocurra primero. Te recomendamos revisar los productos disponibles y realizar tu canje antes de que se agoten. ¿Cómo canjear mis Fpuntos por productos en promoción? Ingresa a la página de promociones Fpuntos y descubre los productos seleccionados que puedes canjear durante esta promoción navideña. Elige tus favoritos y revisa las opciones de canje disponibles. ¡Recuerda que esta promoción es...",
-   "categoria": "otros",
-   "subcategoria": "Fpuntos",
-   "dias": [],
-   "modalidad": [
-    "online"
-   ],
-   "medio": "CMR Mastercard, CMR Mastercard Premium, Tarjeta Débito Banco Falabella, CMR Mastercard Elite",
-   "tope": "",
-   "desde": "2026-12-14",
-   "hasta": "2026-12-23",
-   "url": "https://www.bancofalabella.cl/descuentos/detalle/promociones-fpuntos-navidad",
-   "imagen": "https://images.ctfassets.net/p6eyia4djstu/5ZocSr9Z9WXqdrOTQkYSsT/b2bfbf8f2af4b5c963dec8830c68306c/Cards_Fpuntos.webp",
    "regiones": [],
    "locales": []
   },
@@ -154,28 +154,6 @@
    "hasta": "2026-12-31",
    "url": "https://www.bancofalabella.cl/descuentos/detalle/20-klimber-sodimac",
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/7yNcgdKPwItUDExxJsPM6v/54c9922c74b2b7b6bbd1b6d2aad06663/Cards_Logo_Sodimac_2.webp",
-   "regiones": [],
-   "locales": []
-  },
-  {
-   "id": "calendario-adviento",
-   "comercio": "Calendario de Adviento",
-   "titulo": "Calendario de Adviento: Descubre un Beneficio Cada día (Prepara la Navidad con Beneficios)",
-   "pct": null,
-   "detalle": "Descubre una sorpresa nueva cada día Del 1 al 24 de diciembre encontrarás beneficios y descuentos especiales pensadas para acompañarte en una de las épocas más esperadas del año. ¡Entra cada día y sorpréndete con una nueva experiencia! | Descuentos y promociones válidos por el día indicado y son de exclusiva responsabilidad del comercio. Canje y acumulación de puntos sujeto a términos y condiciones del Reglamento del Programa Fpuntos vigente. Entrega y posterior atención de la promoción y de la entrega de puntos es responsabilidad exclusiva de Servicios e Inversiones Falabella Ltda., no...",
-   "categoria": "otros",
-   "subcategoria": "Servicios",
-   "dias": [],
-   "modalidad": [
-    "presencial",
-    "online"
-   ],
-   "medio": "CMR Mastercard, CMR Mastercard Premium, Tarjeta Débito Banco Falabella, CMR Mastercard Elite",
-   "tope": "",
-   "desde": "2026-11-30",
-   "hasta": "2026-12-25",
-   "url": "https://www.bancofalabella.cl/descuentos/detalle/calendario-adviento",
-   "imagen": "https://images.ctfassets.net/p6eyia4djstu/2ZRExV84OX6QbhQtDCVZEc/0a8f1e1978b72011425ccbed31519394/18453611-b685-4e94-a705-b1c6c58ca849.webp",
    "regiones": [],
    "locales": []
   },
@@ -7845,70 +7823,6 @@
      "n": "Tera"
     }
    ]
-  },
-  {
-   "id": "falabella-regalables-fpuntos",
-   "comercio": "Canje Especial Navidad",
-   "titulo": "Canje Especial Navidad: Desde 1.000 Fpuntos (Exclusivo Presencial)",
-   "pct": null,
-   "detalle": "🎄 ¡Esta Navidad, tus Fpuntos se convierten en regalos! 🎁 ¿Todavía te falta el regalo del amigo secreto o un detalle para alguien especial? 💚 En tiendas Falabella puedes canjear productos desde solo 1.000 Fpuntos y ahorrar en tus regalos navideños. ✨ Para quien disfruta un momento de relajo, sorpréndelo con unos parches antiojeras. 🎶 Y para quien siempre tiene una canción para cada ocasión, el pack de audífonos y parlante Blik puede ser el regalo perfecto. ¡Hay muchas más opciones para elegir! 🤩 👉 Visita tu tienda Falabella, elige tu regalo y canjéalo con tus Fpuntos. | Promoción válida...",
-   "categoria": "hogar",
-   "subcategoria": "Entretención",
-   "dias": [],
-   "modalidad": [
-    "presencial"
-   ],
-   "medio": "CMR Mastercard, CMR Mastercard Premium, Tarjeta Débito Banco Falabella, CMR Mastercard Elite",
-   "tope": "",
-   "desde": "2026-12-06",
-   "hasta": "2026-12-24",
-   "url": "https://www.bancofalabella.cl/descuentos/detalle/falabella-regalables-fpuntos",
-   "imagen": "https://images.ctfassets.net/p6eyia4djstu/1jN0IYzJZEHbj3PmtxjriL/92088145a4df6a1dd9df3e77e7e8f419/ultra_rebajado.webp",
-   "regiones": [],
-   "locales": []
-  },
-  {
-   "id": "calendario-adviento-23",
-   "comercio": "Calendario de Adviento",
-   "titulo": "40% dcto en GifCards Fpuntos para Victoria Secret: Descubre un Beneficio Cada día (En fpuntos.cl)",
-   "pct": 40,
-   "detalle": "Descubre una sorpresa nueva cada día 23 de Diciembre: 40% en Giftcards de Fpuntos para Victoria Secret en fpuntos.cl Del 1 al 24 de diciembre encontrarás beneficios y descuentos especiales pensadas para acompañarte en una de las épocas más esperadas del año. ¡Entra cada día y sorpréndete con una nueva experiencia!",
-   "categoria": "otros",
-   "subcategoria": "Servicios",
-   "dias": [],
-   "modalidad": [
-    "presencial",
-    "online"
-   ],
-   "medio": "CMR Mastercard, CMR Mastercard Premium, Tarjeta Débito Banco Falabella, CMR Mastercard Elite",
-   "tope": "",
-   "desde": "2026-12-22",
-   "hasta": "2026-12-23",
-   "url": "https://www.bancofalabella.cl/descuentos/detalle/calendario-adviento-23",
-   "imagen": "https://images.ctfassets.net/p6eyia4djstu/2ZRExV84OX6QbhQtDCVZEc/0a8f1e1978b72011425ccbed31519394/18453611-b685-4e94-a705-b1c6c58ca849.webp",
-   "regiones": [],
-   "locales": []
-  },
-  {
-   "id": "beneficios-viajeros-mastercard",
-   "comercio": "Beneficios Viajeros Mastercard",
-   "titulo": "Beneficios Viajeros Mastercard: Conoce Todos Los Beneficios (Con CMR Mastercard)",
-   "pct": null,
-   "detalle": "Beneficios Viajeros: 01. Acceso y Asistencia Mastercard Global Service: Asistencia en todo el mundo 24/7 para brindar información. Concierge Mastercard: Asistente personal y de viajes que te ayuda a organizar cada detalle. Traslado al Aeropuerto: 50% de dcto en traslados desde y hacia al Aeropuerto Arturo Benítez, pagando con tu Mastercard Black en Despegar.com o App Despegar. 02. Seguro de Viajes MasterAssist Black, MasterAssits Platinium: Programa médico integral para viajes ante emergencia. Master Rental Black, Master Rental Platinium: Cobertura por daños al vehículo arrendado....",
-   "categoria": "viajes",
-   "subcategoria": "Viajes",
-   "dias": [],
-   "modalidad": [
-    "online"
-   ],
-   "medio": "CMR Mastercard, CMR Mastercard Premium, CMR Mastercard Elite",
-   "tope": "",
-   "desde": "2026-12-01",
-   "hasta": "2027-12-31",
-   "url": "https://www.bancofalabella.cl/descuentos/detalle/beneficios-viajeros-mastercard",
-   "imagen": "https://images.ctfassets.net/p6eyia4djstu/3V9sZ5GeScBWYAwnGzoMP2/5fc2f5a4753c5deb67cd295e10c4a161/Cards_Diciembre_LOGO_Master_Card_Priceless.webp",
-   "regiones": [],
-   "locales": []
   }
  ]
 }
