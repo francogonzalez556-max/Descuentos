@@ -1,7 +1,7 @@
 {
  "fuente": "falabella",
  "nombre": "Falabella CMR",
- "actualizado": "2026-12-26T13:05:38",
+ "actualizado": "2026-12-27T13:51:48",
  "items": [
   {
    "id": "tottus-40-dcto-la-pizka",
@@ -43,27 +43,6 @@
    "hasta": "2027-12-31",
    "url": "https://www.bancofalabella.cl/descuentos/detalle/beneficios-viajeros-mastercard",
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/3V9sZ5GeScBWYAwnGzoMP2/5fc2f5a4753c5deb67cd295e10c4a161/Cards_Diciembre_LOGO_Master_Card_Priceless.webp",
-   "regiones": [],
-   "locales": []
-  },
-  {
-   "id": "hoteles-del-mes",
-   "comercio": "Hoteles del mes",
-   "titulo": "Canjea hoteles: Desde 40.000 Fpuntos (A través de Viajes Falabella)",
-   "pct": null,
-   "detalle": "Aprovecha los Hoteles del Mes: Chile ¡A través de Viajes Falabella! Desde: Ibis Puerto Montt 38.000 Fpuntos Ibis Copiapó 38.000 Fpuntos Ibis Valparaíso 38.000 Fpuntos Ibis Budget Santiago, Providencia 38.000 Fpuntos Ibis Styles Antofagasta 38.000 Fpuntos Ibis Budget Iquique 38.000 Fpuntos Ibis Antofagasta 40.000 Fpuntos Ibis Santiago, Providencia 40.000 Fpuntos Ibis Santiago Las Condes 40.000 Fpuntos Ibis Concepción 40.000 Fpuntos Novapark 45.000 Fpuntos Hotel Fundador 46.000 Fpuntos Mercure Santiago Centro 58.000 Fpuntos Novotel Santiago, Vitacura 71.000 Fpuntos Novotel Santiago Las...",
-   "categoria": "viajes",
-   "subcategoria": "Viajes",
-   "dias": [],
-   "modalidad": [
-    "online"
-   ],
-   "medio": "CMR Mastercard, CMR Mastercard Premium, CMR Mastercard Elite, Tarjeta Débito Banco Falabella",
-   "tope": "",
-   "desde": "2026-12-18",
-   "hasta": "2026-12-26",
-   "url": "https://www.bancofalabella.cl/descuentos/detalle/hoteles-del-mes",
-   "imagen": "https://images.ctfassets.net/p6eyia4djstu/1FOGfNcY8Wvwjo6Q21oYLG/61c2e0ae90cfba2f924801fc899e9ff0/5326591b-fd59-4481-97d7-82469f339211.webp",
    "regiones": [],
    "locales": []
   },
