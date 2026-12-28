@@ -1,7 +1,7 @@
 {
  "fuente": "falabella",
  "nombre": "Falabella CMR",
- "actualizado": "2026-12-27T13:51:48",
+ "actualizado": "2026-12-28T17:41:03",
  "items": [
   {
    "id": "tottus-40-dcto-la-pizka",
@@ -47,32 +47,11 @@
    "locales": []
   },
   {
-   "id": "destino-del-mes",
-   "comercio": "Destino del mes",
-   "titulo": "Canjea vuelos: Desde 60.000 Fpuntos (A través de Viajes Falabella)",
-   "pct": null,
-   "detalle": "Aprovecha el destino del mes: Chile ¡A través de Viajes Falabella! 60.000 Fpuntos Concepción Concepción/ Santiago Serena Serena/ Santiago Temuco Temuco/ Santiago Antofagasta Antofagasta/ Santiago Copiapó 85.000 Fpuntos Calama Calama/ Santiago Puerto Montt Puerto Montt/ Santiago Valdivia 110.000 Fpuntos Osorno Iquique Iquique/ Santiago Arica Arica/ Santiago Punta Arenas Viaja del 1 de enero de 2027 al 31 de julio de 2027. Cupos: 450 pasajes. | Promoción para canje de CMR Puntos por reservas prepagadas de vuelos desde Santiago de Chile hacia destinos seleccionados* comprando en Viajes...",
-   "categoria": "viajes",
-   "subcategoria": "Viajes",
-   "dias": [],
-   "modalidad": [
-    "online"
-   ],
-   "medio": "CMR Mastercard, CMR Mastercard Premium, CMR Mastercard Elite, Tarjeta Débito Banco Falabella",
-   "tope": "",
-   "desde": "2026-12-18",
-   "hasta": "2026-12-27",
-   "url": "https://www.bancofalabella.cl/descuentos/detalle/destino-del-mes",
-   "imagen": "https://images.ctfassets.net/p6eyia4djstu/5IvvxHvBVnJBpnc1MvDpqX/75b05994f9d05497530ed82d3fe51087/Piezas_Destino_del_Mes_Fpuntos_Logo_OU.webp",
-   "regiones": [],
-   "locales": []
-  },
-  {
    "id": "e-kart",
    "comercio": "Entradas para Eliseo e-Karts en Santiago",
    "titulo": "Entradas para Eliseo e-Karts en Santiago: 20% Descuento (Con tu CMR o Débito Banco Falabella)",
    "pct": 20,
-   "detalle": "Venta Exclusiva hasta 31 de diciembre exclusivo con tu tarjeta de crédito CMR y Débito Banco Falabella ¡Compra tus entradas! https://eliseoekarts.cl/#precios. ¿Hasta cuándo puedo aprovechar el 20% de descuento en Eliseo E-Karts? ¡Aprovecha la oportunidad de vivir la adrenalina del karting por menos! El 20% de descuento con tu Tarjeta de Crédito CMR o Tarjeta de Débito Banco Falabella estará disponible hasta el 31 de diciembre del 2027. ¿Cuál es el precio de las entradas? En Eliseo E-Karts encontrarás distintas alternativas según la estatura de cada piloto: Pista Kids: $11.990, para niños...",
+   "detalle": "Venta Exclusiva hasta 31 de diciembre exclusivo con tu tarjeta de crédito CMR y Débito Banco Falabella ¡Compra tus entradas! https://eliseoekarts.cl/#precios. ¿Hasta cuándo puedo aprovechar el 20% de descuento en Eliseo E-Karts? ¡Aprovecha la oportunidad de vivir la adrenalina del karting por menos! El 20% de descuento con tu Tarjeta de Crédito CMR o Tarjeta de Débito Banco Falabella estará disponible hasta el 31 de diciembre del 2027, con un stock mensual de 5.000 tickets con descuento ¿Cuál es el precio de las entradas? En Eliseo E-Karts encontrarás distintas alternativas según la...",
    "categoria": "entretencion",
    "subcategoria": "Entretención",
    "dias": [],
