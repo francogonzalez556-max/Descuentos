@@ -1,7 +1,7 @@
 {
  "fuente": "scotiabank",
  "nombre": "Scotiabank",
- "actualizado": "2026-12-28T17:40:32",
+ "actualizado": "2026-12-29T14:47:06",
  "items": [
   {
    "id": "d12196",
@@ -319,28 +319,6 @@
    "regiones": []
   },
   {
-   "id": "d11436",
-   "comercio": "Gasco",
-   "titulo": "40% Dcto.",
-   "pct": 40,
-   "detalle": "Disfruta de un 40% de descuento todos los viernes de diciembre de 2026 en Gasco / - Accede a un 40% Dcto. en Gasco válido para compras en carga de gas de 5, 11, 15 y 45 KG a través de la App Gasco. / - El descuento se hará efectivo al momento del pago enrolando tu Tarjeta Scotiabank a través de OneClick dentro de la App Gasco. / Las cargas no son acumulativas, se debe seleccionar solo una opción. / - Tope de descuento $30.000 por cliente titular. / - Máximo 1 uso de cupón por cliente. / - Promoción no acumulable sobre otras promociones, ni sobre el costo del despacho. / - Las cargas no son ac…",
-   "categoria": "hogar",
-   "subcategoria": "Hogar, Apps",
-   "dias": [
-    5
-   ],
-   "modalidad": [
-    "online"
-   ],
-   "medio": "Tarjetas Scotiabank",
-   "tope": "Tope de descuento $30.000 por cliente titular",
-   "desde": "2026-12-01",
-   "hasta": "2026-12-31",
-   "url": "https://www.scotiarewards.cl/scclubfront/categoria/mundos/descuentos?beneficio=GASCOAON2025",
-   "imagen": "https://www.scotiarewards.cl/scclubfront/resource/banner/GASCOSPOT261792619817.jpg",
-   "regiones": []
-  },
-  {
    "id": "d12572",
    "comercio": "Construyendo Movimiento",
    "titulo": "20% Dcto",
@@ -380,6 +358,28 @@
    "hasta": null,
    "url": "https://www.scotiarewards.cl/scclubfront/categoria/mundos/descuentos?beneficio=MAITENCILLOAON27",
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/banner/SURFCAMP%20%281%291797861099.jpg",
+   "regiones": []
+  },
+  {
+   "id": "d11436",
+   "comercio": "Gasco",
+   "titulo": "40% Dcto.",
+   "pct": 40,
+   "detalle": "Disfruta de un 40% de descuento todos los viernes de diciembre de 2026 en Gasco / - Accede a un 40% Dcto. en Gasco válido para compras en carga de gas de 5, 11, 15 y 45 KG a través de la App Gasco. / - El descuento se hará efectivo al momento del pago enrolando tu Tarjeta Scotiabank a través de OneClick dentro de la App Gasco. / Las cargas no son acumulativas, se debe seleccionar solo una opción. / - Tope de descuento $30.000 por cliente titular. / - Máximo 1 uso de cupón por cliente. / - Promoción no acumulable sobre otras promociones, ni sobre el costo del despacho. / - Las cargas no son ac…",
+   "categoria": "hogar",
+   "subcategoria": "Hogar, Apps",
+   "dias": [
+    5
+   ],
+   "modalidad": [
+    "online"
+   ],
+   "medio": "Tarjetas Scotiabank",
+   "tope": "Tope de descuento $30.000 por cliente titular",
+   "desde": "2026-12-01",
+   "hasta": "2026-12-31",
+   "url": "https://www.scotiarewards.cl/scclubfront/categoria/mundos/descuentos?beneficio=GASCOAON2025",
+   "imagen": "https://www.scotiarewards.cl/scclubfront/resource/banner/GASCOSPOT261792619817.jpg",
    "regiones": []
   },
   {
@@ -865,26 +865,6 @@
    "regiones": []
   },
   {
-   "id": "d10558",
-   "comercio": "Coderhouse",
-   "titulo": "20% Dcto. adicional",
-   "pct": 20,
-   "detalle": "Lleva tu carrera al siguiente nivel: Obtén un 20% de descuento adicional en cursos, carreras y suscripción anual a CoderPro a través de www.coderhouse.com/alianzas/scotiabank / - Válido para todas las carreras, cursos, diplomaturas y plan anual de suscripción a CoderPro, excepto Servicios de Desarrollo Profesional y plan mensual de CoderPro / - La promoción consiste en una bonificación del 20% sobre el precio de la CoderBeca. / - El código de descuento puede usarse ilimitadamente, pero sólo una vez por carrera y/o curso. / - Válido en Chile.",
-   "categoria": "educacion",
-   "subcategoria": "Educación",
-   "dias": [],
-   "modalidad": [
-    "online"
-   ],
-   "medio": "Tarjetas de Débito y Crédito Scotiabank",
-   "tope": "",
-   "desde": null,
-   "hasta": "2026-12-31",
-   "url": "https://www.scotiarewards.cl/scclubfront/categoria/mundos/descuentos?beneficio=CODERHOUSEAON",
-   "imagen": "https://www.scotiarewards.cl/scclubfront/resource/banner/Coderhouse%20%281%291772800096.jpg",
-   "regiones": []
-  },
-  {
    "id": "d10695",
    "comercio": "Fundación Julieta",
    "titulo": "Hasta 20% Dcto.",
@@ -1207,6 +1187,26 @@
    "hasta": "2026-12-31",
    "url": "https://www.scotiarewards.cl/scclubfront/categoria/mundos/descuentos?beneficio=HOTELVIKAON",
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/banner/HOTELVIK1793429020.jpg",
+   "regiones": []
+  },
+  {
+   "id": "d10558",
+   "comercio": "Coderhouse",
+   "titulo": "20% Dcto. adicional",
+   "pct": 20,
+   "detalle": "Lleva tu carrera al siguiente nivel: Obtén un 20% de descuento adicional para todas las carreras, cursos, diplomaturas y plan anual de suscripción a CoderPro ingresando como cupón de descuento SCOTIAREWARDS a través de https://www.coderhouse.com/cl/alianzas/scotiabank?utm_source=alianzas&utm_medium=scotiabank / - Válido para todas las carreras, cursos, diplomaturas y plan anual de suscripción a CoderPro. / - Excluye Servicios de Desarrollo Profesional y plan mensual de CoderPro. / - Válido sólo una vez por carrera, curso, diplomatura o suscripción anual a CoderPro / - Pagando con Tarjetas de…",
+   "categoria": "educacion",
+   "subcategoria": "Educación",
+   "dias": [],
+   "modalidad": [
+    "online"
+   ],
+   "medio": "Tarjetas de Débito y Crédito Scotiabank - Válido",
+   "tope": "",
+   "desde": "2027-01-01",
+   "hasta": "2027-01-31",
+   "url": "https://www.scotiarewards.cl/scclubfront/categoria/mundos/descuentos?beneficio=CODERHOUSEAON",
+   "imagen": "https://www.scotiarewards.cl/scclubfront/resource/banner/Coderhouse%20%281%291772800096.jpg",
    "regiones": []
   },
   {

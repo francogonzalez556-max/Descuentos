@@ -1,7 +1,7 @@
 {
  "fuente": "falabella",
  "nombre": "Falabella CMR",
- "actualizado": "2026-12-28T17:41:03",
+ "actualizado": "2026-12-29T14:47:30",
  "items": [
   {
    "id": "tottus-40-dcto-la-pizka",
@@ -3907,7 +3907,7 @@
    "comercio": "Barrio Chick'en",
    "titulo": "Dcto en Barrio Chick'en: 40% Sin Tope (Presencial en totem y por la app)",
    "pct": 40,
-   "detalle": "Para compras online descarga la App de Barrio Chicken Agrega tu tarjeta CMR o Débito Banco Falabella como medio de pago Ingresa los primeros 6 dígitos de tu tarjeta como cupón de descuento Condiciones: Presencial en totem y por la app Todos los Lunes 40% de descuento en Barrio Chicken Válido con tu CMR y Débito Banco Falabella | Oferta válida hasta el 31 de Diciembre de 2026, pagando con tarjetas CMR Falabella MasterCard o Débito Banco Falabella. Descuento en la App se aplicará al momento de pagar y es de exclusiva responsabilidad del comercio. Para compras en la App ingresar los 6...",
+   "detalle": "Para compras online descarga la App de Barrio Chicken Agrega tu tarjeta CMR o Débito Banco Falabella como medio de pago Ingresa los primeros 6 dígitos de tu tarjeta como cupón de descuento Tope de $15.000 Condiciones: Presencial en totem y por la app Todos los Lunes 40% de descuento en Barrio Chicken Válido con tu CMR y Débito Banco Falabella | Oferta válida hasta el 31 de Diciembre de 2026, pagando con tarjetas CMR Falabella MasterCard o Débito Banco Falabella. Descuento en la App se aplicará al momento de pagar y es de exclusiva responsabilidad del comercio. Para compras en la App...",
    "categoria": "comida",
    "subcategoria": "Antojos",
    "dias": [
@@ -3918,7 +3918,7 @@
     "online"
    ],
    "medio": "CMR Mastercard, CMR Mastercard Premium, CMR Mastercard Elite, Tarjeta Débito Banco Falabella",
-   "tope": "Tope de $16.000",
+   "tope": "Tope de $15.000",
    "desde": "2026-01-01",
    "hasta": "2026-12-31",
    "url": "https://www.bancofalabella.cl/descuentos/detalle/barrio-chicken",
@@ -3933,48 +3933,11 @@
    "locales": []
   },
   {
-   "id": "doggis",
-   "comercio": "Doggis",
-   "titulo": "Dcto en Doggis: 40% Sin Tope (Presencial en totem y por la app)",
-   "pct": 40,
-   "detalle": "Todos los Lunes 40% de descuento en Doggis Agrega tu tarjeta CMR o Débito Banco Falabella como medio de pago Ingresa los primeros 6 dígitos de tu tarjeta como cupón de descuento Condiciones: No aplica sobre otras promociones Presencial en totem y online por la app | Oferta válida todos los lunes hasta el 31 de Diciembre de 2026, pagando con tarjetas CMR Falabella MasterCard o Débito Banco Falabella. Descuento presencial se aplicará al momento de pagar y es de exclusiva responsabilidad del comercio. Para compras online y en la App, ingresar los 6 primeros dígitos como cupón de descuento...",
-   "categoria": "comida",
-   "subcategoria": "Antojos",
-   "dias": [
-    1
-   ],
-   "modalidad": [
-    "presencial",
-    "online"
-   ],
-   "medio": "CMR Mastercard, CMR Mastercard Premium, CMR Mastercard Elite, Tarjeta Débito Banco Falabella",
-   "tope": "Tope de $16.000",
-   "desde": "2026-01-01",
-   "hasta": "2026-12-31",
-   "url": "https://www.bancofalabella.cl/descuentos/detalle/doggis",
-   "imagen": "https://images.ctfassets.net/p6eyia4djstu/5DJ9itdQJ2lYou1YU1QCbI/a89c78510f9a87c2bdf92e8dd6cef95f/Logos_Cards_Sitio_Beneficios_Doggis.png",
-   "regiones": [
-    "Región Metropolitana de Santiago",
-    "Región de Antofagasta",
-    "Región de Arica y Parinacota",
-    "Región de Atacama",
-    "Región de Coquimbo",
-    "Región de La Araucanía",
-    "Región de Los Lagos",
-    "Región de Tarapacá",
-    "Región de Valparaíso",
-    "Región de Ñuble",
-    "Región del Biobío",
-    "Región del Maule"
-   ],
-   "locales": []
-  },
-  {
    "id": "juan-maestro",
    "comercio": "Juan Maestro",
    "titulo": "Dcto en Juan Maestro: 40% Sin Tope (Valido vía Tótem y por la app)",
    "pct": 40,
-   "detalle": "Todos los Lunes 40% de descuento en Juan Maestro Agrega tu tarjeta CMR o Débito Banco Falabella como medio de pago Ingresa los primeros 6 dígitos de tu tarjeta como cupón de descuento Condiciones: Válido vía tótem y a través de la app No es acumulable No aplica con otras promociones o beneficios | Oferta válida todos los lunes hasta el 31 de Diciembre de 2026, pagando con tarjetas CMR Falabella MasterCard o Débito Banco Falabella. Descuento presencial se aplicará al momento de pagar y es de exclusiva responsabilidad del comercio. Para compras online, en la App, ingresar los 6 primeros...",
+   "detalle": "Todos los Lunes 40% de descuento en Juan Maestro Agrega tu tarjeta CMR o Débito Banco Falabella como medio de pago Ingresa los primeros 6 dígitos de tu tarjeta como cupón de descuento Tope de $15.000 Condiciones: Válido vía tótem y a través de la app No es acumulable No aplica con otras promociones o beneficios | Oferta válida todos los lunes hasta el 31 de Diciembre de 2026, pagando con tarjetas CMR Falabella MasterCard o Débito Banco Falabella. Descuento presencial se aplicará al momento de pagar y es de exclusiva responsabilidad del comercio. Para compras online, en la App, ingresar los...",
    "categoria": "comida",
    "subcategoria": "Antojos",
    "dias": [
@@ -3984,7 +3947,7 @@
     "online"
    ],
    "medio": "CMR Mastercard, CMR Mastercard Premium, CMR Mastercard Elite, Tarjeta Débito Banco Falabella",
-   "tope": "Tope de $16.000",
+   "tope": "Tope de $15.000",
    "desde": "2026-01-01",
    "hasta": "2026-12-31",
    "url": "https://www.bancofalabella.cl/descuentos/detalle/juan-maestro",
@@ -4057,7 +4020,7 @@
    "comercio": "Tommy Beans",
    "titulo": "Dcto en Tommy Beans: 40% Sin Tope (Presencial en totem y por la app)",
    "pct": 40,
-   "detalle": "Todos los Lunes 40% de descuento en Tommy Beans Agrega tu tarjeta CMR o Débito Banco Falabella como medio de pago Ingresa los primeros 6 dígitos de tu tarjeta como cupón de descuento Condiciones: Exclusivo App y totem presencial | Oferta hasta el 31 de Diciembre de 2026, pagando con tarjetas CMR Falabella MasterCard o Débito Banco Falabella. Descuento se aplicará al momento de pagar a través de a APP y es de exclusiva responsabilidad del comercio. Para compras en la App ingresar los 6 primeros dígitos como cupón de descuento antes de realizar el pago. Tope de $16.000 de descuento por...",
+   "detalle": "Todos los Lunes 40% de descuento en Tommy Beans Agrega tu tarjeta CMR o Débito Banco Falabella como medio de pago Ingresa los primeros 6 dígitos de tu tarjeta como cupón de descuento Tope de $15.000 Condiciones: Exclusivo App y totem presencial | Oferta hasta el 31 de Diciembre de 2026, pagando con tarjetas CMR Falabella MasterCard o Débito Banco Falabella. Descuento se aplicará al momento de pagar a través de a APP y es de exclusiva responsabilidad del comercio. Para compras en la App ingresar los 6 primeros dígitos como cupón de descuento antes de realizar el pago. Tope de $15.000 de...",
    "categoria": "comida",
    "subcategoria": "Antojos",
    "dias": [
@@ -4068,7 +4031,7 @@
     "online"
    ],
    "medio": "CMR Mastercard, CMR Mastercard Premium, CMR Mastercard Elite, Tarjeta Débito Banco Falabella",
-   "tope": "Tope de $16.000",
+   "tope": "Tope de $15.000",
    "desde": "2026-01-01",
    "hasta": "2026-12-31",
    "url": "https://www.bancofalabella.cl/descuentos/detalle/tommybeans",
@@ -7781,6 +7744,131 @@
      "n": "Tera"
     }
    ]
+  },
+  {
+   "id": "canchas-euforia-lampa",
+   "comercio": "Canchas Euforia Lampa",
+   "titulo": "Dcto en Canchas Euforia Lampa: 30% Sin Tope (Exclusivo App easycancha)",
+   "pct": 30,
+   "detalle": "¡Juega con 30% de descuento en Canchas Euforia Lampa! Haz tu reserva a través de easycancha para los días lunes en Canchas Euforia Lampa y obtén un 30% de descuento sin tope pagando con tu tarjeta CMR o Débito Banco Falabella. ¿Cómo obtener tu beneficio? Entra a la app easycancha y elige un club adherido. Reserva pagando con tu tarjeta CMR o Débito Banco Falabella. ¡Listo! El descuento se aplicará de forma automática al pagar. Condiciones: Válido exclusivamente para reservas realizadas a través de la app easycancha. Aplica solo para jugar los días lunes. Válido pagando con tarjetas CMR o...",
+   "categoria": "belleza_salud",
+   "subcategoria": "Salud",
+   "dias": [
+    1
+   ],
+   "modalidad": [
+    "online"
+   ],
+   "medio": "CMR Mastercard, CMR Mastercard Premium, Tarjeta Débito Banco Falabella, CMR Mastercard Elite",
+   "tope": "Sin tope",
+   "desde": "2026-12-01",
+   "hasta": "2026-12-31",
+   "url": "https://www.bancofalabella.cl/descuentos/detalle/canchas-euforia-lampa",
+   "imagen": "https://images.ctfassets.net/p6eyia4djstu/6QjpVo7p6UJPt6xsM5fqx7/8599b359c46b883bc17ae8146e76d938/Cards_-_Ene_euforia_norte_lampa-logo-web.webp",
+   "regiones": [
+    "Región Metropolitana de Santiago"
+   ],
+   "locales": []
+  },
+  {
+   "id": "canchas-euforia-santiago",
+   "comercio": "Canchas Euforia Santiago",
+   "titulo": "Dcto en Canchas Euforia Santiago: 30% Sin Tope (Exclusivo App easycancha)",
+   "pct": 30,
+   "detalle": "¡Juega con 30% de descuento en Canchas Euforia Santiago! Haz tu reserva a través de easycancha para los días lunes en Canchas Euforia Santiago y obtén un 30% de descuento sin tope pagando con tu tarjeta CMR o Débito Banco Falabella. ¿Cómo obtener tu beneficio? Entra a la app easycancha y elige un club adherido. Reserva pagando con tu tarjeta CMR o Débito Banco Falabella. ¡Listo! El descuento se aplicará de forma automática al pagar. Condiciones: Válido exclusivamente para reservas realizadas a través de la app easycancha. Aplica solo para jugar los días lunes. Válido pagando con tarjetas...",
+   "categoria": "belleza_salud",
+   "subcategoria": "Salud",
+   "dias": [
+    1
+   ],
+   "modalidad": [
+    "online"
+   ],
+   "medio": "CMR Mastercard, CMR Mastercard Premium, Tarjeta Débito Banco Falabella, CMR Mastercard Elite",
+   "tope": "Sin tope",
+   "desde": "2026-12-01",
+   "hasta": "2026-12-31",
+   "url": "https://www.bancofalabella.cl/descuentos/detalle/canchas-euforia-santiago",
+   "imagen": "https://images.ctfassets.net/p6eyia4djstu/3kornmnswt7XmHHAi7Wnqs/eb26b7e956f129445ab98a11840cdd6e/Cards_-_Ene_euforia_santiago-logo-web.webp",
+   "regiones": [
+    "Región Metropolitana de Santiago"
+   ],
+   "locales": []
+  },
+  {
+   "id": "club-asturias-maipu",
+   "comercio": "Club Asturias Maipu",
+   "titulo": "Dcto en Club Asturias Maipu: 30% Sin Tope (Exclusivo App easycancha)",
+   "pct": 30,
+   "detalle": "¡Juega con 30% de descuento en Club Asturias Maipu! Haz tu reserva a través de easycancha para los días lunes en Club Asturias Maipu y obtén un 30% de descuento sin tope pagando con tu tarjeta CMR o Débito Banco Falabella. ¿Cómo obtener tu beneficio? Entra a la app easycancha y elige un club adherido. Reserva pagando con tu tarjeta CMR o Débito Banco Falabella. ¡Listo! El descuento se aplicará de forma automática al pagar. Condiciones: Válido exclusivamente para reservas realizadas a través de la app easycancha. Aplica solo para jugar los días lunes. Válido pagando con tarjetas CMR o...",
+   "categoria": "belleza_salud",
+   "subcategoria": "Salud",
+   "dias": [
+    1
+   ],
+   "modalidad": [
+    "online"
+   ],
+   "medio": "CMR Mastercard, CMR Mastercard Premium, Tarjeta Débito Banco Falabella, CMR Mastercard Elite",
+   "tope": "Sin tope",
+   "desde": "2026-12-01",
+   "hasta": "2026-12-31",
+   "url": "https://www.bancofalabella.cl/descuentos/detalle/club-asturias-maipu",
+   "imagen": "https://images.ctfassets.net/p6eyia4djstu/Lc6xybAx2hLtxV9D1PmUJ/fd82f7691138c4808ce0ae92b551f7aa/Cards_-_Ene_club_asturias-logo-web.webp",
+   "regiones": [
+    "Región Metropolitana de Santiago"
+   ],
+   "locales": []
+  },
+  {
+   "id": "club-asturias-la-granja",
+   "comercio": "Club Asturias La Granja",
+   "titulo": "Dcto en Club Asturias La Granja: 30% Sin Tope (Exclusivo App easycancha)",
+   "pct": 30,
+   "detalle": "¡Juega con 30% de descuento en Club Asturias La Granja! Haz tu reserva a través de easycancha para los días lunes en Club Asturias La Granja y obtén un 30% de descuento sin tope pagando con tu tarjeta CMR o Débito Banco Falabella. ¿Cómo obtener tu beneficio? Entra a la app easycancha y elige un club adherido. Reserva pagando con tu tarjeta CMR o Débito Banco Falabella. ¡Listo! El descuento se aplicará de forma automática al pagar. Condiciones: Válido exclusivamente para reservas realizadas a través de la app easycancha. Aplica solo para jugar los días lunes. Válido pagando con tarjetas CMR...",
+   "categoria": "belleza_salud",
+   "subcategoria": "Salud",
+   "dias": [
+    1
+   ],
+   "modalidad": [
+    "online"
+   ],
+   "medio": "CMR Mastercard, CMR Mastercard Premium, Tarjeta Débito Banco Falabella, CMR Mastercard Elite",
+   "tope": "Sin tope",
+   "desde": "2026-12-01",
+   "hasta": "2026-12-31",
+   "url": "https://www.bancofalabella.cl/descuentos/detalle/club-asturias-la-granja",
+   "imagen": "https://images.ctfassets.net/p6eyia4djstu/1jFaRegJj4OOhQ2nkjUERc/0746b0a4c62e7a14eb2e8395f9091b27/Cards_-_Ene_club_asturias_la_granja-logo-web.webp",
+   "regiones": [
+    "Región Metropolitana de Santiago"
+   ],
+   "locales": []
+  },
+  {
+   "id": "club-asturias-padel-maipu",
+   "comercio": "Club Asturias Padel Maipu",
+   "titulo": "Dcto en Club Asturias Padel Maipu: 30% Sin Tope (Exclusivo App easycancha)",
+   "pct": 30,
+   "detalle": "¡Juega con 30% de descuento en Club Asturias Padel Maipu! Haz tu reserva a través de easycancha para los días lunes en Club Asturias Padel Maipu y obtén un 30% de descuento sin tope pagando con tu tarjeta CMR o Débito Banco Falabella. ¿Cómo obtener tu beneficio? Entra a la app easycancha y elige un club adherido. Reserva pagando con tu tarjeta CMR o Débito Banco Falabella. ¡Listo! El descuento se aplicará de forma automática al pagar. Condiciones: Válido exclusivamente para reservas realizadas a través de la app easycancha. Aplica solo para jugar los días lunes. Válido pagando con tarjetas...",
+   "categoria": "belleza_salud",
+   "subcategoria": "Salud",
+   "dias": [
+    1
+   ],
+   "modalidad": [
+    "online"
+   ],
+   "medio": "CMR Mastercard, CMR Mastercard Premium, Tarjeta Débito Banco Falabella, CMR Mastercard Elite",
+   "tope": "Sin tope",
+   "desde": "2026-12-01",
+   "hasta": "2026-12-31",
+   "url": "https://www.bancofalabella.cl/descuentos/detalle/club-asturias-padel-maipu",
+   "imagen": "https://images.ctfassets.net/p6eyia4djstu/SdaB7KOJkO8DGxxOvXjMa/222fe016c6494d1f26e1e45073d757c9/Cards_-_Ene_club_asturias_padel-logo-web.webp",
+   "regiones": [
+    "Región Metropolitana de Santiago"
+   ],
+   "locales": []
   }
  ]
 }
