@@ -1,7 +1,7 @@
 {
  "fuente": "entel",
  "nombre": "Club Entel",
- "actualizado": "2026-12-29T14:47:46",
+ "actualizado": "2026-12-30T18:01:55",
  "items": [
   {
    "id": "dunkin",
@@ -1622,6 +1622,31 @@
    "hasta": "2026-02-28",
    "url": "https://www.entel.cl/beneficios/descuentos/mut",
    "imagen": "https://entel.cdn.modyo.com/uploads/01ea96e6-e4ec-4ad0-834a-080668bbe3bf/original/_Card_General_3_.png",
+   "regiones": []
+  },
+  {
+   "id": "hotel-mantagua",
+   "comercio": "HOTEL MANTAGUA",
+   "titulo": "30% dcto. en estadía de una noche con desayuno incluido",
+   "pct": 30,
+   "detalle": "",
+   "categoria": "viajes",
+   "subcategoria": "Viajes",
+   "dias": [
+    1,
+    2,
+    4,
+    5,
+    6,
+    7
+   ],
+   "modalidad": [],
+   "medio": "Clientes Entel (cupón en App Entel)",
+   "tope": "",
+   "desde": null,
+   "hasta": null,
+   "url": "https://www.entel.cl/beneficios/descuentos/hotel-mantagua",
+   "imagen": "https://entel.cdn.modyo.com/uploads/03c7a455-306b-4bbe-b850-6f19c387b1c6/original/card_general.webp",
    "regiones": []
   },
   {

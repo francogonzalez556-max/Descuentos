@@ -1,7 +1,7 @@
 {
  "fuente": "scotiabank",
  "nombre": "Scotiabank",
- "actualizado": "2026-12-29T14:47:06",
+ "actualizado": "2026-12-30T18:01:06",
  "items": [
   {
    "id": "d12196",
@@ -81,8 +81,8 @@
    ],
    "medio": "Tarjeta de Crédito Scotiabank",
    "tope": "",
-   "desde": "2026-12-01",
-   "hasta": "2026-12-31",
+   "desde": null,
+   "hasta": "2027-01-31",
    "url": "https://www.scotiarewards.cl/scclubfront/categoria/mundos/descuentos?beneficio=DOBLEACUMULACION25",
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/banner/VIAJESSCOTIA3SPOT261784321521.jpg",
    "regiones": []
@@ -265,8 +265,8 @@
    ],
    "medio": "Tarjeta de Crédito Scotiabank",
    "tope": "",
-   "desde": "2026-12-01",
-   "hasta": "2026-12-31",
+   "desde": null,
+   "hasta": "2027-01-31",
    "url": "https://www.scotiarewards.cl/scclubfront/categoria/mundos/descuentos?beneficio=KIDZANIAAON40",
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/banner/KIDZANIA3SPOT261785248792.jpg",
    "regiones": []
@@ -292,8 +292,8 @@
    ],
    "medio": "Tarjetas de Crédito Scotiabank",
    "tope": "Tope de descuento es de $50.000 por cliente titular",
-   "desde": "2026-12-01",
-   "hasta": "2026-12-31",
+   "desde": null,
+   "hasta": "2027-01-31",
    "url": "https://www.scotiarewards.cl/scclubfront/categoria/mundos/descuentos?beneficio=KIDZANIACUMPLEAON2026",
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/banner/KIDZANIASPOT261778101421.jpg",
    "regiones": []
@@ -303,7 +303,7 @@
    "comercio": "Cabify",
    "titulo": "30% Dcto.",
    "pct": 30,
-   "detalle": "Disfruta un 30% de descuento en servicio de traslado de pasajeros desde y/o hacia aeropuerto en Región Metropolitana todos los días de diciembre 2026. / - Tope de descuento es de $7.000 por cliente titular. / - Válido únicamente para la categoría Van exclusiva y Cabify Airport / - Aplica en servicios de traslado de pasajeros desde y/o hacia aeropuerto en Región Metropolitana todos los días de noviembre 2026. / - No es acumulable con otras promociones. / - Beneficio disponible para 2 usos mensuales por cliente titular.",
+   "detalle": "Disfruta un 30% de descuento en servicio de traslado de pasajeros desde y/o hacia aeropuerto en Región Metropolitana todos los días hasta el 31 de enero 2027. / - Tope de descuento es de $7.000 por cliente titular. / - Válido únicamente para la categoría Van exclusiva y Cabify Airport / - Aplica en servicios de traslado de pasajeros desde y/o hacia aeropuerto en Región Metropolitana todos los días de noviembre 2026. / - No es acumulable con otras promociones. / - Beneficio disponible para 2 usos mensuales por cliente titular.",
    "categoria": "auto",
    "subcategoria": "Transporte, Viajes, Apps",
    "dias": [],
@@ -312,30 +312,10 @@
    ],
    "medio": "Tarjetas de Crédito",
    "tope": "Tope de descuento es de $7.000 por cliente titular",
-   "desde": "2026-12-01",
-   "hasta": "2026-12-31",
+   "desde": null,
+   "hasta": "2026-01-31",
    "url": "https://www.scotiarewards.cl/scclubfront/categoria/mundos/descuentos?beneficio=APPCABIFYAON2026",
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/banner/CABIFY3SPOT261778103592.jpg",
-   "regiones": []
-  },
-  {
-   "id": "d12572",
-   "comercio": "Construyendo Movimiento",
-   "titulo": "20% Dcto",
-   "pct": 20,
-   "detalle": "Disfruta un 20% de descuento en el programa Reinicia tu cuerpo / Reinicia Tu Cuerpo es un programa online de ejercicio con enfoque kinesiológico, diseñado por una kinesióloga para construir progresivamente las bases del movimiento. / Durante 8 semanas, podrás realizar desde casa sesiones autogestionadas de aproximadamente 30 minutos, 5 días por semana, con ejercicios de movilidad, fuerza y estabilidad. / Obtén un 20% de descuento: precio regular $119.000; precio promocional $95.200, pago único, usando el código SCOTIA20. Máximo 350 usos totales. / Solo programa online Reinicia Tu Cuerpo. / Vá…",
-   "categoria": "entretencion",
-   "subcategoria": "Deportes y Wellness, Apps",
-   "dias": [],
-   "modalidad": [
-    "online"
-   ],
-   "medio": "Tarjetas Scotiabank",
-   "tope": "",
-   "desde": "2026-12-01",
-   "hasta": "2026-12-31",
-   "url": "https://www.scotiarewards.cl/scclubfront/categoria/mundos/descuentos?beneficio=CMOVIMIENTO26",
-   "imagen": "https://www.scotiarewards.cl/scclubfront/resource/banner/CONSTRUYENDOMOV1796059125.jpg",
    "regiones": []
   },
   {
@@ -361,11 +341,31 @@
    "regiones": []
   },
   {
+   "id": "d12572",
+   "comercio": "Construyendo Movimiento",
+   "titulo": "20% Dcto",
+   "pct": 20,
+   "detalle": "Disfruta un 20% de descuento en el programa Reinicia tu cuerpo / - Reinicia Tu Cuerpo es un programa online de ejercicio con enfoque kinesiológico, diseñado por una kinesióloga para construir progresivamente las bases del movimiento. / - Durante 8 semanas, podrás realizar desde casa sesiones autogestionadas de aproximadamente 30 minutos, 5 días por semana, con ejercicios de movilidad, fuerza y estabilidad. / - Obtén un 20% de descuento: precio regular $119.000; precio promocional $95.200, pago único, usando el código SCOTIA20. Máximo 350 usos totales. / - Solo programa online Reinicia Tu Cuer…",
+   "categoria": "entretencion",
+   "subcategoria": "Deportes y Wellness, Apps",
+   "dias": [],
+   "modalidad": [
+    "online"
+   ],
+   "medio": "Tarjetas Scotiabank",
+   "tope": "",
+   "desde": "2026-12-01",
+   "hasta": "2027-03-31",
+   "url": "https://www.scotiarewards.cl/scclubfront/categoria/mundos/descuentos?beneficio=CMOVIMIENTO26",
+   "imagen": "https://www.scotiarewards.cl/scclubfront/resource/banner/CONSTRUYENDOMOV1796059125.jpg",
+   "regiones": []
+  },
+  {
    "id": "d11436",
    "comercio": "Gasco",
    "titulo": "40% Dcto.",
    "pct": 40,
-   "detalle": "Disfruta de un 40% de descuento todos los viernes de diciembre de 2026 en Gasco / - Accede a un 40% Dcto. en Gasco válido para compras en carga de gas de 5, 11, 15 y 45 KG a través de la App Gasco. / - El descuento se hará efectivo al momento del pago enrolando tu Tarjeta Scotiabank a través de OneClick dentro de la App Gasco. / Las cargas no son acumulativas, se debe seleccionar solo una opción. / - Tope de descuento $30.000 por cliente titular. / - Máximo 1 uso de cupón por cliente. / - Promoción no acumulable sobre otras promociones, ni sobre el costo del despacho. / - Las cargas no son ac…",
+   "detalle": "Disfruta de un 40% de descuento todos los viernes hasta el 31 de enero de 2027 en Gasco / - Accede a un 40% Dcto. en Gasco válido para compras en carga de gas de 5, 11, 15 y 45 KG a través de la App Gasco. / - El descuento se hará efectivo al momento del pago enrolando tu Tarjeta Scotiabank a través de OneClick dentro de la App Gasco. / Las cargas no son acumulativas, se debe seleccionar solo una opción. / - Tope de descuento $30.000 por cliente titular. / - Máximo 1 uso de cupón por cliente. / - Promoción no acumulable sobre otras promociones, ni sobre el costo del despacho. / - Las cargas n…",
    "categoria": "hogar",
    "subcategoria": "Hogar, Apps",
    "dias": [
@@ -376,10 +376,71 @@
    ],
    "medio": "Tarjetas Scotiabank",
    "tope": "Tope de descuento $30.000 por cliente titular",
-   "desde": "2026-12-01",
-   "hasta": "2026-12-31",
+   "desde": null,
+   "hasta": "2027-01-31",
    "url": "https://www.scotiarewards.cl/scclubfront/categoria/mundos/descuentos?beneficio=GASCOAON2025",
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/banner/GASCOSPOT261792619817.jpg",
+   "regiones": []
+  },
+  {
+   "id": "d12494",
+   "comercio": "Casa Nativa",
+   "titulo": "25% Dcto.",
+   "pct": 25,
+   "detalle": "¡Nuevo beneficio! / Disfruta de un 25% descuento en todo el sitio de Casa-Nativa a través de https://casa-nativa.cl/ pagando con tus Tarjetas de Débito o Crédito. / Descuento no acumulable con otras promociones y/o descuentos.",
+   "categoria": "hogar",
+   "subcategoria": "Hogar, E-commerce",
+   "dias": [],
+   "modalidad": [
+    "online"
+   ],
+   "medio": "Tarjetas de Débito o Crédito",
+   "tope": "",
+   "desde": null,
+   "hasta": "2027-01-31",
+   "url": "https://www.scotiarewards.cl/scclubfront/categoria/mundos/descuentos?beneficio=CASANATIVAON26",
+   "imagen": "https://www.scotiarewards.cl/scclubfront/resource/banner/CASANATIVASPOT261792684642.jpg",
+   "regiones": []
+  },
+  {
+   "id": "d12495",
+   "comercio": "PlantMe",
+   "titulo": "20% Dcto.",
+   "pct": 20,
+   "detalle": "¡Nuevo beneficio! / Disfruta de un 20% de descuento en decoración y hogar en tienda PlantMe, pagando con tus Tarjetas de Débito o Crédito Scotiabank. / - El descuento se hará efectivo informando en caja método de pago con Tarjetas Scotiabank. / - Tope de descuento de $150.000 por compra. / - Beneficio aplica sobre precios de lista. / - Descuento no acumulable con otras promociones y/o descuentos. / - Válido únicamente para compras presenciales. / - Sucursal: General O’Brien 2244, Vitacura.",
+   "categoria": "hogar",
+   "subcategoria": "Hogar",
+   "dias": [],
+   "modalidad": [
+    "presencial"
+   ],
+   "medio": "Tarjetas Scotiabank",
+   "tope": "Tope de descuento de $150.000 por compra",
+   "desde": null,
+   "hasta": "2027-01-31",
+   "url": "https://www.scotiarewards.cl/scclubfront/categoria/mundos/descuentos?beneficio=PLANTMEAON26",
+   "imagen": "https://www.scotiarewards.cl/scclubfront/resource/banner/PLANTMESPOT261792684760.jpg",
+   "regiones": []
+  },
+  {
+   "id": "d12496",
+   "comercio": "Tienda Pasquín",
+   "titulo": "30% Dcto.",
+   "pct": 30,
+   "detalle": "¡Nuevo beneficio! / Disfruta de un 30% descuento en tienda Pasquín a través de https://tiendapasquin.cl/ pagando con tus Tarjetas de Débito o Crédito Scotiabank. / - Descuento se hará efectivo en compras online a través de https://tiendapasquin.cl/ ingresando el código de descuento PASQUIN20SCOTIA / - Descuento se hará efectivo en compras presenciales informando en caja método de pago con Tarjetas Scotiabank en tienda ubicada en Av. Apoquindo 2720, local 1024, Las Condes / - Beneficio válido para compras desde $20.000. / - Descuento válido en pósteres, productos personalizados y papel mural.…",
+   "categoria": "hogar",
+   "subcategoria": "Hogar, E-commerce",
+   "dias": [],
+   "modalidad": [
+    "presencial",
+    "online"
+   ],
+   "medio": "Tarjetas Scotiabank",
+   "tope": "",
+   "desde": null,
+   "hasta": "2027-01-31",
+   "url": "https://www.scotiarewards.cl/scclubfront/categoria/mundos/descuentos?beneficio=TIENDAPASQUINAON26",
+   "imagen": "https://www.scotiarewards.cl/scclubfront/resource/banner/PAQUINSPOT261792686264.jpg",
    "regiones": []
   },
   {
@@ -400,67 +461,6 @@
    "hasta": "2026-12-31",
    "url": "https://www.scotiarewards.cl/scclubfront/categoria/mundos/descuentos?beneficio=OKAMIAON26",
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/banner/OKAMI1791893859.jpg",
-   "regiones": []
-  },
-  {
-   "id": "d12494",
-   "comercio": "Casa Nativa",
-   "titulo": "25% Dcto.",
-   "pct": 25,
-   "detalle": "¡Nuevo beneficio! / Disfruta de un 25% descuento en todo el sitio de Casa-Nativa a través de https://casa-nativa.cl/ pagando con tus Tarjetas de Débito o Crédito. / Descuento no acumulable con otras promociones y/o descuentos.",
-   "categoria": "hogar",
-   "subcategoria": "Hogar, E-commerce",
-   "dias": [],
-   "modalidad": [
-    "online"
-   ],
-   "medio": "Tarjetas de Débito o Crédito",
-   "tope": "",
-   "desde": "2026-12-01",
-   "hasta": "2026-12-31",
-   "url": "https://www.scotiarewards.cl/scclubfront/categoria/mundos/descuentos?beneficio=CASANATIVAON26",
-   "imagen": "https://www.scotiarewards.cl/scclubfront/resource/banner/CASANATIVASPOT261792684642.jpg",
-   "regiones": []
-  },
-  {
-   "id": "d12495",
-   "comercio": "PlantMe",
-   "titulo": "20% Dcto.",
-   "pct": 20,
-   "detalle": "¡Nuevo beneficio! / Disfruta de un 20% de descuento en decoración y hogar en tienda PlantMe, pagando con tus Tarjetas de Débito o Crédito Scotiabank. / - El descuento se hará efectivo informando en caja método de pago con Tarjetas Scotiabank. / - Tope de descuento de $150.000 por compra. / - Beneficio aplica sobre precios de lista. / - Descuento no acumulable con otras promociones y/o descuentos. / - Válido únicamente para compras presenciales. / - Sucursal: General O’Brien 2244, Vitacura.",
-   "categoria": "hogar",
-   "subcategoria": "Hogar",
-   "dias": [],
-   "modalidad": [
-    "presencial"
-   ],
-   "medio": "Tarjetas Scotiabank",
-   "tope": "Tope de descuento de $150.000 por compra",
-   "desde": "2026-12-01",
-   "hasta": "2026-12-31",
-   "url": "https://www.scotiarewards.cl/scclubfront/categoria/mundos/descuentos?beneficio=PLANTMEAON26",
-   "imagen": "https://www.scotiarewards.cl/scclubfront/resource/banner/PLANTMESPOT261792684760.jpg",
-   "regiones": []
-  },
-  {
-   "id": "d12496",
-   "comercio": "Tienda Pasquín",
-   "titulo": "30% Dcto.",
-   "pct": 30,
-   "detalle": "¡Nuevo beneficio! / Disfruta de un 30% descuento en tienda Pasquín a través de https://tiendapasquin.cl/ pagando con tus Tarjetas de Débito o Crédito Scotiabank. / - Descuento se hará efectivo en compras online a través de https://tiendapasquin.cl/ ingresando el código de descuento PASQUIN20SCOTIA / - Descuento se hará efectivo en compras presenciales informando en caja método de pago con Tarjetas Scotiabank en tienda ubicada en Av. Apoquindo 2720, local 1024, Las Condes / - Beneficio válido para compras desde $20.000. / - Descuento válido en pósteres, productos personalizados y papel mural.…",
-   "categoria": "hogar",
-   "subcategoria": "Hogar, E-commerce",
-   "dias": [],
-   "modalidad": [
-    "presencial",
-    "online"
-   ],
-   "medio": "Tarjetas Scotiabank",
-   "tope": "",
-   "desde": "2026-12-01",
-   "hasta": "2026-12-31",
-   "url": "https://www.scotiarewards.cl/scclubfront/categoria/mundos/descuentos?beneficio=TIENDAPASQUINAON26",
-   "imagen": "https://www.scotiarewards.cl/scclubfront/resource/banner/PAQUINSPOT261792686264.jpg",
    "regiones": []
   },
   {
@@ -869,7 +869,7 @@
    "comercio": "Fundación Julieta",
    "titulo": "Hasta 20% Dcto.",
    "pct": 20,
-   "detalle": "Disfruta de hasta un 20% Dcto. de lunes a viernes hasta diciembre de 2026 en servicios de Centro Veterinario. / - Accede a un 20% Dcto. en consulta general de 30 minutos. / - Accede a un 10% Dcto. en cirugía de esterilización, castración y detartraje con anestesia inhalatoria. / - Accede a un 10% Dcto. en peluquería (el servicio incluye baño, corte de pelo, corte de uñas y limpieza de orejas) / - Promoción válido solo de lunes a viernes. / - Descuento no aplica en vacunas, chip, exámenes, especialidades ni medicamentos. / - Descuento se hace efectivo en tiendas físicas anunciando medio de pag…",
+   "detalle": "Disfruta de hasta un 20% Dcto. de lunes a viernes hasta el 31 de enero de 2027 en servicios de Centro Veterinario. / - Accede a un 20% Dcto. en consulta general de 30 minutos. / - Accede a un 10% Dcto. en cirugía de esterilización, castración y detartraje con anestesia inhalatoria. / - Accede a un 10% Dcto. en peluquería (el servicio incluye baño, corte de pelo, corte de uñas y limpieza de orejas) / - Promoción válido solo de lunes a viernes. / - Descuento no aplica en vacunas, chip, exámenes, especialidades ni medicamentos. / - Descuento se hace efectivo en tiendas físicas anunciando medio d…",
    "categoria": "mascotas",
    "subcategoria": "Mascotas",
    "dias": [
@@ -885,7 +885,7 @@
    "medio": "Tarjeta de Débito o Crédito Scotiabank",
    "tope": "",
    "desde": null,
-   "hasta": "2026-12-31",
+   "hasta": "2027-01-31",
    "url": "https://www.scotiarewards.cl/scclubfront/categoria/mundos/descuentos?beneficio=FUNDACIONJULIETA",
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/banner/FUNDACIONJULIETASPOT261784321178.jpg",
    "regiones": []
@@ -1038,69 +1038,23 @@
    "regiones": []
   },
   {
-   "id": "d11595",
-   "comercio": "Viu Manent",
-   "titulo": "35% Dcto.",
-   "pct": 35,
-   "detalle": "Disfruta de hasta un 35% Dcto. en Vinos y Tours Viu Manent a través de https://tienda.viumanent.cl/collections/scotiabank35 todos los viernes durante diciembre de 2026. / - Accede a un 35% Dcto. en la compra de vinos a través https://tienda.viumanent.cl/collections/scotiabank35 ingresando código de descuento SCOTIABANK35 y pagando con tus Tarjetas de Débito o Crédito Scotiabank. / - Oferta aplicable por botella, no acumulable en descuentos de venta por caja. Excluye los vinos VIU1 y Malportado. / - Accede a un 30% Dcto. en tours y servicios a través de https://tienda.viumanent.cl/pages/viu-ma…",
-   "categoria": "comida",
-   "subcategoria": "Vino, comida y más, Alimentos y bebidas",
-   "dias": [
-    5
-   ],
-   "modalidad": [
-    "online"
-   ],
-   "medio": "Tarjetas de Crédito Scotiabank",
-   "tope": "",
-   "desde": "2026-12-01",
-   "hasta": "2026-12-31",
-   "url": "https://www.scotiarewards.cl/scclubfront/categoria/mundos/descuentos?beneficio=VIUMANENTAON",
-   "imagen": "https://www.scotiarewards.cl/scclubfront/resource/banner/thumbnail_ViuManent21750873293.jpg%20online.jpg",
-   "regiones": []
-  },
-  {
    "id": "d11764",
    "comercio": "Terra Noble",
    "titulo": "30% Dcto.",
    "pct": 30,
-   "detalle": "Disfruta de un 30% Dcto. en Viña TerraNoble a través de www.miterranoble.cl todos los sábados durante diciembre de 2026. / - El descuento se hará efectivo ingresando como código de descuento los primeros 6 primeros dígitos de tus Tarjetas de Débito o Crédito Scotiabank. / - Máximo 1 uso de cupón por cliente. / - Máximo 1 uso de cupón por cliente. / - Promoción exclusiva clientes Scotiabank. / - Promoción excluye productos que estén ya con un descuentos sobre el 40%. / - Promoción no acumulable sobre otros descuentos.",
+   "detalle": "Disfruta de un 30% Dcto. en Viña TerraNoble a través de www.miterranoble.cl todos los días durante enero de 2027. / - El descuento se hará efectivo ingresando como código de descuento los primeros 6 primeros dígitos de tus Tarjetas de Débito o Crédito Scotiabank. / - Máximo 1 uso de cupón por cliente. / - Máximo 1 uso de cupón por cliente. / - Promoción exclusiva clientes Scotiabank. / - Promoción excluye productos que estén ya con un descuentos sobre el 40%. / - Promoción no acumulable sobre otros descuentos.",
    "categoria": "comida",
    "subcategoria": "Vino, comida y más, Alimentos y bebidas",
-   "dias": [
-    6
-   ],
+   "dias": [],
    "modalidad": [
     "online"
    ],
    "medio": "Tarjetas de débito y crédito Scotiabank",
    "tope": "",
-   "desde": "2026-12-01",
-   "hasta": "2026-12-31",
+   "desde": "2027-01-01",
+   "hasta": null,
    "url": "https://www.scotiarewards.cl/scclubfront/categoria/mundos/descuentos?beneficio=VI%C3%91ATERRANOBLE",
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/banner/Terranoble21768918215.jpg",
-   "regiones": []
-  },
-  {
-   "id": "d11278",
-   "comercio": "Calyptra",
-   "titulo": "35% Dcto.",
-   "pct": 35,
-   "detalle": "Disfruta de un 35% Dcto. en www.calyptra.cl todos los domingos durante diciembre de 2026. / - Accede a un 35% Dcto. en Viña Calyptra a través de www.calyptra.cl/tienda. / - Descuento aplica sobre precio normal. / - El descuento se hará efectivo ingresando como código de descuento los primeros 6 primeros dígitos de tus Tarjetas de Débito o Crédito Scotiabank. / - Promoción exclusiva clientes Scotiabank. / - El descuento no es acumulable con otras promociones o descuentos. / - Excluye packs y vinos Argentinos.",
-   "categoria": "comida",
-   "subcategoria": "Vino, comida y más, Alimentos y bebidas",
-   "dias": [
-    7
-   ],
-   "modalidad": [
-    "online"
-   ],
-   "medio": "Tarjetas de débito y crédito Scotiabank",
-   "tope": "",
-   "desde": "2026-12-01",
-   "hasta": "2026-12-31",
-   "url": "https://www.scotiarewards.cl/scclubfront/categoria/mundos/descuentos?beneficio=CALYPTRAAON",
-   "imagen": "https://www.scotiarewards.cl/scclubfront/resource/banner/Calyptra1748620410.jpg",
    "regiones": []
   },
   {
@@ -1170,26 +1124,6 @@
    "regiones": []
   },
   {
-   "id": "d10971",
-   "comercio": "Hotel VIK Chile",
-   "titulo": "Tarifa Preferencial",
-   "pct": null,
-   "detalle": "Obtén un 20% de descuento en estadías de 2 noches y 15% de descuento en 1 noche en VIK Chile con tus Tarjetas Scotiabank. / - Sujeto a disponibilidad y cupos del hotel. / - Beneficio válido exclusivamente para reservas individuales; no aplica para grupos. / - El descuento aplica únicamente bajo modalidad Full Experience. / - Descuento no acumulable con otras promociones o beneficios vigentes. / - Beneficio exclusivo para clientes que realicen el pago con tarjeta Scotiabank. / - Las confirmaciones, consultas y disponibilidad serán solo con equipo de reserva a través de reservas@vikchile.com /…",
-   "categoria": "viajes",
-   "subcategoria": "Viajes, Regiones",
-   "dias": [],
-   "modalidad": [
-    "online"
-   ],
-   "medio": "Tarjetas de débito y crédito Scotiabank",
-   "tope": "",
-   "desde": "2026-12-01",
-   "hasta": "2026-12-31",
-   "url": "https://www.scotiarewards.cl/scclubfront/categoria/mundos/descuentos?beneficio=HOTELVIKAON",
-   "imagen": "https://www.scotiarewards.cl/scclubfront/resource/banner/HOTELVIK1793429020.jpg",
-   "regiones": []
-  },
-  {
    "id": "d10558",
    "comercio": "Coderhouse",
    "titulo": "20% Dcto. adicional",
@@ -1210,11 +1144,177 @@
    "regiones": []
   },
   {
-   "id": "d8454",
-   "comercio": "Samsung",
+   "id": "d11595",
+   "comercio": "Viu Manent",
+   "titulo": "35% Dcto.",
+   "pct": 35,
+   "detalle": "Disfruta de hasta un 35% Dcto. en Vinos y Tours Viu Manent a través de https://tienda.viumanent.cl/collections/scotiabank35 todos los miércoles y jueves durante enero de 2027. / - Accede a un 35% Dcto. en la compra de vinos a través https://tienda.viumanent.cl/collections/scotiabank35 ingresando código de descuento SCOTIABANK35 y pagando con tus Tarjetas de Débito o Crédito Scotiabank. / - Oferta aplicable por botella, no acumulable en descuentos de venta por caja. Excluye los vinos VIU1 y Malportado. / - Accede a un 30% Dcto. en tours y servicios a través de https://tienda.viumanent.cl/pages…",
+   "categoria": "comida",
+   "subcategoria": "Vino, comida y más, Alimentos y bebidas",
+   "dias": [
+    3,
+    4
+   ],
+   "modalidad": [
+    "online"
+   ],
+   "medio": "Tarjetas de Débito o Crédito Scotiabank",
+   "tope": "",
+   "desde": "2027-01-01",
+   "hasta": "2027-01-31",
+   "url": "https://www.scotiarewards.cl/scclubfront/categoria/mundos/descuentos?beneficio=VIUMANENTAON",
+   "imagen": "https://www.scotiarewards.cl/scclubfront/resource/banner/thumbnail_ViuManent21750873293.jpg%20online.jpg",
+   "regiones": []
+  },
+  {
+   "id": "d11278",
+   "comercio": "Calyptra",
+   "titulo": "35% Dcto.",
+   "pct": 35,
+   "detalle": "Disfruta de un 35% Dcto. en www.calyptra.cl todos los domingos durante enero de 2027. / - Accede a un 35% Dcto. en Viña Calyptra a través de www.calyptra.cl/tienda. / - Descuento aplica sobre precio normal. / - El descuento se hará efectivo ingresando como código de descuento los primeros 6 primeros dígitos de tus Tarjetas de Débito o Crédito Scotiabank. / - Promoción exclusiva clientes Scotiabank. / - El descuento no es acumulable con otras promociones o descuentos. / - Excluye packs y vinos Argentinos.",
+   "categoria": "comida",
+   "subcategoria": "Vino, comida y más, Alimentos y bebidas",
+   "dias": [
+    7
+   ],
+   "modalidad": [
+    "online"
+   ],
+   "medio": "Tarjetas de débito y crédito Scotiabank",
+   "tope": "",
+   "desde": "2027-01-01",
+   "hasta": "2027-01-31",
+   "url": "https://www.scotiarewards.cl/scclubfront/categoria/mundos/descuentos?beneficio=CALYPTRAAON",
+   "imagen": "https://www.scotiarewards.cl/scclubfront/resource/banner/Calyptra1748620410.jpg",
+   "regiones": []
+  },
+  {
+   "id": "d10971",
+   "comercio": "Hotel VIK Chile",
+   "titulo": "Tarifa Preferencial",
+   "pct": null,
+   "detalle": "Obtén un 20% de descuento en estadías de 2 noches y 15% de descuento en 1 noche en VIK Chile con tus Tarjetas Scotiabank. / - Sujeto a disponibilidad y cupos del hotel. / - Beneficio válido exclusivamente para reservas individuales; no aplica para grupos. / - El descuento aplica únicamente bajo modalidad Full Experience. / - Descuento no acumulable con otras promociones o beneficios vigentes. / - Beneficio exclusivo para clientes que realicen el pago con tarjeta Scotiabank. / - Las confirmaciones, consultas y disponibilidad serán solo con equipo de reserva a través de reservas@vikchile.com /…",
+   "categoria": "viajes",
+   "subcategoria": "Viajes, Regiones",
+   "dias": [],
+   "modalidad": [
+    "online"
+   ],
+   "medio": "Tarjetas de débito y crédito Scotiabank",
+   "tope": "",
+   "desde": "2027-01-01",
+   "hasta": "2027-01-31",
+   "url": "https://www.scotiarewards.cl/scclubfront/categoria/mundos/descuentos?beneficio=HOTELVIKAON",
+   "imagen": "https://www.scotiarewards.cl/scclubfront/resource/banner/HOTELVIK1793429020.jpg",
+   "regiones": []
+  },
+  {
+   "id": "d6447",
+   "comercio": "Mac Online",
+   "titulo": "4 a 24 Cuotas Sin Interés",
+   "pct": null,
+   "detalle": "Disfruta todos los días de diciembre de 2026 pagando en 4 a 24 Cuotas Sin Interés en tiendas oficiales de Mac Online con tus Tarjetas de Crédito Scotiabank. / - Cuotas afectas al impuesto de timbres DL3475, el cual es de cargo del cliente. CAE 1,47%. Costo total del crédito: $604.752. Calculados por un monto de $600.000 en 24 cuotas, según cupo disponible de la Tarjeta de Crédito. / - Para ventas menores a $999.990: Solo podrán financiarse hasta un máximo de 12 cuotas. / - Apple Watch y Audio Apple: Tendrán un máximo de 12 CSI, independientemente del monto de la boleta.",
+   "categoria": "tecnologia",
+   "subcategoria": "Tecnología",
+   "dias": [],
+   "modalidad": [
+    "presencial",
+    "online"
+   ],
+   "medio": "Tarjetas de crédito Scotiabank",
+   "tope": "",
+   "desde": "2027-01-01",
+   "hasta": "2027-01-31",
+   "url": "https://www.scotiarewards.cl/scclubfront/categoria/mundos/descuentos?beneficio=MACONLINECSI2025",
+   "imagen": "https://www.scotiarewards.cl/scclubfront/resource/banner/MACONLINESPOT261784322060.jpg",
+   "regiones": []
+  },
+  {
+   "id": "d12581",
+   "comercio": "Decathlon",
+   "titulo": "3, 6 y 10 Cuotas Sin Interés",
+   "pct": null,
+   "detalle": "Disfruta todos los días de enero de 2027 pagando en 3,6 y 10 Cuotas Sin Interés en Decathlon con tus Tarjetas de Crédito Scotiabank. / - La promoción de Cuotas sin Interés consiste en que no se devengarán intereses por compras en 3,6 y 10 cuotas sin interés, cargándose sólo la comisión de administración mensual de la Tarjeta de Crédito. Cuotas afectadas al impuesto al crédito, el cual es de cargo del cliente. / - CAE: 1,36% Costo Total del Crédito: $501.980. Calculado por un monto de $500.000 en 6 cuotas. / - Minimo de compra $50.000",
+   "categoria": "entretencion",
+   "subcategoria": "Deportes y Wellness, E-commerce",
+   "dias": [],
+   "modalidad": [],
+   "medio": "Tarjeta de Crédito Scotiabank",
+   "tope": "",
+   "desde": "2027-01-01",
+   "hasta": "2027-01-31",
+   "url": "https://www.scotiarewards.cl/scclubfront/categoria/mundos/descuentos?beneficio=DECATHLONCSI",
+   "imagen": "https://www.scotiarewards.cl/scclubfront/resource/banner/DECATHLON1796823548.jpg",
+   "regiones": []
+  },
+  {
+   "id": "d6367",
+   "comercio": "Viajes Scotia",
    "titulo": "Hasta 24 Cuotas Sin Interés",
    "pct": null,
-   "detalle": "Disfruta todos los días de diciembre de 2026 pagando en hasta 24 cuotas sin interés en Samsung con tus Tarjetas de Crédito Scotiabank. / - La promoción de Cuotas sin Interés consiste en que no se devengarán intereses por compras hasta 24 cuotas sin interés, cargándose sólo la comisión de administración mensual de la Tarjeta de Crédito. Cuotas afectadas al impuesto al crédito, el cual es de cargo del cliente. / - CAE 1,47%. Costo Total del Crédito: 604.752, Calculados por un monto de $600.000 en 24 cuotas. / - No acumulable con otras promociones y/o convenios. / - Promoción exclusiva para tien…",
+   "detalle": "Disfruta todos los días de enero de 2027 pagando en hasta 24 Cuotas sin Interés en Mini Sitio Viajes Scotia con tus Tarjetas de Crédito Scotiabank a través de scotiabank.despegar.cl / Exclusiva para clientes personas naturales de Scotiabank que utilicen su Tarjeta de Crédito Scotiabank como medio de pago. Promoción cuotas sin interés condicionada al pago oportuno al vencimiento de cada cuota.",
+   "categoria": "viajes",
+   "subcategoria": "Viajes",
+   "dias": [],
+   "modalidad": [
+    "online"
+   ],
+   "medio": "Tarjetas de Crédito Scotiabank",
+   "tope": "",
+   "desde": "2027-01-01",
+   "hasta": "2027-01-31",
+   "url": "https://www.scotiarewards.cl/scclubfront/categoria/mundos/descuentos?beneficio=VIAJESSCOTIACSI2025",
+   "imagen": "https://www.scotiarewards.cl/scclubfront/resource/banner/ViajeScotia2-Caluga1749142009.jpg",
+   "regiones": []
+  },
+  {
+   "id": "d10772",
+   "comercio": "WOM",
+   "titulo": "13 a 24 Cuotas Sin Interés",
+   "pct": null,
+   "detalle": "Disfruta todos los días de enero de 2027 pagando en 13 a 24 cuotas sin interés en WOM con tus Tarjetas de Crédito Scotiabank. / - La promoción de Cuotas sin Interés consiste en que no se devengarán intereses por compras en hasta 24 cuotas sin interés, cargándose sólo la comisión de administración mensual de la Tarjeta de Crédito. Cuotas afectadas al impuesto al crédito, el cual es de cargo del cliente. / - CAE 1,47%. Costo Total del Crédito: 604.752, Calculados por un monto de $600.000 en 24 cuotas. / - Promoción exclusiva para tiendas físicas adheridas a la promoción. / - Válido en tiendas f…",
+   "categoria": "tecnologia",
+   "subcategoria": "Tecnología",
+   "dias": [],
+   "modalidad": [
+    "presencial",
+    "online"
+   ],
+   "medio": "Tarjetas de Crédito Scotiabank",
+   "tope": "",
+   "desde": "2027-01-01",
+   "hasta": "2027-01-31",
+   "url": "https://www.scotiarewards.cl/scclubfront/categoria/mundos/descuentos?beneficio=WOMCSI",
+   "imagen": "https://www.scotiarewards.cl/scclubfront/resource/banner/Wom-Caluga1749128783.jpg",
+   "regiones": []
+  },
+  {
+   "id": "d8551",
+   "comercio": "Movistar",
+   "titulo": "18 a 24 Cuotas Sin Interés",
+   "pct": null,
+   "detalle": "Disfruta todos los días de enero de 2027 pagando en 18 a 24 cuotas sin interés en Movistar con tus Tarjetas de Crédito Scotiabank. / - La promoción de Cuotas sin Interés consiste en que no se devengarán intereses por compras en 18 a 24 cuotas sin interés, cargándose sólo la comisión de administración mensual de la Tarjeta de Crédito. Cuotas afectadas al impuesto al crédito, el cual es de cargo del cliente. / - CAE 0,77%. Costo Total del Crédito: 604.752, Calculados por un monto de $600.000 en 24 cuotas.",
+   "categoria": "tecnologia",
+   "subcategoria": "Tecnología",
+   "dias": [],
+   "modalidad": [
+    "presencial",
+    "online"
+   ],
+   "medio": "Tarjetas de Crédito Scotiabank",
+   "tope": "",
+   "desde": "2027-01-01",
+   "hasta": "2027-01-31",
+   "url": "https://www.scotiarewards.cl/scclubfront/categoria/mundos/descuentos?beneficio=MOVISTARAONCSI",
+   "imagen": "https://www.scotiarewards.cl/scclubfront/resource/banner/Movistar-Caluga1749128956.jpg",
+   "regiones": []
+  },
+  {
+   "id": "d8552",
+   "comercio": "Entel",
+   "titulo": "18 a 24 Cuotas Sin Interés",
+   "pct": null,
+   "detalle": "Disfruta todos los días de enero de 2027 pagando en 18 a 24 Cuotas sin Interés en Entel con tus Tarjetas de Crédito Scotiabank. / - La promoción de Cuotas sin Interés consiste en que no se devengarán intereses por compras en hasta 24 cuotas sin interés, cargándose sólo la comisión de administración mensual de la Tarjeta de Crédito. Cuotas afectadas al impuesto al crédito, el cual es de cargo del cliente. / - CAE 1,47%. Costo Total del Crédito: 604.752, Calculados por un monto de $600.000 en 24 cuotas. / - Promoción exclusiva para tiendas físicas adheridas a la promoción. / - Válido en tiendas…",
    "categoria": "tecnologia",
    "subcategoria": "Tecnología",
    "dias": [],
@@ -1226,46 +1326,154 @@
    "tope": "",
    "desde": "2026-12-01",
    "hasta": "2026-12-31",
-   "url": "https://www.scotiarewards.cl/scclubfront/categoria/mundos/cuotassininteres?beneficio=SAMSUNGCSIAON",
-   "imagen": "https://www.scotiarewards.cl/scclubfront/resource/banner/Samsung-Caluga1749128914.jpg",
+   "url": "https://www.scotiarewards.cl/scclubfront/categoria/mundos/descuentos?beneficio=ENTELCSIAON",
+   "imagen": "https://www.scotiarewards.cl/scclubfront/resource/banner/Entel-Caluga1749128700.jpg",
    "regiones": []
   },
   {
-   "id": "d12581",
-   "comercio": "Decathlon",
-   "titulo": "3, 6 y 10 Cuotas Sin Interés",
-   "pct": null,
-   "detalle": "Disfruta todos los días de diciembre de 2026 pagando en 3,6 y 10 cuotas sin interés en Decathlon con tus Tarjetas de Crédito Scotiabank. / - La promoción de Cuotas sin Interés consiste en que no se devengarán intereses por compras en 3,6 y 10 cuotas sin interés, cargándose sólo la comisión de administración mensual de la Tarjeta de Crédito. Cuotas afectadas al impuesto al crédito, el cual es de cargo del cliente. / - CAE: 1,36% Costo Total del Crédito: $501.980. Calculado por un monto de $500.000 en 6 cuotas. / - Minimo de compra $50.000 / - No acumulable con otras promociones y/o convenios.",
-   "categoria": "entretencion",
-   "subcategoria": "Deportes y Wellness, E-commerce",
-   "dias": [],
-   "modalidad": [],
-   "medio": "Tarjeta de Crédito Scotiabank",
-   "tope": "",
-   "desde": "2026-12-01",
-   "hasta": "2026-12-31",
-   "url": "https://www.scotiarewards.cl/scclubfront/categoria/mundos/cuotassininteres?beneficio=DECATHLONCSI",
-   "imagen": "https://www.scotiarewards.cl/scclubfront/resource/banner/DECATHLON1796823548.jpg",
-   "regiones": []
-  },
-  {
-   "id": "d6367",
-   "comercio": "Viajes Scotia",
+   "id": "d8454",
+   "comercio": "Samsung",
    "titulo": "Hasta 24 Cuotas Sin Interés",
    "pct": null,
-   "detalle": "Disfruta todos los días de diciembre de 2026 pagando en hasta 24 Cuotas sin Interés en Mini Sitio Viajes Scotia con tus Tarjetas de Crédito Scotiabank a través de scotiabank.despegar.cl / Exclusiva para clientes personas naturales de Scotiabank que utilicen su Tarjeta de Crédito Scotiabank como medio de pago. Promoción cuotas sin interés condicionada al pago oportuno al vencimiento de cada cuota.",
-   "categoria": "viajes",
-   "subcategoria": "Viajes",
+   "detalle": "Disfruta todos los días de enero de 2027 pagando en hasta 24 cuotas sin interés en Samsung con tus Tarjetas de Crédito Scotiabank. / - La promoción de Cuotas sin Interés consiste en que no se devengarán intereses por compras hasta 24 cuotas sin interés, cargándose sólo la comisión de administración mensual de la Tarjeta de Crédito. Cuotas afectadas al impuesto al crédito, el cual es de cargo del cliente. / - CAE 1,47%. Costo Total del Crédito: 604.752, Calculados por un monto de $600.000 en 24 cuotas. / - Promoción exclusiva para tiendas físicas adheridas a la promoción.",
+   "categoria": "tecnologia",
+   "subcategoria": "Tecnología",
    "dias": [],
    "modalidad": [
+    "presencial",
     "online"
    ],
    "medio": "Tarjetas de Crédito Scotiabank",
    "tope": "",
+   "desde": "2027-01-01",
+   "hasta": "2027-01-31",
+   "url": "https://www.scotiarewards.cl/scclubfront/categoria/mundos/descuentos?beneficio=SAMSUNGCSIAON",
+   "imagen": "https://www.scotiarewards.cl/scclubfront/resource/banner/Samsung-Caluga1749128914.jpg",
+   "regiones": []
+  },
+  {
+   "id": "d10895",
+   "comercio": "Nikola",
+   "titulo": "Hasta 24 Cuotas Sin Interés",
+   "pct": null,
+   "detalle": "Disfruta todos los días de enero de 2027 pagando en hasta 24 Cuotas sin Interés en Nikola con tus Tarjetas de Crédito Scotiabank. / - La promoción de Cuotas sin Interés consiste en que no se devengarán intereses por compras hasta 24 cuotas sin interés, cargándose sólo la comisión de administración mensual de la Tarjeta de Crédito. Cuotas afectadas al impuesto al crédito, el cual es de cargo del cliente. / - CAE 1,47%. Costo Total del Crédito: 604.752, Calculados por un monto de $600.000 en 24 cuotas.",
+   "categoria": "hogar",
+   "subcategoria": "Hogar",
+   "dias": [],
+   "modalidad": [
+    "presencial",
+    "online"
+   ],
+   "medio": "Tarjetas de Crédito Scotiabank",
+   "tope": "",
+   "desde": "2027-01-01",
+   "hasta": "2027-01-31",
+   "url": "https://www.scotiarewards.cl/scclubfront/categoria/mundos/descuentos?beneficio=NIKOLACSI2025",
+   "imagen": "https://www.scotiarewards.cl/scclubfront/resource/banner/NIKOLASPOT261784322044.jpg",
+   "regiones": []
+  },
+  {
+   "id": "d11431",
+   "comercio": "Panorama Lumón",
+   "titulo": "13 a 36 Cuotas Sin Interés",
+   "pct": null,
+   "detalle": "Disfruta todos los días de enero de 2027 pagando en 13 a 36 Cuotas Sin Interés en Tiendas Físicas y en panoramachile.cl con tus Tarjetas de Crédito Scotiabank. / Exclusiva para clientes personas naturales de Scotiabank que utilicen su Tarjeta de Crédito Scotiabank como medio de pago. Promoción cuotas sin interés condicionada al pago oportuno al vencimiento de cada cuota.",
+   "categoria": "hogar",
+   "subcategoria": "Hogar",
+   "dias": [],
+   "modalidad": [
+    "presencial",
+    "online"
+   ],
+   "medio": "Tarjeta de Crédito",
+   "tope": "",
+   "desde": "2027-01-01",
+   "hasta": "2027-01-31",
+   "url": "https://www.scotiarewards.cl/scclubfront/categoria/mundos/descuentos?beneficio=PANORAMACHILECSIAON",
+   "imagen": "https://www.scotiarewards.cl/scclubfront/resource/banner/PanoramaLumon1760037935.jpg",
+   "regiones": []
+  },
+  {
+   "id": "d10779",
+   "comercio": "Claro",
+   "titulo": "3 a 24 Cuotas sin Interés",
+   "pct": null,
+   "detalle": "Disfruta todos los días de enero de 2027 pagando en 3 a 24 Cuotas sin Interés en sucursales Claro y en www.clarochile.cl con tus Tarjetas de Crédito Scotiabank. / - La promoción de Cuotas sin Interés consiste en que no se devengarán intereses por compras en 3 a 24 Cuotas sin Interés, cargándose sólo la comisión de administración mensual de la Tarjeta de Crédito. Cuotas afectadas al impuesto al crédito, el cual es de cargo del cliente. / - CAE 1,47%. Costo total del crédito: $604.752. Calculados por un monto de $600.000 en 24 cuotas. / - Válido en sucursales Claro y en www.clarochile.cl.",
+   "categoria": "tecnologia",
+   "subcategoria": "Tecnología",
+   "dias": [],
+   "modalidad": [
+    "presencial",
+    "online"
+   ],
+   "medio": "Tarjetas de crédito Scotiabank",
+   "tope": "",
    "desde": "2026-12-01",
    "hasta": "2026-12-31",
-   "url": "https://www.scotiarewards.cl/scclubfront/categoria/mundos/cuotassininteres?beneficio=VIAJESSCOTIACSI2025",
-   "imagen": "https://www.scotiarewards.cl/scclubfront/resource/banner/ViajeScotia2-Caluga1749142009.jpg",
+   "url": "https://www.scotiarewards.cl/scclubfront/categoria/mundos/descuentos?beneficio=CLAROCSI2026",
+   "imagen": "https://www.scotiarewards.cl/scclubfront/resource/banner/CLAROSPOT26%20%281%291790790847.jpg",
+   "regiones": []
+  },
+  {
+   "id": "d11773",
+   "comercio": "Nexsolar",
+   "titulo": "Hasta 24 Cuotas Sin Interés",
+   "pct": null,
+   "detalle": "Disfruta todos los días de enero de 2027 pagando en hasta 24 Cuotas Sin Interés en Nexsolar con tus Tarjetas de Crédito Scotiabank. / - La promoción de Cuotas Sin Interés consiste en que no se devengarán intereses por compras hasta 24 cuotas sin interés, cargándose sólo la comisión de administración mensual de la Tarjeta de Crédito. Cuotas afectadas al impuesto al crédito, el cual es de cargo del cliente. / - CAE 0,52%. Costo total del crédito: $1.008.000. Calculados por un monto de $1.000.000 en 36 cuotas, / - Promoción exclusiva para tiendas adheridas a la promoción.",
+   "categoria": "hogar",
+   "subcategoria": "Hogar",
+   "dias": [],
+   "modalidad": [
+    "presencial",
+    "online"
+   ],
+   "medio": "Tarjetas de Crédito Scotiabank",
+   "tope": "",
+   "desde": "2027-01-01",
+   "hasta": "2027-01-31",
+   "url": "https://www.scotiarewards.cl/scclubfront/categoria/mundos/descuentos?beneficio=NEXSOLARCSI",
+   "imagen": "https://www.scotiarewards.cl/scclubfront/resource/banner/NexSolar%20%281%291762357903.jpg",
+   "regiones": []
+  },
+  {
+   "id": "d12493",
+   "comercio": "GlobalSun",
+   "titulo": "Hasta 24 Cuotas Sin Interés",
+   "pct": null,
+   "detalle": "Disfruta todos los días de enero de 2027 pagando en hasta 24 Cuotas sin Interés en GlobalSun con tus Tarjetas de Crédito Scotiabank en tiendas físicas y a través de www.globalsun.cl / - Exclusiva para clientes personas naturales de Scotiabank que utilicen su Tarjeta de Crédito Scotiabank como medio de pago. / - Promoción cuotas sin interés condicionada al pago oportuno al vencimiento de cada cuota.",
+   "categoria": "hogar",
+   "subcategoria": "Hogar",
+   "dias": [],
+   "modalidad": [
+    "presencial",
+    "online"
+   ],
+   "medio": "Tarjetas de Crédito Scotiabank",
+   "tope": "",
+   "desde": "2027-01-01",
+   "hasta": "2027-01-31",
+   "url": "https://www.scotiarewards.cl/scclubfront/categoria/mundos/descuentos?beneficio=GLOBALSUNCSI",
+   "imagen": "https://www.scotiarewards.cl/scclubfront/resource/banner/GLOBALSUNSPOT261792412044.jpg",
+   "regiones": []
+  },
+  {
+   "id": "d11671",
+   "comercio": "KTM",
+   "titulo": "12 a 24 Cuotas Sin Interés",
+   "pct": null,
+   "detalle": "Disfruta todos los días de enero de 2027 pagando en 12 a 24 Cuotas Sin Interés en tiendas y distribuidores RS Shop con tus Tarjetas de Crédito Scotiabank. / - La promoción de Cuotas sin Interés consiste en que no se devengarán intereses por compras en 12 a 24 cuotas sin Interés, cargándose sólo la comisión de administración mensual de la Tarjeta de Crédito. Cuotas afectadas al impuesto al crédito, el cual es de cargo del cliente.",
+   "categoria": "auto",
+   "subcategoria": "Automotriz",
+   "dias": [],
+   "modalidad": [
+    "presencial"
+   ],
+   "medio": "Tarjeta de Crédito Scotiabank",
+   "tope": "",
+   "desde": "2027-01-01",
+   "hasta": "2027-01-31",
+   "url": "https://www.scotiarewards.cl/scclubfront/categoria/mundos/descuentos?beneficio=KTMCSI",
+   "imagen": "https://www.scotiarewards.cl/scclubfront/resource/banner/KTM%20%281%291756232688.jpg",
    "regiones": []
   },
   {
@@ -1326,215 +1534,6 @@
    "hasta": "2026-12-31",
    "url": "https://www.scotiarewards.cl/scclubfront/categoria/mundos/cuotassininteres?beneficio=GASGASCSI",
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/banner/Gasgas1756234325.jpg",
-   "regiones": []
-  },
-  {
-   "id": "d6447",
-   "comercio": "Mac Online",
-   "titulo": "4 a 24 Cuotas Sin Interés",
-   "pct": null,
-   "detalle": "Disfruta todos los días de diciembre de 2026 pagando en 4 a 24 Cuotas Sin Interés en Mac Online y www.maconline.com con tus Tarjetas de Crédito Scotiabank. / - Cuotas afectas al impuesto de timbres DL3475, el cual es de cargo del cliente. CAE 1,47%. Costo total del crédito: $604.752. Calculados por un monto de $600.000 en 24 cuotas, según cupo disponible de la Tarjeta de Crédito. / - Para ventas menores a $999.990: Solo podrán financiarse hasta un máximo de 12 cuotas. / - Apple Watch y Audio Apple: Tendrán un máximo de 12 CSI, independientemente del monto de la boleta.",
-   "categoria": "tecnologia",
-   "subcategoria": "Tecnología",
-   "dias": [],
-   "modalidad": [
-    "presencial",
-    "online"
-   ],
-   "medio": "Tarjetas de crédito Scotiabank",
-   "tope": "",
-   "desde": "2026-12-01",
-   "hasta": "2026-12-31",
-   "url": "https://www.scotiarewards.cl/scclubfront/categoria/mundos/cuotassininteres?beneficio=MACONLINECSI2025",
-   "imagen": "https://www.scotiarewards.cl/scclubfront/resource/banner/MACONLINESPOT261784322060.jpg",
-   "regiones": []
-  },
-  {
-   "id": "d10772",
-   "comercio": "WOM",
-   "titulo": "Hasta 24 Cuotas Sin Interés",
-   "pct": null,
-   "detalle": "Disfruta todos los días de diciembre de 2026 pagando en hasta 24 cuotas sin interés en WOM con tus Tarjetas de Crédito Scotiabank. / - La promoción de Cuotas sin Interés consiste en que no se devengarán intereses por compras en hasta 24 cuotas sin interés, cargándose sólo la comisión de administración mensual de la Tarjeta de Crédito. Cuotas afectadas al impuesto al crédito, el cual es de cargo del cliente. / - CAE 1,47%. Costo Total del Crédito: 604.752, Calculados por un monto de $600.000 en 24 cuotas. / - No acumulable con otras promociones y/o convenios. / - Promoción exclusiva para tiend…",
-   "categoria": "tecnologia",
-   "subcategoria": "Tecnología",
-   "dias": [],
-   "modalidad": [
-    "presencial",
-    "online"
-   ],
-   "medio": "Tarjetas de Crédito Scotiabank",
-   "tope": "",
-   "desde": "2026-12-01",
-   "hasta": "2026-12-31",
-   "url": "https://www.scotiarewards.cl/scclubfront/categoria/mundos/cuotassininteres?beneficio=WOMCSI",
-   "imagen": "https://www.scotiarewards.cl/scclubfront/resource/banner/Wom-Caluga1749128783.jpg",
-   "regiones": []
-  },
-  {
-   "id": "d8551",
-   "comercio": "Movistar",
-   "titulo": "18 a 24 Cuotas Sin Interés",
-   "pct": null,
-   "detalle": "Disfruta todos los días de diciembre de 2026 pagando en 18 a 24 cuotas sin interés en Movistar con tus Tarjetas de Crédito Scotiabank. / - La promoción de Cuotas sin Interés consiste en que no se devengarán intereses por compras en 18 a 24 cuotas sin interés, cargándose sólo la comisión de administración mensual de la Tarjeta de Crédito. Cuotas afectadas al impuesto al crédito, el cual es de cargo del cliente. / - CAE 0,77%. Costo Total del Crédito: 604.752, Calculados por un monto de $600.000 en 24 cuotas. / - No acumulable con otras promociones y/o convenios.",
-   "categoria": "tecnologia",
-   "subcategoria": "Tecnología",
-   "dias": [],
-   "modalidad": [
-    "presencial",
-    "online"
-   ],
-   "medio": "Tarjetas de Crédito Scotiabank",
-   "tope": "",
-   "desde": "2026-12-01",
-   "hasta": "2026-12-31",
-   "url": "https://www.scotiarewards.cl/scclubfront/categoria/mundos/cuotassininteres?beneficio=MOVISTARAONCSI",
-   "imagen": "https://www.scotiarewards.cl/scclubfront/resource/banner/Movistar-Caluga1749128956.jpg",
-   "regiones": []
-  },
-  {
-   "id": "d8552",
-   "comercio": "Entel",
-   "titulo": "18 a 24 Cuotas Sin Interés",
-   "pct": null,
-   "detalle": "Disfruta todos los días de diciembre de 2026 pagando en 18 a 24 Cuotas sin Interés en Entel con tus Tarjetas de Crédito Scotiabank. / - La promoción de Cuotas sin Interés consiste en que no se devengarán intereses por compras en hasta 24 cuotas sin interés, cargándose sólo la comisión de administración mensual de la Tarjeta de Crédito. Cuotas afectadas al impuesto al crédito, el cual es de cargo del cliente. / - CAE 1,47%. Costo Total del Crédito: 604.752, Calculados por un monto de $600.000 en 24 cuotas. / - No acumulable con otras promociones y/o convenios. / - Promoción exclusiva para tien…",
-   "categoria": "tecnologia",
-   "subcategoria": "Tecnología",
-   "dias": [],
-   "modalidad": [
-    "presencial",
-    "online"
-   ],
-   "medio": "Tarjetas de Crédito Scotiabank",
-   "tope": "",
-   "desde": "2026-12-01",
-   "hasta": "2026-12-31",
-   "url": "https://www.scotiarewards.cl/scclubfront/categoria/mundos/cuotassininteres?beneficio=ENTELCSIAON",
-   "imagen": "https://www.scotiarewards.cl/scclubfront/resource/banner/Entel-Caluga1749128700.jpg",
-   "regiones": []
-  },
-  {
-   "id": "d10895",
-   "comercio": "Nikola",
-   "titulo": "Hasta 24 Cuotas Sin Interés",
-   "pct": null,
-   "detalle": "Disfruta todos los días de diciembre de 2026 pagando en hasta 24 Cuotas sin Interés en Nikola con tus Tarjetas de Crédito Scotiabank. / - La promoción de Cuotas sin Interés consiste en que no se devengarán intereses por compras hasta 24 cuotas sin interés, cargándose sólo la comisión de administración mensual de la Tarjeta de Crédito. Cuotas afectadas al impuesto al crédito, el cual es de cargo del cliente. / - CAE 1,47%. Costo Total del Crédito: 604.752, Calculados por un monto de $600.000 en 24 cuotas. / - No acumulable con otras promociones y/o convenios.",
-   "categoria": "hogar",
-   "subcategoria": "Hogar",
-   "dias": [],
-   "modalidad": [
-    "presencial",
-    "online"
-   ],
-   "medio": "Tarjetas de Crédito Scotiabank",
-   "tope": "",
-   "desde": "2026-12-01",
-   "hasta": "2026-12-31",
-   "url": "https://www.scotiarewards.cl/scclubfront/categoria/mundos/cuotassininteres?beneficio=NIKOLACSI2025",
-   "imagen": "https://www.scotiarewards.cl/scclubfront/resource/banner/NIKOLASPOT261784322044.jpg",
-   "regiones": []
-  },
-  {
-   "id": "d11431",
-   "comercio": "Panorama Lumón",
-   "titulo": "13 a 36 Cuotas Sin Interés",
-   "pct": null,
-   "detalle": "Disfruta todos los días de diciembre de 2026 pagando en 13 a 36 Cuotas Sin Interés en Tiendas Físicas de panoramachile.cl con tus Tarjetas de Crédito Scotiabank. / Exclusiva para clientes personas naturales de Scotiabank que utilicen su Tarjeta de Crédito Scotiabank como medio de pago. Promoción cuotas sin interés condicionada al pago oportuno al vencimiento de cada cuota.",
-   "categoria": "hogar",
-   "subcategoria": "Hogar",
-   "dias": [],
-   "modalidad": [
-    "presencial",
-    "online"
-   ],
-   "medio": "Tarjeta de Crédito",
-   "tope": "",
-   "desde": "2026-12-01",
-   "hasta": "2026-12-31",
-   "url": "https://www.scotiarewards.cl/scclubfront/categoria/mundos/cuotassininteres?beneficio=PANORAMACHILECSIAON",
-   "imagen": "https://www.scotiarewards.cl/scclubfront/resource/banner/PanoramaLumon1760037935.jpg",
-   "regiones": []
-  },
-  {
-   "id": "d10779",
-   "comercio": "Claro",
-   "titulo": "3 a 24 Cuotas sin Interés",
-   "pct": null,
-   "detalle": "Disfruta todos los días de diciembre de 2026 pagando en 3 a 24 Cuotas sin Interés en sucursales Claro y en www.clarochile.cl con tus Tarjetas de Crédito Scotiabank. / - La promoción de Cuotas sin Interés consiste en que no se devengarán intereses por compras en 3 a 24 Cuotas sin Interés, cargándose sólo la comisión de administración mensual de la Tarjeta de Crédito. Cuotas afectadas al impuesto al crédito, el cual es de cargo del cliente. / - CAE 1,47%. Costo total del crédito: $604.752. Calculados por un monto de $600.000 en 24 cuotas. / - No acumulable con otras promociones y/o convenios. /…",
-   "categoria": "tecnologia",
-   "subcategoria": "Tecnología",
-   "dias": [],
-   "modalidad": [
-    "presencial",
-    "online"
-   ],
-   "medio": "Tarjetas de crédito Scotiabank",
-   "tope": "",
-   "desde": "2026-12-01",
-   "hasta": "2026-12-31",
-   "url": "https://www.scotiarewards.cl/scclubfront/categoria/mundos/cuotassininteres?beneficio=CLAROCSI2026",
-   "imagen": "https://www.scotiarewards.cl/scclubfront/resource/banner/CLAROSPOT26%20%281%291790790847.jpg",
-   "regiones": []
-  },
-  {
-   "id": "d12493",
-   "comercio": "GlobalSun",
-   "titulo": "Hasta 24 Cuotas Sin Interés",
-   "pct": null,
-   "detalle": "Disfruta todos los días de diciembre de 2026 pagando en hasta 24 Cuotas sin Interés en GlobalSun con tus Tarjetas de Crédito Scotiabank en tiendas físicas y a través de www.globalsun.cl / - Exclusiva para clientes personas naturales de Scotiabank que utilicen su Tarjeta de Crédito Scotiabank como medio de pago. / - Promoción cuotas sin interés condicionada al pago oportuno al vencimiento de cada cuota.",
-   "categoria": "hogar",
-   "subcategoria": "Hogar",
-   "dias": [],
-   "modalidad": [
-    "presencial",
-    "online"
-   ],
-   "medio": "Tarjetas de Crédito Scotiabank",
-   "tope": "",
-   "desde": "2026-12-01",
-   "hasta": "2026-12-31",
-   "url": "https://www.scotiarewards.cl/scclubfront/categoria/mundos/cuotassininteres?beneficio=GLOBALSUNCSI",
-   "imagen": "https://www.scotiarewards.cl/scclubfront/resource/banner/GLOBALSUNSPOT261792412044.jpg",
-   "regiones": []
-  },
-  {
-   "id": "d11671",
-   "comercio": "KTM",
-   "titulo": "12 a 24 Cuotas Sin Interés",
-   "pct": null,
-   "detalle": "Disfruta todos los días de diciembre de 2026 pagando en 12 a 24 Cuotas Sin Interés en compras presenciales en tiendas y distribuidores RS Shop con tus Tarjetas de Crédito Scotiabank. / - La promoción de Cuotas sin Interés consiste en que no se devengarán intereses por compras en 12 a 24 cuotas sin Interés, cargándose sólo la comisión de administración mensual de la Tarjeta de Crédito. Cuotas afectadas al impuesto al crédito, el cual es de cargo del cliente. / - No acumulable con otras promociones y/o convenios.",
-   "categoria": "auto",
-   "subcategoria": "Automotriz",
-   "dias": [],
-   "modalidad": [
-    "presencial"
-   ],
-   "medio": "Tarjeta de Crédito Scotiabank",
-   "tope": "",
-   "desde": "2026-12-01",
-   "hasta": "2026-12-31",
-   "url": "https://www.scotiarewards.cl/scclubfront/categoria/mundos/cuotassininteres?beneficio=KTMCSI",
-   "imagen": "https://www.scotiarewards.cl/scclubfront/resource/banner/KTM%20%281%291756232688.jpg",
-   "regiones": []
-  },
-  {
-   "id": "d11773",
-   "comercio": "Nexsolar",
-   "titulo": "Hasta 24 Cuotas Sin Interés",
-   "pct": null,
-   "detalle": "Disfruta todos los días de diciembre de 2026 pagando en hasta 24 Cuotas Sin Interés en Nexsolar con tus Tarjetas de Crédito Scotiabank. / - La promoción de Cuotas Sin Interés consiste en que no se devengarán intereses por compras hasta 24 cuotas sin interés, cargándose sólo la comisión de administración mensual de la Tarjeta de Crédito. Cuotas afectadas al impuesto al crédito, el cual es de cargo del cliente. / - CAE 0,52%. Costo total del crédito: $1.008.000. Calculados por un monto de $1.000.000 en 36 cuotas, / - No acumulable con otras promociones y/o convenios. / - Promoción exclusiva par…",
-   "categoria": "hogar",
-   "subcategoria": "Hogar",
-   "dias": [],
-   "modalidad": [
-    "presencial",
-    "online"
-   ],
-   "medio": "Tarjetas de Crédito Scotiabank",
-   "tope": "",
-   "desde": "2026-12-01",
-   "hasta": "2026-12-31",
-   "url": "https://www.scotiarewards.cl/scclubfront/categoria/mundos/cuotassininteres?beneficio=NEXSOLARCSI",
-   "imagen": "https://www.scotiarewards.cl/scclubfront/resource/banner/NexSolar%20%281%291762357903.jpg",
    "regiones": []
   },
   {
