@@ -1,7 +1,7 @@
 {
  "fuente": "bancochile",
  "nombre": "Banco de Chile",
- "actualizado": "2026-12-30T18:00:51",
+ "actualizado": "2026-12-31T14:45:14",
  "items": [
   {
    "id": "avis-rent-a-car",
@@ -1389,27 +1389,6 @@
      "n": "Balmoral #309"
     }
    ]
-  },
-  {
-   "id": "brika-organics",
-   "comercio": "Brika Organics",
-   "titulo": "30% dto. todos los días",
-   "pct": 30,
-   "detalle": "30% dto en todos los productos de la página en stock. · No acumulable con otros dctos. · Se excluyen productos en rebaja y uso de otros cupones al mismo tiempo. · Productos de cosmética italiana de alta calidad, natural y orgánica. Veganos y cruelty free. · Podrás escoger dentro de nuestras 3 colecciones: · Osmé Organic · Disfruta de una experiencia única con la mezcla de olores botánicos que tienen nuestros productos Osme Organics, manzanilla, hojas de naranja, orégano, gálbano, lavanda, hojas de geranio y madera de cedro. Certificada COSMOS por Ecocert. · Osmé Baby & Kids · Convierte el m...",
-   "categoria": "belleza_salud",
-   "subcategoria": "Sustentable",
-   "dias": [],
-   "modalidad": [
-    "online"
-   ],
-   "medio": "Tarjetas de crédito y débito Banco de Chile / Edwards",
-   "tope": null,
-   "desde": null,
-   "hasta": "2026-12-31",
-   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/brika-organics",
-   "imagen": "https://assets.bancochile.cl/uploads/000/108/802/e3983a23-1d7b-4e77-bf9c-2a8d81a55a57/original/logo-web-Brika.jpg",
-   "regiones": [],
-   "locales": []
   },
   {
    "id": "byc-yoga-quinchamali",
@@ -9944,9 +9923,9 @@
   {
    "id": "abrasas-40visa",
    "comercio": "Abrasas",
-   "titulo": "40% dto. martes de diciembre",
+   "titulo": "40% dto. martes de enero",
    "pct": 40,
-   "detalle": "Válido para consumo presencial · 40% dto. martes de diciembre. · Solicita el descuento al momento de pagar en el restaurant. · Descuento es exclusivo pagando con tu Tarjeta de Crédito o Débito VISA del Chile. · No acumulable con otras promociones. · Te sugerimos realizar reserva para consumo presencial. · Tope dto. $50.000 por mesa · Promoción válida del 01 al 31 de diciembre de 2026.",
+   "detalle": "Válido para consumo presencial · 40% dto. martes de enero. · Solicita el descuento al momento de pagar en el restaurant. · Descuento es exclusivo pagando con tu Tarjeta de Crédito o Débito VISA del Chile. · No acumulable con otras promociones. · Te sugerimos realizar reserva para consumo presencial. · Tope dto. $50.000 por mesa · Promoción válida del 01 al 31 de enero de 2027.",
    "categoria": "comida",
    "subcategoria": "40% dcto. Visa",
    "dias": [
@@ -9957,8 +9936,8 @@
    ],
    "medio": "Tarjetas Visa crédito y débito Banco de Chile / Edwards — solo clientes seleccionados",
    "tope": "Tope dto. $50.000 por mesa",
-   "desde": "2026-12-01",
-   "hasta": "2026-12-31",
+   "desde": "2027-01-01",
+   "hasta": "2027-01-31",
    "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/abrasas-40visa",
    "imagen": "https://assets.bancochile.cl/uploads/000/054/621/a7da5bdd-c0e3-4c98-bb34-c77ac3892f74/original/logo-web-Abrasas.jpg",
    "regiones": [
@@ -10526,9 +10505,9 @@
   {
    "id": "augusta-40visa",
    "comercio": "Augusta",
-   "titulo": "40% dto. lunes de diciembre",
+   "titulo": "40% dto. lunes de enero",
    "pct": 40,
-   "detalle": "Válido para consumo presencial · 40% dto. lunes de diciembre. · Solicita el descuento al momento de pagar en el restaurant. · Descuento es exclusivo pagando con tu Tarjeta de Crédito o Débito VISA del Chile. · No acumulable con otras promociones. · Te sugerimos realizar reserva para consumo presencial. · Tope dcto. $50.000 por mesa · Promoción válida del 01 al 31 de diciembre de 2026.",
+   "detalle": "Válido para consumo presencial · 40% dto. lunes de enero. · Solicita el descuento al momento de pagar en el restaurant. · Descuento es exclusivo pagando con tu Tarjeta de Crédito o Débito VISA del Chile. · No acumulable con otras promociones. · Te sugerimos realizar reserva para consumo presencial. · Tope dcto. $50.000 por mesa · Promoción válida del 01 al 31 de enero de 2027.",
    "categoria": "comida",
    "subcategoria": "40% dcto. Visa",
    "dias": [
@@ -10539,8 +10518,8 @@
    ],
    "medio": "Tarjetas Visa crédito y débito Banco de Chile / Edwards",
    "tope": "Tope dcto. $50.000 por mesa",
-   "desde": "2026-12-01",
-   "hasta": "2026-12-31",
+   "desde": "2027-01-01",
+   "hasta": "2027-01-31",
    "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/augusta-40visa",
    "imagen": "https://assets.bancochile.cl/uploads/000/055/909/aba42d04-de1a-4fcc-a63a-a548de7bc6f7/original/logo-web-Augusta.jpg",
    "regiones": [
@@ -10944,9 +10923,9 @@
   {
    "id": "basildon-visa",
    "comercio": "Basildon",
-   "titulo": "40% dto. miércoles y jueves de diciembre",
+   "titulo": "40% dto. miércoles y jueves de enero",
    "pct": 40,
-   "detalle": "Válido para consumo presencial · 40% dto. miércoles y jueves de diciembre. · Solicita el descuento al momento de pagar en el restaurant. · Descuento es exclusivo pagando con tu Tarjeta de Crédito o Débito VISA del Chile. · No acumulable con otras promociones. · Te sugerimos realizar reserva para consumo presencial. · Tope $50.000 de dto · Promoción válida del 01 al 31 de diciembre de 2026.",
+   "detalle": "Válido para consumo presencial · 40% dto. miércoles y jueves de enero. · Solicita el descuento al momento de pagar en el restaurant. · Descuento es exclusivo pagando con tu Tarjeta de Crédito o Débito VISA del Chile. · No acumulable con otras promociones. · Te sugerimos realizar reserva para consumo presencial. · Tope $50.000 de dto · Promoción válida del 01 al 31 de enero de 2027.",
    "categoria": "comida",
    "subcategoria": "40% dcto. Visa",
    "dias": [
@@ -10958,8 +10937,8 @@
    ],
    "medio": "Tarjetas Visa crédito y débito Banco de Chile / Edwards",
    "tope": "Tope $50.000 de dto",
-   "desde": "2026-12-01",
-   "hasta": "2026-12-31",
+   "desde": "2027-01-01",
+   "hasta": "2027-01-31",
    "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/basildon-visa",
    "imagen": "https://assets.bancochile.cl/uploads/000/114/625/070c4efd-e2f0-4187-b112-5c17d67d5a8c/original/logo-web-Basildon-Listening-Restobar.jpg",
    "regiones": [
@@ -11008,21 +10987,21 @@
   {
    "id": "aurea-restaurante-visa",
    "comercio": "Basking by Aurea",
-   "titulo": "40% dto. jueves de diciembre",
+   "titulo": "40% dto. viernes de enero",
    "pct": 40,
-   "detalle": "Válido para consumo presencial · 40% dto. jueves de diciembre. · Solicita el descuento al momento de pagar en el restaurant. · Descuento es exclusivo pagando con tu Tarjeta de Crédito o Débito VISA del Chile. · No acumulable con otras promociones. · Te sugerimos realizar reserva para consumo presencial. · Tope dto. $50.000 por mesa · Promoción válida del 01 al 31 de diciembre de 2026.",
+   "detalle": "Válido para consumo presencial · 40% dto. viernes de enero. · Solicita el descuento al momento de pagar en el restaurant. · Descuento es exclusivo pagando con tu Tarjeta de Crédito o Débito VISA del Chile. · No acumulable con otras promociones. · Te sugerimos realizar reserva para consumo presencial. · Tope dto. $50.000 por mesa · Promoción válida del 01 al 31 de enero de 2027.",
    "categoria": "comida",
    "subcategoria": "40% dcto. Visa",
    "dias": [
-    4
+    5
    ],
    "modalidad": [
     "presencial"
    ],
    "medio": "Tarjetas Visa crédito y débito Banco de Chile / Edwards",
    "tope": "Tope dto. $50.000 por mesa",
-   "desde": "2026-12-01",
-   "hasta": "2026-12-31",
+   "desde": "2027-01-01",
+   "hasta": "2027-01-31",
    "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/aurea-restaurante-visa",
    "imagen": "https://assets.bancochile.cl/uploads/000/118/635/4fa432b4-8174-4c2e-b147-18b79e9bd098/original/logo-web-Basking-by-Aurea.jpg",
    "regiones": [
@@ -11573,67 +11552,6 @@
    ]
   },
   {
-   "id": "burgerbeef",
-   "comercio": "BurgerBeef",
-   "titulo": "20% dto. en delivery de lunes a jueves",
-   "pct": 20,
-   "detalle": "Cadena de restaurante delivery enfocado a las hamburguesas estilo americano, con ingredientes de elaboración propia y delicados acompañamientos. · 20% dto. en delivery de lunes a jueves. · Obtén tu descuento ingresando los 6 primeros digitos de tu Tarjeta como código de descuento en www.burgerbeef.cl · No acumulable con otras promociones. · Promoción válida hasta el 31 de diciembre de 2026.",
-   "categoria": "comida",
-   "subcategoria": "Comida rápida",
-   "dias": [
-    1,
-    2,
-    3,
-    4
-   ],
-   "modalidad": [
-    "online"
-   ],
-   "medio": "Tarjetas de crédito y débito Banco de Chile / Edwards",
-   "tope": null,
-   "desde": null,
-   "hasta": "2026-12-31",
-   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/burgerbeef",
-   "imagen": "https://assets.bancochile.cl/uploads/000/108/620/e5db76b8-a483-4946-b9c5-4452f7e0015b/original/logo-web-BurgerBeef.jpg",
-   "regiones": [
-    "Metropolitana"
-   ],
-   "locales": [
-    {
-     "d": "Avenida Américo Vespucio 1076",
-     "c": "Maipú"
-    },
-    {
-     "d": "Avenida Consistorial 3349",
-     "c": "Peñalolén"
-    },
-    {
-     "d": "Avenida Padre Hurtado Sur 1621",
-     "c": "Las Condes"
-    },
-    {
-     "d": "Avenida Pedro de Valdivia 3774",
-     "c": "Ñuñoa"
-    },
-    {
-     "d": "Avenida Vitacura 9083",
-     "c": "Vitacura"
-    },
-    {
-     "d": "Buenos Aires 338",
-     "c": "Recoleta"
-    },
-    {
-     "d": "Hans Christian Andersen 34",
-     "c": "Las Condes"
-    },
-    {
-     "d": "Los Toros 5441",
-     "c": "Puente Alto"
-    }
-   ]
-  },
-  {
    "id": "burgerhouse-justo",
    "comercio": "Burgerhouse – Justo",
    "titulo": "30% dto. todos los días online",
@@ -11734,34 +11652,6 @@
     {
      "d": "Av. 1 Poniente 830",
      "c": "Viña del Mar"
-    }
-   ]
-  },
-  {
-   "id": "cafeteria-espresso-50dp",
-   "comercio": "Cafetería Espresso",
-   "titulo": "Canje Dólares-Premio: Consumo por $10.000",
-   "pct": null,
-   "detalle": "Espresso Oriente Café es una linda cafetería italiana con una amplia oferta de opciones dulces y saladas. Su cálida atmósfera y su encantadora terraza la convierten en el lugar ideal para disfrutar de un momento de tranquilidad y buena gastronomía. · Consumo por $10.000. · No incluye propina. · Tu código será enviado en un plazo de hasta 12 horas hábiles. · Promoción válida hasta el 31 de diciembre de 2026.",
-   "categoria": "comida",
-   "subcategoria": "Dólares-Premio",
-   "dias": [],
-   "modalidad": [
-    "presencial"
-   ],
-   "medio": "Canje de Dólares-Premio con Tarjetas de crédito Banco de Chile / Edwards — solo clientes seleccionados",
-   "tope": null,
-   "desde": null,
-   "hasta": "2026-12-31",
-   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/cafeteria-espresso-50dp",
-   "imagen": "https://assets.bancochile.cl/uploads/000/056/738/a60b83c8-525d-439f-b180-d601a9ed22bc/original/logo-web-Cafeteri_a-Espresso.jpg",
-   "regiones": [
-    "Metropolitana"
-   ],
-   "locales": [
-    {
-     "d": "Av. Kennedy 5600 esquina Luis Carrera",
-     "c": "Vitacura"
     }
    ]
   },
@@ -12163,34 +12053,6 @@
    ]
   },
   {
-   "id": "capogrossi-dolares-premio",
-   "comercio": "Capogrossi",
-   "titulo": "Canje Dólares-Premio: Consumo por $80.000",
-   "pct": null,
-   "detalle": "Capogrossi nació en Roma, Italia. En 1922, una familia fundó un pintoresco restaurante en el corazón de Fiumicino. Con casi un siglo de historia, Capogrossi llegó a Alonso de Córdova para ofrecer una experiencia gastronómica de primer nivel, destacando la tradición de sus raíces culturales y fusionándose con modernidad e innovación. En su carta podrás encontrar: Antipasti, entrantes, pasta fresca, pasta seca, ensaladas, risottos, carnes y más. · Consumo por $80.000. · No incluye propina. · Tu código será enviado en un plazo de hasta 12 horas hábiles. · Promoción válida hasta el 31 de diciem...",
-   "categoria": "comida",
-   "subcategoria": "Dólares-Premio",
-   "dias": [],
-   "modalidad": [
-    "presencial"
-   ],
-   "medio": "Canje de Dólares-Premio con Tarjetas de crédito Banco de Chile / Edwards",
-   "tope": null,
-   "desde": null,
-   "hasta": "2026-12-31",
-   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/capogrossi-dolares-premio",
-   "imagen": "https://assets.bancochile.cl/uploads/000/027/146/5589c13f-0132-4a07-8e26-4ef3d423ec75/original/logo-web-Capogrossi.jpg",
-   "regiones": [
-    "Metropolitana"
-   ],
-   "locales": [
-    {
-     "d": "Alonso de Córdova 4225",
-     "c": "Vitacura"
-    }
-   ]
-  },
-  {
    "id": "pizzeria-capri-visa",
    "comercio": "Capri",
    "titulo": "40% dto. martes y miércoles de enero",
@@ -12269,13 +12131,13 @@
   {
    "id": "carbon-visa",
    "comercio": "Carbón",
-   "titulo": "40% dto. viernes de diciembre",
+   "titulo": "40% dto. miércoles de enero",
    "pct": 40,
-   "detalle": "Válido para consumo presencial · 40% dto. viernes de diciembre · Solicita el descuento al momento de pagar en el restaurant. · Descuento es exclusivo pagando con tu Tarjeta de Crédito o Débito VISA del Chile. · No acumulable con otras promociones. · Te sugerimos realizar reserva para consumo presencial. · Tope $50.000 de dto · Promoción válida del 01 al 31 de diciembre de 2026.",
+   "detalle": "Válido para consumo presencial · 40% dto. miércoles de enero · Solicita el descuento al momento de pagar en el restaurant. · Descuento es exclusivo pagando con tu Tarjeta de Crédito o Débito VISA del Chile. · No acumulable con otras promociones. · Te sugerimos realizar reserva para consumo presencial. · Tope $50.000 de dto · Promoción válida del 01 al 31 de diciembre de 2026.",
    "categoria": "comida",
    "subcategoria": "40% dcto. Visa",
    "dias": [
-    5
+    3
    ],
    "modalidad": [
     "presencial"
@@ -13684,9 +13546,9 @@
   {
    "id": "doga-sushi-visa",
    "comercio": "Doga Sushi",
-   "titulo": "40% dto. viernes de diciembre",
+   "titulo": "40% dto. viernes de enero",
    "pct": 40,
-   "detalle": "Válido para consumo presencial · 40% dto. viernes de diciembre. · Cómo obtenerlo · Solicita el descuento al momento de pagar en el restaurant. · Descuento es exclusivo pagando con tu Tarjeta de Crédito o Débito VISA del Chile. · Condiciones · No acumulable con otras promociones. · Tope de dto. $50.000 · Promoción válida del 01 al 31 de diciembre de 2026.",
+   "detalle": "Válido para consumo presencial · 40% dto. viernes de enero. · Cómo obtenerlo · Solicita el descuento al momento de pagar en el restaurant. · Descuento es exclusivo pagando con tu Tarjeta de Crédito o Débito VISA del Chile. · Condiciones · No acumulable con otras promociones. · Tope de dto. $50.000 · Promoción válida del 01 al 31 de enero de 2027.",
    "categoria": "comida",
    "subcategoria": "40% dcto. Visa",
    "dias": [
@@ -13697,8 +13559,8 @@
    ],
    "medio": "Tarjetas Visa crédito y débito Banco de Chile / Edwards",
    "tope": "Tope de dto. $50.000",
-   "desde": "2026-12-01",
-   "hasta": "2026-12-31",
+   "desde": "2027-01-01",
+   "hasta": "2027-01-31",
    "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/doga-sushi-visa",
    "imagen": "https://assets.bancochile.cl/uploads/000/121/869/71e0a931-8396-4955-9faa-f1bad6462703/original/logo-web-Doga-Sushi.jpg",
    "regiones": [],
@@ -13712,9 +13574,9 @@
   {
    "id": "doggis",
    "comercio": "Doggis",
-   "titulo": "40% dto. miércoles en totem y por la app",
-   "pct": 40,
-   "detalle": "MIÉRCOLES DOGGIS · 40% dto. pagando en Tótem de autoatención en locales o a través de la App Doggis ingresando los 6 primeros dígitos de tu Tarjeta como código de dto. · No acumulable con otras promociones. · Revisar cobertura de despacho en App. · Exclusivo pagando con tus Tarjetas del Chile. · Promoción válida hasta el 31 de diciembre de 2026.",
+   "titulo": "30% dto. miércoles en totem y por la app",
+   "pct": 30,
+   "detalle": "MIÉRCOLES DOGGIS · 30% dto. pagando en Tótem de autoatención en locales o a través de la App Doggis ingresando los 6 primeros dígitos de tu Tarjeta como código de dto. · No acumulable con otras promociones. · Revisar cobertura de despacho en App. · Exclusivo pagando con tus Tarjetas del Chile. · Promoción válida hasta el 31 de diciembre de 2027.",
    "categoria": "comida",
    "subcategoria": "Comida rápida",
    "dias": [
@@ -13727,7 +13589,7 @@
    "medio": "Tarjetas de crédito y débito Banco de Chile / Edwards",
    "tope": null,
    "desde": null,
-   "hasta": "2026-12-31",
+   "hasta": "2027-12-31",
    "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/doggis",
    "imagen": "https://assets.bancochile.cl/uploads/000/057/926/58310189-847a-4c41-b9c9-3f92979a0e80/original/logo_doggis.jpg",
    "regiones": [],
@@ -14523,9 +14385,9 @@
   {
    "id": "dominga-bistro-dcto-visa",
    "comercio": "Dominga Bistró",
-   "titulo": "40% dto. domingos de diciembre",
+   "titulo": "40% dto. domingos de enero",
    "pct": 40,
-   "detalle": "Válido para consumo presencial · 40% dto. domingos de diciembre. · Solicita el descuento al momento de pagar en el restaurant. · Descuento es exclusivo pagando con tu Tarjeta de Crédito o Débito VISA del Chile. · No acumulable con otras promociones. · Te sugerimos realizar reserva para consumo presencial. · Tope dto. $50.000 por mesa · Exclusivo Iquique. · Promoción válida del 01 al 31 de diciembre de 2026.",
+   "detalle": "Válido para consumo presencial · 40% dto. domingos de enero. · Solicita el descuento al momento de pagar en el restaurant. · Descuento es exclusivo pagando con tu Tarjeta de Crédito o Débito VISA del Chile. · No acumulable con otras promociones. · Te sugerimos realizar reserva para consumo presencial. · Tope dto. $50.000 por mesa · Exclusivo Iquique. · Promoción válida del 01 al 31 de enero de 2027.",
    "categoria": "comida",
    "subcategoria": "40% dcto. Visa",
    "dias": [
@@ -14536,8 +14398,8 @@
    ],
    "medio": "Tarjetas Visa crédito y débito Banco de Chile / Edwards",
    "tope": "Tope dto. $50.000 por mesa",
-   "desde": "2026-12-01",
-   "hasta": "2026-12-31",
+   "desde": "2027-01-01",
+   "hasta": "2027-01-31",
    "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/dominga-bistro-dcto-visa",
    "imagen": "https://assets.bancochile.cl/uploads/000/045/743/cf5bf1f6-1853-4804-9ff3-3a4d6838419e/original/logo-web-Dominga-Bistro.jpg",
    "regiones": [
@@ -16540,9 +16402,9 @@
   {
    "id": "greta-restobar-visa",
    "comercio": "Greta",
-   "titulo": "40% dto. sábados de diciembre",
+   "titulo": "40% dto. sábados de enero",
    "pct": 40,
-   "detalle": "Válido para consumo presencial · 40% dto. sábados de diciembre. · Solicita el descuento al momento de pagar en el restaurant. · Descuento es exclusivo pagando con tu Tarjeta de Crédito o Débito VISA del Chile. · No acumulable con otras promociones. · Te sugerimos realizar reserva para consumo presencial. · Tope dto. $50.000 por mesa · Promoción válida del 01 al 31 de diciembre de 2026.",
+   "detalle": "Válido para consumo presencial · 40% dto. sábados de enero. · Solicita el descuento al momento de pagar en el restaurant. · Descuento es exclusivo pagando con tu Tarjeta de Crédito o Débito VISA del Chile. · No acumulable con otras promociones. · Te sugerimos realizar reserva para consumo presencial. · Tope dto. $50.000 por mesa · Promoción válida del 01 al 31 de enero de 2027.",
    "categoria": "comida",
    "subcategoria": "40% dcto. Visa",
    "dias": [
@@ -16553,8 +16415,8 @@
    ],
    "medio": "Tarjetas Visa crédito y débito Banco de Chile / Edwards",
    "tope": "Tope dto. $50.000 por mesa",
-   "desde": "2026-12-01",
-   "hasta": "2026-12-31",
+   "desde": "2027-01-01",
+   "hasta": "2027-01-31",
    "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/greta-restobar-visa",
    "imagen": "https://assets.bancochile.cl/uploads/000/106/725/08d43419-2b3e-4d0a-889b-a8e9e401f805/original/logo-web-greta.jpg",
    "regiones": [
@@ -17277,9 +17139,9 @@
   {
    "id": "impasto-40visa",
    "comercio": "Impasto",
-   "titulo": "40% dto. martes a domingo de diciembre",
+   "titulo": "40% dto. martes a domingo de enero",
    "pct": 40,
-   "detalle": "Válido para consumo presencial · 40% dto. martes a domingo de diciembre. · Solicita el descuento al momento de pagar en el restaurant. · Descuento es exclusivo pagando con tu Tarjeta de Crédito o Débito VISA del Chile. · No acumulable con otras promociones. · Tope dto. $50.000 por mesa. · Promoción válida del 01 al 31 de diciembre de 2026.",
+   "detalle": "Válido para consumo presencial · 40% dto. martes a domingo de enero. · Solicita el descuento al momento de pagar en el restaurant. · Descuento es exclusivo pagando con tu Tarjeta de Crédito o Débito VISA del Chile. · No acumulable con otras promociones. · Tope dto. $50.000 por mesa. · Promoción válida del 01 al 31 de enero de 2027.",
    "categoria": "comida",
    "subcategoria": "40% dcto. Visa",
    "dias": [
@@ -17295,8 +17157,8 @@
    ],
    "medio": "Tarjetas Visa crédito y débito Banco de Chile / Edwards",
    "tope": "Tope dto. $50.000 por mesa",
-   "desde": "2026-12-01",
-   "hasta": "2026-12-31",
+   "desde": "2027-01-01",
+   "hasta": "2027-01-31",
    "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/impasto-40visa",
    "imagen": "https://assets.bancochile.cl/uploads/000/096/442/9c934173-3e10-42d5-a1a8-385fe74fd25c/original/logo-web-Impasto.jpg",
    "regiones": [
@@ -17469,9 +17331,9 @@
   {
    "id": "jardin-ulriksen",
    "comercio": "Jardín Ulriksen",
-   "titulo": "40% dto. lunes de diciembre",
+   "titulo": "40% dto. lunes de enero",
    "pct": 40,
-   "detalle": "Válido para consumo presencial. · 40% dto. lunes de diciembre. · Solicita el descuento al momento de pagar en el restaurant. · Descuento es exclusivo pagando con tu Tarjeta de Crédito o Débito VISA del Chile. · No acumulable con otras promociones. · Te sugerimos realizar reserva para consumo presencial. · Tope dto. $50.000 por mesa · Promoción válida del 01 al 31 de diciembre de 2026.",
+   "detalle": "Válido para consumo presencial. · 40% dto. lunes de enero. · Solicita el descuento al momento de pagar en el restaurant. · Descuento es exclusivo pagando con tu Tarjeta de Crédito o Débito VISA del Chile. · No acumulable con otras promociones. · Te sugerimos realizar reserva para consumo presencial. · Tope dto. $50.000 por mesa · Promoción válida del 01 al 31 de diciembre de 2026.",
    "categoria": "comida",
    "subcategoria": "40% dcto. Visa",
    "dias": [
@@ -17571,9 +17433,9 @@
   {
    "id": "juan-maestro",
    "comercio": "Juan Maestro",
-   "titulo": "40% dto. miércoles en totem y por la app",
-   "pct": 40,
-   "detalle": "Miércoles Juan Maestro · 40% dto. pagando en Tótem de autoatención en locales o a través de la App Juan Maestro ingresando los 6 primeros dígitos de tu Tarjeta como código de dto. · No acumulable con otras promociones. · Revisar cobertura de despacho en App. · Exclusivo pagando con tus Tarjetas del Chile. · Promoción válida hasta el 31 de diciembre de 2026.",
+   "titulo": "30% dto. miércoles en totem y por la app",
+   "pct": 30,
+   "detalle": "Miércoles Juan Maestro · 30% dto. pagando en Tótem de autoatención en locales o a través de la App Juan Maestro ingresando los 6 primeros dígitos de tu Tarjeta como código de dto. · No acumulable con otras promociones. · Revisar cobertura de despacho en App. · Exclusivo pagando con tus Tarjetas del Chile. · Promoción válida hasta el 31 de diciembre de 2027.",
    "categoria": "comida",
    "subcategoria": "Comida rápida",
    "dias": [
@@ -17586,7 +17448,7 @@
    "medio": "Tarjetas de crédito y débito Banco de Chile / Edwards",
    "tope": null,
    "desde": null,
-   "hasta": "2026-12-31",
+   "hasta": "2027-12-31",
    "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/juan-maestro",
    "imagen": "https://assets.bancochile.cl/uploads/000/058/613/c9508f40-b400-4e61-9853-403d4d02a825/original/logo-web-juanmaestro-v2.jpg",
    "regiones": [],
@@ -19141,9 +19003,9 @@
   {
    "id": "la-barra-andalue-visa",
    "comercio": "LA BARRA ANDALUE",
-   "titulo": "40% dto. lunes y miércoles de diciembre",
+   "titulo": "40% dto. lunes y miércoles de enero",
    "pct": 40,
-   "detalle": "Válido para consumo presencial · 40% dto. lunes y miércoles de diciembre · Solicita el descuento al momento de pagar en el restaurant. · Descuento es exclusivo pagando con tu Tarjeta de Crédito o Débito VISA del Chile. · No acumulable con otras promociones. · Te sugerimos realizar reserva para consumo presencial. · Tope $50.000 de dto · Promoción válida del 01 al 31 de diciembre de 2026.",
+   "detalle": "Válido para consumo presencial · 40% dto. lunes y miércoles de enero · Solicita el descuento al momento de pagar en el restaurant. · Descuento es exclusivo pagando con tu Tarjeta de Crédito o Débito VISA del Chile. · No acumulable con otras promociones. · Te sugerimos realizar reserva para consumo presencial. · Tope $50.000 de dto · Promoción válida del 01 al 31 de enero de 2027.",
    "categoria": "comida",
    "subcategoria": "40% dcto. Visa",
    "dias": [
@@ -19155,8 +19017,8 @@
    ],
    "medio": "Tarjetas Visa crédito y débito Banco de Chile / Edwards",
    "tope": "Tope $50.000 de dto",
-   "desde": "2026-12-01",
-   "hasta": "2026-12-31",
+   "desde": "2027-01-01",
+   "hasta": "2027-01-31",
    "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/la-barra-andalue-visa",
    "imagen": "https://assets.bancochile.cl/uploads/000/043/306/c1795775-a237-490b-b2e8-c98429f05489/original/logo-web-La-Barra-Andalue.jpg",
    "regiones": [
@@ -19567,34 +19429,6 @@
    ]
   },
   {
-   "id": "cocina-de-javier-50dp",
-   "comercio": "La Cocina de Javier",
-   "titulo": "Canje Dólares-Premio: Consumo por $50.000",
-   "pct": null,
-   "detalle": "La Cocina de Javier, vive la experiencia de la gastronomía española y toda su magia, viajando a través de deliciosos platos y variedad de vinos al corazón de España. · Consumo por $50.000 · No incluye propina. · Tu código será enviado en un plazo de hasta 12 horas hábiles. · Promoción válida hasta el 31 de diciembre de 2026.",
-   "categoria": "comida",
-   "subcategoria": "Dólares-Premio",
-   "dias": [],
-   "modalidad": [
-    "presencial"
-   ],
-   "medio": "Canje de Dólares-Premio con Tarjetas de crédito Banco de Chile / Edwards — solo clientes seleccionados",
-   "tope": null,
-   "desde": null,
-   "hasta": "2026-12-31",
-   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/cocina-de-javier-50dp",
-   "imagen": "https://assets.bancochile.cl/uploads/000/056/718/4f387b14-15f0-4592-9dc1-8ced41c44bc1/original/logo-web-La-Cocina-de-Javier.jpg",
-   "regiones": [
-    "Metropolitana"
-   ],
-   "locales": [
-    {
-     "d": "VITACURA 7482",
-     "c": "VITACURA"
-    }
-   ]
-  },
-  {
    "id": "la-cocina-de-javier",
    "comercio": "La Cocina de Javier",
    "titulo": "30% dto. martes",
@@ -19780,15 +19614,13 @@
   {
    "id": "la-fete",
    "comercio": "La Fête Chocolat",
-   "titulo": "20% dto. lunes a miércoles presencial y online",
+   "titulo": "20% dto. lunes presencial y online",
    "pct": 20,
-   "detalle": "20% dto. lunes a miércoles en tiendas y online pagando con tus Tarjetas del Chile. · En compra online ingresa los 6 primeros dígitos de tu Tarjeta como código de descuento y en compra presencial indícalos al momento de pagar · Uso de un cupón diario por cliente. · Tope de descuento $20.000 por compra. · No válido en Clínica Las Condes, Puerto Natales. · Obtén despacho express gratis por compras sobre $30.000 en productos. · Promoción válida hasta el 30 de diciembre de 2026.",
+   "detalle": "20% dto. lunes en tiendas y online pagando con tus Tarjetas del Chile. · En compra online ingresa los 6 primeros dígitos de tu Tarjeta como código de descuento y en compra presencial indícalos al momento de pagar · Uso de un cupón diario por cliente. · Tope de descuento $20.000 por compra. · No válido en Clínica Las Condes, Puerto Natales. · Obtén despacho express gratis por compras sobre $30.000 en productos. · Promoción válida hasta el 31 de diciembre de 2027.",
    "categoria": "comida",
    "subcategoria": "Sabores Gourmet",
    "dias": [
-    1,
-    2,
-    3
+    1
    ],
    "modalidad": [
     "presencial",
@@ -19797,7 +19629,7 @@
    "medio": "Tarjetas de crédito y débito Banco de Chile / Edwards",
    "tope": "Tope de descuento $20.000 por compra",
    "desde": null,
-   "hasta": "2026-12-30",
+   "hasta": "2027-12-31",
    "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/la-fete",
    "imagen": "https://assets.bancochile.cl/uploads/000/026/836/130402ec-40da-463b-a7f4-55101e798020/original/lafete_1_.jpg",
    "regiones": [],
@@ -20664,35 +20496,6 @@
    ]
   },
   {
-   "id": "la-tabla-dolares-premio",
-   "comercio": "La Tabla",
-   "titulo": "Canje Dólares-Premio: Consumo por $40.000",
-   "pct": null,
-   "detalle": "Restaurant La Tabla, 25 años en Borderío ofreciendo cortes premium a la parrilla, americanos, argentinos y chilenos, bife de chorizo, entrañas, mollejas y filetes con ricas salsas forman su core, destacando también sus estupendos postres todo hecho en casa. Es destacable también su agradable terraza donde se disfruta de su amplia carta de cócteles muy apropiados para las tardes de verano. · Canjea tus Dólares-Premio en Restaurante La TABLA. · Consumo por $40.000 · No incluye propina. · Tu código será enviado en un plazo de hasta 12 horas hábiles. · Promoción válida hasta el 31 de diciembre ...",
-   "categoria": "comida",
-   "subcategoria": "Dólares-Premio",
-   "dias": [],
-   "modalidad": [
-    "presencial"
-   ],
-   "medio": "Canje de Dólares-Premio con Tarjetas de crédito Banco de Chile / Edwards — solo clientes seleccionados",
-   "tope": null,
-   "desde": null,
-   "hasta": "2026-12-31",
-   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/la-tabla-dolares-premio",
-   "imagen": "https://assets.bancochile.cl/uploads/000/047/523/78f9d62e-40c8-4e7f-9eaf-412b1400b45d/original/logo-web-latabla.jpg",
-   "regiones": [
-    "Metropolitana"
-   ],
-   "locales": [
-    {
-     "d": "Av San Josemaria Escriva de Balaguer 6400",
-     "c": "Vitacura",
-     "n": "Local 5"
-    }
-   ]
-  },
-  {
    "id": "la-trattoria",
    "comercio": "La Trattoria",
    "titulo": "30% dto. lunes a jueves presencial",
@@ -20783,9 +20586,9 @@
   {
    "id": "le-rouge-visa40dto",
    "comercio": "Le Rouge",
-   "titulo": "40% dto. lunes a miércoles de diciembre",
+   "titulo": "40% dto. lunes a miércoles de enero",
    "pct": 40,
-   "detalle": "Válido para consumo presencial · 40% dto. lunes a miércoles de diciembre. · Solicita el descuento al momento de pagar en el restaurant. · Descuento es exclusivo pagando con tu Tarjeta de Crédito o Débito VISA del Chile. · No acumulable con otras promociones. · Te sugerimos realizar reserva para consumo presencial. · Tope $50.000 de dto · Promoción válida del 01 al 31 de diciembre de 2026.",
+   "detalle": "Válido para consumo presencial · 40% dto. lunes a miércoles de enero. · Solicita el descuento al momento de pagar en el restaurant. · Descuento es exclusivo pagando con tu Tarjeta de Crédito o Débito VISA del Chile. · No acumulable con otras promociones. · Te sugerimos realizar reserva para consumo presencial. · Tope $50.000 de dto · Promoción válida del 01 al 31 de enero de 2027.",
    "categoria": "comida",
    "subcategoria": "40% dcto. Visa",
    "dias": [
@@ -20798,8 +20601,8 @@
    ],
    "medio": "Tarjetas Visa crédito y débito Banco de Chile / Edwards",
    "tope": "Tope $50.000 de dto",
-   "desde": "2026-12-01",
-   "hasta": "2026-12-31",
+   "desde": "2027-01-01",
+   "hasta": "2027-01-31",
    "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/le-rouge-visa40dto",
    "imagen": "https://assets.bancochile.cl/uploads/000/118/557/e0ab17c9-0b4d-4abb-9a03-b3db8171b09d/original/logo-web-Le-Rouge.jpg",
    "regiones": [
@@ -20844,9 +20647,9 @@
   {
    "id": "lebol-restobar-visa",
    "comercio": "Lebol Restobar",
-   "titulo": "40% dto. sábados de diciembre",
+   "titulo": "40% dto. sábados de enero",
    "pct": 40,
-   "detalle": "Válido para consumo presencial · 40% dto. sábados de diciembre · Solicita el descuento al momento de pagar en el restaurant. · Descuento es exclusivo pagando con tu Tarjeta de Crédito o Débito VISA del Chile. · No acumulable con otras promociones. · Te sugerimos realizar reserva para consumo presencial. · Tope $50.000 de dto · Promoción válida del 01 al 31 de diciembre de 2026.",
+   "detalle": "Válido para consumo presencial · 40% dto. sábados de enero · Solicita el descuento al momento de pagar en el restaurant. · Descuento es exclusivo pagando con tu Tarjeta de Crédito o Débito VISA del Chile. · No acumulable con otras promociones. · Te sugerimos realizar reserva para consumo presencial. · Tope $50.000 de dto · Promoción válida del 01 al 31 de enero de 2027.",
    "categoria": "comida",
    "subcategoria": "40% dcto. Visa",
    "dias": [
@@ -20857,8 +20660,8 @@
    ],
    "medio": "Tarjetas Visa crédito y débito Banco de Chile / Edwards",
    "tope": "Tope $50.000 de dto",
-   "desde": "2026-12-01",
-   "hasta": "2026-12-31",
+   "desde": "2027-01-01",
+   "hasta": "2027-01-31",
    "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/lebol-restobar-visa",
    "imagen": "https://assets.bancochile.cl/uploads/000/107/448/a8ec8ef2-2d55-486a-b7a4-519515e3ff1b/original/logo-web-Lebol-Restobar.jpg",
    "regiones": [
@@ -21596,9 +21399,9 @@
   {
    "id": "mamut",
    "comercio": "Mamut",
-   "titulo": "Hasta 40% dto. martes 40% dto por la app y 30% dto en locales",
-   "pct": 40,
-   "detalle": "Martes Mamut · 40% dto. a través de la App Mamut ingresando los 6 primeros dígitos de tu Tarjeta como código de dto. · 30% dto. en compras presenciales, solicita tu descuento al momento de pagar con tus Tarjetas del Chile. · No acumulable con otras promociones. · Promoción válida hasta el 31 de diciembre de 2026.",
+   "titulo": "30% dto. martes presencial y en la App Mamut",
+   "pct": 30,
+   "detalle": "30% dto. martes en compras presenciales y a través de la App Mamut. · Para compras presenciales solicita tu descuento al momento de pagar con tus Tarjetas del Chile. · Para compras a través de la App Mamut ingresa los 6 primeros dígitos de tu Tarjeta como código de dto. · No acumulable con otras promociones. · Descuento exclusivo pagando con tus Tarjetas del Chile. · Promoción válida hasta el 31 de diciembre de 2027.",
    "categoria": "comida",
    "subcategoria": "Restaurantes y bares",
    "dias": [
@@ -21611,7 +21414,7 @@
    "medio": "Tarjetas de crédito y débito Banco de Chile / Edwards",
    "tope": null,
    "desde": null,
-   "hasta": "2026-12-31",
+   "hasta": "2027-12-31",
    "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/mamut",
    "imagen": "https://assets.bancochile.cl/uploads/000/058/536/8d62d162-3de1-4404-8da5-482407617829/original/Burdeo_png.jpg",
    "regiones": [],
@@ -21847,9 +21650,9 @@
   {
    "id": "margarita-bar-40dscto",
    "comercio": "Margarita Bar",
-   "titulo": "40% dto. miércoles de diciembre",
+   "titulo": "40% dto. miércoles de enero",
    "pct": 40,
-   "detalle": "Válido para consumo presencial. · 40% dto. miércoles de diciembre. · Solicita el descuento al momento de pagar en el restaurant. · Descuento es exclusivo pagando con tu Tarjeta de Crédito o Débito VISA del Chile. · No acumulable con otras promociones. · Te sugerimos realizar reserva para consumo presencial. · Tope dto. $50.000 por mesa · Promoción válida del 01 al 31 de diciembre de 2026.",
+   "detalle": "Válido para consumo presencial. · 40% dto. miércoles de enero. · Solicita el descuento al momento de pagar en el restaurant. · Descuento es exclusivo pagando con tu Tarjeta de Crédito o Débito VISA del Chile. · No acumulable con otras promociones. · Te sugerimos realizar reserva para consumo presencial. · Tope dto. $50.000 por mesa · Promoción válida del 01 al 31 de enero de 2027.",
    "categoria": "comida",
    "subcategoria": "40% dcto. Visa",
    "dias": [
@@ -21860,8 +21663,8 @@
    ],
    "medio": "Tarjetas Visa crédito y débito Banco de Chile / Edwards",
    "tope": "Tope dto. $50.000 por mesa",
-   "desde": "2026-12-01",
-   "hasta": "2026-12-31",
+   "desde": "2027-01-01",
+   "hasta": "2027-01-31",
    "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/margarita-bar-40dscto",
    "imagen": "https://assets.bancochile.cl/uploads/000/026/977/f185bf70-e2aa-4483-a88b-fac717f588be/original/logo_web_margarita_bar_bch.jpg",
    "regiones": [
@@ -22064,9 +21867,9 @@
   {
    "id": "matureo-visa",
    "comercio": "Matureo",
-   "titulo": "40% dto. miércoles de diciembre",
+   "titulo": "40% dto. miércoles de enero",
    "pct": 40,
-   "detalle": "Válido para consumo presencial · 40% dto. miércoles de diciembre. · Solicita el descuento al momento de pagar en el restaurant. · Descuento es exclusivo pagando con tu Tarjeta de Crédito o Débito VISA del Chile. · No acumulable con otras promociones. · Te sugerimos realizar reserva para consumo presencial. · Tope $50.000 de dto · Promoción válida del 01 al 31 de diciembre de 2026.",
+   "detalle": "Válido para consumo presencial · 40% dto. miércoles de enero. · Solicita el descuento al momento de pagar en el restaurant. · Descuento es exclusivo pagando con tu Tarjeta de Crédito o Débito VISA del Chile. · No acumulable con otras promociones. · Te sugerimos realizar reserva para consumo presencial. · Tope $50.000 de dto · Promoción válida del 01 al 31 de enero de 2027.",
    "categoria": "comida",
    "subcategoria": "40% dcto. Visa",
    "dias": [
@@ -22077,8 +21880,8 @@
    ],
    "medio": "Tarjetas Visa crédito y débito Banco de Chile / Edwards",
    "tope": "Tope $50.000 de dto",
-   "desde": "2026-12-01",
-   "hasta": "2026-12-31",
+   "desde": "2027-01-01",
+   "hasta": "2027-01-31",
    "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/matureo-visa",
    "imagen": "https://assets.bancochile.cl/uploads/000/085/260/922f960f-1cfd-4d30-96c6-6b27e6d7728f/original/logo-web-Matureo.jpg",
    "regiones": [
@@ -23044,9 +22847,9 @@
   {
    "id": "nina-40visa",
    "comercio": "NINA",
-   "titulo": "40% dto. miércoles de diciembre",
+   "titulo": "40% dto. miércoles de enero",
    "pct": 40,
-   "detalle": "Válido para consumo presencial · 40% dto. miércoles de diciembre. · Solicita el descuento al momento de pagar en el restaurant. · Descuento es exclusivo pagando con tu Tarjeta de Crédito o Débito VISA del Chile. · No acumulable con otras promociones. · Te sugerimos realizar reserva para consumo presencial. · Tope dto. $50.000 por mesa · Promoción válida del 01 al 31 de diciembre de 2026.",
+   "detalle": "Válido para consumo presencial · 40% dto. miércoles de enero. · Solicita el descuento al momento de pagar en el restaurant. · Descuento es exclusivo pagando con tu Tarjeta de Crédito o Débito VISA del Chile. · No acumulable con otras promociones. · Te sugerimos realizar reserva para consumo presencial. · Tope dto. $50.000 por mesa · Promoción válida del 01 al 31 de diciembre de 2026.",
    "categoria": "comida",
    "subcategoria": "40% dcto. Visa",
    "dias": [
@@ -23068,6 +22871,36 @@
     {
      "d": "6 NORTE 466",
      "c": "Viña del Mar"
+    }
+   ]
+  },
+  {
+   "id": "nolia-visa",
+   "comercio": "NOLIA",
+   "titulo": "40% dto. miércoles de enero",
+   "pct": 40,
+   "detalle": "Válido para consumo presencial · 40% dto. miércoles de enero · Solicita el descuento al momento de pagar en el restaurant. · Descuento es exclusivo pagando con tu Tarjeta de Crédito o Débito VISA del Chile. · No acumulable con otras promociones. · Te sugerimos realizar reserva para consumo presencial. · Tope dto. $50.000 por mesa · Promoción válida del 01 al 31 de enero de 2027.",
+   "categoria": "comida",
+   "subcategoria": "40% dcto. Visa",
+   "dias": [
+    3
+   ],
+   "modalidad": [
+    "presencial"
+   ],
+   "medio": "Tarjetas Visa crédito y débito Banco de Chile / Edwards",
+   "tope": "Tope dto. $50.000 por mesa",
+   "desde": "2027-01-01",
+   "hasta": "2027-01-31",
+   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/nolia-visa",
+   "imagen": "https://assets.bancochile.cl/uploads/000/059/821/a2e3e242-89cc-4d53-ba14-7fe756af586d/original/logo-web-NOLIA.jpg",
+   "regiones": [
+    "Metropolitana"
+   ],
+   "locales": [
+    {
+     "d": "Nilo Azul 1737",
+     "c": "Vitacura"
     }
    ]
   },
@@ -23342,132 +23175,32 @@
    ]
   },
   {
-   "id": "olivia-trattoria",
-   "comercio": "Olivia Trattoria",
-   "titulo": "20% dto. lunes y viernes",
-   "pct": 20,
-   "detalle": "Olivia Trattoria está ubicada dentro del hotel ibis Las Condes. Es una Trattoria que se despega de las tradicionales. Va encontrar una marca moderna y vibrante que recorre a Italia de Norte a Sur y que trae “notas” de Chile. Acá va a encontrar pastas, pizzas, risottos y mucho más acompañados de una vasta carta de bebidas y tragos, con un atendimiento diferenciado. · 20% de descuento todos los lunes y viernes pagando con tus tarjetas del Chile. · No acumulable con otras ofertas, menú y/o promociones. · Promoción válida hasta el 31 de diciembre de 2026.",
+   "id": "oporto-40visa",
+   "comercio": "Oporto",
+   "titulo": "40% dto. sábados de enero",
+   "pct": 40,
+   "detalle": "Válido para consumo presencial · 40% dto. sábados de enero · Solicita el descuento al momento de pagar en el restaurant. · Descuento es exclusivo pagando con tu Tarjeta de Crédito o Débito VISA del Chile. · No acumulable con otras promociones. · Te sugerimos realizar reserva para consumo presencial. · Tope dto. $50.000 por mesa · Promoción válida del 01 al 31 de enero de 2027.",
    "categoria": "comida",
-   "subcategoria": "Restaurantes y bares",
+   "subcategoria": "40% dcto. Visa",
    "dias": [
-    1,
-    5
+    6
    ],
    "modalidad": [
     "presencial"
    ],
-   "medio": "Tarjetas de crédito y débito Banco de Chile / Edwards",
-   "tope": null,
-   "desde": null,
-   "hasta": "2026-12-31",
-   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/olivia-trattoria",
-   "imagen": "https://assets.bancochile.cl/uploads/000/042/659/6ffc185f-5bdf-49d7-9915-8862f1599f29/original/logo-web-Olivia-Trattoria.jpg",
+   "medio": "Tarjetas Visa crédito y débito Banco de Chile / Edwards",
+   "tope": "Tope dto. $50.000 por mesa",
+   "desde": "2027-01-01",
+   "hasta": "2027-01-31",
+   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/oporto-40visa",
+   "imagen": "https://assets.bancochile.cl/uploads/000/077/539/15841078-6b4c-4ad1-bbe5-a8e8ecacde33/original/logo-web-Oporto.jpg",
    "regiones": [
     "Metropolitana"
    ],
    "locales": [
     {
-     "d": "O´Connel 165",
+     "d": "Isidora Goyenechea 3477",
      "c": "Las Condes"
-    }
-   ]
-  },
-  {
-   "id": "olivia-trattoria-concepcion",
-   "comercio": "Olivia Trattoría Concepción",
-   "titulo": "20% dto. viernes a lunes",
-   "pct": 20,
-   "detalle": "Ven a descubrir los sabores únicos de la cocina mediterránea, vive la experiencia y disfruta de una variada gastronomía en un solo lugar. Comienza el día en Olivia Restaurant Mediterráneo y recárgate de energías en nuestro desayuno buffet, almuerza en un ambiente relajado y disfruta nuestro menú con salad bar buffet, o haz una pausa a tu día acompañado con cocteles y cervezas locales en nuestro bar. Y para los fines de semana en familia ven a conocer de la “once de conce” y el almuerzo buffet de domingo. · 20% dto. de la carta de viernes a lunes pagando con tus Tarjetas del Chile. · 15% de ...",
-   "categoria": "comida",
-   "subcategoria": "Restaurantes y bares",
-   "dias": [
-    1,
-    5,
-    6,
-    7
-   ],
-   "modalidad": [
-    "presencial"
-   ],
-   "medio": "Tarjetas de crédito y débito Banco de Chile / Edwards",
-   "tope": null,
-   "desde": null,
-   "hasta": "2026-12-31",
-   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/olivia-trattoria-concepcion",
-   "imagen": "https://assets.bancochile.cl/uploads/000/042/307/11759dfe-74a8-4401-a910-caf68c5deecc/original/logo-web-Olivia-Trattor_a-Concepci_n.jpg",
-   "regiones": [
-    "Biobío"
-   ],
-   "locales": [
-    {
-     "d": "Avda. San Andrés 37",
-     "c": "Concepción"
-    }
-   ]
-  },
-  {
-   "id": "omamori",
-   "comercio": "OMAMORI",
-   "titulo": "20% dto. lunes, martes y miércoles",
-   "pct": 20,
-   "detalle": "Sushi & Cocina Fusión · 20% de descuento de lunes a miércoles pagando con tus tarjetas del Chile. · No acumulable con otras ofertas, menú y/o promociones. · Tope de dcto. $50.000 · Promoción válida hasta el 31 de diciembre de 2026.",
-   "categoria": "comida",
-   "subcategoria": "Restaurantes y bares",
-   "dias": [
-    1,
-    2,
-    3
-   ],
-   "modalidad": [
-    "presencial"
-   ],
-   "medio": "Tarjetas de crédito y débito Banco de Chile / Edwards",
-   "tope": "Tope de dcto. $50.000",
-   "desde": null,
-   "hasta": "2026-12-31",
-   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/omamori",
-   "imagen": "https://assets.bancochile.cl/uploads/000/027/706/922dc78f-c03b-40bf-a928-13423ec0704c/original/logo-web-omamori.jpg",
-   "regiones": [
-    "Tarapacá"
-   ],
-   "locales": [
-    {
-     "d": "Av. Arturo Prat 950",
-     "c": "Iquique"
-    }
-   ]
-  },
-  {
-   "id": "origami",
-   "comercio": "Origami",
-   "titulo": "20% dto. lunes a viernes",
-   "pct": 20,
-   "detalle": "Origami Restaurant Cocina Japonesa Nikkei expertos en sushi fusión, sopas ramen, Ceviches, cócteles, postres. · 20% dto. lunes a viernes. · Solicta tu descuento al momento de pagar. · No acumulable con otras promociones. · Promoción válida hasta el 31 de diciembre de 2026.",
-   "categoria": "comida",
-   "subcategoria": "Restaurantes y bares",
-   "dias": [
-    1,
-    2,
-    3,
-    4,
-    5
-   ],
-   "modalidad": [
-    "presencial"
-   ],
-   "medio": "Tarjetas de crédito y débito Banco de Chile / Edwards",
-   "tope": null,
-   "desde": null,
-   "hasta": "2026-12-31",
-   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/origami",
-   "imagen": "https://assets.bancochile.cl/uploads/000/055/952/56c52de5-c767-435f-8a9f-38cc7a630664/original/logo-web-origami.jpg",
-   "regiones": [
-    "Valparaíso"
-   ],
-   "locales": [
-    {
-     "d": "Aníbal Pinto 684",
-     "c": "Quilpué"
     }
    ]
   },
@@ -23542,9 +23275,9 @@
   {
    "id": "otto-burger",
    "comercio": "Otto Burger",
-   "titulo": "40% dto. viernes de diciembre",
+   "titulo": "40% dto. viernes de enero",
    "pct": 40,
-   "detalle": "Válido para consumo presencial. · 40% dto. viernes de diciembre. · Solicita el descuento al momento de pagar en el restaurant. · Descuento es exclusivo pagando con tu Tarjeta de Crédito o Débito VISA del Chile. · No acumulable con otras promociones. · Te sugerimos realizar reserva para consumo presencial. · Tope de dto. $50.000 · Promoción válida del 01 al 31 de diciembre de 2026.",
+   "detalle": "Válido para consumo presencial. · 40% dto. viernes de enero. · Solicita el descuento al momento de pagar en el restaurant. · Descuento es exclusivo pagando con tu Tarjeta de Crédito o Débito VISA del Chile. · No acumulable con otras promociones. · Te sugerimos realizar reserva para consumo presencial. · Tope de dto. $50.000 · Promoción válida del 01 al 31 de enero de 2027.",
    "categoria": "comida",
    "subcategoria": "40% dcto. Visa",
    "dias": [
@@ -23555,8 +23288,8 @@
    ],
    "medio": "Tarjetas Visa crédito y débito Banco de Chile / Edwards",
    "tope": "Tope de dto. $50.000",
-   "desde": "2026-12-01",
-   "hasta": "2026-12-31",
+   "desde": "2027-01-01",
+   "hasta": "2027-01-31",
    "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/otto-burger",
    "imagen": "https://assets.bancochile.cl/uploads/000/056/233/2bac657d-a572-412a-a525-bd57cc7167ff/original/LOGO_OTTO_BURGER_OF.jpeg",
    "regiones": [
@@ -24317,38 +24050,6 @@
     {
      "d": "Strip Center Portal Las Quemas local 15 y 16",
      "c": "Los Lagos"
-    }
-   ]
-  },
-  {
-   "id": "pizzeria-capri-30dp",
-   "comercio": "Pizzeria Capri",
-   "titulo": "Canje Dólares-Premio: Consumo por$30.000",
-   "pct": null,
-   "detalle": "Capri Restaurante, vive la experiencia completa de una amplia terraza dispuesta para grupos grandes y también una cena romántica, tu eliges. Disfruta de nuestras pizzas, elegidas como las N°29 dentro de las mejores de LATAM y también de pastas frescas, rellenas y platos de proteína. Vive la experiencia completa junto a coctelería de autor, shops artesanales y muchos más!! Cuenta con estacionamiento y son petfriendly. · Consumo por $30.000 · No incluye propina. · Tu código será enviado en un plazo de hasta 12 horas hábiles. · Promoción válida hasta el 31 de diciembre de 2026.",
-   "categoria": "comida",
-   "subcategoria": "Dólares-Premio",
-   "dias": [],
-   "modalidad": [
-    "presencial"
-   ],
-   "medio": "Canje de Dólares-Premio con Tarjetas de crédito Banco de Chile / Edwards — solo clientes seleccionados",
-   "tope": null,
-   "desde": null,
-   "hasta": "2026-12-31",
-   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/pizzeria-capri-30dp",
-   "imagen": "https://assets.bancochile.cl/uploads/000/026/787/10fb6fa4-7381-44b4-8875-260148e85899/original/logo-web-Pizzeria-Capri.jpg",
-   "regiones": [
-    "Metropolitana"
-   ],
-   "locales": [
-    {
-     "d": "Gerónimo de Alderete 1423",
-     "c": "Vitacura"
-    },
-    {
-     "d": "El Rodeo 13052",
-     "c": "Lo barnechea"
     }
    ]
   },
@@ -26395,6 +26096,40 @@
    ]
   },
   {
+   "id": "soho-thai",
+   "comercio": "Soho Thai",
+   "titulo": "40% dto. lunes de enero",
+   "pct": 40,
+   "detalle": "Válido para consumo presencial · 40% dto. lunes de enero · Solicita el descuento al momento de pagar en el restaurant. · Descuento es exclusivo pagando con tu Tarjeta de Crédito o Débito VISA del Chile. · No acumulable con otras promociones. · Te sugerimos realizar reserva para consumo presencial. · Tope dto. $50.000 por mesa · Promoción válida del 01 al 31 de enero de 2027.",
+   "categoria": "comida",
+   "subcategoria": "40% dcto. Visa",
+   "dias": [
+    1
+   ],
+   "modalidad": [
+    "presencial"
+   ],
+   "medio": "Tarjetas Visa crédito y débito Banco de Chile / Edwards",
+   "tope": "Tope dto. $50.000 por mesa",
+   "desde": "2027-01-01",
+   "hasta": "2027-01-31",
+   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/soho-thai",
+   "imagen": "https://assets.bancochile.cl/uploads/000/127/739/8167f6bf-b880-4a8f-a9e0-a850c3e2216b/original/logo-web-Soho-Thai.jpg",
+   "regiones": [
+    "Metropolitana"
+   ],
+   "locales": [
+    {
+     "d": "Av. Las Condes 9373",
+     "c": "Las Condes"
+    },
+    {
+     "d": "Carmen 93",
+     "c": "Santiago"
+    }
+   ]
+  },
+  {
    "id": "sol-sublime",
    "comercio": "Sol Sublime",
    "titulo": "25% dto. lunes y miercoles presencial",
@@ -27467,103 +27202,6 @@
    ]
   },
   {
-   "id": "tanaka-la-dehesa-dolares-50dp",
-   "comercio": "Tanaka La Dehesa",
-   "titulo": "Canje Dólares-Premio: Consumo por $50.000",
-   "pct": null,
-   "detalle": "En Tanaka, la cocina Nikkei rinde tributo a lo mejor de la gastronomía japonesa y peruana. En nuestra carta se destaca una amplia variedad de preparaciones frías y calientes, con sabores sorprendentes. Disfruta de entradas como, ceviches, tiraditos, platos a la plancha, al sartén y al wok. Además de sushi, gunkan, nigiris y cortes frescos de la pesca del día. Te esperamos en nuestras dos ubicaciones: El Rodeo, Lo Barnechea, y Alonso de Córdova, Vitacura. · Consumo por $50.000. · No incluye propina. · Tu código será enviado en un plazo de hasta 12 horas hábiles. · Promoción válida hasta el 3...",
-   "categoria": "comida",
-   "subcategoria": "Dólares-Premio",
-   "dias": [],
-   "modalidad": [
-    "presencial"
-   ],
-   "medio": "Canje de Dólares-Premio con Tarjetas de crédito Banco de Chile / Edwards — solo clientes seleccionados",
-   "tope": null,
-   "desde": null,
-   "hasta": "2026-12-31",
-   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/tanaka-la-dehesa-dolares-50dp",
-   "imagen": "https://assets.bancochile.cl/uploads/000/056/711/a9e7edf9-9731-4f75-b15a-a1c556b1d019/original/logo-web-tanaka-vitacura-50dp.jpg",
-   "regiones": [
-    "Metropolitana"
-   ],
-   "locales": [
-    {
-     "d": "Av El Rodeo 13032",
-     "c": "Lo Barnechea"
-    }
-   ]
-  },
-  {
-   "id": "tanaka-la-dehesa-dolares-premio",
-   "comercio": "Tanaka La Dehesa",
-   "titulo": "Canje Dólares-Premio: Consumo por $80.000",
-   "pct": null,
-   "detalle": "Canjea tus Dólares-Premio en Tanaka La Dehesa. · Consumo por $80.000. · No incluye propina. · Tu código será enviado en un plazo de hasta 12 horas hábiles. · Promoción válida hasta el 31 de diciembre de 2026.",
-   "categoria": "comida",
-   "subcategoria": "Dólares-Premio",
-   "dias": [],
-   "modalidad": [
-    "presencial"
-   ],
-   "medio": "Canje de Dólares-Premio con Tarjetas de crédito Banco de Chile / Edwards — solo clientes seleccionados",
-   "tope": null,
-   "desde": null,
-   "hasta": "2026-12-31",
-   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/tanaka-la-dehesa-dolares-premio",
-   "imagen": "https://assets.bancochile.cl/uploads/000/056/711/a9e7edf9-9731-4f75-b15a-a1c556b1d019/original/logo-web-tanaka-vitacura-50dp.jpg",
-   "regiones": [
-    "Metropolitana"
-   ],
-   "locales": []
-  },
-  {
-   "id": "tanaka-vitacura-50dp",
-   "comercio": "Tanaka Vitacura",
-   "titulo": "Canje Dólares-Premio: Consumo por $50.000",
-   "pct": null,
-   "detalle": "En Tanaka, la cocina Nikkei rinde tributo a lo mejor de la gastronomía japonesa y peruana. En nuestra carta se destaca una amplia variedad de preparaciones frías y calientes, con sabores sorprendentes. Disfruta de entradas como, ceviches, tiraditos, platos a la plancha, al sartén y al wok. Además de sushi, gunkan, nigiris y cortes frescos de la pesca del día. Te esperamos en nuestras dos ubicaciones: El Rodeo, Lo Barnechea, y Alonso de Córdova, Vitacura. · Consumo por $50.000. · No incluye propina. · Tu código será enviado en un plazo de hasta 12 horas hábiles. · Promoción válida hasta el 3...",
-   "categoria": "comida",
-   "subcategoria": "Dólares-Premio",
-   "dias": [],
-   "modalidad": [
-    "presencial"
-   ],
-   "medio": "Canje de Dólares-Premio con Tarjetas de crédito Banco de Chile / Edwards — solo clientes seleccionados",
-   "tope": null,
-   "desde": null,
-   "hasta": "2026-12-31",
-   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/tanaka-vitacura-50dp",
-   "imagen": "https://assets.bancochile.cl/uploads/000/056/711/a9e7edf9-9731-4f75-b15a-a1c556b1d019/original/logo-web-tanaka-vitacura-50dp.jpg",
-   "regiones": [
-    "Metropolitana"
-   ],
-   "locales": []
-  },
-  {
-   "id": "tanaka-vitacura-dolares-premio",
-   "comercio": "Tanaka Vitacura",
-   "titulo": "Canje Dólares-Premio: Consumo por $80.000",
-   "pct": null,
-   "detalle": "Canjea tus Dólares-Premio en Tanaka Vitacura todos los días. · Consumo por $80.000. · No incluye propina. · Tu código será enviado en un plazo de hasta 12 horas hábiles. · Promoción válida hasta el 31 de diciembre de 2026.",
-   "categoria": "comida",
-   "subcategoria": "Dólares-Premio",
-   "dias": [],
-   "modalidad": [
-    "presencial"
-   ],
-   "medio": "Canje de Dólares-Premio con Tarjetas de crédito Banco de Chile / Edwards — solo clientes seleccionados",
-   "tope": null,
-   "desde": null,
-   "hasta": "2026-12-31",
-   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/tanaka-vitacura-dolares-premio",
-   "imagen": "https://assets.bancochile.cl/uploads/000/056/711/a9e7edf9-9731-4f75-b15a-a1c556b1d019/original/logo-web-tanaka-vitacura-50dp.jpg",
-   "regiones": [
-    "Metropolitana"
-   ],
-   "locales": []
-  },
-  {
    "id": "tapas-y-birra-40visa",
    "comercio": "Tapas y Birra - Terrazas San Cristóbal",
    "titulo": "40% dto. jueves de diciembre",
@@ -27680,27 +27318,6 @@
      "c": "Vitacura"
     }
    ]
-  },
-  {
-   "id": "tendencias-gourmet",
-   "comercio": "Tendencias Gourmet",
-   "titulo": "20% dto. todos los días online",
-   "pct": 20,
-   "detalle": "¡Nos apasionan los productos gourmet! ¡Nos preocupamos de buscar los más exquisitos productos de todas partes para crear una experiencia espectacular en tu casa! Entra a www.tendenciasgourmet.cl, elige lo que más te guste y lo llevamos a tu casa. · 20% dto. todos los días en tendenciasgourmet.cl ingresando los 6 primeros dígitos de tus Tarjetas como cupón de descuento. · No acumulable con otras promociones, ofertas, regalos y mayoristas. · Revisa cobertura de despacho en tendenciasgourmet.cl · No aplica al valor del despacho. · Beneficio Exclusivo pagando con tus Tarjetas del Chile . · Prom...",
-   "categoria": "comida",
-   "subcategoria": "Sabores Gourmet",
-   "dias": [],
-   "modalidad": [
-    "online"
-   ],
-   "medio": "Tarjetas de crédito y débito Banco de Chile / Edwards",
-   "tope": null,
-   "desde": null,
-   "hasta": "2026-12-31",
-   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/tendencias-gourmet",
-   "imagen": "https://assets.bancochile.cl/uploads/000/027/001/e1ceeab0-18c5-4683-b550-2787dbe14ef9/original/logo-web-TEndencia.jpg",
-   "regiones": [],
-   "locales": []
   },
   {
    "id": "terraangamos",
@@ -28165,9 +27782,9 @@
   {
    "id": "tommy-beans",
    "comercio": "Tommy Beans",
-   "titulo": "40% dto. miércoles en totem y por la app",
-   "pct": 40,
-   "detalle": "MIÉRCOLES TOMMY BEANS · 40% dto. pagando en Tótem de autoatención en locales o a través de la App Tommy Beans ingresando los 6 primeros dígitos de tu Tarjeta como código de dto. · No acumulable con otras promociones. · Revisar cobertura de despacho en App. · Exclusivo pagando con tus Tarjetas del Chile. · Promoción válida hasta el 31 de diciembre de 2026.",
+   "titulo": "30% dto. miércoles en totem y por la app",
+   "pct": 30,
+   "detalle": "MIÉRCOLES TOMMY BEANS · 30% dto. pagando en Tótem de autoatención en locales o a través de la App Tommy Beans ingresando los 6 primeros dígitos de tu Tarjeta como código de dto. · No acumulable con otras promociones. · Revisar cobertura de despacho en App. · Exclusivo pagando con tus Tarjetas del Chile. · Promoción válida hasta el 31 de diciembre de 2027.",
    "categoria": "comida",
    "subcategoria": "Comida rápida",
    "dias": [
@@ -28180,7 +27797,7 @@
    "medio": "Tarjetas de crédito y débito Banco de Chile / Edwards",
    "tope": null,
    "desde": null,
-   "hasta": "2026-12-31",
+   "hasta": "2027-12-31",
    "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/tommy-beans",
    "imagen": "https://assets.bancochile.cl/uploads/000/055/500/708b2413-0dcc-40d0-8afb-8449a5c007e0/original/logo-web-tommy.jpg",
    "regiones": [],
@@ -29281,9 +28898,9 @@
   {
    "id": "yado-by-asia-40visa",
    "comercio": "YADO BY ASIA",
-   "titulo": "40% dto. martes de diciembre",
+   "titulo": "40% dto. martes de enero",
    "pct": 40,
-   "detalle": "Válido para consumo presencial · 40% dto. martes de diciembre. · Solicita el descuento al momento de pagar en el restaurant. · Descuento es exclusivo pagando con tu Tarjeta de Crédito o Débito VISA del Chile. · No acumulable con otras promociones. · Te sugerimos realizar reserva para consumo presencial. · Tope dto. $50.000 por mesa · Promoción válida del 01 al 31 de diciembre de 2026.",
+   "detalle": "Válido para consumo presencial · 40% dto. martes de enero. · Solicita el descuento al momento de pagar en el restaurant. · Descuento es exclusivo pagando con tu Tarjeta de Crédito o Débito VISA del Chile. · No acumulable con otras promociones. · Te sugerimos realizar reserva para consumo presencial. · Tope dto. $50.000 por mesa · Promoción válida del 01 al 31 de enero de 2027.",
    "categoria": "comida",
    "subcategoria": "40% dcto. Visa",
    "dias": [
@@ -29294,8 +28911,8 @@
    ],
    "medio": "Tarjetas Visa crédito y débito Banco de Chile / Edwards",
    "tope": "Tope dto. $50.000 por mesa",
-   "desde": "2026-12-01",
-   "hasta": "2026-12-31",
+   "desde": "2027-01-01",
+   "hasta": "2027-01-31",
    "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/yado-by-asia-40visa",
    "imagen": "https://assets.bancochile.cl/uploads/000/055/847/594611bd-8ed6-4f7c-b450-8671049a91af/original/logo-web-YADO-BY-ASIA.jpg",
    "regiones": [
@@ -29305,64 +28922,6 @@
     {
      "d": "Tomas Bonilla 815",
      "c": "Iquique"
-    }
-   ]
-  },
-  {
-   "id": "yma-50dp-dto",
-   "comercio": "YMA",
-   "titulo": "Canje Dólares-Premio: Consumo por $50.000",
-   "pct": null,
-   "detalle": "Comida clásica peruana de autor ambiente acogedor y cálido. · Consumo por $50.000. · No incluye propina. · Tu código será enviado en un plazo de hasta 12 horas hábiles. · Promoción válida hasta el 31 de diciembre de 2026.",
-   "categoria": "comida",
-   "subcategoria": "Dólares-Premio",
-   "dias": [],
-   "modalidad": [
-    "presencial"
-   ],
-   "medio": "Canje de Dólares-Premio con Tarjetas de crédito Banco de Chile / Edwards — solo clientes seleccionados",
-   "tope": null,
-   "desde": null,
-   "hasta": "2026-12-31",
-   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/yma-50dp-dto",
-   "imagen": "https://assets.bancochile.cl/uploads/000/108/631/1503b156-280b-40bb-bbb4-4f26b151977f/original/logo-web-YMA.jpg",
-   "regiones": [
-    "Metropolitana"
-   ],
-   "locales": [
-    {
-     "d": "Casa Costanera 4to piso",
-     "c": "Vitacura",
-     "n": "Nueva costanera #3900"
-    }
-   ]
-  },
-  {
-   "id": "yma-80dp",
-   "comercio": "YMA",
-   "titulo": "Canje Dólares-Premio: Consumo por $80.000",
-   "pct": null,
-   "detalle": "Comida clásica peruana de autor ambiente acogedor y cálido. · Consumo por $80.000. · No incluye propina. · Tu código será enviado en un plazo de hasta 12 horas hábiles. · Promoción válida hasta el 31 de diciembre de 2026.",
-   "categoria": "comida",
-   "subcategoria": "Dólares-Premio",
-   "dias": [],
-   "modalidad": [
-    "presencial"
-   ],
-   "medio": "Canje de Dólares-Premio con Tarjetas de crédito Banco de Chile / Edwards — solo clientes seleccionados",
-   "tope": null,
-   "desde": null,
-   "hasta": "2026-12-31",
-   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/yma-80dp",
-   "imagen": "https://assets.bancochile.cl/uploads/000/108/631/1503b156-280b-40bb-bbb4-4f26b151977f/original/logo-web-YMA.jpg",
-   "regiones": [
-    "Metropolitana"
-   ],
-   "locales": [
-    {
-     "d": "Casa Costanera 4to piso",
-     "c": "Vitacura",
-     "n": "Nueva costanera #3900"
     }
    ]
   },
@@ -29558,9 +29117,9 @@
   {
    "id": "agape-40dscto",
    "comercio": "ÁGAPÉ",
-   "titulo": "40% dto. martes de diciembre",
+   "titulo": "40% dto. martes de enero",
    "pct": 40,
-   "detalle": "Válido para consumo presencial · 40% dto. martes de diciembre. · Solicita el descuento al momento de pagar en el restaurant. · Descuento es exclusivo pagando con tu Tarjeta de Crédito o Débito VISA del Chile. · No acumulable con otras promociones. · Te sugerimos realizar reserva para consumo presencial. · Tope $50.000 de dto · Promoción válida del 01 al 31 de diciembre de 2026.",
+   "detalle": "Válido para consumo presencial · 40% dto. martes de enero. · Solicita el descuento al momento de pagar en el restaurant. · Descuento es exclusivo pagando con tu Tarjeta de Crédito o Débito VISA del Chile. · No acumulable con otras promociones. · Te sugerimos realizar reserva para consumo presencial. · Tope $50.000 de dto · Promoción válida del 01 al 31 de enero de 2027.",
    "categoria": "comida",
    "subcategoria": "40% dcto. Visa",
    "dias": [
@@ -29571,8 +29130,8 @@
    ],
    "medio": "Tarjetas Visa crédito y débito Banco de Chile / Edwards",
    "tope": "Tope $50.000 de dto",
-   "desde": "2026-12-01",
-   "hasta": "2026-12-31",
+   "desde": "2027-01-01",
+   "hasta": "2027-01-31",
    "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/agape-40dscto",
    "imagen": "https://assets.bancochile.cl/uploads/000/042/098/bdfdb37a-4a21-4019-b564-5d0b7a84ad7a/original/logo-web-agape.jpg",
    "regiones": [
@@ -30049,7 +29608,7 @@
    "comercio": "Acuario Vivamar",
    "titulo": "25% dto. todos los días presencial y online",
    "pct": 25,
-   "detalle": "25% dto. todos los días en compra presencial y en vivamar.cl · Para compra presencial solicita tu descuento al momento de pagar. · Para compra online ingresa los 6 primeros dígitos de tu Tarjeta como cupón de descuento. · No acumulable con otras promociones. · Descuento exclusivo pagando con tus Tarjetas del Chile. · El horario y operación del acuario es de martes a domingos. · Horario día de semana: 10:00 hrs. a 18:00 hrs. · Horario fin de semana y festivos: 11:00 hrs. a 19:00 hrs. · Promoción válida hasta el 28 de febrero de 2028.",
+   "detalle": "25% dto. todos los días en compra presencial y en vivamar.cl · Para compra presencial solicita tu descuento al momento de pagar. · Para compra online ingresa los 6 primeros dígitos de tu Tarjeta como cupón de descuento. · No acumulable con otras promociones. · Descuento exclusivo pagando con tus Tarjetas del Chile. · Horario de domingo a jueves: 11:00 hrs. a 19:00 hrs. · Horario de viernes y sábado: 12:00 hrs. a 20:00 hrs. · La boletería cierra una hora antes que el acuario. · Promoción válida hasta el 28 de febrero de 2028.",
    "categoria": "entretencion",
    "subcategoria": "Entretención",
    "dias": [],
@@ -36245,7 +35804,7 @@
    "comercio": "Bsoul",
    "titulo": "20% dto. miércoles, jueves y viernes en compra online",
    "pct": 20,
-   "detalle": "Obtén 20% de descuento con un tope de $50.000 en bsoul.com · Descarga tu código de descuento e ingrésalo como cupón de descuento al momento de pagar con tus tarjetas del Banco. · No acumulable con otras promociones. · Descuento no aplica para compras con factura y en cambios. · Promoción válida hasta el 31 de enero 2027.",
+   "detalle": "Obtén 20% de descuento con un tope de $50.000 en bsoul.com · Descarga tu código de descuento e ingrésalo como cupón de descuento al momento de pagar con tus tarjetas del Banco. · No acumulable con otras promociones. · Descuento no aplica para compras con factura y en cambios. · Promoción válida hasta el 31 de enero de 2027.",
    "categoria": "vestuario",
    "subcategoria": "Vestuario y calzado",
    "dias": [
@@ -41047,7 +40606,7 @@
    "comercio": "Puma",
    "titulo": "Hasta 30% dto. lunes a miércoles online",
    "pct": 30,
-   "detalle": "Hasta 30% dto. lunes a miércoles online · 30% dto. en productos sin descuento. · 15% dto. en productos con descuento. · Exclusivo en cl.puma.com/alianzas ingresando tu código descargado. · Descuento no aplica para valor del despacho. · Beneficio no aplica para cyber. · Revisa cobertura de despacho en cl.puma.com/alianzas · Descuento exclusivo pagando con tus Tarjetas del Chile. · Promoción válida hasta el 31 de diciembre de 2026.",
+   "detalle": "Hasta 30% dto. lunes a miércoles online · 30% dto. en productos sin descuento. · 15% dto. en productos con descuento. · Exclusivo en cl.puma.com/alianzas ingresando tu código descargado. · Descuento no aplica para valor del despacho. · Beneficio no aplica para cyber. · Revisa cobertura de despacho en cl.puma.com/alianzas · Descuento exclusivo pagando con tus Tarjetas del Chile. · Promoción válida hasta el 31 de enero de 2027.",
    "categoria": "vestuario",
    "subcategoria": "Vestuario y calzado",
    "dias": [
@@ -41061,7 +40620,7 @@
    "medio": "Tarjetas de crédito y débito Banco de Chile / Edwards",
    "tope": null,
    "desde": null,
-   "hasta": "2026-12-31",
+   "hasta": "2027-01-31",
    "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/puma",
    "imagen": "https://assets.bancochile.cl/uploads/000/077/653/51a5d6fb-adc9-4e4d-925f-5b12345e1c6d/original/loago-web-Puma-.jpg",
    "regiones": [],
@@ -42968,7 +42527,7 @@
    "medio": "Tarjetas de crédito y débito Banco de Chile / Edwards",
    "tope": null,
    "desde": null,
-   "hasta": "2026-12-31",
+   "hasta": "2027-01-31",
    "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/flixbus",
    "imagen": "https://assets.bancochile.cl/uploads/000/058/242/960bd16c-6bb8-45ac-bb9e-477654bce18d/original/logo-web-FLIX-BUS.jpg",
    "regiones": [],
@@ -43058,7 +42617,7 @@
    "comercio": "Salones VIP Banco de Chile Lounge Internacional",
    "titulo": "Conoce tus beneficios",
    "pct": null,
-   "detalle": "Clientes Tarjetas de Débito y Crédito: · Puedes comprar tu acceso a tarifa preferencial por $22.990 · Puedes comprar tu acceso a tarifa preferencial si tienes Tarjeta Black, Signature o Infinite por $15.990 · Puedes canjear tu acceso por 40 Dólares-Premio · Precio referencial $63.000 · Además, si lo necesitas puedes comprar tu acceso en tienda.travel.cl o con tu ejecutiva Travel Club. · Puedes canjear tu acceso por 40 Dólares-Premio Precio referencial $63.000 · Para más información ingresa aquí https://salonesvip.travel.cl/bienvenida · Promoción válida hasta el 31 de diciembre de 2026.",
+   "detalle": "Clientes Tarjetas de Débito y Crédito: · Puedes comprar tu acceso a tarifa preferencial por $22.990 · Puedes comprar tu acceso a tarifa preferencial si tienes Tarjeta Black, Signature o Infinite por $15.990 · Puedes canjear tu acceso por 40 Dólares-Premio · Precio referencial $63.000 · Además, si lo necesitas puedes comprar tu acceso en tienda.travel.cl o con tu ejecutiva Travel Club. · Puedes canjear tu acceso por 40 Dólares-Premio Precio referencial $63.000 · Para más información ingresa aquí https://salonesvip.travel.cl/bienvenida · Promoción válida hasta el 31 de diciembre de 2027.",
    "categoria": "viajes",
    "subcategoria": "Viajes",
    "dias": [],
@@ -43066,7 +42625,7 @@
    "medio": "Tarjetas de crédito y débito Banco de Chile / Edwards",
    "tope": null,
    "desde": null,
-   "hasta": "2026-12-31",
+   "hasta": "2027-12-31",
    "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/salones-vip-banco-de-chile-lounge-internacional-planes",
    "imagen": "",
    "regiones": [],
@@ -43226,7 +42785,7 @@
    "comercio": "Transvip",
    "titulo": "15% dto. en Transvip",
    "pct": 15,
-   "detalle": "Descarga tu código en el botón “Generar código” y realiza la reserva de tu traslado hasta el 31 de diciembre de 2026. independiente de la fecha de tu viaje. · 15% dto. en servicios traslados desde y hacia aeropuertos, Taxi dentro de la ciudad y servicio de encomiendas. · Obtén hasta 4 códigos al mes para ahorrar en traslados al aeropuerto, taxis y encomiendas. · Tope de descuento: $3.000 por viaje. · Válido para Web y APP Transvip. · Para obtener tu dto. debes solicitar Tramo de Ida o de Regreso por separado ingresando a Transvip.cl o App Transvip a la opción Solo Ida, una vez completado el...",
+   "detalle": "Descarga tu código en el botón “Generar código” y realiza la reserva de tu traslado hasta el 31 de enero de 2027. independiente de la fecha de tu viaje. · 15% dto. en servicios traslados desde y hacia aeropuertos, Taxi dentro de la ciudad y servicio de encomiendas. · Obtén hasta 4 códigos al mes para ahorrar en traslados al aeropuerto, taxis y encomiendas. · Tope de descuento: $3.000 por viaje. · Válido para Web y APP Transvip. · Para obtener tu dto. debes solicitar Tramo de Ida o de Regreso por separado ingresando a Transvip.cl o App Transvip a la opción Solo Ida, una vez completado el for...",
    "categoria": "viajes",
    "subcategoria": "Viajes",
    "dias": [],
@@ -43236,7 +42795,7 @@
    "medio": "Tarjetas de crédito y débito Banco de Chile / Edwards",
    "tope": "Tope de descuento: $3.000 por viaje",
    "desde": null,
-   "hasta": "2026-12-31",
+   "hasta": "2027-01-31",
    "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/transvip",
    "imagen": "https://assets.bancochile.cl/uploads/000/026/968/7b801c06-131b-4a7b-89e2-1587e0c2fd32/original/logo_web_transvip.jpg",
    "regiones": [],
@@ -43288,7 +42847,7 @@
    "comercio": "Transvip",
    "titulo": "Traslados gratis en Transvip por ser cliente de Plan Travel",
    "pct": null,
-   "detalle": "Al contratratar un nuevo Plan de Tarjeta de Crédito obtén traslados gratis con Transvip. · Importante:El código para utilizar este beneficio se debe descargar exclusivamente a través de la APP Mi Banco para · Plan Travel Infinite: 4 traslados gratis al año. · Plan Travel Black: 4 traslados gratis al año. · Plan Travel Platinum: 2 traslados gratis al año. · Qué bueno tener uno de estos Planes. · Promoción válida hasta el 31 de diciembre de 2026.",
+   "detalle": "Al contratratar un nuevo Plan de Tarjeta de Crédito obtén traslados gratis con Transvip. · Importante:El código para utilizar este beneficio se debe descargar exclusivamente a través de la APP Mi Banco para · Plan Travel Infinite: 4 traslados gratis al año. · Plan Travel Black: 4 traslados gratis al año. · Plan Travel Platinum: 2 traslados gratis al año. · Qué bueno tener uno de estos Planes. · Promoción válida hasta el 31 de enero de 2027.",
    "categoria": "viajes",
    "subcategoria": "Viajes",
    "dias": [],
@@ -43298,7 +42857,7 @@
    "medio": "Visa Infinite crédito, Visa Platinum crédito, Visa Signature crédito Banco de Chile / Edwards",
    "tope": "tope de $50.000 por viaje",
    "desde": null,
-   "hasta": "2026-12-31",
+   "hasta": "2027-01-31",
    "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/traslado-gratis-al-aeropuerto-con-tu-plan",
    "imagen": "https://assets.bancochile.cl/uploads/000/122/838/5aa60357-c727-46ca-a0b8-d2fd619292be/original/logo_web_transvip.jpg",
    "regiones": [],
@@ -43309,7 +42868,7 @@
    "comercio": "Transvip",
    "titulo": "Traslado gratis en Transvip por compras con tus Tarjetas Visa",
    "pct": null,
-   "detalle": "Descarga tu código y realiza la reserva de tu traslado hasta 31 de diciembre de 2026, independiente de la fecha de tu viaje. · ¿Cómo usar este beneficio? · Paso 1: Descarga tu código en los botones azules que están abajo. · Paso 2: Ingresa en la App o sitio web de Transvip (www.transvip.cl), luego selecciona la opción traslado al aeropuerto, ingresa la dirección de origen/destino · Paso 3: Al momento de confirmar la reserva ingresa el código de descuento. · Titulares Tarjeta de Crédito Visa Infinite: cuentas con 4 traslados gratis al año. · Descarga tu código · Titulares Tarjeta de Crédito ...",
+   "detalle": "Descarga tu código y realiza la reserva de tu traslado hasta 31 de enero de 2027, independiente de la fecha de tu viaje. · ¿Cómo usar este beneficio? · Paso 1: Descarga tu código en los botones azules que están abajo. · Paso 2: Ingresa en la App o sitio web de Transvip (www.transvip.cl), luego selecciona la opción traslado al aeropuerto, ingresa la dirección de origen/destino · Paso 3: Al momento de confirmar la reserva ingresa el código de descuento. · Titulares Tarjeta de Crédito Visa Infinite: cuentas con 4 traslados gratis al año. · Descarga tu código · Titulares Tarjeta de Crédito Visa...",
    "categoria": "viajes",
    "subcategoria": "Viajes",
    "dias": [],
@@ -43319,7 +42878,7 @@
    "medio": "Visa Infinite crédito, Visa Platinum crédito, Visa Signature crédito Banco de Chile / Edwards",
    "tope": "Tope de $50.000 por viaje",
    "desde": null,
-   "hasta": "2026-12-31",
+   "hasta": "2027-01-31",
    "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/traslado-gratis-al-aeropuerto-con-tu-tarjeta-de-credito-del-chile",
    "imagen": "https://assets.bancochile.cl/uploads/000/122/837/48265e84-f91c-4631-bb81-35630ba27bca/original/logo_web_transvip.jpg",
    "regiones": [],
