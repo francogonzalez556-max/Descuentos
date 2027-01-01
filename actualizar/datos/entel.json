@@ -1,7 +1,7 @@
 {
  "fuente": "entel",
  "nombre": "Club Entel",
- "actualizado": "2026-12-31T14:46:01",
+ "actualizado": "2027-01-01T14:59:30",
  "items": [
   {
    "id": "dunkin",
@@ -1765,8 +1765,8 @@
    ],
    "medio": "Clientes Entel (cupón en App Entel)",
    "tope": "",
-   "desde": "2026-12-01",
-   "hasta": "2026-12-03",
+   "desde": "2027-12-01",
+   "hasta": "2027-12-03",
    "url": "https://www.entel.cl/beneficios/eventos/festival-vina-del-mar-2027",
    "imagen": "https://entel.cdn.modyo.com/uploads/41885a1e-5255-43f5-8435-6303ac06bff9/original/card_general_72_.webp",
    "regiones": []
@@ -1785,8 +1785,8 @@
    ],
    "medio": "Clientes Entel (cupón en App Entel)",
    "tope": "",
-   "desde": "2026-08-11",
-   "hasta": "2026-08-13",
+   "desde": "2027-08-11",
+   "hasta": "2027-08-13",
    "url": "https://www.entel.cl/beneficios/eventos/foo-fighters-santiago-2027",
    "imagen": "https://entel.cdn.modyo.com/uploads/69c5268c-3058-466a-a9c5-ccff074c31d4/original/img_card_principal_5_.webp",
    "regiones": []
@@ -1806,7 +1806,7 @@
    "medio": "Clientes Entel (cupón en App Entel)",
    "tope": "",
    "desde": null,
-   "hasta": "2026-04-16",
+   "hasta": "2027-04-16",
    "url": "https://www.entel.cl/beneficios/eventos/rush-santiago-2027",
    "imagen": "https://entel.cdn.modyo.com/uploads/d704a59f-cd23-481b-8bb5-cf1bab769a26/original/card_general_24_.webp",
    "regiones": []
@@ -1845,8 +1845,8 @@
    ],
    "medio": "Clientes Entel (cupón en App Entel)",
    "tope": "",
-   "desde": "2026-10-06",
-   "hasta": "2026-10-08",
+   "desde": "2027-10-06",
+   "hasta": "2027-10-08",
    "url": "https://www.entel.cl/beneficios/eventos/slipknot-santiago-2027",
    "imagen": "https://entel.cdn.modyo.com/uploads/abbb6ad2-2980-4761-870d-ea602cf2a425/original/card_general_58_.webp",
    "regiones": []
@@ -1865,8 +1865,8 @@
    ],
    "medio": "Clientes Entel (cupón en App Entel)",
    "tope": "",
-   "desde": "2026-05-25",
-   "hasta": "2026-05-27",
+   "desde": "2027-05-25",
+   "hasta": "2027-05-27",
    "url": "https://www.entel.cl/beneficios/eventos/louis-tomlinson-santiago-2027",
    "imagen": "https://entel.cdn.modyo.com/uploads/f17ddd30-0fb1-4239-a976-ff8e8d25e9c6/original/card_general_32_.webp",
    "regiones": []
@@ -1886,7 +1886,7 @@
    "medio": "Clientes Entel (cupón en App Entel)",
    "tope": "",
    "desde": null,
-   "hasta": "2026-07-23",
+   "hasta": "2027-07-23",
    "url": "https://www.entel.cl/beneficios/eventos/piknic-electronik-septiembre-2026",
    "imagen": "https://entel.cdn.modyo.com/uploads/49d7ca5f-57b6-4209-a36f-f3a7d6d70552/original/img_card_principal_4_.webp",
    "regiones": []
@@ -1905,8 +1905,8 @@
    ],
    "medio": "Clientes Entel (cupón en App Entel)",
    "tope": "",
-   "desde": "2026-09-15",
-   "hasta": "2026-09-16",
+   "desde": "2027-09-15",
+   "hasta": "2027-09-16",
    "url": "https://www.entel.cl/beneficios/eventos/sundeck-mathame-santiago-2026",
    "imagen": "https://entel.cdn.modyo.com/uploads/d5c9c9a3-5c08-4e58-a4a6-d2f9280589c0/original/img_card_principal_6_.webp",
    "regiones": []
@@ -1925,8 +1925,8 @@
    ],
    "medio": "Clientes Entel (cupón en App Entel)",
    "tope": "",
-   "desde": "2026-11-03",
-   "hasta": "2026-11-05",
+   "desde": "2027-11-03",
+   "hasta": "2027-11-05",
    "url": "https://www.entel.cl/beneficios/eventos/pitbull-santiago-2027",
    "imagen": "https://entel.cdn.modyo.com/uploads/43963bcb-cb71-450f-bfc2-686618c951c6/original/card_general_62_.webp",
    "regiones": []
@@ -1946,7 +1946,7 @@
    "medio": "Clientes Entel (cupón en App Entel)",
    "tope": "",
    "desde": null,
-   "hasta": "2026-11-26",
+   "hasta": "2027-11-26",
    "url": "https://www.entel.cl/beneficios/eventos/dave-matthews-band-santiago-2026",
    "imagen": "https://entel.cdn.modyo.com/uploads/e7d2299c-7f0e-4a1d-92e7-f111c36ec11e/original/card_general_71_.webp",
    "regiones": []
@@ -1965,8 +1965,8 @@
    ],
    "medio": "Clientes Entel (cupón en App Entel)",
    "tope": "",
-   "desde": "2026-12-10",
-   "hasta": "2026-12-11",
+   "desde": "2027-12-10",
+   "hasta": "2027-12-11",
    "url": "https://www.entel.cl/beneficios/eventos/baby-monster-santiago-2027",
    "imagen": "https://entel.cdn.modyo.com/uploads/6abd827d-d7d1-4a47-b919-176c0b118346/original/card_general_74_.webp",
    "regiones": []

@@ -1,7 +1,7 @@
 {
  "fuente": "falabella",
  "nombre": "Falabella CMR",
- "actualizado": "2026-12-31T14:45:57",
+ "actualizado": "2027-01-01T14:59:18",
  "items": [
   {
    "id": "tottus-40-dcto-la-pizka",
@@ -121,29 +121,6 @@
    "locales": []
   },
   {
-   "id": "20-klimber-sodimac",
-   "comercio": "Sodimac.cl",
-   "titulo": "Sodimac Klimber: 20% de ahorro (20% de ahorro)",
-   "pct": 20,
-   "detalle": "¡Aprovecha un 20% de descuento en toda la marca Klimber todos los lunes de diciembre! Compra con tu CMR en Sodimac.cl o App Sodimac y disfruta este beneficio. | Ofertas válidas desde el 1 hasta el 31 de Diciembre 2026 inclusive, pagando con tarjeta CMR. Términos, condiciones y exclusiones de los descuentos y de las oportunidades únicas en www.bancofalabella.cl. El descuento se realizará al momento de pagar y es de exclusiva responsabilidad del comercio. No acumulable con otras promociones u ofertas. Promoción de 10 cuotas sin interés en productos seleccionados, exclusivo pagando con...",
-   "categoria": "hogar",
-   "subcategoria": "Hogar",
-   "dias": [
-    1
-   ],
-   "modalidad": [
-    "online"
-   ],
-   "medio": "CMR Mastercard, CMR Mastercard Premium, CMR Mastercard Elite",
-   "tope": "",
-   "desde": "2026-12-01",
-   "hasta": "2026-12-31",
-   "url": "https://www.bancofalabella.cl/descuentos/detalle/20-klimber-sodimac",
-   "imagen": "https://images.ctfassets.net/p6eyia4djstu/7yNcgdKPwItUDExxJsPM6v/54c9922c74b2b7b6bbd1b6d2aad06663/Cards_Logo_Sodimac_2.webp",
-   "regiones": [],
-   "locales": []
-  },
-  {
    "id": "descuentos-exclusivos-tottus",
    "comercio": "Tottus",
    "titulo": "Descuentos exclusivos en Tottus: Conoce Beneficios Especiales (Sólo pagando con CMR o Débito BF)",
@@ -187,6 +164,37 @@
    "locales": []
   },
   {
+   "id": "sicily-pizzeria",
+   "comercio": "Sicily Pizzería",
+   "titulo": "Dcto en Restaurante: Hasta 40% Sin Tope (Exclusivo presencial)",
+   "pct": 40,
+   "detalle": "Conoce el detalle Descuento: 40% dcto sin tope con CMR y 30% dcto sin tope con Débito Banco Falabella los lunes Válido en locales: Sicily: Alonso de Córdova 4226, 7630000 Vitacura, Región Metropolitana Todos los lunes Condiciones: El descuento no es acumulable con otras promociones Válido solo para compras presenciales en Sicily | Oferta válida hasta el 31 de Enero de 2026, pagando con tarjetas CMR Falabella MasterCard o Débito Banco Falabella. Descuento se realizará al momento de pagar y es de exclusiva responsabilidad del comercio. Términos, condiciones y exclusiones en www....",
+   "categoria": "comida",
+   "subcategoria": "Restaurantes",
+   "dias": [
+    1
+   ],
+   "modalidad": [
+    "presencial"
+   ],
+   "medio": "CMR Mastercard, CMR Mastercard Premium, CMR Mastercard Elite, Tarjeta Débito Banco Falabella",
+   "tope": "Sin tope",
+   "desde": "2026-06-30",
+   "hasta": "2027-01-31",
+   "url": "https://www.bancofalabella.cl/descuentos/detalle/sicily-pizzeria",
+   "imagen": "https://images.ctfassets.net/p6eyia4djstu/3GIEqgG9aptadQL1ZhaH1v/626f075b3f981a95ee5bd2a97ec2b703/Logos_Cards_Sitio_Beneficios_Sicily.png",
+   "regiones": [
+    "Región Metropolitana de Santiago"
+   ],
+   "locales": [
+    {
+     "d": "Alonso de Córdova 4226",
+     "c": "Vitacura",
+     "n": "Sicily Pizzería"
+    }
+   ]
+  },
+  {
    "id": "neli",
    "comercio": "Nelí",
    "titulo": "Dcto en Restaurante: Hasta 40% Sin Tope (Exclusivo presencial)",
@@ -203,7 +211,7 @@
    "medio": "CMR Mastercard, CMR Mastercard Premium, CMR Mastercard Elite, Tarjeta Débito Banco Falabella",
    "tope": "Sin tope",
    "desde": "2026-07-31",
-   "hasta": "2026-12-31",
+   "hasta": "2027-01-30",
    "url": "https://www.bancofalabella.cl/descuentos/detalle/neli",
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/4ozBVmwYTrkc7C6MEUWUiV/8f58054aeadca0bb65c7cb61f9181530/Logos_Cards_Sitio_Beneficios_Neli.png",
    "regiones": [
@@ -238,7 +246,7 @@
    "medio": "CMR Mastercard, CMR Mastercard Premium, Tarjeta Débito Banco Falabella, CMR Mastercard Elite",
    "tope": "Sin tope",
    "desde": "2026-01-01",
-   "hasta": "2027-01-31",
+   "hasta": "2027-01-30",
    "url": "https://www.bancofalabella.cl/descuentos/detalle/zulu",
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/7ocxt2bI7ykTvs4MKYbiGV/7ff33615df258a2308ed4fe3157ce163/Cards_LOGO_Web_Zulu.webp",
    "regiones": [
@@ -300,7 +308,7 @@
    "medio": "CMR Mastercard, CMR Mastercard Premium, Tarjeta Débito Banco Falabella, CMR Mastercard Elite",
    "tope": "Sin tope",
    "desde": "2026-01-01",
-   "hasta": "2027-01-31",
+   "hasta": "2027-01-30",
    "url": "https://www.bancofalabella.cl/descuentos/detalle/rocoto",
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/7nDqP7hXy7nfaUYDgtuUyh/79282a04ee828740af1a810da45bf3c8/rocoto_LOGO_CASA_ROCOTO.webp",
    "regiones": [
@@ -339,12 +347,13 @@
    "comercio": "La Maestranza",
    "titulo": "Dcto en Restaurante: Hasta 40% Sin Tope (Exclusivo presencial)",
    "pct": 40,
-   "detalle": "Has tu reserva en La Maestranza Usa tu tarjeta CMR o Débito Banco Falabella como medio de pago Y listo! Ya tienes tu 40% dcto con CMR y 30% con Débito Banco Falabella. Condiciones: *Solo Presencial Todos los lunes y miércoles *Dirección: Avenida Vitacura 5468, Vitacura – Santiago | Oferta válida hasta el 31 de Enero de 2027, pagando con tarjetas CMR Falabella MasterCard o Débito Banco Falabella. Descuento se realizará al momento de pagar y es de exclusiva responsabilidad del comercio. Términos, condiciones y exclusiones en www. bancofalabella.cl/descuentos. Descuento no acumulable con...",
+   "detalle": "Has tu reserva en La Maestranza Usa tu tarjeta CMR o Débito Banco Falabella como medio de pago Y listo! Ya tienes tu 40% dcto con CMR y 30% con Débito Banco Falabella. Condiciones: *Solo Presencial Todos los lunes, miércoles y sábado *Dirección: Avenida Vitacura 5468, Vitacura – Santiago | Oferta válida hasta el 31 de Enero de 2027, pagando con tarjetas CMR Falabella MasterCard o Débito Banco Falabella. Descuento se realizará al momento de pagar y es de exclusiva responsabilidad del comercio. Términos, condiciones y exclusiones en www. bancofalabella.cl/descuentos. Descuento no acumulable...",
    "categoria": "comida",
    "subcategoria": "Restaurantes",
    "dias": [
     1,
-    3
+    3,
+    6
    ],
    "modalidad": [
     "presencial"
@@ -352,7 +361,7 @@
    "medio": "CMR Mastercard, CMR Mastercard Premium, CMR Mastercard Elite, Tarjeta Débito Banco Falabella",
    "tope": "Sin tope",
    "desde": "2026-01-01",
-   "hasta": "2027-01-31",
+   "hasta": "2027-01-30",
    "url": "https://www.bancofalabella.cl/descuentos/detalle/la-maestranza",
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/CdDKQiWafmh1hPBWnvpEW/f5857183788ec6520971afc7c36907e7/Logos_Cards_Sitio_Beneficios_La_Maestranza.png",
    "regiones": [
@@ -388,7 +397,7 @@
    "medio": "CMR Mastercard, CMR Mastercard Premium, CMR Mastercard Elite, Tarjeta Débito Banco Falabella",
    "tope": "Sin tope",
    "desde": "2026-01-01",
-   "hasta": "2027-01-31",
+   "hasta": "2027-01-30",
    "url": "https://www.bancofalabella.cl/descuentos/detalle/la-santoria",
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/kSShw2nAjwHR4N656LX7A/bdf931fba530fc65b8ce61298c85831e/BAR_LA_SANTORIA_LOGO_BAR_LA_SANTORIA.webp",
    "regiones": [
@@ -515,7 +524,7 @@
    "medio": "CMR Mastercard, CMR Mastercard Premium, Tarjeta Débito Banco Falabella, CMR Mastercard Elite",
    "tope": "Sin tope",
    "desde": "2026-01-01",
-   "hasta": "2027-01-31",
+   "hasta": "2027-01-30",
    "url": "https://www.bancofalabella.cl/descuentos/detalle/40-de-dcto-en-restaurantes-mallplaza-paris-texas",
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/3mD5Mhjw26vra7RommlYnY/1b827942f1f1119977216de7c2eb1542/Logos_Cards_Sitio_Beneficios_Paris_Texas.png",
    "regiones": [
@@ -553,7 +562,7 @@
    "medio": "CMR Mastercard, CMR Mastercard Premium, CMR Mastercard Elite, Tarjeta Débito Banco Falabella",
    "tope": "Sin tope",
    "desde": "2026-01-01",
-   "hasta": "2027-01-31",
+   "hasta": "2027-01-30",
    "url": "https://www.bancofalabella.cl/descuentos/detalle/40-de-dcto-en-restaurantes-mallplaza-la-patrona",
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/6uZcAOqucva9CYbAHaLuLn/136d65c957726b187e18eb07b166081f/DisenÌ_o_sin_tiÌ_tulo-99.png",
    "regiones": [
@@ -591,7 +600,7 @@
    "medio": "CMR Mastercard, CMR Mastercard Premium, CMR Mastercard Elite, Tarjeta Débito Banco Falabella",
    "tope": "Sin tope",
    "desde": "2026-01-01",
-   "hasta": "2027-01-31",
+   "hasta": "2027-01-30",
    "url": "https://www.bancofalabella.cl/descuentos/detalle/vendetta",
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/36sxvCmkdhaQrPW5PYWjlU/e0f92265c985185fef553f22f7e8ad98/Logos_Cards_Sitio_Beneficios_Vendetta.png",
    "regiones": [
@@ -617,7 +626,7 @@
    "medio": "CMR Mastercard, CMR Mastercard Premium, CMR Mastercard Elite, Tarjeta Débito Banco Falabella",
    "tope": "Sin tope",
    "desde": "2026-01-01",
-   "hasta": "2027-01-31",
+   "hasta": "2027-01-30",
    "url": "https://www.bancofalabella.cl/descuentos/detalle/tigre-bravo",
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/5d7Oj13xAMi8Qf86iLq2dO/823b0f84537d3811aed74ac0524b1abb/Logos_Cards_Sitio_Beneficios_Tigre_Bravo.png",
    "regiones": [
@@ -830,7 +839,7 @@
    "medio": "CMR Mastercard, CMR Mastercard Premium, CMR Mastercard Elite, Tarjeta Débito Banco Falabella",
    "tope": "Sin tope",
    "desde": "2026-01-01",
-   "hasta": "2027-01-31",
+   "hasta": "2027-01-30",
    "url": "https://www.bancofalabella.cl/descuentos/detalle/kento-gourmet",
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/61dAfvUk9DbS2Nut2NdlJc/dbd457276d1b5fb17893c11f80cc19ac/Cards_Noviembre_2_Logo_App_Kento.png",
    "regiones": [
@@ -854,38 +863,6 @@
       -33.4023,
       -70.5772
      ]
-    }
-   ]
-  },
-  {
-   "id": "miscelaneo",
-   "comercio": "MISCELANEO",
-   "titulo": "Dcto en Restaurante: Hasta 40% Sin Tope (Exclusivo presencial)",
-   "pct": 40,
-   "detalle": "Conoce el detalle Descuento: 40% dcto sin tope con CMR y 30% dcto sin tope con Débito Banco Falabella. Válido en locales: Av. Santa María, 5870, Torre Oriente B 15, Vitacura, Región Metropolitana Martes y Miércoles Condiciones: El descuento no es acumulable con otras promociones Válido solo para compras presenciales en Miscelaneo | El pago con Tarjetas de Crédito puede tener costos asociados. Consultar al emisor para Diciembrer información. Oferta válida pagando con tarjetas CMR Falabella MasterCard o Débito Banco Falabella. Descuento se aplicará al momento del pago, cumpliendo con el...",
-   "categoria": "comida",
-   "subcategoria": "Restaurantes",
-   "dias": [
-    2,
-    3
-   ],
-   "modalidad": [
-    "presencial"
-   ],
-   "medio": "CMR Mastercard, CMR Mastercard Premium, Tarjeta Débito Banco Falabella, CMR Mastercard Elite",
-   "tope": "Sin tope",
-   "desde": "2025-09-29",
-   "hasta": "2026-12-31",
-   "url": "https://www.bancofalabella.cl/descuentos/detalle/miscelaneo",
-   "imagen": "https://images.ctfassets.net/p6eyia4djstu/4dBYjUiCzXOOWr0LdS4XZB/e2635526ab2be78529ffd21469fbb97f/Cards_4_LOGO_Web_Miscelaneo.webp",
-   "regiones": [
-    "Región Metropolitana de Santiago"
-   ],
-   "locales": [
-    {
-     "d": "Av. Santa María 5870",
-     "c": "Vitacura",
-     "n": "MISCELANEO"
     }
    ]
   },
@@ -961,7 +938,7 @@
    "medio": "CMR Mastercard, CMR Mastercard Premium, Tarjeta Débito Banco Falabella, CMR Mastercard Elite",
    "tope": "Sin tope",
    "desde": "2026-01-01",
-   "hasta": "2027-01-31",
+   "hasta": "2027-01-30",
    "url": "https://www.bancofalabella.cl/descuentos/detalle/kila-coffee",
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/5NQDuI5pII8y7TOwzFoAeO/06d51b36345f9c5db547cdcb51af91d6/Cards_2_Logo_Web_Kila_Cafe.webp",
    "regiones": [
@@ -1385,140 +1362,11 @@
    ]
   },
   {
-   "id": "la-argentina",
-   "comercio": "La Argentina Pizzería",
-   "titulo": "Dcto en Restaurante: Hasta 40% Sin Tope (Presencial. Revisa día según local)",
-   "pct": 40,
-   "detalle": "Conoce el detalle Descuento: 40% dcto sin tope con CMR y 30% dcto sin tope con Débito Banco Falabella de lunes a domingo Válido en local: Mall Florida Center Mallplaza Los Dominicos Mallplaza Oeste Mallplaza Tobalaba Mallplaza Vespucio Mercado Bulnes Vivo Panoramico Condiciones: El descuento no es acumulable con otras promociones Válido solo para compras presenciales. | Oferta válida hasta el 31 de Diciembre de 2026, pagando con tarjetas CMR Falabella MasterCard o Débito Banco Falabella. Descuento se realizará al momento de pagar y es de exclusiva responsabilidad del comercio. Términos,...",
-   "categoria": "comida",
-   "subcategoria": "Restaurantes",
-   "dias": [],
-   "modalidad": [
-    "presencial"
-   ],
-   "medio": "Tarjeta Débito Banco Falabella, CMR Mastercard, CMR Mastercard Premium, CMR Mastercard Elite",
-   "tope": "Sin tope",
-   "desde": "2026-01-04",
-   "hasta": "2026-12-31",
-   "url": "https://www.bancofalabella.cl/descuentos/detalle/la-argentina",
-   "imagen": "https://images.ctfassets.net/p6eyia4djstu/6kP3ieuqiM8oppQkLUlHe8/c6aebde2c64d82098fed5453f707e16f/DisenÌ_o_sin_tiÌ_tulo-98.png",
-   "regiones": [
-    "Región Metropolitana de Santiago"
-   ],
-   "locales": [
-    {
-     "n": "Mall Florida Center",
-     "d": "Av. Vicuña Mackenna Oriente 6100",
-     "c": "La Florida",
-     "ll": [
-      -33.5104,
-      -70.6065
-     ]
-    },
-    {
-     "n": "Mallplaza Los Dominicos",
-     "d": "Av. Padre Hurtado Sur 875",
-     "c": "Las Condes",
-     "ll": [
-      -33.4152,
-      -70.5408
-     ]
-    },
-    {
-     "n": "Mallplaza Oeste",
-     "d": "Av. Américo Vespucio 1501",
-     "c": "Cerrillos",
-     "ll": [
-      -33.5178,
-      -70.7173
-     ]
-    },
-    {
-     "n": "Mallplaza Tobalaba",
-     "d": "Av. Camilo Henríquez 3296",
-     "c": "Puente Alto",
-     "ll": [
-      -33.5693,
-      -70.5574
-     ]
-    },
-    {
-     "n": "Mallplaza Vespucio",
-     "d": "Av. Vicuña Mackenna Oriente 7110",
-     "c": "La Florida",
-     "ll": [
-      -33.5175,
-      -70.5983
-     ]
-    },
-    {
-     "n": "Mercado Bulnes (Plaza de Armas)",
-     "d": "Paseo Phillips 3",
-     "c": "Santiago",
-     "ll": [
-      -33.438,
-      -70.6505
-     ]
-    },
-    {
-     "n": "Vivo Panorámico",
-     "d": "Av. Nueva Providencia 2155",
-     "c": "Providencia",
-     "ll": [
-      -33.4233,
-      -70.6098
-     ]
-    }
-   ]
-  },
-  {
-   "id": "fuente-suiza",
-   "comercio": "Fuente Suiza",
-   "titulo": "Dcto en Restaurante: Hasta 40% Sin tope (Exclusivo presencial)",
-   "pct": 40,
-   "detalle": "Conoce el detalle Descuento: 40% dcto sin tope con CMR y 30% dcto sin tope con Débito Banco Falabella Válido en locales: Open Kennedy: lunes a miércoles Open Kennedy desde 19:00hrs: jueves a domingo Mallplaza Los Dominicos: todos los días | El pago con Tarjetas de Crédito puede tener costos asociados. Consultar al emisor para Diciembrer información. Oferta válida pagando con tarjetas CMR Falabella MasterCard o Débito Banco Falabella. Descuento se aplicará al momento del pago, cumpliendo con el método de pago establecido y el día estipulado de la oferta. Términos, condiciones y exclusiones...",
-   "categoria": "comida",
-   "subcategoria": "Restaurantes",
-   "dias": [],
-   "modalidad": [
-    "presencial"
-   ],
-   "medio": "CMR Mastercard, CMR Mastercard Premium, Tarjeta Débito Banco Falabella, CMR Mastercard Elite",
-   "tope": "Sin tope",
-   "desde": "2026-01-01",
-   "hasta": "2026-12-31",
-   "url": "https://www.bancofalabella.cl/descuentos/detalle/fuente-suiza",
-   "imagen": "https://images.ctfassets.net/p6eyia4djstu/3Vaiu0m9UsUrm83Cc13F3G/ffd691ae082f0dc5cd120317c033ea67/Cards_Febrero_LOGO_Fuente_Suiza.webp",
-   "regiones": [
-    "Región Metropolitana de Santiago"
-   ],
-   "locales": [
-    {
-     "n": "Open Kennedy",
-     "d": "Av. Presidente Kennedy 5601",
-     "c": "Las Condes",
-     "ll": [
-      -33.4011,
-      -70.5753
-     ]
-    },
-    {
-     "n": "Mallplaza Los Dominicos",
-     "d": "Av. Padre Hurtado Sur 875",
-     "c": "Las Condes",
-     "ll": [
-      -33.4152,
-      -70.5408
-     ]
-    }
-   ]
-  },
-  {
    "id": "sog-la-piazza",
    "comercio": "La piazza",
    "titulo": "Dcto en Restaurante: Hasta 40% Sin Tope (Presencial. Revisa día según local)",
    "pct": 40,
-   "detalle": "Conoce el detalle Descuento: 40% dcto sin tope con CMR y 30% dcto sin tope con Débito Banco Falabella Válido en locales: Mall Plaza Vespucio: Todos los días Open Kennedy: lunes a miércoles Open Kennedy desde las 19:00hrs: jueves a domingo | El pago con Tarjetas de Crédito puede tener costos asociados. Consultar al emisor para más información. Oferta válida pagando con tarjetas CMR Falabella MasterCard o Débito Banco Falabella. Descuento se aplicará al momento del pago, cumpliendo con el método de pago establecido y el día estipulado de la oferta. Términos, condiciones y exclusiones de los...",
+   "detalle": "Conoce el detalle Descuento: 40% dcto sin tope con CMR y 30% dcto sin tope con Débito Banco Falabella Válido en locales: Open Kennedy: lunes a domingo | El pago con Tarjetas de Crédito puede tener costos asociados. Consultar al emisor para más información. Oferta válida pagando con tarjetas CMR Falabella MasterCard o Débito Banco Falabella. Descuento se aplicará al momento del pago, cumpliendo con el método de pago establecido y el día estipulado de la oferta. Términos, condiciones y exclusiones de los descuentos y de las oportuniadades únicas en www.bancofalabella.cl. Descuento de...",
    "categoria": "comida",
    "subcategoria": "Restaurantes",
    "dias": [],
@@ -1528,22 +1376,13 @@
    "medio": "CMR Mastercard, CMR Mastercard Premium, CMR Mastercard Elite, Tarjeta Débito Banco Falabella",
    "tope": "Sin tope",
    "desde": "2026-01-01",
-   "hasta": "2027-01-31",
+   "hasta": "2027-01-30",
    "url": "https://www.bancofalabella.cl/descuentos/detalle/sog-la-piazza",
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/fNSjXWxmGr9yo7WlpcerT/94da020b90a9a9bb6a7909343e74a67d/Logos_Cards_Sitio_Beneficios_La_Piazza.png",
    "regiones": [
     "Región Metropolitana de Santiago"
    ],
    "locales": [
-    {
-     "n": "Mallplaza Vespucio",
-     "d": "Av. Vicuña Mackenna Oriente 7110",
-     "c": "La Florida",
-     "ll": [
-      -33.5175,
-      -70.5983
-     ]
-    },
     {
      "n": "Open Kennedy",
      "d": "Av. Presidente Kennedy 5601",
@@ -1560,7 +1399,7 @@
    "comercio": "La sanguchera del barrio",
    "titulo": "Dcto en Restaurante: Hasta 40% Sin Tope (Presencial. Revisa día según local)",
    "pct": 40,
-   "detalle": "Conoce el detalle Descuento: Hasta 40% dcto sin tope con CMR y 30% dcto sin tope con Débito Banco Falabella de lunes a domingo Válido en locales: Mall Plaza Egaña Mercado Bulnes Vivo Imperio Costanera Center Mallplaza Tobalaba | El pago con Tarjetas de Crédito puede tener costos asociados. Consultar al emisor para más información. Oferta válida pagando con tarjetas CMR Falabella MasterCard o Débito Banco Falabella. Descuento se aplicará al momento del pago, cumpliendo con el método de pago establecido y el día estipulado de la oferta. Términos, condiciones y exclusiones de los descuentos y...",
+   "detalle": "Conoce el detalle Descuento: Hasta 40% dcto sin tope con CMR y 30% dcto sin tope con Débito Banco Falabella de lunes a domingo Válido en locales: Mall Plaza Egaña Mercado Bulnes Vivo Imperio Costanera Center | El pago con Tarjetas de Crédito puede tener costos asociados. Consultar al emisor para más información. Oferta válida pagando con tarjetas CMR Falabella MasterCard o Débito Banco Falabella. Descuento se aplicará al momento del pago, cumpliendo con el método de pago establecido y el día estipulado de la oferta. Términos, condiciones y exclusiones de los descuentos y de las...",
    "categoria": "comida",
    "subcategoria": "Restaurantes",
    "dias": [],
@@ -1570,7 +1409,7 @@
    "medio": "CMR Mastercard, CMR Mastercard Premium, CMR Mastercard Elite, Tarjeta Débito Banco Falabella",
    "tope": "Sin tope",
    "desde": "2026-01-01",
-   "hasta": "2027-01-31",
+   "hasta": "2027-01-30",
    "url": "https://www.bancofalabella.cl/descuentos/detalle/40-de-dcto-en-restaurantes-mallplaza-la-sanguchera-del-barrio",
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/64o6NAjfWT1NnA41BIK6Yp/d7609a3c2bcd2ff5b54233407dd10dfc/Logos_Cards_Sitio_Beneficios_La_Sanguchera.png",
    "regiones": [
@@ -1612,15 +1451,6 @@
       -33.418,
       -70.6067
      ]
-    },
-    {
-     "n": "Mallplaza Tobalaba",
-     "d": "Av. Camilo Henríquez 3296",
-     "c": "Puente Alto",
-     "ll": [
-      -33.5693,
-      -70.5574
-     ]
     }
    ]
   },
@@ -1629,7 +1459,7 @@
    "comercio": "Mamma mia",
    "titulo": "Dcto en Restaurante: Hasta 40% Sin Tope (Presencial. Revisa día según local)",
    "pct": 40,
-   "detalle": "Conoce el detalle Descuento: Hasta 40% dcto sin tope con CMR y 30% dcto sin tope con Débito Banco Falabella Válido en locales: Mallplaza Tobalaba: Todos los días Vivo Panorámico: Todos los días Parque Arauco: Todos los días Mallplaza Antofagasta: lunes a miércoles. | El pago con Tarjetas de Crédito puede tener costos asociados. Consultar al emisor para más información. Oferta válida pagando con tarjetas CMR Falabella MasterCard o Débito Banco Falabella. Descuento se aplicará al momento del pago, cumpliendo con el método de pago establecido y el día estipulado de la oferta. Términos,...",
+   "detalle": "Conoce el detalle Descuento: Hasta 40% dcto sin tope con CMR y 30% dcto sin tope con Débito Banco Falabella Válido en locales: Vivo Panorámico: Todos los días Parque Arauco: Todos los días Mallplaza Vespucio: Todos los días Mall Paseo Quillin: Todos los días Mallplaza Antofagasta: lunes a miércoles. | El pago con Tarjetas de Crédito puede tener costos asociados. Consultar al emisor para más información. Oferta válida pagando con tarjetas CMR Falabella MasterCard o Débito Banco Falabella. Descuento se aplicará al momento del pago, cumpliendo con el método de pago establecido y el día...",
    "categoria": "comida",
    "subcategoria": "Restaurantes",
    "dias": [],
@@ -1639,22 +1469,13 @@
    "medio": "Tarjeta Débito Banco Falabella, CMR Mastercard Elite, CMR Mastercard Premium, CMR Mastercard",
    "tope": "Sin tope",
    "desde": "2026-01-01",
-   "hasta": "2027-01-31",
+   "hasta": "2027-01-30",
    "url": "https://www.bancofalabella.cl/descuentos/detalle/40-de-dcto-en-restaurantes-mallplaza-mamma-mia",
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/6kNycgFimjUFKbHxrxLXKJ/608724e4130fc2fb4eb92ae3b5e2fdbe/Logos_Cards_Sitio_Beneficios_MammaMia.png",
    "regiones": [
     "Región Metropolitana de Santiago"
    ],
    "locales": [
-    {
-     "n": "Mallplaza Tobalaba",
-     "d": "Av. Camilo Henríquez 3296",
-     "c": "Puente Alto",
-     "ll": [
-      -33.5693,
-      -70.5574
-     ]
-    },
     {
      "n": "Vivo Panorámico",
      "d": "Av. Nueva Providencia 2155",
@@ -1674,6 +1495,15 @@
      ]
     },
     {
+     "n": "Mallplaza Vespucio",
+     "d": "Av. Vicuña Mackenna Oriente 7110",
+     "c": "La Florida",
+     "ll": [
+      -33.5175,
+      -70.5983
+     ]
+    },
+    {
      "n": "Mallplaza Antofagasta",
      "d": "Av. Balmaceda 2355",
      "c": "Antofagasta",
@@ -1689,7 +1519,7 @@
    "comercio": "Meson del marinero",
    "titulo": "Dcto en Restaurante: Hasta 40% Sin Tope (Presencial. Revisa día según local)",
    "pct": 40,
-   "detalle": "Conoce el detalle Descuento: 40% dcto sin tope con CMR y 30% dcto sin tope con Débito Banco Falabella Válido en locales: Open Kennedy: lunes a miércoles Open Kennedy desde las 19:00hrs: jueves a domingo Mallplaza Antofagasta: lunes a miércoles. | El pago con Tarjetas de Crédito puede tener costos asociados. Consultar al emisor para más información. Oferta válida pagando con tarjetas CMR Falabella MasterCard o Débito Banco Falabella. Descuento se aplicará al momento del pago, cumpliendo con el método de pago establecido y el día estipulado de la oferta. Términos, condiciones y exclusiones...",
+   "detalle": "Conoce el detalle Descuento: 40% dcto sin tope con CMR y 30% dcto sin tope con Débito Banco Falabella Válido en locales: Open Kennedy: lunes a domingo Mallplaza Antofagasta: lunes a miércoles. | El pago con Tarjetas de Crédito puede tener costos asociados. Consultar al emisor para más información. Oferta válida pagando con tarjetas CMR Falabella MasterCard o Débito Banco Falabella. Descuento se aplicará al momento del pago, cumpliendo con el método de pago establecido y el día estipulado de la oferta. Términos, condiciones y exclusiones de los descuentos y de las oportuniadades únicas en...",
    "categoria": "comida",
    "subcategoria": "Restaurantes",
    "dias": [],
@@ -1699,7 +1529,7 @@
    "medio": "Tarjeta Débito Banco Falabella, CMR Mastercard Elite, CMR Mastercard Premium, CMR Mastercard",
    "tope": "Sin tope",
    "desde": "2026-01-01",
-   "hasta": "2027-01-31",
+   "hasta": "2027-01-30",
    "url": "https://www.bancofalabella.cl/descuentos/detalle/sog-meson-del-marinero",
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/fUzQ0C1Tw7uiTVnvcWTzy/bceb9b0d7b57e8dac8793ed3fdab91e7/Logos_Cards_Sitio_Beneficios_Meson_Marinero.png",
    "regiones": [
@@ -1742,7 +1572,7 @@
    "medio": "Tarjeta Débito Banco Falabella, CMR Mastercard Elite, CMR Mastercard Premium, CMR Mastercard",
    "tope": "Sin tope",
    "desde": "2026-01-01",
-   "hasta": "2027-01-31",
+   "hasta": "2027-01-30",
    "url": "https://www.bancofalabella.cl/descuentos/detalle/40-de-dcto-en-restaurantes-vivo-imperio-mila",
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/5mjsuH8ypjPVA8hPPL4UC8/421ef922e62e4904a993e8556433b81e/Logos_Cards_Sitio_Beneficios_Mila__1_.png",
    "regiones": [
@@ -1784,7 +1614,7 @@
    "medio": "CMR Mastercard, CMR Mastercard Premium, CMR Mastercard Elite, Tarjeta Débito Banco Falabella",
    "tope": "Sin tope",
    "desde": "2026-01-01",
-   "hasta": "2027-01-31",
+   "hasta": "2027-01-30",
    "url": "https://www.bancofalabella.cl/descuentos/detalle/40-de-dcto-en-restaurantes-mallplaza-muu-grill",
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/1MkiQ0yx5QfpHrLS4zVuW4/6a58e4110da7c58d864028e01be4b746/Logos_Cards_Sitio_Beneficios_Muu_Grill.png",
    "regiones": [
@@ -1917,7 +1747,7 @@
    "medio": "CMR Mastercard Elite, CMR Mastercard, CMR Mastercard Premium, Tarjeta Débito Banco Falabella",
    "tope": "Sin tope",
    "desde": "2025-11-01",
-   "hasta": "2027-01-31",
+   "hasta": "2027-01-30",
    "url": "https://www.bancofalabella.cl/descuentos/detalle/petit",
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/10L2RTR913Rv45NUsG3nyg/c58749b5b3a73a5d1ce28d009e7c60aa/Cards_Logo_Web_Panchita.webp",
    "regiones": [
@@ -1940,7 +1770,7 @@
    "comercio": "Take a wok",
    "titulo": "Dcto en Restaurante: Hasta 40% Sin Tope (Presencial. Revisa día según local)",
    "pct": 40,
-   "detalle": "Conoce el detalle Descuento: 40% dcto sin tope con CMR y 30% dcto sin tope con Débito Banco Falabella Válido en locales: Mallplaza Egaña: Lunes a Jueves Mallplaza Oeste: Todos los días Mallplaza Tobalaba: Todos los días Parque Arauco : Todos los días Vivo Imperio: Sábado y Domingo Mallplaza Antofagasta: Lunes a miércoles | El pago con Tarjetas de Crédito puede tener costos asociados. Consultar al emisor para más información. Oferta válida pagando con tarjetas CMR Falabella MasterCard o Débito Banco Falabella. Descuento se aplicará al momento del pago, cumpliendo con el método de pago...",
+   "detalle": "Conoce el detalle Descuento: 40% dcto sin tope con CMR y 30% dcto sin tope con Débito Banco Falabella Válido en locales: Mallplaza Egaña: Lunes a Jueves Mallplaza Oeste: Todos los días Parque Arauco : Todos los días Porta La Dehesa: Todos los días Vivo Imperio: Todos los días Mallplaza Antofagasta: Lunes a miércoles | El pago con Tarjetas de Crédito puede tener costos asociados. Consultar al emisor para más información. Oferta válida pagando con tarjetas CMR Falabella MasterCard o Débito Banco Falabella. Descuento se aplicará al momento del pago, cumpliendo con el método de pago...",
    "categoria": "comida",
    "subcategoria": "Restaurantes",
    "dias": [],
@@ -1950,7 +1780,7 @@
    "medio": "CMR Mastercard, CMR Mastercard Premium, Tarjeta Débito Banco Falabella, CMR Mastercard Elite",
    "tope": "Sin tope",
    "desde": "2026-01-01",
-   "hasta": "2027-01-31",
+   "hasta": "2027-01-30",
    "url": "https://www.bancofalabella.cl/descuentos/detalle/40-de-dcto-en-restaurantes-mallplaza-take-a-wok",
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/6MyObQyLhLQGrkNZBL6Y7M/e1b7d3e50d1d0b0df03dbf86e6385b18/Logos_Cards_Sitio_Beneficios_Take_a_Wok.png",
    "regiones": [
@@ -1973,15 +1803,6 @@
      "ll": [
       -33.5178,
       -70.7173
-     ]
-    },
-    {
-     "n": "Mallplaza Tobalaba",
-     "d": "Av. Camilo Henríquez 3296",
-     "c": "Puente Alto",
-     "ll": [
-      -33.5693,
-      -70.5574
      ]
     },
     {
@@ -2028,7 +1849,7 @@
    "medio": "CMR Mastercard, CMR Mastercard Premium, CMR Mastercard Elite, Tarjeta Débito Banco Falabella",
    "tope": "Sin tope",
    "desde": "2026-01-01",
-   "hasta": "2027-01-31",
+   "hasta": "2027-01-30",
    "url": "https://www.bancofalabella.cl/descuentos/detalle/40-de-dcto-en-restaurantes-mallplaza-tanta",
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/0ZjkWEfrWDc3DObu4zqdg/bf202be7cfed79161a199a183efdd91a/tanta__1_.png",
    "regiones": [
@@ -2060,7 +1881,7 @@
    "comercio": "Udon",
    "titulo": "Dcto en Restaurante: Hasta 40% Sin tope (Presencial. Revisa día según local)",
    "pct": 40,
-   "detalle": "Conoce el detalle Descuento: 40% dcto sin tope con CMR y 30% dcto sin tope con Débito Banco Falabella de lunes a domingo Válido en locales: Alto las Condes Portal la dehesa Costanera Center | El pago con Tarjetas de Crédito puede tener costos asociados. Consultar al emisor para más información. Oferta válida pagando con tarjetas CMR Falabella MasterCard o Débito Banco Falabella. Descuento se aplicará al momento del pago, cumpliendo con el método de pago establecido y el día estipulado de la oferta. Términos, condiciones y exclusiones de los descuentos y de las oportunidades únicas en...",
+   "detalle": "Conoce el detalle Descuento: 40% dcto sin tope con CMR y 30% dcto sin tope con Débito Banco Falabella de lunes a domingo Válido en locales: Alto las Condes Costanera Center | El pago con Tarjetas de Crédito puede tener costos asociados. Consultar al emisor para más información. Oferta válida pagando con tarjetas CMR Falabella MasterCard o Débito Banco Falabella. Descuento se aplicará al momento del pago, cumpliendo con el método de pago establecido y el día estipulado de la oferta. Términos, condiciones y exclusiones de los descuentos y de las oportunidades únicas en www.bancofalabella.cl....",
    "categoria": "comida",
    "subcategoria": "Restaurantes",
    "dias": [],
@@ -2070,7 +1891,7 @@
    "medio": "CMR Mastercard, CMR Mastercard Premium, Tarjeta Débito Banco Falabella, CMR Mastercard Elite",
    "tope": "Sin tope",
    "desde": "2026-01-01",
-   "hasta": "2027-01-31",
+   "hasta": "2027-01-30",
    "url": "https://www.bancofalabella.cl/descuentos/detalle/udon",
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/6lPkozdSGkjOG35duii4Tz/c9a3804276e5e6727e99cd93838758e9/Cards_Enero_LOGO_Udoâ__Ã_n.webp",
    "regiones": [
@@ -2084,15 +1905,6 @@
      "ll": [
       -33.3898,
       -70.5468
-     ]
-    },
-    {
-     "n": "Portal La Dehesa",
-     "d": "Av. La Dehesa 1445",
-     "c": "Lo Barnechea",
-     "ll": [
-      -33.3578,
-      -70.5156
      ]
     },
     {
@@ -2213,68 +2025,6 @@
    ]
   },
   {
-   "id": "terraangamos",
-   "comercio": "Terraangamos",
-   "titulo": "Dcto en Restaurante: Hasta 40% Sin tope (Presencial en Talcahuano)",
-   "pct": 40,
-   "detalle": "Conoce el detalle Descuento: 40% dcto sin tope con CMR y 30% dcto sin tope con Débito Banco Falabella Válido en locales: Colón 1062, 4260000 Talcahuano, Bío Bío | El pago con Tarjetas de Crédito puede tener costos asociados. Consultar al emisor para Diciembrer información. Oferta válida pagando con tarjetas CMR Falabella MasterCard o Débito Banco Falabella. Descuento se aplicará al momento del pago, cumpliendo con el método de pago establecido y el día estipulado de la oferta. Términos, condiciones y exclusiones de los descuentos y de las oportunidades únicas en www.bancofalabella.cl....",
-   "categoria": "comida",
-   "subcategoria": "Restaurantes",
-   "dias": [
-    4
-   ],
-   "modalidad": [
-    "presencial"
-   ],
-   "medio": "CMR Mastercard, CMR Mastercard Premium, Tarjeta Débito Banco Falabella, CMR Mastercard Elite",
-   "tope": "Sin tope",
-   "desde": "2026-01-01",
-   "hasta": "2026-12-31",
-   "url": "https://www.bancofalabella.cl/descuentos/detalle/terraangamos",
-   "imagen": "https://images.ctfassets.net/p6eyia4djstu/r8v728uJ8767mE37USBSK/a4fe884c0dde9763e00e2a865dec8c25/Cards_Octubre_LOGO_Terrangamos.webp",
-   "regiones": [
-    "Región de Biobío"
-   ],
-   "locales": [
-    {
-     "d": "Colón 1062",
-     "c": "Talcahuano",
-     "n": "Terraangamos"
-    }
-   ]
-  },
-  {
-   "id": "boreal-bar-rancagua",
-   "comercio": "Boreal bar Rancagua",
-   "titulo": "Dcto en Restaurante: Hasta 40% Sin Tope (Presencial en Rancagua)",
-   "pct": 40,
-   "detalle": "Has tu reserva en Boreal bar Rancagua Usa tu tarjeta CMR o Débito Banco Falabella como medio de pago Y listo! Ya tienes tu 40% dcto con CMR y 30% con Débito Banco Falabella. Condiciones: *Solo Presencial Todos los miércoles *Dirección: Av. Miguel Ramírez 715, Rancagua. Región de O'Higgins. | Oferta válida hasta el 31 de Diciembre de 2026, pagando con tarjetas CMR Falabella MasterCard o Débito Banco Falabella. Descuento se realizará al momento de pagar y es de exclusiva responsabilidad del comercio. Términos, condiciones y exclusiones en www. bancofalabella.cl/descuentos. Descuento no...",
-   "categoria": "comida",
-   "subcategoria": "Restaurantes",
-   "dias": [
-    3
-   ],
-   "modalidad": [
-    "presencial"
-   ],
-   "medio": "CMR Mastercard, CMR Mastercard Premium, Tarjeta Débito Banco Falabella, CMR Mastercard Elite",
-   "tope": "Sin tope",
-   "desde": "2026-01-01",
-   "hasta": "2026-12-31",
-   "url": "https://www.bancofalabella.cl/descuentos/detalle/boreal-bar-rancagua",
-   "imagen": "https://images.ctfassets.net/p6eyia4djstu/7Mch9B1IRckSKK5TrM57QU/55d72392c8e83b10e237a00f146960c3/Cards_Beneficios_Agosto_LOGO_Boreal.webp",
-   "regiones": [
-    "Región de O'Higgins"
-   ],
-   "locales": [
-    {
-     "d": "Av. Miguel Ramírez 715",
-     "c": "Rancagua",
-     "n": "Boreal bar Rancagua"
-    }
-   ]
-  },
-  {
    "id": "la-fabrica-talca",
    "comercio": "La Fabrica Talca",
    "titulo": "Dcto en Restaurante: Hasta 40 Sin Tope (Presencial en Talca)",
@@ -2306,62 +2056,6 @@
    ]
   },
   {
-   "id": "cerveceria-kunstmann-valdivia",
-   "comercio": "Cervecería Kunstmann Valdivia",
-   "titulo": "Dcto en Restaurante: Hasta 40% Sin Tope (Presencial en Valdivia)",
-   "pct": 40,
-   "detalle": "Conoce el detalle Descuento: 40% dcto sin tope con CMR y 30% dcto sin tope con Débito Banco Falabella Válido en locales: Cervecería Kunstmann: Ruta T 350 950, Valdivia, Los Ríos Condiciones: El descuento no es acumulable con otras promociones . No aplica para souvenir, cigarros, llenado de growlers, menús, propinas ni tour cervecero. Válido solo para compras presenciales en Cervecería Kunstmann Valdivia | El pago con Tarjetas de Crédito puede tener costos asociados. Consultar al emisor para Diciembrer información. Oferta válida pagando con tarjetas CMR Falabella MasterCard o Débito Banco...",
-   "categoria": "comida",
-   "subcategoria": "Restaurantes",
-   "dias": [
-    2
-   ],
-   "modalidad": [
-    "presencial"
-   ],
-   "medio": "CMR Mastercard, CMR Mastercard Premium, Tarjeta Débito Banco Falabella, CMR Mastercard Elite",
-   "tope": "Sin tope",
-   "desde": "2026-01-01",
-   "hasta": "2026-12-31",
-   "url": "https://www.bancofalabella.cl/descuentos/detalle/cerveceria-kunstmann-valdivia",
-   "imagen": "https://images.ctfassets.net/p6eyia4djstu/21vuqNeXsrk71gzYDPRz1q/819b7c1bbe7333a08c3a580ddcfa4047/Cerveceriâ__Ã_a_Kuntsmann_Valdivia_LOGO_Cerveceriâ__Ã_a_Kuntsmann_Valdivia.webp",
-   "regiones": [
-    "Región de Los Ríos"
-   ],
-   "locales": [
-    {
-     "d": "Ruta T 350 950",
-     "c": "Valdivia",
-     "n": "Cervecería Kunstmann Valdivia"
-    }
-   ]
-  },
-  {
-   "id": "la-independiente-puerto-varas",
-   "comercio": "La Independiente Puerto Varas",
-   "titulo": "Dcto en Restaurante: Hasta 40% Sin Tope (Domingo en Puerto Varas)",
-   "pct": 40,
-   "detalle": "Conoce el detalle Descuento: 40% dcto sin tope con CMR y 30% dcto sin tope con Débito Banco Falabella Condiciones: El descuento no es acumulable con otras promociones Válido solo para compras presenciales en La Independiente Puerto Varas | El pago con Tarjetas de Crédito puede tener costos asociados. Consultar al emisor para Diciembrer información. Oferta válida pagando con tarjetas CMR Falabella MasterCard o Débito Banco Falabella. Descuento se aplicará al momento del pago, cumpliendo con el método de pago establecido y el día estipulado de la oferta. Términos, condiciones y exclusiones...",
-   "categoria": "comida",
-   "subcategoria": "Restaurantes",
-   "dias": [
-    7
-   ],
-   "modalidad": [
-    "presencial"
-   ],
-   "medio": "CMR Mastercard, CMR Mastercard Premium, Tarjeta Débito Banco Falabella, CMR Mastercard Elite",
-   "tope": "Sin tope",
-   "desde": "2026-11-01",
-   "hasta": "2026-12-31",
-   "url": "https://www.bancofalabella.cl/descuentos/detalle/la-independiente-puerto-varas",
-   "imagen": "https://images.ctfassets.net/p6eyia4djstu/2ozWhDAreKjnBEfOaOj1LQ/5f6b0ef4003c3799b4631f6099d172c1/Cards_2_Logo_Web_La_Independiente.jpg",
-   "regiones": [
-    "Región de Los Lagos"
-   ],
-   "locales": []
-  },
-  {
    "id": "greed-taproom",
    "comercio": "Greed Taproom",
    "titulo": "Dcto en Restaurante: Hasta 40% Sin Tope (Presencial en Osorno)",
@@ -2389,37 +2083,6 @@
      "d": "Ignacio Zenteno 2661",
      "c": "Osorno",
      "n": "Greed Taproom"
-    }
-   ]
-  },
-  {
-   "id": "nomade-nikkei",
-   "comercio": "Nomade Nikkei",
-   "titulo": "Dcto en Restaurante: Hasta 40% Sin Tope (Presencial en Buin)",
-   "pct": 40,
-   "detalle": "Has tu reserva en Nomade Nikkei Usa tu tarjeta CMR o Débito Banco Falabella como medio de pago Y listo! Ya tienes tu 40% dcto con CMR y 30% con Débito Banco Falabella. Condiciones: *Solo Presencial Todos los Miércoles *Dirección: Espacio Villaseca - Villaseca 445, Buin, Región Metropolitana | Oferta válida hasta el 31 de Diciembre de 2026, pagando con tarjetas CMR Falabella MasterCard o Débito Banco Falabella. Descuento se realizará al momento de pagar y es de exclusiva responsabilidad del comercio. Términos, condiciones y exclusiones en www. bancofalabella.cl/descuentos. Descuento no...",
-   "categoria": "comida",
-   "subcategoria": "Restaurantes",
-   "dias": [
-    3
-   ],
-   "modalidad": [
-    "presencial"
-   ],
-   "medio": "CMR Mastercard, CMR Mastercard Premium, Tarjeta Débito Banco Falabella, CMR Mastercard Elite",
-   "tope": "Sin tope",
-   "desde": "2026-09-01",
-   "hasta": "2026-12-31",
-   "url": "https://www.bancofalabella.cl/descuentos/detalle/nomade-nikkei",
-   "imagen": "https://images.ctfassets.net/p6eyia4djstu/788PpAjYFCJs2k6IL92umr/3d2056ebbeda9d897490f423d8f23127/Cards_Noviembre_2_LOGO_Nomade.webp",
-   "regiones": [
-    "Región Metropolitana de Santiago"
-   ],
-   "locales": [
-    {
-     "d": "Villaseca 445",
-     "c": "Buin",
-     "n": "Nomade Nikkei"
     }
    ]
   },
@@ -2505,31 +2168,6 @@
    "locales": []
   },
   {
-   "id": "dominga-bistro-pucon",
-   "comercio": "Dominga Bistro Pucón",
-   "titulo": "Dcto en Restaurante: Hasta 40% Sin Tope (Presencial en Pucon)",
-   "pct": 40,
-   "detalle": "Has tu pedido en cualquier caja de Dominga Bistro Usa tu tarjeta CMR o Débito Banco Falabella como medio de pago Y listo! Cuentas con el 40% de dcto con CMR y el 30% con débito Banco Falabella Condiciones: *Solo Presencial Todos los Miércoles en Dominga Bistró Pucón | Oferta válida todos los miércoles hasta el 31 de Diciembre de 2026, pagando con tarjetas CMR Falabella MasterCard o Débito Banco Falabella. Descuento se realizará al momento de pagar y es de exclusiva responsabilidad del comercio. Términos, condiciones y exclusiones en www. bancofalabella.cl/descuentos. No acumulable con...",
-   "categoria": "comida",
-   "subcategoria": "Restaurantes",
-   "dias": [
-    3
-   ],
-   "modalidad": [
-    "presencial"
-   ],
-   "medio": "CMR Mastercard, CMR Mastercard Premium, Tarjeta Débito Banco Falabella, CMR Mastercard Elite",
-   "tope": "Sin tope",
-   "desde": "2026-07-31",
-   "hasta": "2026-12-31",
-   "url": "https://www.bancofalabella.cl/descuentos/detalle/dominga-bistro-pucon",
-   "imagen": "https://images.ctfassets.net/p6eyia4djstu/6aJ9fe1irxVWQDrHSL58kj/301bc0432b9881986a31bc14b13f574e/Cards_DOMINGA_BISTRO_LOGO_WEB-15.webp",
-   "regiones": [
-    "Región de Los Ríos"
-   ],
-   "locales": []
-  },
-  {
    "id": "roberta-osteria",
    "comercio": "Roberta Ostería",
    "titulo": "Dcto en Restaurante: Hasta 40% Sin Tope (Presencial Viña y Reñaca)",
@@ -2607,37 +2245,6 @@
      "d": "Torremolinos 485",
      "c": "Temuco",
      "n": "Martina Lounge Bar"
-    }
-   ]
-  },
-  {
-   "id": "esquina-tropera-coyhaique",
-   "comercio": "Esquina Tropera Coyhaique",
-   "titulo": "Dcto en Restaurante: Hasta 40% Descuento (Presencial en Coyhaique)",
-   "pct": 40,
-   "detalle": "¡Sin Tope! Disfruta con un 40% de dcto pagando con tu CMR y 30% de dcto pagando con débito Banco Falabella Locales: Gral. Parra 302, 5952119 Coyhaique, Aysén Condiciones: Excluye promociones Exclusivo presencial | Oferta válida hasta el 31 de Diciembre de 2026, pagando con tarjetas CMR Falabella MasterCard o Débito Banco Falabella. Descuento se realizará al momento de pagar y es de exclusiva responsabilidad del comercio. Términos, condiciones y exclusiones en www. bancofalabella.cl/descuentos. Descuento no acumulable con otras promociones u ofertas. El pago con Tarjetas de Crédito puede...",
-   "categoria": "comida",
-   "subcategoria": "Restaurantes",
-   "dias": [
-    3
-   ],
-   "modalidad": [
-    "presencial"
-   ],
-   "medio": "CMR Mastercard, CMR Mastercard Premium, Tarjeta Débito Banco Falabella, CMR Mastercard Elite",
-   "tope": "Sin tope",
-   "desde": "2025-11-01",
-   "hasta": "2026-12-31",
-   "url": "https://www.bancofalabella.cl/descuentos/detalle/esquina-tropera-coyhaique",
-   "imagen": "https://images.ctfassets.net/p6eyia4djstu/4PZn0936HZtvr99qqi2MFZ/030425a6705f109637f952654e9d6dc2/Cards_LOGO_Web_Esquina_Tropera.webp",
-   "regiones": [
-    "Región de Aysén del General Carlos Ibáñez del Campo"
-   ],
-   "locales": [
-    {
-     "d": "Gral. Parra 302",
-     "c": "Coyhaique",
-     "n": "Esquina Tropera Coyhaique"
     }
    ]
   },
@@ -2729,31 +2336,6 @@
    "locales": []
   },
   {
-   "id": "chokolata-cafeteria",
-   "comercio": "Chokolata Cafeteria",
-   "titulo": "Dcto en Restaurante: Hasta 40% Sin Tope (Presencial en Villarrica)",
-   "pct": 40,
-   "detalle": "Usa tu tarjeta CMR o Débito Banco Falabella como medio de pago Y listo! Ya tienes tu 40% dcto con CMR y 30% con Débito Banco Falabella. Condiciones: *Solo Presencial Dirección: General Urrutia 891 | Oferta válida hasta el 31 de Diciembre de 2026, pagando con tarjetas CMR Falabella MasterCard o Débito Banco Falabella. Descuento se realizará al momento de pagar y es de exclusiva responsabilidad del comercio. Términos, condiciones y exclusiones en www. bancofalabella.cl/descuentos. Descuento no acumulable con otras promociones u ofertas. El pago con Tarjetas de Crédito puede tener costos...",
-   "categoria": "comida",
-   "subcategoria": "Restaurantes",
-   "dias": [
-    2
-   ],
-   "modalidad": [
-    "presencial"
-   ],
-   "medio": "Tarjeta Débito Banco Falabella, CMR Mastercard Elite, CMR Mastercard Premium, CMR Mastercard",
-   "tope": "Sin tope",
-   "desde": "2026-07-31",
-   "hasta": "2026-12-31",
-   "url": "https://www.bancofalabella.cl/descuentos/detalle/chokolata-cafeteria",
-   "imagen": "https://images.ctfassets.net/p6eyia4djstu/5sYqYLU3AszmViSIWgDfAz/a0725df9ed93f825e2ae21f608d29766/Cards_Logo_Web_Chokolata.webp",
-   "regiones": [
-    "Región de La Araucanía"
-   ],
-   "locales": []
-  },
-  {
    "id": "coppelia",
    "comercio": "Coppelia",
    "titulo": "Coppelia: 40% Sin Tope (Exclusivo Presencial)",
@@ -2805,31 +2387,6 @@
    "locales": []
   },
   {
-   "id": "barroco-restobar",
-   "comercio": "Barroco Restobar",
-   "titulo": "Dcto en Restaurante: Hasta 40% Sin Tope (Presencial en San Pedro de la Paz)",
-   "pct": 40,
-   "detalle": "Usa tu tarjeta CMR o Débito Banco Falabella como medio de pago Y listo! Ya tienes tu 40% dcto con CMR y 30% con Débito Banco Falabella. Condiciones: *Solo Presencial | Oferta válida hasta el 31 de Diciembre de 2026, pagando con tarjetas CMR Falabella MasterCard o Débito Banco Falabella. Descuento se realizará al momento de pagar y es de exclusiva responsabilidad del comercio. Términos, condiciones y exclusiones en www. bancofalabella.cl/descuentos. Descuento no acumulable con otras promociones u ofertas. El pago con Tarjetas de Crédito puede tener costos asociados. Consultar al emisor para...",
-   "categoria": "comida",
-   "subcategoria": "Restaurantes",
-   "dias": [
-    2
-   ],
-   "modalidad": [
-    "presencial"
-   ],
-   "medio": "Tarjeta Débito Banco Falabella, CMR Mastercard Elite, CMR Mastercard Premium, CMR Mastercard",
-   "tope": "Sin tope",
-   "desde": "2026-10-01",
-   "hasta": "2026-12-31",
-   "url": "https://www.bancofalabella.cl/descuentos/detalle/barroco-restobar",
-   "imagen": "https://images.ctfassets.net/p6eyia4djstu/3UyYxVsmakQLu32ihmNJV0/228ba79746fc1ddfed60bfcafcc2c90c/Cards_Octubre_Logo_Web_Barroco.webp",
-   "regiones": [
-    "Región de Biobío"
-   ],
-   "locales": []
-  },
-  {
    "id": "mamut",
    "comercio": "Mamut",
    "titulo": "Dcto en Restaurante: Hasta 40% Sin Tope (Exclusivo presencial)",
@@ -2875,7 +2432,7 @@
    "medio": "CMR Mastercard, CMR Mastercard Premium, CMR Mastercard Elite, Tarjeta Débito Banco Falabella",
    "tope": "Sin tope",
    "desde": "2026-01-01",
-   "hasta": "2027-01-31",
+   "hasta": "2027-01-30",
    "url": "https://www.bancofalabella.cl/descuentos/detalle/biancolatte",
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/4qDPCs9hwk12YVoPBgV2sG/4164403fc583c0128a3ce3693471eea0/Logos_Cards_Sitio_Beneficios_Biancolatte.png",
    "regiones": [
@@ -2900,7 +2457,7 @@
    "medio": "CMR Mastercard, CMR Mastercard Premium, Tarjeta Débito Banco Falabella, CMR Mastercard Elite",
    "tope": "Sin tope",
    "desde": "2026-01-03",
-   "hasta": "2026-12-31",
+   "hasta": "2027-01-30",
    "url": "https://www.bancofalabella.cl/descuentos/detalle/boka-sushi",
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/28LpWyiyJe1hJPNEM2Jrd3/6a9f9ced9f0fca96511b690925a0c1d2/Cards_LOGO_Boka.webp",
    "regiones": [
@@ -2925,34 +2482,9 @@
    "medio": "CMR Mastercard, CMR Mastercard Premium, CMR Mastercard Elite, Tarjeta Débito Banco Falabella",
    "tope": "Sin tope",
    "desde": "2026-01-01",
-   "hasta": "2027-01-31",
+   "hasta": "2027-01-30",
    "url": "https://www.bancofalabella.cl/descuentos/detalle/boost",
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/7HYawDJgJ2HR5AEzyQLmw5/f1904041d32176e532633bc22b08ef6d/Logos_Cards_Sitio_Beneficios_Boost.png",
-   "regiones": [
-    "Región Metropolitana de Santiago"
-   ],
-   "locales": []
-  },
-  {
-   "id": "caffe-pascucci",
-   "comercio": "Caffe Pascucci",
-   "titulo": "Dcto en Caffe Pascucci: 40% Sin Tope (Exclusivo presencial)",
-   "pct": 40,
-   "detalle": "Todos los Lunes 40% de descuento en Caffe Pascucci Agrega tu tarjeta CMR o Débito Banco Falabella como medio de pago Condiciones: Exclusivo Presencial. En productos de barra | Oferta válida todos los lunes hasta el 31 de Diciembre de 2026, pagando con tarjetas CMR Falabella MasterCard o Débito Banco Falabella. Descuento online se aplicará al momento de pagar y es de exclusiva responsabilidad del comercio. Para compras online y en la App, ingresar los 6 primeros dígitos como cupón de descuento antes de realizar el pago. Términos, condiciones y exclusiones en www....",
-   "categoria": "comida",
-   "subcategoria": "Antojos",
-   "dias": [
-    1
-   ],
-   "modalidad": [
-    "presencial"
-   ],
-   "medio": "CMR Mastercard, CMR Mastercard Premium, CMR Mastercard Elite, Tarjeta Débito Banco Falabella",
-   "tope": "Sin tope",
-   "desde": "2026-07-01",
-   "hasta": "2026-12-31",
-   "url": "https://www.bancofalabella.cl/descuentos/detalle/caffe-pascucci",
-   "imagen": "https://images.ctfassets.net/p6eyia4djstu/6U7v0h9UKM1aRfDsO0NnfE/d37dd7ec3194819ae65d654a53b829ee/Cards_LOGO_Web_Pascucci.webp",
    "regiones": [
     "Región Metropolitana de Santiago"
    ],
@@ -2976,7 +2508,7 @@
    "medio": "Tarjeta Débito Banco Falabella, CMR Mastercard Elite, CMR Mastercard Premium, CMR Mastercard",
    "tope": "Sin tope",
    "desde": "2026-01-01",
-   "hasta": "2027-01-31",
+   "hasta": "2027-01-30",
    "url": "https://www.bancofalabella.cl/descuentos/detalle/dominos-pizza",
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/4rD7niMMxqv70VuVHiiWKZ/7fb9468b9d2edde2844c911545c0639e/Logos_Cards_Sitio_Beneficios_Dominos_Pizza.png",
    "regiones": [
@@ -3014,7 +2546,7 @@
    "medio": "Tarjeta Débito Banco Falabella, CMR Mastercard Elite, CMR Mastercard Premium, CMR Mastercard",
    "tope": "Sin tope",
    "desde": "2026-01-01",
-   "hasta": "2027-01-31",
+   "hasta": "2027-01-30",
    "url": "https://www.bancofalabella.cl/descuentos/detalle/dunkin",
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/YacKpH08tyTB5s7QvTt8d/61e6c70ea0fa0828c04dd85ac97908b7/Logos_Cards_Sitio_Beneficios_Dunkin.png",
    "regiones": [
@@ -3036,55 +2568,6 @@
    "locales": []
   },
   {
-   "id": "juan-valdez-copec",
-   "comercio": "Juan Valdez",
-   "titulo": "Juan Valdez: Bebidas a 3.000 App Copec (Pagando con Mastercard en App Copec)",
-   "pct": null,
-   "detalle": "Disfruta las bebidas preparadas de Juan Valdez por solo $3.000! Usa tu cupón en la App Copec y paga con Mastercard. Martes y Jueves Exclusivo en tiendas Juan Valdez, en compras presenciales Una transacción por cliente a la semana | Promoción válida todos los días hasta el 31 de Diciembre de 2026 con CMR o Débito Banco Falabella en BXO Boxing de manera presencial. Descuento se realizará al momento de pagar y es de exclusiva responsabilidad del comercio. Términos, condiciones y exclusiones en www. bancofalabella.cl/descuentos. No acumulable con otras promociones u ofertas. El pago con...",
-   "categoria": "comida",
-   "subcategoria": "Antojos",
-   "dias": [
-    2,
-    4
-   ],
-   "modalidad": [
-    "presencial",
-    "online"
-   ],
-   "medio": "CMR Mastercard, CMR Mastercard Premium, Tarjeta Débito Banco Falabella, CMR Mastercard Elite",
-   "tope": "",
-   "desde": "2026-07-12",
-   "hasta": "2026-12-31",
-   "url": "https://www.bancofalabella.cl/descuentos/detalle/juan-valdez-copec",
-   "imagen": "https://images.ctfassets.net/p6eyia4djstu/7EHqUswKMFsqhe7abnLlku/f8c6af36ab97b98a307a892938932eef/Cards_Logo_Web_Juan_Valdez.webp",
-   "regiones": [],
-   "locales": []
-  },
-  {
-   "id": "pronto-copec",
-   "comercio": "Pronto Copec",
-   "titulo": "Pronto Copec: Completo a 2.000 App Copec (Pagando con Mastercard en App Copec)",
-   "pct": null,
-   "detalle": "Disfruta el Completo Palta Hass por solo $2.000 en Pronto Copec! Usa tu cupón en la App Copec y paga con Mastercard Miércoles Exclusivo Pronto Express y Pronto Copec | Promoción válida todos los días hasta el 31 de Diciembre de 2026 con CMR o Débito Banco Falabella en BXO Boxing de manera presencial. Descuento se realizará al momento de pagar y es de exclusiva responsabilidad del comercio. Términos, condiciones y exclusiones en www. bancofalabella.cl/descuentos. No acumulable con otras promociones u ofertas. El pago con Tarjetas de Crédito puede tener costos asociados. Consultar al emisor...",
-   "categoria": "comida",
-   "subcategoria": "Antojos",
-   "dias": [
-    3
-   ],
-   "modalidad": [
-    "presencial",
-    "online"
-   ],
-   "medio": "CMR Mastercard, CMR Mastercard Premium, Tarjeta Débito Banco Falabella, CMR Mastercard Elite",
-   "tope": "",
-   "desde": "2026-07-12",
-   "hasta": "2026-12-31",
-   "url": "https://www.bancofalabella.cl/descuentos/detalle/pronto-copec",
-   "imagen": "https://images.ctfassets.net/p6eyia4djstu/5DUiczzbRv7bDsZCMr0Pje/5ec988ac452f97bf85dd2029a0d9636e/Cards_Logo_Web_Pronto_Copec.webp",
-   "regiones": [],
-   "locales": []
-  },
-  {
    "id": "mr-pretzel",
    "comercio": "Mr pretzels",
    "titulo": "Dcto en Mr. Pretzels: 40% Sin Tope (Exclusivo presencial)",
@@ -3101,7 +2584,7 @@
    "medio": "Tarjeta Débito Banco Falabella, CMR Mastercard Elite, CMR Mastercard Premium, CMR Mastercard",
    "tope": "Sin tope",
    "desde": "2026-01-01",
-   "hasta": "2026-12-31",
+   "hasta": "2027-01-30",
    "url": "https://www.bancofalabella.cl/descuentos/detalle/mr-pretzel",
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/Nv9r8s8riCE36q3GIe1sX/b002f36ee4a583d4bcdb6e5bcabdd9a9/Logos_Cards_Sitio_Beneficios_Mr_Pretzels.png",
    "regiones": [
@@ -3129,7 +2612,7 @@
    "medio": "CMR Mastercard, CMR Mastercard Premium, CMR Mastercard Elite, Tarjeta Débito Banco Falabella",
    "tope": "Sin tope",
    "desde": "2026-06-30",
-   "hasta": "2027-01-31",
+   "hasta": "2027-01-30",
    "url": "https://www.bancofalabella.cl/descuentos/detalle/rustik-coffee",
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/50d8ugtDhHp47BpBaQX8zw/8446d5e7f1e1a263bca970c892118e51/Cards_Logo_Web_Rustik.webp",
    "regiones": [
@@ -3138,35 +2621,11 @@
    "locales": []
   },
   {
-   "id": "sbarro",
-   "comercio": "SBARRO",
-   "titulo": "SBARRO: Combo a 4.500 App Copec (Pagando con Mastercard en App Copec)",
-   "pct": null,
-   "detalle": "¡Disfruta un 2 Slices + bebida de 330 cc por solo $4.500 en Sbarro! Usa tu cupón en la App Copec y paga con Mastercard. Viernes Exclusivo en tienda de Sbarro, en compras presenciales Beneficio sujeto a un stock de 500 | Promoción válida todos los días hasta el 31 de Diciembre de 2026 con CMR o Débito Banco Falabella en BXO Boxing de manera presencial. Descuento se realizará al momento de pagar y es de exclusiva responsabilidad del comercio. Términos, condiciones y exclusiones en www. bancofalabella.cl/descuentos. No acumulable con otras promociones u ofertas. El pago con Tarjetas de...",
-   "categoria": "comida",
-   "subcategoria": "Antojos",
-   "dias": [
-    5
-   ],
-   "modalidad": [
-    "presencial",
-    "online"
-   ],
-   "medio": "CMR Mastercard, CMR Mastercard Premium, Tarjeta Débito Banco Falabella, CMR Mastercard Elite",
-   "tope": "",
-   "desde": "2026-07-12",
-   "hasta": "2026-12-31",
-   "url": "https://www.bancofalabella.cl/descuentos/detalle/sbarro",
-   "imagen": "https://images.ctfassets.net/p6eyia4djstu/5sDQHkuJL5UrR0krsnqzbU/dd242484646a08febacabc6505f96342/Cards_Logo_Web_SBarro.webp",
-   "regiones": [],
-   "locales": []
-  },
-  {
    "id": "yogen-fruz",
    "comercio": "Yogen Fruz",
    "titulo": "Dcto en Yogen Fruz: 40% Sin Tope (Exclusivo presencial)",
    "pct": 40,
-   "detalle": "Has tu compra en cualquier caja de Yogen Fruz Usa tu tarjeta CMR o Débito Banco Falabella como medio de pago Y listo! Cuentas con el 40% de dcto Condiciones: Exclusivo Presencial Todos los Miércoles | Oferta válida todos los miércoles hasta el 31 de Diciembre de 2026, pagando con tarjetas CMR Falabella MasterCard o Tarjeta de Débito Banco Falabella emitidas en Chile. Descuento se realizará al momento de pagar y es de exclusiva responsabilidad del comercio. No acumulable con otras promociones u ofertas. El pago con Tarjetas de Crédito puede tener costos asociados. Consultar al emisor para...",
+   "detalle": "Has tu compra en cualquier caja de Yogen Fruz Usa tu tarjeta CMR o Débito Banco Falabella como medio de pago Y listo! Cuentas con el 40% de dcto Condiciones: Exclusivo Presencial Todos los Miércoles | Oferta válida todos los miércoles hasta el 31 de Enero de 2026, pagando con tarjetas CMR Falabella MasterCard o Tarjeta de Débito Banco Falabella emitidas en Chile. Descuento se realizará al momento de pagar y es de exclusiva responsabilidad del comercio. No acumulable con otras promociones u ofertas. El pago con Tarjetas de Crédito puede tener costos asociados. Consultar al emisor para...",
    "categoria": "comida",
    "subcategoria": "Antojos",
    "dias": [
@@ -3178,7 +2637,7 @@
    "medio": "CMR Mastercard, CMR Mastercard Premium, CMR Mastercard Elite, Tarjeta Débito Banco Falabella",
    "tope": "Sin tope",
    "desde": "2026-01-01",
-   "hasta": "2026-12-31",
+   "hasta": "2027-01-30",
    "url": "https://www.bancofalabella.cl/descuentos/detalle/yogen-fruz",
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/4WPhxUFT4nJJlg7YK9WR2e/7ad3935adf941888cb63f08f02e0246c/Logos_Cards_Sitio_Beneficios_Yoguen_Fruz.png",
    "regiones": [
@@ -3216,7 +2675,7 @@
    "medio": "CMR Mastercard, CMR Mastercard Premium, Tarjeta Débito Banco Falabella, CMR Mastercard Elite",
    "tope": "Sin tope",
    "desde": "2026-05-31",
-   "hasta": "2027-01-31",
+   "hasta": "2027-01-30",
    "url": "https://www.bancofalabella.cl/descuentos/detalle/5asec",
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/1H3DYxcIkchrpxjY8zzJpK/48a67f4c9f5772112a0523630fe863fa/Cards_Logo_Web_5aSec.webp",
    "regiones": [
@@ -3241,7 +2700,7 @@
    "medio": "CMR Mastercard, CMR Mastercard Premium, Tarjeta Débito Banco Falabella, CMR Mastercard Elite",
    "tope": "Sin tope",
    "desde": "2026-12-01",
-   "hasta": "2026-12-31",
+   "hasta": "2027-01-31",
    "url": "https://www.bancofalabella.cl/descuentos/detalle/easycancha",
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/4PT7YvoIR8SvYByQFIdTBA/a2a1a62f0217e871902ef8673fbf1686/_easy_cancha-logo-web.webp",
    "regiones": [
@@ -3335,7 +2794,7 @@
    "comercio": "Hyla",
    "titulo": "Beneficio en Hyla: 18 Cuotas Sin Interés (Exclusivo Tarjeta CMR)",
    "pct": null,
-   "detalle": "*Considera que se debe pagar el Impuesto de Timbre y Estampillas (ITE), que se calcula de la siguiente manera: . Para cuotas ≤ 12 se cobra el Monto de la compra 0,066% Número de cuotas. Para cuotas > 12 se cobra el Monto de la compra * 0,8%. Por ejemplo, si haces una compra por $100.000 en 18 cuotas, el monto de tu impuesto será: $100.000 0,8% = $800. Si haces una compra de $100.000 en 12 cuotas, el monto de tu impuesto será: $100.000 0,066% 12 = $792. Todos los días *¿Aún no tienes tu CMR? Pídela aquí | Medio de pago de 18 cuotas sin interés es válido hasta el 31 de Diciembre de 2026, y...",
+   "detalle": "*Considera que se debe pagar el Impuesto de Timbre y Estampillas (ITE), que se calcula de la siguiente manera: . Para cuotas ≤ 12 se cobra el Monto de la compra 0,066% Número de cuotas. Para cuotas > 12 se cobra el Monto de la compra * 0,8%. Por ejemplo, si haces una compra por $100.000 en 18 cuotas, el monto de tu impuesto será: $100.000 0,8% = $800. Si haces una compra de $100.000 en 12 cuotas, el monto de tu impuesto será: $100.000 0,066% 12 = $792. Todos los días *¿Aún no tienes tu CMR? Pídela aquí | Medio de pago de 18 cuotas sin interés es válido hasta el 31 de Enero de 2026, y...",
    "categoria": "hogar",
    "subcategoria": "Hogar",
    "dias": [],
@@ -3345,7 +2804,7 @@
    "medio": "CMR Mastercard, CMR Mastercard Premium, CMR Mastercard Elite, Tarjeta Débito Banco Falabella",
    "tope": "",
    "desde": "2026-01-01",
-   "hasta": "2026-12-31",
+   "hasta": "2027-01-30",
    "url": "https://www.bancofalabella.cl/descuentos/detalle/hyla",
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/3Pi2wc6j0C0N6EQnTD0j3k/e714f6a581e688679c3c8d82182d33ba/Logos_Cards_Sitio_Beneficios_Hyla.png",
    "regiones": [
@@ -3369,7 +2828,7 @@
    "medio": "CMR Mastercard, CMR Mastercard Premium, CMR Mastercard Elite, Tarjeta Débito Banco Falabella",
    "tope": "",
    "desde": "2026-01-01",
-   "hasta": "2027-01-31",
+   "hasta": "2027-01-30",
    "url": "https://www.bancofalabella.cl/descuentos/detalle/thermomix",
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/3AOeWwq5GkuANr9pLmQ2s1/8898e74461a6bf38c3ddbf887aadf26d/Logos_Cards_Sitio_Beneficios_Thermomix.png",
    "regiones": [],
@@ -3390,7 +2849,7 @@
    "medio": "CMR Mastercard, CMR Mastercard Premium, Tarjeta Débito Banco Falabella, CMR Mastercard Elite",
    "tope": "Sin tope",
    "desde": "2026-01-01",
-   "hasta": "2027-01-31",
+   "hasta": "2027-01-30",
    "url": "https://www.bancofalabella.cl/descuentos/detalle/bxo-boxing",
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/6Orw3GWOyucEvJqkoS8zgd/738d8b584e00bf63eded0ac58d8cabb6/Cards-_BXO_BOXING_LOGO_WEB.webp",
    "regiones": [
@@ -3419,7 +2878,7 @@
    "medio": "CMR Mastercard, CMR Mastercard Premium, Tarjeta Débito Banco Falabella, CMR Mastercard Elite",
    "tope": "Sin tope",
    "desde": "2026-01-01",
-   "hasta": "2027-01-31",
+   "hasta": "2027-01-30",
    "url": "https://www.bancofalabella.cl/descuentos/detalle/club-uss",
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/77PwUeysNQMLx417K78Fld/5ee0f735a856a7f20ae8ff0e41f9ba06/Cards_Octubre_LOGO_Club_USS.webp",
    "regiones": [
@@ -3443,7 +2902,7 @@
    "medio": "CMR Mastercard, CMR Mastercard Premium, Tarjeta Débito Banco Falabella, CMR Mastercard Elite",
    "tope": "Sin tope",
    "desde": "2026-01-02",
-   "hasta": "2027-01-31",
+   "hasta": "2027-01-30",
    "url": "https://www.bancofalabella.cl/descuentos/detalle/gimnasio-strong",
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/7Hcl5DKHdy1Vn5OfXbsbHm/82da003f071fcde1d960dac3b4b7bf1a/Cards_Febrero_LOGO_Strong.webp",
    "regiones": [
@@ -3474,7 +2933,7 @@
    "medio": "CMR Mastercard, CMR Mastercard Premium, CMR Mastercard Elite, Tarjeta Débito Banco Falabella",
    "tope": "Sin tope",
    "desde": "2026-01-01",
-   "hasta": "2027-01-31",
+   "hasta": "2027-01-30",
    "url": "https://www.bancofalabella.cl/descuentos/detalle/arena-xp",
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/3qF5u4czlDMshJ80C2x0XX/f1e67ad73f7e24b26a307b177259b3c9/ArenaXP_NewLogo2.png",
    "regiones": [
@@ -3503,28 +2962,6 @@
    ]
   },
   {
-   "id": "app-copec",
-   "comercio": "App Copec",
-   "titulo": "App Copec: Beneficios App Copec (Pagando con Mastercard)",
-   "pct": null,
-   "detalle": "Beneficios pagando con Mastercard en App Copec Lunes: Combo West Streat Burger a $8.000 Martes: Bebidas Preparadas Juan Valdez a $3.000 Miércoles: Completo Palta Hass Pronto Copec a $2.500 (usando tu cupón en app Copec) Jueves: Bebidas Preparadas Juan Valdez a $3.000 Viernes: 2 Slices + Bebida 330 cc en SBARRO a $4.500 (usando tu cupón en app Copec) | Promoción válida todos los días hasta el 31 de Diciembre de 2026 con CMR o Débito Banco Falabella en BXO Boxing de manera presencial. Descuento se realizará al momento de pagar y es de exclusiva responsabilidad del comercio. Términos,...",
-   "categoria": "comida",
-   "subcategoria": "Otros",
-   "dias": [],
-   "modalidad": [
-    "presencial",
-    "online"
-   ],
-   "medio": "CMR Mastercard, CMR Mastercard Premium, Tarjeta Débito Banco Falabella, CMR Mastercard Elite",
-   "tope": "",
-   "desde": "2026-07-12",
-   "hasta": "2026-12-31",
-   "url": "https://www.bancofalabella.cl/descuentos/detalle/app-copec",
-   "imagen": "https://images.ctfassets.net/p6eyia4djstu/395gRR6DqN25oxe48qYSpA/9e55dd44e5ead00afbc90c75ad9d0825/Cards_Logo_Web_Copec.webp",
-   "regiones": [],
-   "locales": []
-  },
-  {
    "id": "chuck-e-cheese",
    "comercio": "Chuck E Cheese",
    "titulo": "Dcto en Chuck E. Cheese: 40% Sin Tope (Exclusivo presencial)",
@@ -3541,7 +2978,7 @@
    "medio": "CMR Mastercard, CMR Mastercard Premium, CMR Mastercard Elite, Tarjeta Débito Banco Falabella",
    "tope": "Sin tope",
    "desde": "2026-01-01",
-   "hasta": "2027-01-31",
+   "hasta": "2027-01-30",
    "url": "https://www.bancofalabella.cl/descuentos/detalle/chuck-e-cheese",
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/keYWEWaa7yF0BtLq4oYis/a1736ef54113825944290526bac44356/Logos_Cards_Sitio_Beneficios_Chuk_n_Cheese_old.webp",
    "regiones": [
@@ -3559,7 +2996,7 @@
    "comercio": "Family park",
    "titulo": "Dcto en Family Park: 40% Sin Tope (Exclusivo presencial)",
    "pct": 40,
-   "detalle": "Has tu compra en cualquier caja de Family Park Usa tu tarjeta CMR o Débito Banco Falabella como medio de pago Y listo! Cuentas con el 40% de dcto en juegos Condiciones: Exclusivo Presencial Todos los Jueves Solo en juegos | Oferta válida hasta el 31 de Diciembre de 2026, pagando con tarjetas CMR Falabella MasterCard o Débito Banco Falabella. Excluye snack, juguetería, cumpleaños y bebidas. Descuento se realizará al momento de pagar y es de exclusiva responsabilidad del comercio. Términos, condiciones y exclusiones en www.bancofalabella.cl/descuentos. Descuento no válido para packs ni...",
+   "detalle": "Has tu compra en cualquier caja de Family Park Usa tu tarjeta CMR o Débito Banco Falabella como medio de pago Y listo! Cuentas con el 40% de dcto en juegos Condiciones: Exclusivo Presencial Todos los Jueves Solo en juegos | Oferta válida hasta el 31 de Enero de 2026, pagando con tarjetas CMR Falabella MasterCard o Débito Banco Falabella. Excluye snack, juguetería, cumpleaños y bebidas. Descuento se realizará al momento de pagar y es de exclusiva responsabilidad del comercio. Términos, condiciones y exclusiones en www.bancofalabella.cl/descuentos. Descuento no válido para packs ni productos...",
    "categoria": "entretencion",
    "subcategoria": "Entretención",
    "dias": [
@@ -3571,7 +3008,7 @@
    "medio": "CMR Mastercard, CMR Mastercard Premium, CMR Mastercard Elite, Tarjeta Débito Banco Falabella",
    "tope": "Sin tope",
    "desde": "2026-01-01",
-   "hasta": "2026-12-31",
+   "hasta": "2027-01-30",
    "url": "https://www.bancofalabella.cl/descuentos/detalle/family-park",
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/1HRuYhk1fPObeLnnJvdRGS/e0744eb921a16b1a45f5985c94bfa4ed/Logos_Cards_Sitio_Beneficios_Family_Park.png",
    "regiones": [
@@ -3607,7 +3044,7 @@
    "medio": "CMR Mastercard, CMR Mastercard Premium, CMR Mastercard Elite, Tarjeta Débito Banco Falabella",
    "tope": "Sin tope",
    "desde": "2026-01-01",
-   "hasta": "2027-01-31",
+   "hasta": "2027-01-30",
    "url": "https://www.bancofalabella.cl/descuentos/detalle/jumpin",
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/4k6oKN4IHUjStWIN44K2rl/5af6867454db26e1a584c59071d00b88/Cards_2_LOGO_Jumpin-05.webp",
    "regiones": [
@@ -3634,7 +3071,7 @@
    "medio": "CMR Mastercard, CMR Mastercard Premium, Tarjeta Débito Banco Falabella, CMR Mastercard Elite",
    "tope": "Sin tope",
    "desde": "2026-01-01",
-   "hasta": "2027-01-31",
+   "hasta": "2027-01-30",
    "url": "https://www.bancofalabella.cl/descuentos/detalle/loop-virtual-reality",
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/3Tn50WBO9Vaj7unGr8W6fs/ce4e4f6fad2791c6058c9ae586055382/Cards_2_Logo_Web_Loop.webp",
    "regiones": [
@@ -3677,82 +3114,6 @@
    "locales": []
   },
   {
-   "id": "parque-aventura-kids-mallplaza",
-   "comercio": "Parque Aventura Kids Mallplaza",
-   "titulo": "Dcto en Parque Aventura Kids: Hasta 40% Sin Tope (Exclusivo Mallplaza)",
-   "pct": 40,
-   "detalle": "40% de descuento en tickets y 20% dctos en cumpleaños usando tu tarjeta CMR o Débito Banco Falabella como medio de pago Y listo! Cuentas con el beneficio Condiciones: Solo Presencial De lunes a jueves Mallplaza Vespucio | Oferta válida hasta el 31 de noviembre de 2026 pagando con tarjetas CMR Falabella Mastercard o Tarjeta de Débito Banco Falabella. Promoción no considera el valor de la tarjeta. Revisa los horarios y días abiertos en www.chuckecheese.cl. El pago con Tarjetas de Crédito puede tener costos asociados. Consultar al emisor para Octubrer información. Infórmese sobre la garantía...",
-   "categoria": "entretencion",
-   "subcategoria": "Entretención",
-   "dias": [
-    1,
-    2,
-    3,
-    4
-   ],
-   "modalidad": [
-    "presencial"
-   ],
-   "medio": "CMR Mastercard, CMR Mastercard Premium, CMR Mastercard Elite, Tarjeta Débito Banco Falabella",
-   "tope": "Sin tope",
-   "desde": "2026-01-01",
-   "hasta": "2026-12-31",
-   "url": "https://www.bancofalabella.cl/descuentos/detalle/parque-aventura-kids-mallplaza",
-   "imagen": "https://images.ctfassets.net/p6eyia4djstu/3rYVBkj06FBPzBqFcjsLcO/ed87af5244b35cd81b680c298f4d0d54/Cards_LOGO_Web_Parque_Aventura_Kids.webp",
-   "regiones": [
-    "Región Metropolitana de Santiago"
-   ],
-   "locales": [
-    {
-     "n": "Mallplaza Vespucio",
-     "d": "Av. Vicuña Mackenna Oriente 7110",
-     "c": "La Florida",
-     "ll": [
-      -33.5175,
-      -70.5983
-     ]
-    }
-   ]
-  },
-  {
-   "id": "parque-aventura-inmersivo-mallplaza",
-   "comercio": "Parque Aventura Inmersivo Mallplaza",
-   "titulo": "Dcto en Parque Aventura Inmersivo: Hasta 40% Sin Tope (Exclusivo Mallplaza)",
-   "pct": 40,
-   "detalle": "40% de descuento en tickets y 20% dctos en cumpleaños usando tu tarjeta CMR o Débito Banco Falabella como medio de pago. Y listo! Condiciones: Solo Presencial De lunes a jueves Mallplaza Los Dominicos | Oferta válida hasta el 31 de diciembre de 2026 pagando con tarjetas CMR Falabella Mastercard o Tarjeta de Débito Banco Falabella. Promoción no considera el valor de la tarjeta. Revisa los horarios y días abiertos en www.chuckecheese.cl. El pago con Tarjetas de Crédito puede tener costos asociados. Consultar al emisor para Octubrer información. Infórmese sobre la garantía estatal de los...",
-   "categoria": "entretencion",
-   "subcategoria": "Entretención",
-   "dias": [
-    1,
-    2,
-    3,
-    4
-   ],
-   "modalidad": [
-    "presencial"
-   ],
-   "medio": "CMR Mastercard, CMR Mastercard Premium, CMR Mastercard Elite, Tarjeta Débito Banco Falabella",
-   "tope": "Sin tope",
-   "desde": "2026-01-01",
-   "hasta": "2026-12-31",
-   "url": "https://www.bancofalabella.cl/descuentos/detalle/parque-aventura-inmersivo-mallplaza",
-   "imagen": "https://images.ctfassets.net/p6eyia4djstu/31JuwnLExgBqJlJoK37HRR/4f3941c220e32bda686fd8c76b76f762/alt_image__2_.png",
-   "regiones": [
-    "Región Metropolitana de Santiago"
-   ],
-   "locales": [
-    {
-     "n": "Mallplaza Los Dominicos",
-     "d": "Av. Padre Hurtado Sur 875",
-     "c": "Las Condes",
-     "ll": [
-      -33.4152,
-      -70.5408
-     ]
-    }
-   ]
-  },
-  {
    "id": "mini-golf",
    "comercio": "Mini golf",
    "titulo": "Dcto en Mini golf: 20% Sin Tope (Presencial y online)",
@@ -3781,7 +3142,7 @@
    "comercio": "House Bar",
    "titulo": "Dcto en Housebar: Hasta 30% Sin Tope (Online)",
    "pct": 30,
-   "detalle": "Para compras online ingresa al sitio web de House Bar Ingresa los primeros 6 dígitos de tu tarjeta como cupón de descuento Paga con tu tarjeta CMR o Débito Banco Falabella Condiciones: Válido sobre precios referencial. No aplica sobre descuentos. | Oferta válida hasta el 31 de Diciembre de 2026, pagando con tarjetas CMR Falabella MasterCard o Débito Banco Falabella. Descuento se realizará al momento de pagar y es de exclusiva responsabilidad del comercio. Términos, condiciones y exclusiones en www. bancofalabella.cl/descuentos. Descuento no válido para bombas especiales y no acumulable con...",
+   "detalle": "Para compras online ingresa al sitio web de House Bar Ingresa los primeros 6 dígitos de tu tarjeta como cupón de descuento Paga con tu tarjeta CMR o Débito Banco Falabella Condiciones: Válido sobre precios referencial. No aplica sobre descuentos. | Oferta válida hasta el 31 de Enero de 2026, pagando con tarjetas CMR Falabella MasterCard o Débito Banco Falabella. Descuento se realizará al momento de pagar y es de exclusiva responsabilidad del comercio. Términos, condiciones y exclusiones en www. bancofalabella.cl/descuentos. Descuento no válido para bombas especiales y no acumulable con...",
    "categoria": "comida",
    "subcategoria": "Otros",
    "dias": [],
@@ -3791,7 +3152,7 @@
    "medio": "CMR Mastercard, CMR Mastercard Premium, CMR Mastercard Elite, Tarjeta Débito Banco Falabella",
    "tope": "Sin tope",
    "desde": "2026-01-01",
-   "hasta": "2026-12-31",
+   "hasta": "2027-01-30",
    "url": "https://www.bancofalabella.cl/descuentos/detalle/house-bar",
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/60CNf4DRQSyDtyHg0phG0h/25bb9571c2c64195b70773fb688ee88e/Logos_Cards_Sitio_Beneficios_HouseBar.png",
    "regiones": [
@@ -3809,34 +3170,11 @@
    "locales": []
   },
   {
-   "id": "vina-emiliana",
-   "comercio": "Viña Emiliana",
-   "titulo": "Viña Emiliana: 20% Dcto (Pagando con Mastercard)",
-   "pct": 20,
-   "detalle": "Viña Emiliana Disfruta de un 20% de descuento en tours, degustaciones y compras presenciales con el código MASTERCARDEMILIAN | Promoción válida hasta el 31 de Diciembre de 2026. Beneficio de 20% de descuento en tours, degustaciones y compras presenciales en Viña Emiliana utilizando el código MASTERCARDEMILIANA. Válido para pagos realizados con tarjetas Mastercard emitidas en Chile. Descuento de exclusiva responsabilidad del comercio. No acumulable con otras promociones, descuentos ni convenios vigentes. Aplican términos, condiciones y exclusiones del comercio.",
-   "categoria": "entretencion",
-   "subcategoria": "Otros",
-   "dias": [],
-   "modalidad": [
-    "presencial"
-   ],
-   "medio": "CMR Mastercard, CMR Mastercard Premium, Tarjeta Débito Banco Falabella, CMR Mastercard Elite",
-   "tope": "",
-   "desde": "2026-07-12",
-   "hasta": "2026-12-31",
-   "url": "https://www.bancofalabella.cl/descuentos/detalle/vina-emiliana",
-   "imagen": "https://images.ctfassets.net/p6eyia4djstu/5DYMmr5Rz3MpZmkM8OeQzf/37802a88bcbeb3bf7f72d62213da83b8/2fa0afdb-5442-4fae-865d-554e712792e8.jpg",
-   "regiones": [
-    "Región Metropolitana de Santiago"
-   ],
-   "locales": []
-  },
-  {
    "id": "vina-sutil",
    "comercio": "Viña Sutil",
    "titulo": "Dcto en Viña Sutil: 40% Sin Tope (Online)",
    "pct": 40,
-   "detalle": "Para compras online ingresa al sitio web de Bar de copas Agrega tu tarjeta CMR o Débito Banco Falabella como medio de pago Ingresa los primeros 6 dígitos de tu tarjeta como cupón de descuento Condiciones: Excluye promociones Exclusivo online | Oferta válida hasta el 31 de Diciembre de 2026, pagando con tarjetas CMR Falabella MasterCard o Débito Banco Falabella. Descuento se realizará al momento de pagar y es de exclusiva responsabilidad del comercio. Términos, condiciones y exclusiones en www.bancofalabella.cl/descuentos. Descuento no válido para packs ni productos con descuento ya...",
+   "detalle": "Para compras online ingresa al sitio web de Bar de copas Agrega tu tarjeta CMR o Débito Banco Falabella como medio de pago Ingresa los primeros 6 dígitos de tu tarjeta como cupón de descuento Condiciones: Excluye promociones Exclusivo online | Oferta válida hasta el 31 de Enero de 2026, pagando con tarjetas CMR Falabella MasterCard o Débito Banco Falabella. Descuento se realizará al momento de pagar y es de exclusiva responsabilidad del comercio. Términos, condiciones y exclusiones en www.bancofalabella.cl/descuentos. Descuento no válido para packs ni productos con descuento ya aplicado....",
    "categoria": "comida",
    "subcategoria": "Otros",
    "dias": [],
@@ -3846,55 +3184,9 @@
    "medio": "CMR Mastercard, CMR Mastercard Premium, CMR Mastercard Elite, Tarjeta Débito Banco Falabella",
    "tope": "Sin tope",
    "desde": "2026-01-01",
-   "hasta": "2026-12-31",
+   "hasta": "2027-01-30",
    "url": "https://www.bancofalabella.cl/descuentos/detalle/vina-sutil",
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/qI5hMNrZQQc7qXt0RQCHa/46c4c72963f281950ebcbac1ae3acb08/Logos_Cards_Sitio_Beneficios_VinÌ_a_Sutil.png",
-   "regiones": [],
-   "locales": []
-  },
-  {
-   "id": "vina-vinamar",
-   "comercio": "Viña Viñamar",
-   "titulo": "Viña Viñamar: Hasta 40% Dcto (Pagando con Mastercard)",
-   "pct": 40,
-   "detalle": "Viña Viñamar 40% de dcto en compras en tienda presencial. 20% de dcto. en experiencias Discover, Premium Wines y Winemaker Experience. Con el código MASTERCARDMA | Promoción válida hasta el 31 de Diciembre de 2026. Beneficio de 20% de descuento en tours, degustaciones y compras presenciales en Viña Emiliana utilizando el código MASTERCARDEMILIANA. Válido para pagos realizados con tarjetas Mastercard emitidas en Chile. Descuento de exclusiva responsabilidad del comercio. No acumulable con otras promociones, descuentos ni convenios vigentes. Aplican términos, condiciones y exclusiones del...",
-   "categoria": "comida",
-   "subcategoria": "Antojos",
-   "dias": [],
-   "modalidad": [
-    "presencial"
-   ],
-   "medio": "CMR Mastercard, CMR Mastercard Premium, Tarjeta Débito Banco Falabella, CMR Mastercard Elite",
-   "tope": "",
-   "desde": "2026-07-12",
-   "hasta": "2026-12-31",
-   "url": "https://www.bancofalabella.cl/descuentos/detalle/vina-vinamar",
-   "imagen": "https://images.ctfassets.net/p6eyia4djstu/7bJGIG8MMHTppKeuffxo8P/df0e20c030a1257b86f8bf67d02d8476/a66c0b18-1356-40d6-9320-2fa974b52822.jpg",
-   "regiones": [
-    "Región Metropolitana de Santiago"
-   ],
-   "locales": []
-  },
-  {
-   "id": "shell",
-   "comercio": "Shell Dcto Combustible",
-   "titulo": "Descuento en Shell: 100 dcto/litro Tope: 70 lt (Todos los miércoles)",
-   "pct": null,
-   "detalle": "Aprovecha $100 dcto/litro en Shell Todos los miércoles de noviembre Pagando con CMR en la App Shell Tope de 2 transacciones por cliente y hasta 70 litros cada una ¿Cómo funciona? Entra a tu App Shell y dirígete a tu billetera Aprieta \"Añadir método de pago\" Selecciona la opción de Tarjeta de crédito e ingresa los datos Al momento de pagar, selecciona tu tarjeta CMR, agrega el cupón ¡y listo! | Descuento válido todos los miércoles de Diciembre del 2026, pagando con tarjetas CMR a través de App Shell. Aplica para hasta un máx. de 70 lt por carga. Cupón se habilitará al momento del pago y es...",
-   "categoria": "auto",
-   "subcategoria": "Viajes",
-   "dias": [
-    3
-   ],
-   "modalidad": [
-    "presencial"
-   ],
-   "medio": "CMR Mastercard, CMR Mastercard Premium, CMR Mastercard Elite",
-   "tope": "Tope: 70 lt aprovecha $100",
-   "desde": "2026-11-02",
-   "hasta": "2026-12-31",
-   "url": "https://www.bancofalabella.cl/descuentos/detalle/shell",
-   "imagen": "https://images.ctfassets.net/p6eyia4djstu/4r4KAuxhDxE1jStd5XgTDm/77cd72d8d491b053130b5b94c2916101/PDM_Shell_Logo_Card_Web.webp",
    "regiones": [],
    "locales": []
   },
@@ -4096,7 +3388,7 @@
    "comercio": "Take a Break",
    "titulo": "Dcto en Take a Break: 20% Sin Tope (Exclusivo online)",
    "pct": 20,
-   "detalle": "Para compras online ingresa al sitio web de Take a Break Agrega tu tarjeta CMR o Débito Banco Falabella como medio de pago Ingresa los primeros 6 dígitos de tu tarjeta como cupón de descuento Condiciones: Exclusivo Online Todos los Martes No acumulable con otras promociones y descuentos. El descuento se aplica sobre el precio normal. | Oferta válida hasta el 31 de Diciembre de 2026, pagando con tarjetas CMR Falabella MasterCard o Débito Banco Falabella. Descuento se realizará al momento de pagar y es de exclusiva responsabilidad del comercio. descuento No acumulable con otras promociones u...",
+   "detalle": "Para compras online ingresa al sitio web de Take a Break Agrega tu tarjeta CMR o Débito Banco Falabella como medio de pago Ingresa los primeros 6 dígitos de tu tarjeta como cupón de descuento Condiciones: Exclusivo Online Todos los Martes No acumulable con otras promociones y descuentos. El descuento se aplica sobre el precio normal. | Oferta válida hasta el 31 de Enero de 2026, pagando con tarjetas CMR Falabella MasterCard o Débito Banco Falabella. Descuento se realizará al momento de pagar y es de exclusiva responsabilidad del comercio. descuento No acumulable con otras promociones u...",
    "categoria": "otros",
    "subcategoria": "Otros",
    "dias": [
@@ -4108,7 +3400,7 @@
    "medio": "CMR Mastercard, CMR Mastercard Premium, Tarjeta Débito Banco Falabella, CMR Mastercard Elite",
    "tope": "Sin tope",
    "desde": "2026-01-01",
-   "hasta": "2026-12-31",
+   "hasta": "2027-01-30",
    "url": "https://www.bancofalabella.cl/descuentos/detalle/take-a-break",
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/2KVqfLwytamgCFdMA4F43O/7999548a90cb71e87457774afbd7eb48/Logos_Cards_Sitio_Beneficios_Take_a_Break.png",
    "regiones": [],
@@ -4148,42 +3440,6 @@
     "Región de Tarapacá",
     "Región de Valparaíso",
     "Región de Ñuble",
-    "Región del Biobío",
-    "Región del Maule"
-   ],
-   "locales": []
-  },
-  {
-   "id": "clinica-belenus",
-   "comercio": "Clínica Belenus",
-   "titulo": "Dcto en Clínica Belenus: 40% Sin Tope (Presencial y online)",
-   "pct": 40,
-   "detalle": "El descuento no es acumulable con otras promociones Descuento válido para compras presenciales y online en Clínica Belenus Válido con tus Tarjetas Banco Falabella sobre el precio base de cualquier servicio de depilación láser No aplica sobre créditos Belenus Todos los días | Oferta válida hasta el 31 de Diciembre de 2026 pagando con CMR Falabella Mastercard emitidas en Chile o Tarjeta de Débito Banco Falabella. Descuento aplica sobre el precio base, no acumulable con otros descuentos y promociones, no aplica para créditos Belenus. Descuento se realizará al momento de pagar; siendo éste...",
-   "categoria": "belleza_salud",
-   "subcategoria": "Belleza",
-   "dias": [],
-   "modalidad": [
-    "presencial",
-    "online"
-   ],
-   "medio": "CMR Mastercard, CMR Mastercard Premium, CMR Mastercard Elite, Tarjeta Débito Banco Falabella",
-   "tope": "Sin tope",
-   "desde": "2026-01-01",
-   "hasta": "2026-12-31",
-   "url": "https://www.bancofalabella.cl/descuentos/detalle/clinica-belenus",
-   "imagen": "https://images.ctfassets.net/p6eyia4djstu/2PlFlxH0BTw3tOoHaf7J3p/6fb7d56b377f526c049ccc97fae18365/Logos_Cards_Sitio_Beneficios_Belenus.png",
-   "regiones": [
-    "Región Metropolitana de Santiago",
-    "Región de Antofagasta",
-    "Región de Arica y Parinacota",
-    "Región de Aysén del General Carlos Ibáñez del Campo",
-    "Región de Coquimbo",
-    "Región de Los Lagos",
-    "Región de Los Ríos",
-    "Región de Magallanes y de la Antártica Chilena",
-    "Región de O'Higgins",
-    "Región de Tarapacá",
-    "Región de Valparaíso",
     "Región del Biobío",
     "Región del Maule"
    ],
@@ -4509,29 +3765,6 @@
     "Región de Ñuble",
     "Región del Biobío",
     "Región del Maule"
-   ],
-   "locales": []
-  },
-  {
-   "id": "puppies-and-kittens",
-   "comercio": "Puppies and Kittens",
-   "titulo": "Dcto Puppies and Kittens: Hasta 20% dcto Sin tope (En servicios seleccionados)",
-   "pct": 20,
-   "detalle": "20% Lunes y Miércoles con el cupón VETFALABELLA en: Vacunas Consulta Telemedicina 20% Lunes y Miércoles con el cupón PELUFALABELLA en: Baños sobre monto mínimo de $30.000 | Oferta válida hasta el 31 de Diciembre de 2026, pagando con tarjetas CMR Falabella MasterCard o Débito Banco Falabella. Descuento se realizará al momento de pagar y es de exclusiva responsabilidad del comercio. Términos, condiciones y exclusiones en www. bancofalabella.cl/descuentos. Descuento no acumulable con otras promociones u ofertas. El pago con Tarjetas de Crédito puede tener costos asociados. Consultar al emisor...",
-   "categoria": "mascotas",
-   "subcategoria": "Mascotas",
-   "dias": [],
-   "modalidad": [
-    "presencial"
-   ],
-   "medio": "CMR Mastercard, CMR Mastercard Premium, Tarjeta Débito Banco Falabella, CMR Mastercard Elite",
-   "tope": "Sin tope",
-   "desde": "2026-01-01",
-   "hasta": "2026-12-31",
-   "url": "https://www.bancofalabella.cl/descuentos/detalle/puppies-and-kittens",
-   "imagen": "https://images.ctfassets.net/p6eyia4djstu/1VruG3BqvwSXqOqtPG22MZ/ed16568091e1bd62aa8d2839508e229b/Cards_2_LOGO_Web_Puppies___Kittens.webp",
-   "regiones": [
-    "Región Metropolitana de Santiago"
    ],
    "locales": []
   },
@@ -4963,32 +4196,6 @@
    "locales": []
   },
   {
-   "id": "am-dulceria",
-   "comercio": "AM Dulcería",
-   "titulo": "Dcto en AM Dulcería: 40% Sin Tope (Exclusivo Tarjeta CMR Elite)",
-   "pct": 40,
-   "detalle": "Conoce el detalle Descuento: 40% dcto sin tope con CMR Elite los miércoles presencial y online En compras presencial y online exclusivo clientes CMR Elite en AM Dulcería Para compras online ingresa los 6 primeros dígitos de tu tarjeta como cupón de descuento y selecciona como método de pago: Tarjeta de Crédito CMR Elite Válido para tiendas de La Dehesa y Vitacura No acumulable sobre otras promociones. Válido para productos AM. | Oferta válida hasta el 31 de Diciembre de 2026, pagando con tarjetas CMR ELITE. Descuento se realizará al momento de pagar y es de exclusiva responsabilidad del...",
-   "categoria": "comida",
-   "subcategoria": "Antojos",
-   "dias": [
-    3
-   ],
-   "modalidad": [
-    "presencial",
-    "online"
-   ],
-   "medio": "CMR Mastercard Elite (exclusivo Elite)",
-   "tope": "Sin tope",
-   "desde": "2025-10-01",
-   "hasta": "2026-12-31",
-   "url": "https://www.bancofalabella.cl/descuentos/detalle/am-dulceria",
-   "imagen": "https://images.ctfassets.net/p6eyia4djstu/2NKuqepQQ5t39ayZwgcPig/c460fabe13360347378cd064ff00bbc0/AM_DULCERIâ__Ã_A_LOGO_AM_DULCERIâ__Ã_A.webp",
-   "regiones": [
-    "Región Metropolitana de Santiago"
-   ],
-   "locales": []
-  },
-  {
    "id": "mel-studio",
    "comercio": "Mel Studio",
    "titulo": "Dcto en Mel Studio: 40% Plan Elite (Exclusivo Tarjeta CMR Elite)",
@@ -5010,39 +4217,6 @@
     "Región Metropolitana de Santiago"
    ],
    "locales": []
-  },
-  {
-   "id": "ecodry",
-   "comercio": "Ecodry",
-   "titulo": "Ecodry: 25% de dcto (Exclusivo Mallplaza Los Dominicos)",
-   "pct": 25,
-   "detalle": "Conoce el detalle 25% lavado exterior e interior en Mallplaza Dominicos Exclusivo CMR Elite | Oferta válida hasta el 31 de Diciembre de 2026, pagando con tarjetas CMR Falabella MasterCard o Débito Banco Falabella. Descuento se realizará al momento de pagar y es de exclusiva responsabilidad del comercio. Términos, condiciones y exclusiones en www. bancofalabella.cl/descuentos. Descuento no acumulable con otras promociones u ofertas. El pago con Tarjetas de Crédito puede tener costos asociados. Consultar al emisor para Diciembrer información. Infórmese sobre la garantía estatal de los...",
-   "categoria": "servicios",
-   "subcategoria": "Servicios",
-   "dias": [],
-   "modalidad": [
-    "presencial"
-   ],
-   "medio": "CMR Mastercard Elite",
-   "tope": "",
-   "desde": "2026-01-01",
-   "hasta": "2026-12-31",
-   "url": "https://www.bancofalabella.cl/descuentos/detalle/ecodry",
-   "imagen": "https://images.ctfassets.net/p6eyia4djstu/rAr4hhhoZNts2cIPVPQPQ/99b79eab4b9e7237e31cc3311d8c2813/ECODRY_152x48.png",
-   "regiones": [
-    "Región Metropolitana de Santiago"
-   ],
-   "locales": [
-    {
-     "n": "Mallplaza Los Dominicos",
-     "d": "Av. Padre Hurtado Sur 875",
-     "c": "Las Condes",
-     "ll": [
-      -33.4152,
-      -70.5408
-     ]
-    }
-   ]
   },
   {
    "id": "carpintero-negro",
@@ -5114,7 +4288,7 @@
    "medio": "CMR Mastercard, CMR Mastercard Premium, CMR Mastercard Elite, Tarjeta Débito Banco Falabella",
    "tope": "Sin tope",
    "desde": "2026-01-01",
-   "hasta": "2027-01-31",
+   "hasta": "2027-01-30",
    "url": "https://www.bancofalabella.cl/descuentos/detalle/juan-valdez",
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/1B4ENOpmBnCAFEs6NcWybx/8c62efa3860772961d6ccecdac094a8d/Logos_Cards_Sitio_Beneficios_Juan_Valdez.webp",
    "regiones": [
@@ -5239,7 +4413,7 @@
    "medio": "CMR Mastercard, CMR Mastercard Premium, CMR Mastercard Elite, Tarjeta Débito Banco Falabella",
    "tope": "Sin tope",
    "desde": "2026-03-31",
-   "hasta": "2027-01-31",
+   "hasta": "2027-01-30",
    "url": "https://www.bancofalabella.cl/descuentos/detalle/martes-de-borderio-krossbar",
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/5qY2I1tWjpiqsnroLPFXgQ/53612aaf42e38162157dc8cbadb493d1/DisenÌ_o_sin_tiÌ_tulo-96.png",
    "regiones": [
@@ -5274,7 +4448,7 @@
    "medio": "CMR Mastercard, CMR Mastercard Premium, CMR Mastercard Elite, Tarjeta Débito Banco Falabella",
    "tope": "Sin tope",
    "desde": "2026-03-31",
-   "hasta": "2027-01-31",
+   "hasta": "2027-01-30",
    "url": "https://www.bancofalabella.cl/descuentos/detalle/la-tabla-borderio",
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/2zx4CRxW5BYyAOVvoigEar/deb9e2feefd9c3db99aff0ee3b592fb5/Logos_Cards_Sitio_Beneficios_La_Tabla.png",
    "regiones": [
@@ -5297,11 +4471,11 @@
    "comercio": "Local Burger",
    "titulo": "Dcto en Restaurante: Hasta 40% Sin Tope (Presencial y Online)",
    "pct": 40,
-   "detalle": "Conoce el detalle Descuento: 40% dcto sin tope con CMR y 30% dcto sin tope con Débito Banco Falabella los Viernes Válido en locales: Local Burger Todos los Viernes Condiciones: El descuento no es acumulable con otras promociones Válido para compras presenciales y online | El pago con Tarjetas de Crédito puede tener costos asociados. Consultar al emisor para más información. Oferta válida pagando con tarjetas CMR Falabella MasterCard o Débito Banco Falabella. Descuento se aplicará al momento del pago, cumpliendo con el método de pago establecido y el día estipulado de la oferta. Términos,...",
+   "detalle": "Conoce el detalle Descuento: 40% dcto sin tope con CMR y 30% dcto sin tope con Débito Banco Falabella los Viernes Válido en locales: Local Burger Todos los Miércoles Condiciones: El descuento no es acumulable con otras promociones Válido para compras presenciales y online | El pago con Tarjetas de Crédito puede tener costos asociados. Consultar al emisor para más información. Oferta válida pagando con tarjetas CMR Falabella MasterCard o Débito Banco Falabella. Descuento se aplicará al momento del pago, cumpliendo con el método de pago establecido y el día estipulado de la oferta. Términos,...",
    "categoria": "comida",
    "subcategoria": "Restaurantes",
    "dias": [
-    5
+    3
    ],
    "modalidad": [
     "presencial",
@@ -5310,7 +4484,7 @@
    "medio": "CMR Mastercard, CMR Mastercard Premium, Tarjeta Débito Banco Falabella, CMR Mastercard Elite",
    "tope": "Sin tope",
    "desde": "2026-07-31",
-   "hasta": "2027-01-31",
+   "hasta": "2027-01-30",
    "url": "https://www.bancofalabella.cl/descuentos/detalle/local-burger",
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/1Ts2SIi8105IlLzOYBovhl/7c70aa58adbb64a3e81e3b2d7f50e0ed/Cards_2_LOGO_Web_Local.webp",
    "regiones": [
@@ -5350,31 +4524,6 @@
    ]
   },
   {
-   "id": "40-sabor-y-aroma",
-   "comercio": "Sabor y Aroma",
-   "titulo": "Dcto en Restaurante: 40% Sin Tope (Exclusivo Tarjeta CMR Elite)",
-   "pct": 40,
-   "detalle": "*Av. Raúl Labbé 12559 *¿Aún no tienes tu CMR? Pídela aquí | Oferta válida hasta el 31 de Diciembre de 2026, pagando con tarjetas CMR ELITE. Descuento se realizará al momento de pagar y es de exclusiva responsabilidad del comercio. Términos, condiciones y exclusiones en www. bancofalabella.cl/descuentos. Descuento no válido para bombas especiales y no acumulable con otras promociones u ofertas. El pago con Tarjetas de Crédito puede tener costos asociados. Consultar al emisor para Septiembrer información. Infórmese sobre la garantía estatal de los depósitos en su banco o en cmfchile.cl.",
-   "categoria": "comida",
-   "subcategoria": "Restaurantes",
-   "dias": [
-    4
-   ],
-   "modalidad": [
-    "presencial"
-   ],
-   "medio": "CMR Mastercard Elite (exclusivo Elite)",
-   "tope": "Sin tope",
-   "desde": "2026-01-02",
-   "hasta": "2026-12-31",
-   "url": "https://www.bancofalabella.cl/descuentos/detalle/40-sabor-y-aroma",
-   "imagen": "https://images.ctfassets.net/p6eyia4djstu/6JiBhj7QVo4Z7BS2TqIdHQ/b65be47512bb05a03bffe09b08523316/logo_web_sabor_634x201.png",
-   "regiones": [
-    "Región Metropolitana de Santiago"
-   ],
-   "locales": []
-  },
-  {
    "id": "panchita",
    "comercio": "Panchita",
    "titulo": "Dcto en Restaurante: 40% Sin Tope (Presencial hasta las 17:00)",
@@ -5410,45 +4559,15 @@
    ]
   },
   {
-   "id": "anima-cocktail-lab",
-   "comercio": "Anima Cocktail Lab",
-   "titulo": "Dcto en Restaurante: Hasta 40% Sin tope (Exclusivo presencial y online)",
-   "pct": 40,
-   "detalle": "40% dcto pagando con tu CMR y 30% dcto pagando con débito Banco Falabella Sin Tope Condiciones: Exclusivo presencial No acumulable sobre otras promociones | El pago con Tarjetas de Crédito puede tener costos asociados. Consultar al emisor para Diciembrer información. Oferta válida pagando con tarjetas CMR Falabella MasterCard o Débito Banco Falabella. Descuento se aplicará al momento del pago, cumpliendo con el método de pago establecido y el día estipulado de la oferta. Términos, condiciones y exclusiones de los descuentos y de las oportunidades únicas en www.bancofalabella.cl. Descuento...",
-   "categoria": "comida",
-   "subcategoria": "Restaurantes",
-   "dias": [
-    2,
-    3,
-    4,
-    5,
-    6,
-    7
-   ],
-   "modalidad": [
-    "presencial"
-   ],
-   "medio": "CMR Mastercard, CMR Mastercard Premium, Tarjeta Débito Banco Falabella, CMR Mastercard Elite",
-   "tope": "Sin tope",
-   "desde": "2026-04-30",
-   "hasta": "2026-12-31",
-   "url": "https://www.bancofalabella.cl/descuentos/detalle/anima-cocktail-lab",
-   "imagen": "https://images.ctfassets.net/p6eyia4djstu/536Lq76X7EKvHitdH0dCCV/5893e5d39472e2c7e23f2700d3895165/Cards_LOGO_Anima.webp",
-   "regiones": [
-    "Región Metropolitana de Santiago"
-   ],
-   "locales": []
-  },
-  {
    "id": "taringa",
    "comercio": "Taringa",
    "titulo": "Dcto en Restaurante: Hasta 40% Sin Tope (Exclusivo presencial)",
    "pct": 40,
-   "detalle": "Conoce el detalle Descuento: 40% dcto sin tope con CMR y 30% dcto sin tope con Débito Banco Falabella los sábados Válido en locales: Av Vitacura 5336, Vitacura, Región Metropolitana Todos los sábados Condiciones: El descuento no es acumulable con otras promociones Válido solo para compras presenciales en Taringa | Oferta válida hasta el 31 de Enero de 2027, pagando con tarjetas CMR Falabella MasterCard o Débito Banco Falabella. Descuento se realizará al momento de pagar y es de exclusiva responsabilidad del comercio. Términos, condiciones y exclusiones en www. bancofalabella.cl/descuentos....",
+   "detalle": "Conoce el detalle Descuento: 40% dcto sin tope con CMR y 30% dcto sin tope con Débito Banco Falabella los sábados Válido en locales: Av Vitacura 5336, Vitacura, Región Metropolitana Todos los jueves Condiciones: El descuento no es acumulable con otras promociones Válido solo para compras presenciales en Taringa | Oferta válida hasta el 31 de Enero de 2027, pagando con tarjetas CMR Falabella MasterCard o Débito Banco Falabella. Descuento se realizará al momento de pagar y es de exclusiva responsabilidad del comercio. Términos, condiciones y exclusiones en www. bancofalabella.cl/descuentos....",
    "categoria": "comida",
    "subcategoria": "Restaurantes",
    "dias": [
-    6
+    4
    ],
    "modalidad": [
     "presencial"
@@ -5456,7 +4575,7 @@
    "medio": "CMR Mastercard, CMR Mastercard Premium, Tarjeta Débito Banco Falabella, CMR Mastercard Elite",
    "tope": "Sin tope",
    "desde": "2026-03-31",
-   "hasta": "2027-01-31",
+   "hasta": "2027-01-30",
    "url": "https://www.bancofalabella.cl/descuentos/detalle/taringa",
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/6RoJmSsq8ViSWreZtVVAOT/5aa939abeedf8bb18bc74f7446184bc5/Cards_Noviembre_2_LOGO_Taringa.webp",
    "regiones": [
@@ -5469,79 +4588,6 @@
      "n": "Taringa"
     }
    ]
-  },
-  {
-   "id": "sakura",
-   "comercio": "Sakura",
-   "titulo": "Dcto en Restaurante: Hasta 40% Sin Tope (En rolls y hosomakis)",
-   "pct": 40,
-   "detalle": "Conoce el detalle Descuento: 40% dcto sin tope con CMR y 30% dcto sin tope con Débito Banco Falabella presencial y online los sábados Para compras online ingresa al sitio web de Sakura. Ingresa los 6 primeros dígitos de tu tarjeta como cupón de descuento y selecciona como método de pago alguna de tus tarjetas Banco Falabella Tendrás un 40% dcto sin tope con CMR y 30% dcto sin tope con Débito Banco Falabella en rolls y hosomakis Condiciones: Válido para compras presencial y online Válido para rolls y hosomakis No acumulable sobre otras promociones | Oferta válida todos los días sábados del...",
-   "categoria": "comida",
-   "subcategoria": "Restaurantes",
-   "dias": [
-    6
-   ],
-   "modalidad": [
-    "presencial",
-    "online"
-   ],
-   "medio": "CMR Mastercard, CMR Mastercard Premium, CMR Mastercard Elite, Tarjeta Débito Banco Falabella",
-   "tope": "Sin tope",
-   "desde": "2026-01-01",
-   "hasta": "2026-12-31",
-   "url": "https://www.bancofalabella.cl/descuentos/detalle/sakura",
-   "imagen": "https://images.ctfassets.net/p6eyia4djstu/o0pJE6RC7soRr4RlCaWYN/0ed4b7678083abb0e0a9cb4870f07267/sakura_152x48_sin_deformar.png",
-   "regiones": [
-    "Región Metropolitana de Santiago"
-   ],
-   "locales": []
-  },
-  {
-   "id": "club-de-restaurantes",
-   "comercio": "Club de restaurantes",
-   "titulo": "Dcto en Restaurante: Desde 20% Sin Tope (Exclusivo presencial)",
-   "pct": 20,
-   "detalle": ": Ingresa al sitio web de Club de Restaurantes Selecciona tu restaurante favorito Descuento se aplicará al momento de la compra en el domicilio o en el local Consultar antes con cada local si el descuento es válido en feriados especiales o festivos como 14 de febrero, día de la madre, día del padre, día del niño, Navidad y Año Nuevo ante cualquier duda Todos los días | Oferta válida hasta el 31 de diciembre de 2026, pagando con tarjetas CMR Falabella MasterCard o Débito Banco Falabella. Descuento se realizará al momento de pagar y es de exclusiva responsabilidad del comercio. Términos,...",
-   "categoria": "comida",
-   "subcategoria": "Restaurantes",
-   "dias": [],
-   "modalidad": [
-    "presencial"
-   ],
-   "medio": "CMR Mastercard, CMR Mastercard Premium, CMR Mastercard Elite, Tarjeta Débito Banco Falabella",
-   "tope": "Sin tope",
-   "desde": "2023-07-08",
-   "hasta": "2026-12-31",
-   "url": "https://www.bancofalabella.cl/descuentos/detalle/club-de-restaurantes",
-   "imagen": "https://images.ctfassets.net/p6eyia4djstu/6TZ4JkAekcUzPRCSNejwo5/b173f562d3204f678899820c34d72f2b/Logos_Cards_Sitio_Beneficios_Club_Restaurantes.png",
-   "regiones": [],
-   "locales": []
-  },
-  {
-   "id": "poga-helados",
-   "comercio": "Poga Heladería",
-   "titulo": "Dcto en Poga Heladería: 40% Descuento (Presencial)",
-   "pct": 40,
-   "detalle": "Conoce el detalle Descuento: 40% dcto sin tope con CMR Elite los jueves presencial En compras presencial exclusivo clientes CMR Elite en Poga Heladería No acumulable sobre otras promociones. | Oferta válida hasta el 31 de Diciembre de 2026, pagando con tarjetas CMR Elite Banco Falabella. Descuento se realizará al momento de pagar y es de exclusiva responsabilidad del comercio. Términos, condiciones y exclusiones en www. bancofalabella.cl/descuentos. Descuento no acumulable con otras promociones u ofertas. El pago con Tarjetas de Crédito puede tener costos asociados. Consultar al emisor...",
-   "categoria": "comida",
-   "subcategoria": "Antojos",
-   "dias": [
-    4
-   ],
-   "modalidad": [
-    "presencial",
-    "online"
-   ],
-   "medio": "CMR Mastercard Elite (exclusivo Elite)",
-   "tope": "Sin tope",
-   "desde": "2026-05-31",
-   "hasta": "2026-12-31",
-   "url": "https://www.bancofalabella.cl/descuentos/detalle/poga-helados",
-   "imagen": "https://images.ctfassets.net/p6eyia4djstu/2Lwh2z11HHR5ap7vTpVwHR/5b7c351bfcc965d32d90c686c8b785e9/poga.png",
-   "regiones": [
-    "Región Metropolitana de Santiago"
-   ],
-   "locales": []
   },
   {
    "id": "volka",
@@ -5656,187 +4702,6 @@
    "locales": []
   },
   {
-   "id": "vip-pacific-club",
-   "comercio": "Salones vip Pacific club",
-   "titulo": "Ingreso en Pacific Club: 2 Ingresos Dobles Al Año (En Salón VIP Nacional)",
-   "pct": null,
-   "detalle": "Muestra tu CMR Elite en cualquier Pacific Club Y listo! Tienes tu ingreso gratuito Condiciones: Exclusivo presentando CMR Elite Exclusivo Presencial y 2 usos al año Todos los días Regiones: Región de Antofagasta Región del Biobío Región de Tarapacá Región de Coquimbo Región de La Araucanía Región de Los Lagos Región de Magallanes y de la Antártica Chilena | El pago con Tarjetas de Crédito puede tener costos asociados. Consultar al emisor para mayor información. Oferta válida pagando con tarjeta CMR Elite Banco Falabella. Descuento se aplicará al momento del pago, cumpliendo con el método...",
-   "categoria": "viajes",
-   "subcategoria": "Viajes",
-   "dias": [],
-   "modalidad": [
-    "presencial"
-   ],
-   "medio": "CMR Mastercard Elite (exclusivo Elite)",
-   "tope": "",
-   "desde": "2025-01-01",
-   "hasta": "2026-12-31",
-   "url": "https://www.bancofalabella.cl/descuentos/detalle/vip-pacific-club",
-   "imagen": "https://images.ctfassets.net/p6eyia4djstu/7cgYoj1LGYTrWWbN0SfQDZ/eb41d4becb087031ac1fcbf368028e3a/Logos_Cards_Sitio_Beneficios_Pacific_Club.png",
-   "regiones": [
-    "Región Metropolitana de Santiago",
-    "Región de Antofagasta",
-    "Región de Biobío",
-    "Región de Coquimbo",
-    "Región de La Araucanía",
-    "Región de Los Lagos",
-    "Región de Magallanes y de la Antártica Chilena",
-    "Región de Tarapacá",
-    "Región del Biobío"
-   ],
-   "locales": []
-  },
-  {
-   "id": "despacho-gratis",
-   "comercio": "Despacho gratis en falabella.com, sodimac.cl, tottus.cl y sus App",
-   "titulo": "Envío gratis Falabella, Sodimac y Tottus: Despachos Gratis (Exclusivo Tarjeta CMR Elite)",
-   "pct": null,
-   "detalle": "Ingresa al sitio web de Falabella, Sodimac o Tottus, desde la app o web Ingresa tu CMR Elite MASTERCARD como medio de pago ¡Listo! Tendrás envíos gratis en productos seleccionados sobre $19.990 en falabella.com, sodimac.cl y tottus.cl y sus respectivas App Condiciones: Todos los días Exclusivo Online | Despachos gratis ilimitados en Falabella.com, App Falabella, Sodimac.cl, App Sodimac, Tottus.cl y Tottus App. Tienes despachos gratis ilimitados en miles de productos seleccionados por compras sobre $19.990 en falabella.com/App Falabella, Sodimac.cl/AppSodimac y Tottus.cl/Tottus App, pagando...",
-   "categoria": "supermercado",
-   "subcategoria": "Elite",
-   "dias": [],
-   "modalidad": [
-    "online"
-   ],
-   "medio": "CMR Mastercard Elite (exclusivo Elite)",
-   "tope": "",
-   "desde": "2026-01-01",
-   "hasta": "2026-12-31",
-   "url": "https://www.bancofalabella.cl/descuentos/detalle/despacho-gratis",
-   "imagen": "https://images.ctfassets.net/p6eyia4djstu/Uzdq5j8Ydt9WYY4B9OBm4/b3e18e89549b893dd399ec7234aee669/Card_Despacho_Gratis_Elite_Logo_Web.webp",
-   "regiones": [
-    "Región Metropolitana de Santiago",
-    "Región de Atacama",
-    "Región de Biobío",
-    "Región de Coquimbo",
-    "Región de La Araucanía",
-    "Región de Los Lagos",
-    "Región de Los Ríos",
-    "Región de Maule",
-    "Región de O'Higgins",
-    "Región de Valparaíso",
-    "Región de Ñuble",
-    "Región del Biobío",
-    "Región del Maule"
-   ],
-   "locales": []
-  },
-  {
-   "id": "2-estacionamientos-mallplaza",
-   "comercio": "2 Estacionamientos Mallplaza",
-   "titulo": "Estaciona en Mallplaza: 2 ingresos Gratis Al mes (Exclusivo Tarjeta CMR Elite)",
-   "pct": null,
-   "detalle": "Ingresa a la app de Banco Falabella Presiona el botón Más Selecciona Parking Digital Ingresa el nombre de tu vehículo y patente Selecciona CMR Elite como medio de pago y listo! cuentas con 2 estacionamientos gratis al mes en Mallplaza Condiciones: Todos los días 2 ingresos al mes por usuario Mallplaza Vespucio Mallplaza Oeste Mallplaza Norte Mallplaza Egaña Mallplaza Los Dominicos Mallplaza Sur Mallplaza Tobalaba Mallplaza Alameda Mallplaza Arica Mallplaza Iquique Mallplaza Antofagasta Mallplaza Calama Mallplaza Copiapó Mallplaza La Serena Mallplaza Los Angeles Mallplaza BioBio Mallplaza...",
-   "categoria": "servicios",
-   "subcategoria": "Transporte",
-   "dias": [],
-   "modalidad": [
-    "online"
-   ],
-   "medio": "CMR Mastercard Elite (exclusivo Elite)",
-   "tope": "",
-   "desde": "2026-01-01",
-   "hasta": "2026-12-31",
-   "url": "https://www.bancofalabella.cl/descuentos/detalle/2-estacionamientos-mallplaza",
-   "imagen": "https://images.ctfassets.net/p6eyia4djstu/4KKunYdnKGPkV6sPBNZaYr/48b9395ed5df05f26fc23f3ccd0d3c37/Logos_Cards_Sitio_Beneficios_Estacionamiento_Mallplaza.png",
-   "regiones": [
-    "Región Metropolitana de Santiago",
-    "Región de Antofagasta",
-    "Región de Arica y Parinacota",
-    "Región de Atacama",
-    "Región de Coquimbo",
-    "Región del Biobío"
-   ],
-   "locales": []
-  },
-  {
-   "id": "cuotas-sin-interes-en-viajes-falabella",
-   "comercio": "Cuotas sin interés en Viajes Falabella",
-   "titulo": "Beneficio Viajes Falabella: 3 cuotas sin interés (Pagando con tu CMR)",
-   "pct": null,
-   "detalle": "A través de todos los canales y en todos los productos! | Válido entre las 00:01 del 01 de enero hasta las 23:59 del 31 de diciembre 2026, y aplica pagando con tarjetas emitidas por Promotora CMR Falabella S.A. Medio de pago 3 cuotas sin interés aplican para todos los productos y canales. Medio de pago 6 cuotas sin interés aplican para circuitos en Canales Asistidos. Las cuotas no aplican para compras realizadas con CMR Puntos + pesos. CAE de 1,20% – CAE calculado por un monto referencial de compra de $500.000 en 3 cuotas de $166.667 – Costo total del Crédito: $500.991. Operación sujeta al...",
-   "categoria": "viajes",
-   "subcategoria": "Viajes",
-   "dias": [],
-   "modalidad": [
-    "presencial",
-    "online"
-   ],
-   "medio": "CMR Mastercard, CMR Mastercard Premium, CMR Mastercard Elite",
-   "tope": "",
-   "desde": "2026-01-01",
-   "hasta": "2026-12-31",
-   "url": "https://www.bancofalabella.cl/descuentos/detalle/cuotas-sin-interes-en-viajes-falabella",
-   "imagen": "https://images.ctfassets.net/p6eyia4djstu/2iMamaCbur2aoFvO266XyO/a3ec8b254c2f516dcaf8b193673b0dfb/Logos_Logo_Viajes_Falabella.webp",
-   "regiones": [],
-   "locales": []
-  },
-  {
-   "id": "pacific-f-puntos",
-   "comercio": "Canje Salones VIP Pacific",
-   "titulo": "Canje de VIP Pacific: Canjea por 5.000 Fpuntos (Canjea en Salón VIP Pacific)",
-   "pct": null,
-   "detalle": "",
-   "categoria": "viajes",
-   "subcategoria": "Viajes",
-   "dias": [],
-   "modalidad": [],
-   "medio": "CMR Mastercard Elite, CMR Mastercard, CMR Mastercard Premium, Tarjeta Débito Banco Falabella",
-   "tope": "",
-   "desde": "2025-01-01",
-   "hasta": "2026-12-31",
-   "url": "https://www.bancofalabella.cl/descuentos/detalle/pacific-f-puntos",
-   "imagen": "https://images.ctfassets.net/p6eyia4djstu/7cgYoj1LGYTrWWbN0SfQDZ/eb41d4becb087031ac1fcbf368028e3a/Logos_Cards_Sitio_Beneficios_Pacific_Club.png",
-   "regiones": [
-    "Región Metropolitana de Santiago"
-   ],
-   "locales": []
-  },
-  {
-   "id": "canje-de-hoteles-viajes-falabella",
-   "comercio": "Canje de hoteles Viajes Falabella",
-   "titulo": "Canje Hoteles en Viajes Falabella (ViajesFalabella.cl)",
-   "pct": null,
-   "detalle": "🏨 ¡Tu próxima estadía la puedes canjear con Fpuntos! ¿Una escapada de fin de semana o esas vacaciones que llevas tiempo planeando? ✈️ Durante todo el año puedes usar tus Fpuntos para canjear estadías en hoteles con Viajes Falabella. 👇 Explora los hoteles disponibles y elige dónde te quieres quedar. | Canje desde 20.000 Fpuntos por noche. El canje no permite devoluciones. Promoción para canje de Fpuntos por reservas prepagadas de hoteles en Chile realizadas a través de viajesfalabella.cl pueden cambiar según la fecha y disponibilidad por una noche para Chile en hoteles seleccionados. Los...",
-   "categoria": "viajes",
-   "subcategoria": "Viajes",
-   "dias": [],
-   "modalidad": [
-    "online"
-   ],
-   "medio": "CMR Mastercard, CMR Mastercard Premium, Tarjeta Débito Banco Falabella, CMR Mastercard Elite",
-   "tope": "",
-   "desde": "2026-01-01",
-   "hasta": "2026-12-31",
-   "url": "https://www.bancofalabella.cl/descuentos/detalle/canje-de-hoteles-viajes-falabella",
-   "imagen": "https://images.ctfassets.net/p6eyia4djstu/2iMamaCbur2aoFvO266XyO/a3ec8b254c2f516dcaf8b193673b0dfb/Logos_Logo_Viajes_Falabella.webp",
-   "regiones": [],
-   "locales": []
-  },
-  {
-   "id": "primeclass-f-puntos",
-   "comercio": "Canje Primeclass Pacific",
-   "titulo": "Canje PrimeClass Pacific: Canjea por 20.000 Fpuntos (En Aeropuerto Internacional)",
-   "pct": null,
-   "detalle": "¿Qué es el programa Fpuntos? Fpuntos es el programa de fidelidad del ecosistema Falabella, busca reconocer la preferencia de nuestros clientes en comercios asociados. Cada compra acumula puntos que puedes canjear por productos, experiencias, viajes o entradas a eventos. Recuerda que usando tu tarjeta CMR y Debito Banco Falabella acumulas más Fpuntos. ¿Cómo funciona? Acumula Fpuntos por compra en nuestros comercios adheridos. Canjea tus Fpuntos para acceder a productos, gift cards, viajes o entradas a conciertos en experiencias.fpuntos.cl. Disfruta beneficios exclusivos, rebajas especiales...",
-   "categoria": "viajes",
-   "subcategoria": "Viajes",
-   "dias": [],
-   "modalidad": [
-    "presencial"
-   ],
-   "medio": "CMR Mastercard Elite, CMR Mastercard, CMR Mastercard Premium, Tarjeta Débito Banco Falabella",
-   "tope": "",
-   "desde": "2025-01-01",
-   "hasta": "2026-12-31",
-   "url": "https://www.bancofalabella.cl/descuentos/detalle/primeclass-f-puntos",
-   "imagen": "https://images.ctfassets.net/p6eyia4djstu/2XIkgfqCXZCpPSv14v0yxO/547fec69a622d98517d80591176f818b/Logos_Cards_Sitio_Beneficios_Primeclass_Pacifico.png",
-   "regiones": [
-    "Región Metropolitana de Santiago"
-   ],
-   "locales": []
-  },
-  {
    "id": "farmacias-ahumada-medicamentos",
    "comercio": "Farmacias ahumada medicamentos",
    "titulo": "Dcto Farmacias Ahumada: 25% Sin Tope (Presencial y online)",
@@ -5863,29 +4728,6 @@
    "locales": []
   },
   {
-   "id": "panales-falabella",
-   "comercio": "Falabella",
-   "titulo": "Pañales Falabella: 20% Adicional (Todos los martes)",
-   "pct": 20,
-   "detalle": "Con el cupón PAÑALES20, exclusivo con tu CMR Aquí. Solo los días martes. Recuerda que desde ahora puedes ahorrar con tus CMR Puntos en el total de tu compra en Falabella y Falabella.com | Ofertas válidas los martes de octubre de 2026, pagando con tarjeta CMR en Falabella.com. Términos, condiciones y exclusiones de los descuentos y de las oportunidades únicas en www.bancofalabella.cl. El descuento se realizará al momento de pagar y es de exclusiva responsabilidad del comercio. No acumulable con otras promociones u ofertas. El pago con tarjetas de crédito puede tener costos asociados....",
-   "categoria": "otros",
-   "subcategoria": "Otros",
-   "dias": [
-    2
-   ],
-   "modalidad": [
-    "online"
-   ],
-   "medio": "CMR Mastercard, CMR Mastercard Premium, CMR Mastercard Elite",
-   "tope": "",
-   "desde": "2026-04-09",
-   "hasta": "2026-12-31",
-   "url": "https://www.bancofalabella.cl/descuentos/detalle/panales-falabella",
-   "imagen": "https://images.ctfassets.net/p6eyia4djstu/100FPt3xjwEIgYotzPVMK7/11f130913f2e1d7450c4f38777994d8e/Cards_Beneficios_Falabella_LOGO_1.webp",
-   "regiones": [],
-   "locales": []
-  },
-  {
    "id": "invisalign",
    "comercio": "Invisalign",
    "titulo": "Dcto en Invisalign: 20% Sin Tope (Exclusivo presencial)",
@@ -5900,7 +4742,7 @@
    "medio": "CMR Mastercard, CMR Mastercard Premium, CMR Mastercard Elite, Tarjeta Débito Banco Falabella",
    "tope": "Sin tope",
    "desde": "2026-01-01",
-   "hasta": "2027-01-31",
+   "hasta": "2027-01-30",
    "url": "https://www.bancofalabella.cl/descuentos/detalle/invisalign",
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/XGJglqF5iMPoh6UN9D3av/984316778f418dc9cdb227d4ade1b9d4/Cards_Beneficios_AlingLOGO.svg",
    "regiones": [
@@ -5909,44 +4751,11 @@
    "locales": []
   },
   {
-   "id": "palumbo-mallplaza",
-   "comercio": "Palumbo",
-   "titulo": "Dcto en Palumbo: Hasta 40% Sin Tope (Exclusivo presencial en Mallplaza)",
-   "pct": 40,
-   "detalle": "Jueves de Belleza Palumbo Mallplaza Servicios seleccionados 20% en corte 40% alisado Damara 20% tratamientos marcas (Nashi, Medavita, Jenoris) Condiciones Jueves Exclusivo sucursales Mallplaza | Oferta válida sólo para compras presenciales todos los miércoles hasta el 31 de diciembre de 2026. Descuento válido pagando con tarjetas CMR Falabella Visa, CMR Falabella MasterCard o Tarjeta de Débito Banco Falabella en servicios de manos, pies, pestañas y cejas. No acumulable con otras promociones u ofertas. El pago con Tarjetas de Crédito puede tener costos asociados. Consultar al emisor para...",
-   "categoria": "belleza_salud",
-   "subcategoria": "Belleza",
-   "dias": [
-    4
-   ],
-   "modalidad": [
-    "presencial"
-   ],
-   "medio": "Tarjeta Débito Banco Falabella, CMR Mastercard Elite, CMR Mastercard Premium, CMR Mastercard",
-   "tope": "Sin tope",
-   "desde": "2026-01-01",
-   "hasta": "2026-12-31",
-   "url": "https://www.bancofalabella.cl/descuentos/detalle/palumbo-mallplaza",
-   "imagen": "https://images.ctfassets.net/p6eyia4djstu/1g1zIrvIcYQSYigoML80YS/1623d6bf281494b8e89a761064967193/Logos_Cards_Sitio_Beneficios_Palumbo.png",
-   "regiones": [
-    "Región Metropolitana de Santiago",
-    "Región de Antofagasta",
-    "Región de Atacama",
-    "Región de Coquimbo",
-    "Región de La Araucanía",
-    "Región de O'Higgins",
-    "Región de Valparaíso",
-    "Región del Biobío",
-    "Región del Maule"
-   ],
-   "locales": []
-  },
-  {
    "id": "cinemark",
    "comercio": "Cinemark Entradas",
-   "titulo": "Dcto en Cinemark: Desde $3.600 En Entradas (En entradas)",
+   "titulo": "Dcto en Cinemark: Desde $3.900 En Entradas (En entradas)",
    "pct": null,
-   "detalle": "De lunes a miércoles. PLAY 2D $ 3.600 2D $ 3.600 2D XD $ 4.300 IMAX 2D $ 4.300 PLAY 3D $ 4.700 3D $ 4.700 Palco $ 4.800 IMAX 3D $ 5.600 3D XD $ 5.600 Premier $ 5.700 DBOX 2D $ 6.000 DBOX 3D XD $ 7.400 DBOX 3D $ 7.400 DBOX 2D XD $ 6.000 | Oferta válida para funciones de lunes a miércoles hasta el 31 de Diciembre de 2026, pagando con tarjetas CMR Falabella Mastercard o Tarjeta de Débito Banco Falabella. Valido únicamente para la sala y formato indicado. No válido para eventos especiales ni preestrenos. No válido para cajeros de auto atención. No valido para salas premier, palco, DBOX, IMAX....",
+   "detalle": "De lunes a miércoles. PLAY 2D: $3.900 2D: $3.900 2D XD: $4.800 IMAX 2D: $4.900 PLAY 3D: $5.100 3D: $5.100 Palco: $5.800 IMAX 3D: $6.200 3D XD: $6.200 DBOX 2D: $6.700 Premier: $6.800 DBOX 3D: $7.200 DBOX 2D: $7.400 DBOX 3D: $8.000 | Oferta válida para funciones de lunes a miércoles hasta el 31 de Enero de 2026, pagando con tarjetas CMR Falabella Mastercard o Tarjeta de Débito Banco Falabella. Valido únicamente para la sala y formato indicado. No válido para eventos especiales ni preestrenos. No válido para cajeros de auto atención. No valido para salas premier, palco, DBOX, IMAX. Sujeto a...",
    "categoria": "entretencion",
    "subcategoria": "Entretención",
    "dias": [
@@ -5961,7 +4770,7 @@
    "medio": "CMR Mastercard, CMR Mastercard Premium, CMR Mastercard Elite, Tarjeta Débito Banco Falabella",
    "tope": "",
    "desde": "2026-01-01",
-   "hasta": "2026-12-31",
+   "hasta": "2027-01-31",
    "url": "https://www.bancofalabella.cl/descuentos/detalle/cinemark",
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/22r9GC966DplrQ6OHi1ZxC/f62e057c327abfd075c60eb6284e4317/Logos_Cards_Sitio_Beneficios_Cinemark.png",
    "regiones": [
@@ -6044,234 +4853,6 @@
    "locales": []
   },
   {
-   "id": "pago-metro",
-   "comercio": "Pago Metro y Tren Nos",
-   "titulo": "Paga el Metro y Tren Nos (Con tus tarjetas Banco Falabella)",
-   "pct": null,
-   "detalle": "Disfruta de tu beneficio en Metro y Tren Nos Paga el Metro y Tren Nos con tus tarjetas Banco Falabella. Acerca tu tarjeta física o digital al torniquete y ¡listo! Si no tienes tu tarjeta enrolada en tu billetera digital, puedes hacerlo desde la app Banco Falabella. Válido desde 13 febrero 2026. Ubicación: Santiago. Pago disponible con tarjeta de débito y crédito. Condiciones: Sólo disponible en Metro y Tren Nos, no en buses Red. No aplican tarifas reducidas. | Al momento de pagar, se realizará una preautorización por $700 que después se actualizará al costo real del pasaje. En caso de que...",
-   "categoria": "viajes",
-   "subcategoria": "Viajes",
-   "dias": [],
-   "modalidad": [
-    "presencial"
-   ],
-   "medio": "CMR Mastercard, CMR Mastercard Premium, Tarjeta Débito Banco Falabella, CMR Mastercard Elite",
-   "tope": "",
-   "desde": "2026-02-12",
-   "hasta": "2026-12-31",
-   "url": "https://www.bancofalabella.cl/descuentos/detalle/pago-metro",
-   "imagen": "https://images.ctfassets.net/p6eyia4djstu/39VjCj3nbK8mYETYtNTAlh/cab79c82147004824990cec83facd061/Cards_Sitio_Beneficios_logo_web.webp",
-   "regiones": [
-    "Región Metropolitana de Santiago"
-   ],
-   "locales": []
-  },
-  {
-   "id": "jueves-de-belleza-mallplaza-clinica-cela",
-   "comercio": "Clinica Cela",
-   "titulo": "Dcto en Clínica Cela: 20% Sin Tope (Exclusivo presencial en Mallplaza)",
-   "pct": 20,
-   "detalle": "Detalle Descuento: Todos los jueves del mes 20% de descuento en cualquiera de nuestros tratamientos sobre el precio oferta. No acumulable sobre otras promociones Válido en sucursales Clínica Cela de Mallplaza | Oferta válida todos los jueves de diciembre 2026 pagando con tarjetas CMR Falabella MasterCard o Tarjeta de Débito Banco Falabella emitidas en la República de Chile en comercios seleccionados. Descuento se efectuará al momento de la compra y es de exclusiva responsabilidad del comercio. No acumulable con otras ofertas y/o promociones. El pago con Tarjetas de Crédito puede tener...",
-   "categoria": "belleza_salud",
-   "subcategoria": "Belleza",
-   "dias": [
-    4
-   ],
-   "modalidad": [
-    "presencial"
-   ],
-   "medio": "CMR Mastercard Elite, Tarjeta Débito Banco Falabella, CMR Mastercard Premium, CMR Mastercard",
-   "tope": "Sin tope",
-   "desde": "2026-01-01",
-   "hasta": "2026-12-31",
-   "url": "https://www.bancofalabella.cl/descuentos/detalle/jueves-de-belleza-mallplaza-clinica-cela",
-   "imagen": "https://images.ctfassets.net/p6eyia4djstu/2rBmpwgFOmTNSFE9BoBaLD/35f1c77b9afdf933ae30ec737c5e899e/Logos_Cards_Sitio_Beneficios_Clinica_Cela.png",
-   "regiones": [
-    "Región Metropolitana de Santiago",
-    "Región de Antofagasta",
-    "Región de Arica y Parinacota",
-    "Región de Atacama",
-    "Región de Coquimbo",
-    "Región de La Araucanía",
-    "Región de Los Lagos",
-    "Región de Magallanes y de la Antártica Chilena",
-    "Región de Tarapacá",
-    "Región de Ñuble",
-    "Región del Biobío",
-    "Región del Maule"
-   ],
-   "locales": []
-  },
-  {
-   "id": "jueves-de-belleza-mallplaza-hands-y-company",
-   "comercio": "Hands & Company",
-   "titulo": "Dcto en Hands & Company: Hasta 30% Sin Tope (Exclusivo presencial en Mallplaza)",
-   "pct": 30,
-   "detalle": "Hands & Company 20% dcto en Manicure y pedicure permanente simultáneas o Manicure y pedicure con exfoliación y triple baño de parafina. Condiciones Todos los jueves Exclusivo presencial en Mallplaza | Oferta válida todos los jueves de diciembre 2026 pagando con tarjetas CMR Falabella MasterCard o Tarjeta de Débito Banco Falabella emitidas en la República de Chile en comercios seleccionados. Descuento se efectuará al momento de la compra y es de exclusiva responsabilidad del comercio. No acumulable con otras ofertas y/o promociones. El pago con Tarjetas de Crédito puede tener costos...",
-   "categoria": "belleza_salud",
-   "subcategoria": "Belleza",
-   "dias": [
-    4
-   ],
-   "modalidad": [
-    "presencial"
-   ],
-   "medio": "CMR Mastercard Elite, Tarjeta Débito Banco Falabella, CMR Mastercard Premium, CMR Mastercard",
-   "tope": "Sin tope",
-   "desde": "2026-01-01",
-   "hasta": "2026-12-31",
-   "url": "https://www.bancofalabella.cl/descuentos/detalle/jueves-de-belleza-mallplaza-hands-y-company",
-   "imagen": "https://images.ctfassets.net/p6eyia4djstu/7Gdqg8n2xshXgQTFexR823/2a3de28fa2ba95860fa0c2ddfef953c6/Logos_Cards_Sitio_Beneficios_H_CO.png",
-   "regiones": [
-    "Región Metropolitana de Santiago",
-    "Región de Antofagasta",
-    "Región de Arica y Parinacota",
-    "Región de Atacama",
-    "Región de Coquimbo",
-    "Región de La Araucanía",
-    "Región de Los Lagos",
-    "Región de Magallanes y de la Antártica Chilena",
-    "Región de Tarapacá",
-    "Región de Ñuble",
-    "Región del Biobío",
-    "Región del Maule"
-   ],
-   "locales": []
-  },
-  {
-   "id": "hijo-del-sol-5ta-region",
-   "comercio": "Hijo Del Sol 5ta Region",
-   "titulo": "Dcto en Restaurante: Hasta 40% Sin Tope (Presencial Maitencillo y Algarrobo)",
-   "pct": 40,
-   "detalle": "Conoce el detalle Descuento: 40% dcto sin tope con CMR y 30% dcto sin tope con Débito Banco Falabella los martes Válido en locales: Hijo Del Sol Maitencillo Hijo Del Sol Algarrobo lunes y martes Condiciones: El descuento no es acumulable con otras promociones Válido solo para compras presenciales. | El pago con Tarjetas de Crédito puede tener costos asociados. Consultar al emisor para más información. Oferta válida pagando con tarjetas CMR Falabella MasterCard o Débito Banco Falabella. Descuento se aplicará al momento del pago, cumpliendo con el método de pago establecido y el día...",
-   "categoria": "comida",
-   "subcategoria": "Restaurantes",
-   "dias": [
-    2,
-    4
-   ],
-   "modalidad": [
-    "presencial"
-   ],
-   "medio": "CMR Mastercard, CMR Mastercard Premium, Tarjeta Débito Banco Falabella, CMR Mastercard Elite",
-   "tope": "Sin tope",
-   "desde": "2026-01-01",
-   "hasta": "2026-12-31",
-   "url": "https://www.bancofalabella.cl/descuentos/detalle/hijo-del-sol-5ta-region",
-   "imagen": "https://images.ctfassets.net/p6eyia4djstu/4hpyME1vdQPg0ecue20caj/c05183fdfea16779ebb05c1c2c59bc70/Cards_LOGO_Web_Hijo_del_Sol.webp",
-   "regiones": [
-    "Región de Valparaíso"
-   ],
-   "locales": []
-  },
-  {
-   "id": "canje-shell",
-   "comercio": "Shell Fpuntos",
-   "titulo": "Shell con Fpuntos: Desde 1.000 Fpuntos (Uso exclusivo en App Shell)",
-   "pct": null,
-   "detalle": "⛽ ¡Con tus Fpuntos, paga hasta $200 menos por litro en Shell! Cada vez que necesites cargar combustible, puedes canjear tus Fpuntos por un cupón Shell y ahorrar en cada litro. 🙌 👇 Elige tu cupón para la próxima carga $$50 de descuento por litro $$100 de descuento por litro $$150 de descuento por litro $$200 de descuento por litro ¡Acumula hasta el triple de Fpuntos en Shell! dicta tu rut y paga en la App Shell con tus tarjetas Banco Falabella. 💚 *Acumulación adicional puede verse reflejado en días distintos | Canje y acumulación de puntos sujeto a términos y condiciones de Reglamento del...",
-   "categoria": "auto",
-   "subcategoria": "Servicios",
-   "dias": [],
-   "modalidad": [
-    "presencial",
-    "online"
-   ],
-   "medio": "CMR Mastercard, CMR Mastercard Premium, CMR Mastercard Elite, Tarjeta Débito Banco Falabella",
-   "tope": "",
-   "desde": "2025-08-18",
-   "hasta": "2026-12-31",
-   "url": "https://www.bancofalabella.cl/descuentos/detalle/canje-shell",
-   "imagen": "https://images.ctfassets.net/p6eyia4djstu/NlY8UcRt2UMqFQwY9F4F1/f8ea825698fecad0a22ebcbf8974ee13/Logos_Cards_Sitio_Beneficios_Shell.png",
-   "regiones": [],
-   "locales": []
-  },
-  {
-   "id": "canje-de-maletas-viajes-falabella",
-   "comercio": "Canje de maletas Viajes Falabella",
-   "titulo": "Canje de maletas: Desde 11.000 Fpuntos (Complementa tu viaje con Fpuntos)",
-   "pct": null,
-   "detalle": "Canjea tu maleta desde 11.000 Fpuntos aquí. Beneficio: Canje de maletas de bodega por Fpuntos. Quiénes aplican: Clientes con reserva activa de vuelo hecha en Viajes Falabella. Válido para: Vuelos operados por LATAM Airlines o SKY Airline. | \"Promoción Maletas por puntos” válida para la reserva de equipaje adicional, para clientes que cuenten con una reserva de un vuelo activa efectuada mediante Viajes Falabella aplicando únicamente para vuelos operados por LATAM Airlines o SKY Airline, a través del apartado “Mis Viajes” en el Sitio Web o en la app de Viajes Falabella . La maleta adicional...",
-   "categoria": "viajes",
-   "subcategoria": "Viajes",
-   "dias": [],
-   "modalidad": [
-    "online"
-   ],
-   "medio": "CMR Mastercard, CMR Mastercard Premium, Tarjeta Débito Banco Falabella, CMR Mastercard Elite",
-   "tope": "",
-   "desde": "2025-11-25",
-   "hasta": "2026-12-31",
-   "url": "https://www.bancofalabella.cl/descuentos/detalle/canje-de-maletas-viajes-falabella",
-   "imagen": "https://images.ctfassets.net/p6eyia4djstu/2iMamaCbur2aoFvO266XyO/a3ec8b254c2f516dcaf8b193673b0dfb/Logos_Logo_Viajes_Falabella.webp",
-   "regiones": [],
-   "locales": []
-  },
-  {
-   "id": "canje-de-traslados-viajes-falabella",
-   "comercio": "Canje de traslados Viajes Falabella",
-   "titulo": "Canje Traslado al Aeropuerto: Desde 13.000 Fpuntos (Canjea ida o vuelta al aeropuerto)",
-   "pct": null,
-   "detalle": "Canjea tu ida o vuelta al aeropuerto Puntaje según zona de origen o destino ¿Cómo funciona? Acumula Fpuntos por compra en nuestros comercios adheridos. Canjea tus Fpuntos para acceder a productos, gift cards, viajes o entradas a conciertos en fpuntos.cl. Disfruta beneficios exclusivos, rebajas especiales y alianzas con marcas y eventos seleccionados. Porque Fpuntos lo tiene y punto. ¿Conoces todos nuestros Canjes? Conoce en que puedes utilizar tus Fpuntos aquí | Más información en www.viajesfalabella.cl. Las cuotas no aplican para compras realizadas con Puntos + pesos. El abono de puntos...",
-   "categoria": "viajes",
-   "subcategoria": "Viajes",
-   "dias": [],
-   "modalidad": [
-    "online"
-   ],
-   "medio": "CMR Mastercard, CMR Mastercard Premium, Tarjeta Débito Banco Falabella, CMR Mastercard Elite",
-   "tope": "",
-   "desde": "2025-11-25",
-   "hasta": "2026-12-31",
-   "url": "https://www.bancofalabella.cl/descuentos/detalle/canje-de-traslados-viajes-falabella",
-   "imagen": "https://images.ctfassets.net/p6eyia4djstu/2iMamaCbur2aoFvO266XyO/a3ec8b254c2f516dcaf8b193673b0dfb/Logos_Logo_Viajes_Falabella.webp",
-   "regiones": [],
-   "locales": []
-  },
-  {
-   "id": "lipigas-fpuntos",
-   "comercio": "Lipigas Fpuntos",
-   "titulo": "Canjes de Lipigas: Desde 3.000 Fpuntos (Desde 1.000 Fpuntos)",
-   "pct": null,
-   "detalle": "¿Qué es el programa Fpuntos? Fpuntos es el programa de fidelidad del ecosistema Falabella, busca reconocer la preferencia de nuestros clientes en comercios asociados. Cada compra acumula puntos que puedes canjear por productos, experiencias, viajes o entradas a eventos. Recuerda que usando tu tarjeta CMR y Debito Banco Falabella acumulas más Fpuntos. ¿Cómo funciona? Acumula Fpuntos por compra en nuestros comercios adheridos. Canjea tus Fpuntos para acceder a productos, gift cards, viajes o entradas a conciertos en fpuntos.cl Disfruta beneficios exclusivos, rebajas especiales y alianzas con...",
-   "categoria": "otros",
-   "subcategoria": "Servicios",
-   "dias": [],
-   "modalidad": [
-    "online"
-   ],
-   "medio": "CMR Mastercard, CMR Mastercard Premium, CMR Mastercard Elite, Tarjeta Débito Banco Falabella",
-   "tope": "",
-   "desde": "2026-02-20",
-   "hasta": "2026-12-31",
-   "url": "https://www.bancofalabella.cl/descuentos/detalle/lipigas-fpuntos",
-   "imagen": "https://images.ctfassets.net/p6eyia4djstu/3ZtMWKuSTvQzTWSsU2mDT5/b09401c6313eef300dab77d30e3ae7b3/Logos_Cards_Sitio_Beneficios_Lipigas.png",
-   "regiones": [],
-   "locales": []
-  },
-  {
-   "id": "paga-f-puntos",
-   "comercio": "Paga con tus Fpuntos",
-   "titulo": "Paga con tus Fpuntos: Desde 1.000 Fpuntos (En Falabella, Sodimac y Tottus)",
-   "pct": null,
-   "detalle": "¿Qué es el programa Fpuntos? Fpuntos es el programa de fidelidad del ecosistema Falabella, busca reconocer la preferencia de nuestros clientes en comercios asociados. Cada compra acumula puntos que puedes canjear por productos, experiencias, viajes o entradas a eventos. Recuerda que usando tu tarjeta CMR y Debito Banco Falabella acumulas más Fpuntos. ¿Cómo puedes pagar con tus Fpuntos? Agrega al carro de compra tus productos vendidos por Falabella, Sodimac o Tottus Elige tu Tarjeta CMR como medio de pago y luego selecciona y habilita el pago con tus Fpuntos. Verás el descuento reflejado en...",
-   "categoria": "supermercado",
-   "subcategoria": "Servicios",
-   "dias": [],
-   "modalidad": [
-    "presencial",
-    "online"
-   ],
-   "medio": "CMR Mastercard, CMR Mastercard Premium, CMR Mastercard Elite, Tarjeta Débito Banco Falabella",
-   "tope": "",
-   "desde": "2026-01-01",
-   "hasta": "2026-12-31",
-   "url": "https://www.bancofalabella.cl/descuentos/detalle/paga-f-puntos",
-   "imagen": "https://images.ctfassets.net/p6eyia4djstu/5ZocSr9Z9WXqdrOTQkYSsT/b2bfbf8f2af4b5c963dec8830c68306c/Cards_Fpuntos.webp",
-   "regiones": [],
-   "locales": []
-  },
-  {
    "id": "paga-menos-viajes-falabella",
    "comercio": "Paga menos en Viajes Falabella",
    "titulo": "Paga Menos en Viajes Falabella: Desde 25.000 Fpuntos (ViajesFalabella.cl)",
@@ -6309,7 +4890,7 @@
    "medio": "CMR Mastercard, CMR Mastercard Premium, Tarjeta Débito Banco Falabella, CMR Mastercard Elite",
    "tope": "Sin tope",
    "desde": "2026-10-01",
-   "hasta": "2027-01-31",
+   "hasta": "2027-01-30",
    "url": "https://www.bancofalabella.cl/descuentos/detalle/martes-de-peluqueria",
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/2DWpf7kuaAHKojXa6XkRaA/5617760b0c3ffab1b5791336eded3f92/Cards_Agendra_Pro_Logo_Web_Agenda_Pro.webp",
    "regiones": [],
@@ -6332,7 +4913,7 @@
    "medio": "CMR Mastercard, CMR Mastercard Premium, Tarjeta Débito Banco Falabella, CMR Mastercard Elite",
    "tope": "Sin tope",
    "desde": "2026-10-01",
-   "hasta": "2027-01-31",
+   "hasta": "2027-01-30",
    "url": "https://www.bancofalabella.cl/descuentos/detalle/martes-de-manicure",
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/2DWpf7kuaAHKojXa6XkRaA/5617760b0c3ffab1b5791336eded3f92/Cards_Agendra_Pro_Logo_Web_Agenda_Pro.webp",
    "regiones": [],
@@ -6355,7 +4936,7 @@
    "medio": "CMR Mastercard, CMR Mastercard Premium, Tarjeta Débito Banco Falabella, CMR Mastercard Elite",
    "tope": "Sin tope",
    "desde": "2026-10-01",
-   "hasta": "2027-01-31",
+   "hasta": "2027-01-30",
    "url": "https://www.bancofalabella.cl/descuentos/detalle/martes-de-salud",
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/2DWpf7kuaAHKojXa6XkRaA/5617760b0c3ffab1b5791336eded3f92/Cards_Agendra_Pro_Logo_Web_Agenda_Pro.webp",
    "regiones": [],
@@ -6378,46 +4959,10 @@
    "medio": "CMR Mastercard, CMR Mastercard Premium, Tarjeta Débito Banco Falabella, CMR Mastercard Elite",
    "tope": "Sin tope",
    "desde": "2026-10-01",
-   "hasta": "2027-01-31",
+   "hasta": "2027-01-30",
    "url": "https://www.bancofalabella.cl/descuentos/detalle/martes-de-barberia",
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/2DWpf7kuaAHKojXa6XkRaA/5617760b0c3ffab1b5791336eded3f92/Cards_Agendra_Pro_Logo_Web_Agenda_Pro.webp",
    "regiones": [],
-   "locales": []
-  },
-  {
-   "id": "umara",
-   "comercio": "Umara",
-   "titulo": "Dcto en Umara: Hasta 20% Sin Tope (Exclusivo presencial en Mallplaza)",
-   "pct": 20,
-   "detalle": "Umara 20% en manicure permanente Condiciones Todos los jueves Exclusivo presencial en Mallplaza | Oferta válida todos los jueves de diciembre 2026 pagando con tarjetas CMR Falabella MasterCard o Tarjeta de Débito Banco Falabella emitidas en la República de Chile en comercios seleccionados. Descuento se efectuará al momento de la compra y es de exclusiva responsabilidad del comercio. No acumulable con otras ofertas y/o promociones. El pago con Tarjetas de Crédito puede tener costos asociados. Consultar al emisor para mayor información. Infórmese sobre la garantía estatal de los depósitos en...",
-   "categoria": "belleza_salud",
-   "subcategoria": "Belleza",
-   "dias": [
-    4
-   ],
-   "modalidad": [
-    "presencial"
-   ],
-   "medio": "CMR Mastercard Elite, Tarjeta Débito Banco Falabella, CMR Mastercard Premium, CMR Mastercard",
-   "tope": "Sin tope",
-   "desde": "2026-01-01",
-   "hasta": "2026-12-31",
-   "url": "https://www.bancofalabella.cl/descuentos/detalle/umara",
-   "imagen": "https://images.ctfassets.net/p6eyia4djstu/b0uv1Q6AmQ0Z4rMZPDSM6/92d991ca2bfcb263a8fe80e625102794/UMARA_152x48__1_.png",
-   "regiones": [
-    "Región Metropolitana de Santiago",
-    "Región de Antofagasta",
-    "Región de Arica y Parinacota",
-    "Región de Atacama",
-    "Región de Coquimbo",
-    "Región de La Araucanía",
-    "Región de Los Lagos",
-    "Región de Magallanes y de la Antártica Chilena",
-    "Región de Tarapacá",
-    "Región de Ñuble",
-    "Región del Biobío",
-    "Región del Maule"
-   ],
    "locales": []
   },
   {
@@ -6429,6 +4974,7 @@
    "categoria": "comida",
    "subcategoria": "Restaurantes",
    "dias": [
+    1,
     3
    ],
    "modalidad": [
@@ -6438,77 +4984,13 @@
    "medio": "CMR Mastercard, CMR Mastercard Premium, Tarjeta Débito Banco Falabella, CMR Mastercard Elite",
    "tope": "Sin tope",
    "desde": "2026-01-01",
-   "hasta": "2027-01-31",
+   "hasta": "2027-01-30",
    "url": "https://www.bancofalabella.cl/descuentos/detalle/umami-nikkei",
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/6piMUhhyMXO3MfHYuKrrjt/05599c5adc1f50c53e65a26297cd1089/UMMI_152x48__1_.png",
    "regiones": [
     "Región Metropolitana de Santiago"
    ],
    "locales": []
-  },
-  {
-   "id": "kmi-studi",
-   "comercio": "K-Mi Studio",
-   "titulo": "Dcto en K-Mi Studio: Hasta 20% Sin Tope (Exclusivo presencial en Mallplaza)",
-   "pct": 20,
-   "detalle": "Jueves de Belleza Palumbo Mallplaza Servicios seleccionados 20% de Descuento pagando con tu tarjeta de credito CMR, indicando que vienes por la promoción en el counter | Oferta válida sólo para compras presenciales todos los miércoles hasta el 31 de diciembre de 2026. Descuento válido pagando con tarjetas CMR Falabella Visa, CMR Falabella MasterCard o Tarjeta de Débito Banco Falabella en servicios de manos, pies, pestañas y cejas. No acumulable con otras promociones u ofertas. El pago con Tarjetas de Crédito puede tener costos asociados. Consultar al emisor para Agostor información....",
-   "categoria": "belleza_salud",
-   "subcategoria": "Belleza",
-   "dias": [
-    4
-   ],
-   "modalidad": [
-    "presencial"
-   ],
-   "medio": "Tarjeta Débito Banco Falabella, CMR Mastercard Elite, CMR Mastercard Premium, CMR Mastercard",
-   "tope": "Sin tope",
-   "desde": "2026-01-01",
-   "hasta": "2026-12-31",
-   "url": "https://www.bancofalabella.cl/descuentos/detalle/kmi-studi",
-   "imagen": "https://images.ctfassets.net/p6eyia4djstu/1Bt6ZFPIGy0ZvkWlRiTPP2/5bc08ec078ef254149a7481ac00d9b7c/KMI_152x48.png",
-   "regiones": [
-    "Región Metropolitana de Santiago",
-    "Región de Antofagasta",
-    "Región de Atacama",
-    "Región de Coquimbo",
-    "Región de La Araucanía",
-    "Región de O'Higgins",
-    "Región de Valparaíso",
-    "Región del Biobío",
-    "Región del Maule"
-   ],
-   "locales": []
-  },
-  {
-   "id": "ciros",
-   "comercio": "Ciros",
-   "titulo": "Dcto en Restaurante: 40% Sin Tope (Exclusivo CMR Elite)",
-   "pct": 40,
-   "detalle": "*Isidora Goyenechea 2971, Las Condes *¿Aún no tienes tu CMR? Pídela aquí | Oferta válida hasta el 31 de Diciembre de 2026, pagando con tarjetas CMR ELITE. Descuento se realizará al momento de pagar y es de exclusiva responsabilidad del comercio. Términos, condiciones y exclusiones en www. bancofalabella.cl/descuentos. Descuento no válido para bombas especiales y no acumulable con otras promociones u ofertas. El pago con Tarjetas de Crédito puede tener costos asociados. Consultar al emisor para Diciembrer información. Infórmese sobre la garantía estatal de los depósitos en su banco o en...",
-   "categoria": "comida",
-   "subcategoria": "Restaurantes",
-   "dias": [
-    5
-   ],
-   "modalidad": [
-    "presencial"
-   ],
-   "medio": "CMR Mastercard Elite (exclusivo Elite)",
-   "tope": "Sin tope",
-   "desde": "2026-01-01",
-   "hasta": "2026-12-31",
-   "url": "https://www.bancofalabella.cl/descuentos/detalle/ciros",
-   "imagen": "https://images.ctfassets.net/p6eyia4djstu/QM4jclRjPd5kccyGTrXhl/f9704092b731fc485b98dbe5d616fb63/logo_web_ciros_634x201.png",
-   "regiones": [
-    "Región Metropolitana de Santiago"
-   ],
-   "locales": [
-    {
-     "d": "Isidora Goyenechea 2971",
-     "c": "Las Condes",
-     "n": "Ciros"
-    }
-   ]
   },
   {
    "id": "10csi-educacion",
@@ -6533,214 +5015,6 @@
    "locales": []
   },
   {
-   "id": "mr-joy-mallplaza",
-   "comercio": "Mr. Joy Mallplaza",
-   "titulo": "Mr. Joy Mallplaza: 30 min extras (Exclusivo Mallplaza)",
-   "pct": null,
-   "detalle": "30 minutos extra a las compras en horas de juego Usa tu tarjeta CMR o Débito Banco Falabella como medio de pago Y listo! Obtén tu tiempo extra Condiciones: Solo Presencial Mallplaza Alameda De lunes a jueves | Oferta válida hasta el 31 de diciembre de 2026 pagando con tarjetas CMR Falabella Mastercard o Tarjeta de Débito Banco Falabella. Promoción no considera el valor de la tarjeta. Revisa los horarios y días abiertos en www.chuckecheese.cl. El pago con Tarjetas de Crédito puede tener costos asociados. Consultar al emisor para Octubrer información. Infórmese sobre la garantía estatal de...",
-   "categoria": "entretencion",
-   "subcategoria": "Entretención",
-   "dias": [
-    1,
-    2,
-    3,
-    4
-   ],
-   "modalidad": [
-    "presencial"
-   ],
-   "medio": "CMR Mastercard, CMR Mastercard Premium, CMR Mastercard Elite, Tarjeta Débito Banco Falabella",
-   "tope": "",
-   "desde": "2026-01-01",
-   "hasta": "2026-12-31",
-   "url": "https://www.bancofalabella.cl/descuentos/detalle/mr-joy-mallplaza",
-   "imagen": "https://images.ctfassets.net/p6eyia4djstu/1id7HFwRT4IdodkCqpVGAW/ebda844130acb8a2869453773987e208/MrJoy_152x48.png",
-   "regiones": [
-    "Región Metropolitana de Santiago"
-   ],
-   "locales": []
-  },
-  {
-   "id": "infinity-jump-mallplaza",
-   "comercio": "Infinity Jump Mallplaza",
-   "titulo": "Dcto en Infinity Jump: Hasta 25% Sin Tope (Exclusivo Mallplaza)",
-   "pct": 25,
-   "detalle": "25% de descuento en entradas a partir de los 60min de lunes a jueves y 20% de descuento viernes, sábados y domingos. Usa tu tarjeta CMR o Débito Banco Falabella como medio de pago Y listo! Cuentas con hasta 25% de dcto Condiciones: Solo Presencial Mallplaza Los Dominicos Mallplaza Sur | Oferta válida hasta el 31 de diciembre de 2026 pagando con tarjetas CMR Falabella Mastercard o Tarjeta de Débito Banco Falabella. Promoción no considera el valor de la tarjeta. Revisa los horarios y días abiertos en www.chuckecheese.cl. El pago con Tarjetas de Crédito puede tener costos asociados. Consultar...",
-   "categoria": "entretencion",
-   "subcategoria": "Entretención",
-   "dias": [],
-   "modalidad": [
-    "presencial"
-   ],
-   "medio": "CMR Mastercard, CMR Mastercard Premium, CMR Mastercard Elite, Tarjeta Débito Banco Falabella",
-   "tope": "Sin tope",
-   "desde": "2026-01-01",
-   "hasta": "2026-12-31",
-   "url": "https://www.bancofalabella.cl/descuentos/detalle/infinity-jump-mallplaza",
-   "imagen": "https://images.ctfassets.net/p6eyia4djstu/4xxvNVO9LMDMRBTaY4Gw3a/60020bde91acb2f4564141846ee120b5/alt_image.png",
-   "regiones": [
-    "Región Metropolitana de Santiago",
-    "Región de Antofagasta",
-    "Región de Coquimbo",
-    "Región de La Araucanía",
-    "Región de Valparaíso",
-    "Región del Biobío"
-   ],
-   "locales": [
-    {
-     "n": "Mallplaza Los Dominicos",
-     "d": "Av. Padre Hurtado Sur 875",
-     "c": "Las Condes",
-     "ll": [
-      -33.4152,
-      -70.5408
-     ]
-    }
-   ]
-  },
-  {
-   "id": "family-park-mallplaza",
-   "comercio": "Family Park Mallplaza Tobalaba",
-   "titulo": "Dcto en Family Park: 20% Sin Tope (Exclusivo Mallplaza)",
-   "pct": 20,
-   "detalle": "20% de descuento en nuestro plan de saltos Active (1 hora de saltos + calcetines) Usa tu tarjeta CMR o Débito Banco Falabella como medio de pago Y listo! Cuentas con el 20% de dcto Condiciones: Solo Presencial Mallplaza Tobalaba De lunes a jueves | Oferta válida hasta el 31 de diciembre de 2026 pagando con tarjetas CMR Falabella Mastercard o Tarjeta de Débito Banco Falabella. Promoción no considera el valor de la tarjeta. Revisa los horarios y días abiertos en www.chuckecheese.cl. El pago con Tarjetas de Crédito puede tener costos asociados. Consultar al emisor para Octubrer información....",
-   "categoria": "entretencion",
-   "subcategoria": "Entretención",
-   "dias": [
-    1,
-    2,
-    3,
-    4
-   ],
-   "modalidad": [
-    "presencial"
-   ],
-   "medio": "CMR Mastercard, CMR Mastercard Premium, CMR Mastercard Elite, Tarjeta Débito Banco Falabella",
-   "tope": "Sin tope",
-   "desde": "2026-01-01",
-   "hasta": "2026-12-31",
-   "url": "https://www.bancofalabella.cl/descuentos/detalle/family-park-mallplaza",
-   "imagen": "https://images.ctfassets.net/p6eyia4djstu/1HRuYhk1fPObeLnnJvdRGS/e0744eb921a16b1a45f5985c94bfa4ed/Logos_Cards_Sitio_Beneficios_Family_Park.png",
-   "regiones": [
-    "Región Metropolitana de Santiago",
-    "Región de Antofagasta",
-    "Región de Coquimbo",
-    "Región de La Araucanía",
-    "Región de Valparaíso",
-    "Región del Biobío"
-   ],
-   "locales": [
-    {
-     "n": "Mallplaza Tobalaba",
-     "d": "Av. Camilo Henríquez 3296",
-     "c": "Puente Alto",
-     "ll": [
-      -33.5693,
-      -70.5574
-     ]
-    }
-   ]
-  },
-  {
-   "id": "barbazul",
-   "comercio": "Barbazul",
-   "titulo": "Dcto en Restaurante: Hasta 20% (Exclusivo presencial)",
-   "pct": 20,
-   "detalle": "Usa tu tarjeta CMR o Débito Banco Falabella como medio de pago Y listo! Ya tienes tu 20% dcto con CMR con Débito Banco Falabella con tope $200.000 Condiciones: Revisa Barbazul Nueva Apoquindo (Avenida Apoquindo 7741) Barbazul Beach Garden Apoquindo (Av Apoquindo 7581) Barbazul Plaza Ñuñoa (Jorge Washington 58 ) Barbazul Barrio Italia (Avenida Italia 1034) Barbazul Bellavista (Constitución 241) Barbazul General Holley (General Holley 2285 2285) Barbazul Pedro de Valdivia (Plaza Pedro de Valdivia 1738) Barbazul Providencia (Avenida Tobalaba 175) Barbazul Tobalaba (Avenida Tobalaba 1115)...",
-   "categoria": "comida",
-   "subcategoria": "Restaurantes",
-   "dias": [
-    3
-   ],
-   "modalidad": [
-    "presencial"
-   ],
-   "medio": "Tarjeta Débito Banco Falabella, CMR Mastercard Elite, CMR Mastercard Premium, CMR Mastercard",
-   "tope": "Tope $200.000",
-   "desde": "2026-09-01",
-   "hasta": "2026-12-31",
-   "url": "https://www.bancofalabella.cl/descuentos/detalle/barbazul",
-   "imagen": "https://images.ctfassets.net/p6eyia4djstu/66HTO6MCYQ3y3WYr7HVuTB/02296cbcaf1081f7e401914d8e5d6fce/Cards_Octubre_Logo_Web_Barba_Azul.webp",
-   "regiones": [
-    "Región Metropolitana de Santiago"
-   ],
-   "locales": []
-  },
-  {
-   "id": "mallplaza-el-mall-de-la-entretencion",
-   "comercio": "Mallplaza, el Mall de la entretención",
-   "titulo": "Dcto en Mall Plaza: Hasta 40% Sin Tope (Llegó el Mall de la entretención)",
-   "pct": 40,
-   "detalle": "Llegaron Martes de Dulzura en Mallplaza Revisa el descuento haciendo click en cada comercio CHUCK E CHEESE Family Park INFINITY JUMP LOOPVR MR. JOY Parque Aventura Inmersivo Parque Aventura Kids Slime Huum | Descuento válido hasta el 31 de Diciembre del 2026 o hasta la vigencia del convenio. Descuento no aplica para la wallet. Descuento no aplica sobre copagos de seguros. Descuentos no aplicados para compras de leches formula infantil, medicamentos de medicina reproductiva, medicamentos oncológicos, productos antineoplásicos, inmunológicos, biológicos, control de náuseas y vómitos por...",
-   "categoria": "entretencion",
-   "subcategoria": "Entretención",
-   "dias": [
-    1,
-    2,
-    3,
-    4
-   ],
-   "modalidad": [
-    "presencial"
-   ],
-   "medio": "CMR Mastercard, CMR Mastercard Premium, Tarjeta Débito Banco Falabella, CMR Mastercard Elite",
-   "tope": "Sin tope",
-   "desde": "2026-07-01",
-   "hasta": "2026-12-31",
-   "url": "https://www.bancofalabella.cl/descuentos/detalle/mallplaza-el-mall-de-la-entretencion",
-   "imagen": "https://images.ctfassets.net/p6eyia4djstu/6BilScQlLzExvLiHpOWgLk/df552aac7b45ec1f47efb45025ec6294/mallplaza-card.jpg",
-   "regiones": [
-    "Región Metropolitana de Santiago"
-   ],
-   "locales": []
-  },
-  {
-   "id": "martes-de-belleza",
-   "comercio": "Martes de Belleza",
-   "titulo": "Martes de Belleza: 40% Sin Tope (Comercios seleccionados)",
-   "pct": 40,
-   "detalle": "Martes de Belleza con AgendaPro Agenda todos los días para tus servicios los martes en categorías: Peluquería Barbería Manicure Facial Kinesiología Y más... Más de 200 comercios adheridos, exclusivo a través de App AgendaPro. | Oferta válida hasta el 31 de Diciembre de 2026, pagando con tarjetas CMR Falabella MasterCard o Débito Banco Falabella. Descuento se realizará al momento de pagar y es de exclusiva responsabilidad del comercio. Términos, condiciones y exclusiones en www. bancofalabella.cl/descuentos. Descuento no acumulable con otras promociones u ofertas. El pago con Tarjetas de...",
-   "categoria": "belleza_salud",
-   "subcategoria": "Belleza",
-   "dias": [
-    2
-   ],
-   "modalidad": [
-    "online"
-   ],
-   "medio": "CMR Mastercard, CMR Mastercard Premium, Tarjeta Débito Banco Falabella, CMR Mastercard Elite",
-   "tope": "Sin tope",
-   "desde": "2026-10-01",
-   "hasta": "2026-12-31",
-   "url": "https://www.bancofalabella.cl/descuentos/detalle/martes-de-belleza",
-   "imagen": "https://images.ctfassets.net/p6eyia4djstu/2DWpf7kuaAHKojXa6XkRaA/5617760b0c3ffab1b5791336eded3f92/Cards_Agendra_Pro_Logo_Web_Agenda_Pro.webp",
-   "regiones": [],
-   "locales": []
-  },
-  {
-   "id": "ahorro-transporte-publico-gran-concepcion-mastercard",
-   "comercio": "Transporte Público Gran Concepción MasterCard",
-   "titulo": "Transporte Público Gran Concepción: Recibe 50% De Cashback (Con CMR Mastercard)",
-   "pct": 50,
-   "detalle": "Como Funciona: Acerca y paga con tu MasterCard débito o prepago, sin contacto, sea física, desde tu reloj o desde tu celular. Al pagar se realizará un cargo temporal, al tercer día verás el cobro total de los viajes. A la semana siguiente verás reflejado en tu estado de cuenta la devolución del cashback. Válido en; Penco, Concepción, Chiguayante, Hualqui, Hualpén, San Pedro de La Paz, Talcahuano, Tomé, Lota, Coronel, Santa Juana. Del 1 de diciembre al 31 de diciembre. | La Promoción consiste en otorgar un 50% de devolución del valor del pasaje pagado por concepto de viajes diarios...",
-   "categoria": "viajes",
-   "subcategoria": "Viajes",
-   "dias": [],
-   "modalidad": [
-    "presencial"
-   ],
-   "medio": "CMR Mastercard, CMR Mastercard Premium, CMR Mastercard Elite, Tarjeta Débito Banco Falabella",
-   "tope": "Tope de reintegro de $4.000",
-   "desde": "2026-12-01",
-   "hasta": "2026-12-31",
-   "url": "https://www.bancofalabella.cl/descuentos/detalle/ahorro-transporte-publico-gran-concepcion-mastercard",
-   "imagen": "https://images.ctfassets.net/p6eyia4djstu/3V9sZ5GeScBWYAwnGzoMP2/5fc2f5a4753c5deb67cd295e10c4a161/Cards_Diciembre_LOGO_Master_Card_Priceless.webp",
-   "regiones": [
-    "Región de Biobío"
-   ],
-   "locales": []
-  },
-  {
    "id": "dias-d-20-pollo-y-pavo",
    "comercio": "Tottus.cl",
    "titulo": "Día D Pollo y Pavo: 20% descuento (Todos los Martes)",
@@ -6761,60 +5035,6 @@
    "url": "https://www.bancofalabella.cl/descuentos/detalle/dias-d-20-pollo-y-pavo",
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/6mqOwdSG5Plk57tRyLTg0r/83af17bc0cea71adb383b7a240bc008c/Cards_Tottus_Logo_Tottus.webp",
    "regiones": [],
-   "locales": []
-  },
-  {
-   "id": "estaciona-en-mallplaza",
-   "comercio": "Estacionamiento en Mallplaza",
-   "titulo": "Enrólate en Parking Digital: 4 ingresos Gratis (Hasta 4 ingresos)",
-   "pct": null,
-   "detalle": "Entra a la App Banco Falabella. Ve a Más > Parking Digital. Inscribe tu patente. ¡Listo! Ingresa a Mallplaza sin tickets. Condiciones: 4 ingresos por usuario Exclusivo para clientes que no se hayan enrolado previamente en ninguna app de Parking Digital Todos los días | Beneficio válido hasta el 31 de octubre de 2026, exclusivo para clientes CMR Banco Falabella que paguen con CMR elite en establecimientos Mallplaza adheridos al Parking Digital, registrando sus patentes a través de la app Banco Falabella. Gratuidad es de exclusiva responsabilidad del comercio y sujeta a enrolamiento del...",
-   "categoria": "auto",
-   "subcategoria": "Transporte",
-   "dias": [],
-   "modalidad": [
-    "online"
-   ],
-   "medio": "CMR Mastercard Elite, CMR Mastercard, CMR Mastercard Premium, Tarjeta Débito Banco Falabella (exclusivo Elite)",
-   "tope": "",
-   "desde": "2026-01-01",
-   "hasta": "2026-12-31",
-   "url": "https://www.bancofalabella.cl/descuentos/detalle/estaciona-en-mallplaza",
-   "imagen": "https://images.ctfassets.net/p6eyia4djstu/4KKunYdnKGPkV6sPBNZaYr/48b9395ed5df05f26fc23f3ccd0d3c37/Logos_Cards_Sitio_Beneficios_Estacionamiento_Mallplaza.png",
-   "regiones": [
-    "Región Metropolitana de Santiago",
-    "Región de Antofagasta",
-    "Región de Atacama",
-    "Región del Biobío"
-   ],
-   "locales": []
-  },
-  {
-   "id": "slime-huum-mallplaza",
-   "comercio": "Slime Huum",
-   "titulo": "Slime Huum Mallplaza: 20% sin tope (Exclusivo Mallplaza)",
-   "pct": 20,
-   "detalle": "Detalle: 20% de descuento sin tope pagando con tu tarjeta CMR o Débito Banco Falabella Lunes a Jueves | Promoción válida los lunes y martes hasta el 31 de noviembre de 2026 con CMR o Débito Banco Falabella en entradas para Jumpin de manera presencial. Descuento se realizará al momento de pagar y es de exclusiva responsabilidad del comercio. Términos, condiciones y exclusiones en www. bancofalabella.cl/descuentos. No acumulable con otras promociones u ofertas. El pago con Tarjetas de Crédito puede tener costos asociados. Consultar al emisor para Octubrer información. Infórmese sobre la...",
-   "categoria": "entretencion",
-   "subcategoria": "Entretención",
-   "dias": [
-    1,
-    2,
-    3,
-    4
-   ],
-   "modalidad": [
-    "presencial"
-   ],
-   "medio": "CMR Mastercard, CMR Mastercard Premium, CMR Mastercard Elite, Tarjeta Débito Banco Falabella",
-   "tope": "Sin tope",
-   "desde": "2026-01-01",
-   "hasta": "2026-12-31",
-   "url": "https://www.bancofalabella.cl/descuentos/detalle/slime-huum-mallplaza",
-   "imagen": "https://images.ctfassets.net/p6eyia4djstu/MZK400I0scbGlYEC2QIb6/2a964a3985ff86b5c433cb308ee544ae/Cards_Noviembre_Logo_Web_slime_huum.webp",
-   "regiones": [
-    "Región Metropolitana de Santiago"
-   ],
    "locales": []
   },
   {
@@ -6859,7 +5079,7 @@
    "medio": "CMR Mastercard, CMR Mastercard Premium, CMR Mastercard Elite, Tarjeta Débito Banco Falabella",
    "tope": "Sin tope",
    "desde": "2026-01-01",
-   "hasta": "2026-12-31",
+   "hasta": "2027-01-30",
    "url": "https://www.bancofalabella.cl/descuentos/detalle/chilexpress",
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/vBG2NRW7Z3J8wAY0GxFeU/abb17bfb3074ce71f325d168c9831878/Chilexpress_logo_501x501.webp",
    "regiones": [
@@ -6903,7 +5123,7 @@
    "comercio": "RAC Asistencia",
    "titulo": "RAC Asistencia: 25% Sin Tope (servicios automotrices)",
    "pct": 25,
-   "detalle": "Conoce el detalle Descuento: 25% dcto en servicios automotrices contratando a través de RAC con la tarjeta CMR y Débito Banco Falabella. | Oferta válida todos los días sábados del 1 al 31 de Diciembre de 2026, pagando con tarjetas CMR Falabella MasterCard o Débito Banco Falabella. 40% de descuento exclusivo en Rolls y Hosomakis en compras telefónicas, presenciales y en la web www.sakura.cl; y 31% de descuento con débito Banco Falabella. Descuento se realizará al momento de pagar y es de exclusiva responsabilidad del comercio. Términos, condiciones y exclusiones en www....",
+   "detalle": "Conoce el detalle Descuento: 25% dcto en servicios automotrices contratando a través de RAC con la tarjeta CMR y Débito Banco Falabella. | Oferta válida todos los días sábados del 1 al 31 de Enero de 2027, pagando con tarjetas CMR Falabella MasterCard o Débito Banco Falabella. 40% de descuento exclusivo en Rolls y Hosomakis en compras telefónicas, presenciales y en la web www.sakura.cl; y 31% de descuento con débito Banco Falabella. Descuento se realizará al momento de pagar y es de exclusiva responsabilidad del comercio. Términos, condiciones y exclusiones en www....",
    "categoria": "servicios",
    "subcategoria": "Servicios",
    "dias": [],
@@ -6914,7 +5134,7 @@
    "medio": "CMR Mastercard, CMR Mastercard Premium, CMR Mastercard Elite, Tarjeta Débito Banco Falabella",
    "tope": "Sin tope",
    "desde": "2026-01-01",
-   "hasta": "2026-12-31",
+   "hasta": "2027-01-30",
    "url": "https://www.bancofalabella.cl/descuentos/detalle/rac-asistencia",
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/1irD0LWNgCnZ4sZOxHydBX/24a7ff0b2b82bd5593bf8817664359fd/Cards_Noviembre_Logo_Web_RAC_Asistencia.webp",
    "regiones": [
@@ -6927,7 +5147,7 @@
    "comercio": "RAC Asistencia",
    "titulo": "RAC Asistencia: 20% Sin Tope (servicios del hogar)",
    "pct": 20,
-   "detalle": "Conoce el detalle Descuento: 20% dcto en servicios del hogar pagando a través de RAC con la tarjeta CMR y Débito Banco Falabella. | Oferta válida todos los días sábados del 1 al 31 de Diciembre de 2026, pagando con tarjetas CMR Falabella MasterCard o Débito Banco Falabella. 40% de descuento exclusivo en Rolls y Hosomakis en compras telefónicas, presenciales y en la web www.sakura.cl; y 31% de descuento con débito Banco Falabella. Descuento se realizará al momento de pagar y es de exclusiva responsabilidad del comercio. Términos, condiciones y exclusiones en www....",
+   "detalle": "Conoce el detalle Descuento: 20% dcto en servicios del hogar pagando a través de RAC con la tarjeta CMR y Débito Banco Falabella. | Oferta válida todos los días sábados del 1 al 31 de Enero de 2027, pagando con tarjetas CMR Falabella MasterCard o Débito Banco Falabella. 40% de descuento exclusivo en Rolls y Hosomakis en compras telefónicas, presenciales y en la web www.sakura.cl; y 31% de descuento con débito Banco Falabella. Descuento se realizará al momento de pagar y es de exclusiva responsabilidad del comercio. Términos, condiciones y exclusiones en www. bancofalabella.cl/descuentos....",
    "categoria": "servicios",
    "subcategoria": "Servicios",
    "dias": [],
@@ -6938,69 +5158,13 @@
    "medio": "CMR Mastercard, CMR Mastercard Premium, CMR Mastercard Elite, Tarjeta Débito Banco Falabella",
    "tope": "Sin tope",
    "desde": "2026-01-01",
-   "hasta": "2026-12-31",
+   "hasta": "2027-01-30",
    "url": "https://www.bancofalabella.cl/descuentos/detalle/rac-asistencia-sh",
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/1irD0LWNgCnZ4sZOxHydBX/24a7ff0b2b82bd5593bf8817664359fd/Cards_Noviembre_Logo_Web_RAC_Asistencia.webp",
    "regiones": [
     "Región Metropolitana de Santiago"
    ],
    "locales": []
-  },
-  {
-   "id": "vina-casa-del-bosque",
-   "comercio": "Viña Casa del Bosque",
-   "titulo": "Viña Casa del Bosque: Hasta 25% Dcto (Pagando con Mastercard)",
-   "pct": 25,
-   "detalle": "Viña Casa del Bosque 25% de dcto. en el tour exclusivo Casa Mirador 6 Tranque Los Olivos. Además, al comprar un vino ícono La Trampa o Gran Bosque, recibe de regalo una botella Handcrafted. Código: MASTERCARDCASASDELBOSQUE | Promoción válida hasta el 31 de Diciembre de 2026. Beneficio de 25% de descuento en tours, degustaciones y compras presenciales en Viña Casa del Bosque utilizando el código MASTERCARDCASASDELBOSQUE. Válido para pagos realizados con tarjetas Mastercard emitidas en Chile. Descuento de exclusiva responsabilidad del comercio. No acumulable con otras promociones, descuentos...",
-   "categoria": "entretencion",
-   "subcategoria": "Entretención",
-   "dias": [],
-   "modalidad": [
-    "presencial"
-   ],
-   "medio": "CMR Mastercard, CMR Mastercard Premium, Tarjeta Débito Banco Falabella, CMR Mastercard Elite",
-   "tope": "",
-   "desde": "2026-07-12",
-   "hasta": "2026-12-31",
-   "url": "https://www.bancofalabella.cl/descuentos/detalle/vina-casa-del-bosque",
-   "imagen": "https://images.ctfassets.net/p6eyia4djstu/IBmJ6XuHgSrFgSGbe0cnN/b2c2582773033f39bb2c3796cd2735fa/Cards_Noviembre_Logo_Web_Casas_del_Bosque.webp",
-   "regiones": [
-    "Región Metropolitana de Santiago"
-   ],
-   "locales": []
-  },
-  {
-   "id": "el-bodegon-la-argentina-pizzeria",
-   "comercio": "El Bodegón La Argentina Pizzería",
-   "titulo": "Dcto en Restaurante: Hasta 40% Sin Tope (Presencial. Revisa día según local)",
-   "pct": 40,
-   "detalle": "Conoce el detalle Descuento: 40% dcto sin tope con CMR y 30% dcto sin tope con Débito Banco Falabella de lunes a domingo Válido en local: Mall Paseo Quilin Condiciones: El descuento no es acumulable con otras promociones Válido solo para compras presenciales. | Oferta válida hasta el 30 de Diciembre de 2026, pagando con tarjetas CMR Falabella MasterCard o Débito Banco Falabella. Descuento se realizará al momento de pagar y es de exclusiva responsabilidad del comercio. Términos, condiciones y exclusiones en www. bancofalabella.cl/descuentos. Descuento no acumulable con otras promociones u...",
-   "categoria": "comida",
-   "subcategoria": "Restaurantes",
-   "dias": [],
-   "modalidad": [
-    "presencial"
-   ],
-   "medio": "Tarjeta Débito Banco Falabella, CMR Mastercard, CMR Mastercard Premium, CMR Mastercard Elite",
-   "tope": "Sin tope",
-   "desde": "2026-01-04",
-   "hasta": "2026-12-31",
-   "url": "https://www.bancofalabella.cl/descuentos/detalle/el-bodegon-la-argentina-pizzeria",
-   "imagen": "https://images.ctfassets.net/p6eyia4djstu/11gkp2Qwkw8pKDM7n5pHud/a0d63d8fa8ee3909426a76b9297e4aa8/logo_el_bodegon_501x501.webp",
-   "regiones": [
-    "Región Metropolitana de Santiago"
-   ],
-   "locales": [
-    {
-     "n": "Mall Paseo Quilín",
-     "d": "Av. Américo Vespucio 3300",
-     "c": "Peñalolén",
-     "ll": [
-      -33.4875,
-      -70.5782
-     ]
-    }
-   ]
   },
   {
    "id": "dias-d-6-dcto-total-de-tu-boleta",
@@ -7026,38 +5190,6 @@
    "locales": []
   },
   {
-   "id": "majestic",
-   "comercio": "Majestic",
-   "titulo": "Dcto en Restaurante: Hasta 40% Sin Tope (Exclusivo presencial)",
-   "pct": 40,
-   "detalle": "Majestic Exclusivo Presencial Av. Kennedy 5600, esquina Luis Carrera, Vitacura | Oferta válida hasta el 31 de Diciembre de 2026, pagando con tarjetas CMR Falabella MasterCard o Débito Banco Falabella. Descuento se realizará al momento de pagar y es de exclusiva responsabilidad del comercio. Términos, condiciones y exclusiones en www. bancofalabella.cl/descuentos. Descuento no acumulable con otras promociones u ofertas. El pago con Tarjetas de Crédito puede tener costos asociados. Consultar al emisor para Agostor información. Infórmese sobre la garantía estatal de los depósitos en su banco...",
-   "categoria": "comida",
-   "subcategoria": "Restaurantes",
-   "dias": [
-    3,
-    7
-   ],
-   "modalidad": [
-    "presencial"
-   ],
-   "medio": "CMR Mastercard, CMR Mastercard Premium, CMR Mastercard Elite, Tarjeta Débito Banco Falabella",
-   "tope": "Sin tope",
-   "desde": "2025-07-31",
-   "hasta": "2026-12-31",
-   "url": "https://www.bancofalabella.cl/descuentos/detalle/majestic",
-   "imagen": "https://images.ctfassets.net/p6eyia4djstu/3Qwb45XtpZYvIpTCIaWvKb/48936d63079632c97239032336cae120/Logo_majestic.png",
-   "regiones": [
-    "Región Metropolitana de Santiago"
-   ],
-   "locales": [
-    {
-     "d": "Av. Kennedy 5600",
-     "c": "Vitacura",
-     "n": "Majestic"
-    }
-   ]
-  },
-  {
    "id": "al-pesto",
    "comercio": "Al Pesto",
    "titulo": "Dcto en Restaurante: Hasta 40% Sin Tope (Exclusivo presencial)",
@@ -7081,6 +5213,37 @@
     "Región Metropolitana de Santiago"
    ],
    "locales": []
+  },
+  {
+   "id": "estacion-tropera",
+   "comercio": "Estación Tropera",
+   "titulo": "Dcto en Restaurante: Hasta 40% Sin tope (Exclusivo presencial)",
+   "pct": 40,
+   "detalle": "40% dcto pagando con CMR y 30% dcto pagando con débito sin tope. Dirección: Av. Vitacura 3285, Vitacura, Región Metropolitana. Condiciones: Excluye promociones, descuentos y facturas Exclusivamente presencial | Oferta válida hasta el 31 de Enero de 2027, pagando con tarjetas CMR Falabella MasterCard o Débito Banco Falabella. Descuento se realizará al momento de pagar y es de exclusiva responsabilidad del comercio. Términos, condiciones y exclusiones en www. bancofalabella.cl/descuentos. Descuento no acumulable con otras promociones u ofertas. El pago con Tarjetas de Crédito puede tener...",
+   "categoria": "comida",
+   "subcategoria": "Restaurantes",
+   "dias": [
+    3
+   ],
+   "modalidad": [
+    "presencial"
+   ],
+   "medio": "CMR Mastercard, CMR Mastercard Premium, Tarjeta Débito Banco Falabella, CMR Mastercard Elite",
+   "tope": "Sin tope",
+   "desde": "2027-01-01",
+   "hasta": "2027-01-30",
+   "url": "https://www.bancofalabella.cl/descuentos/detalle/estacion-tropera",
+   "imagen": "https://images.ctfassets.net/p6eyia4djstu/5gKFgONIoxIKOi8eetK3Hw/cb6065d3bcb5509105ddd67795385537/Estacioâ__Ã_n_Tropera_LOGO_Estacioâ__Ã_n_Tropera.webp",
+   "regiones": [
+    "Región Metropolitana de Santiago"
+   ],
+   "locales": [
+    {
+     "d": "Av. Vitacura 3285",
+     "c": "Vitacura",
+     "n": "Estación Tropera"
+    }
+   ]
   },
   {
    "id": "holy-moly",
@@ -7127,7 +5290,7 @@
    "categoria": "comida",
    "subcategoria": "Restaurantes",
    "dias": [
-    7
+    2
    ],
    "modalidad": [
     "presencial"
@@ -7135,7 +5298,7 @@
    "medio": "CMR Mastercard, CMR Mastercard Premium, Tarjeta Débito Banco Falabella, CMR Mastercard Elite",
    "tope": "Sin tope",
    "desde": "2026-02-01",
-   "hasta": "2027-01-31",
+   "hasta": "2027-01-30",
    "url": "https://www.bancofalabella.cl/descuentos/detalle/ruta-41",
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/dzH5kPyQ0ivOweBmbFJa2/5906a324a6931ba0cd2ebcda2a16bf93/Cards_Febrero_LOGO_Ruta_41.webp",
    "regiones": [
@@ -7187,36 +5350,11 @@
    "medio": "Tarjeta Débito Banco Falabella, CMR Mastercard Elite, CMR Mastercard Premium, CMR Mastercard",
    "tope": "Sin tope",
    "desde": "2026-02-28",
-   "hasta": "2027-01-31",
+   "hasta": "2027-01-30",
    "url": "https://www.bancofalabella.cl/descuentos/detalle/miela",
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/698VBDyhqhqxR4MTp7bQ0S/ecd73fcdff947b8ee20f41a804423da8/Cards_Eliglu_y_Miela_Logo_Web_Miela.webp",
    "regiones": [
     "Región Metropolitana de Santiago"
-   ],
-   "locales": []
-  },
-  {
-   "id": "taberna-nose-puerto-varas",
-   "comercio": "Taberna Nose Puerto Varas",
-   "titulo": "Dcto en Restaurante: Hasta 40% Sin Tope (Presencial en Puerto Varas)",
-   "pct": 40,
-   "detalle": "Conoce el detalle Descuento: 40% dcto sin tope con CMR y 30% dcto sin tope con Débito Banco Falabella Condiciones: El descuento no es acumulable con otras promociones Válido solo para compras presenciales en Taberna Nose Puerto Varas | El pago con Tarjetas de Crédito puede tener costos asociados. Consultar al emisor para Diciembrer información. Oferta válida pagando con tarjetas CMR Falabella MasterCard o Débito Banco Falabella. Descuento se aplicará al momento del pago, cumpliendo con el método de pago establecido y el día estipulado de la oferta. Términos, condiciones y exclusiones de...",
-   "categoria": "comida",
-   "subcategoria": "Restaurantes",
-   "dias": [
-    5
-   ],
-   "modalidad": [
-    "presencial"
-   ],
-   "medio": "CMR Mastercard, CMR Mastercard Premium, Tarjeta Débito Banco Falabella, CMR Mastercard Elite",
-   "tope": "Sin tope",
-   "desde": "2026-07-31",
-   "hasta": "2026-12-31",
-   "url": "https://www.bancofalabella.cl/descuentos/detalle/taberna-nose-puerto-varas",
-   "imagen": "https://images.ctfassets.net/p6eyia4djstu/4NVLGs7XeTJ5ig3WFyJNsZ/68bd12b2755d098b242896233e5ef678/Taberna_nose_LOGO_CASA_TABERNA_NOSEâ__Ã_.webp",
-   "regiones": [
-    "Región de Los Lagos"
    ],
    "locales": []
   },
@@ -7237,7 +5375,7 @@
    "medio": "CMR Mastercard, CMR Mastercard Premium, Tarjeta Débito Banco Falabella, CMR Mastercard Elite",
    "tope": "Sin tope",
    "desde": "2026-12-01",
-   "hasta": "2026-12-31",
+   "hasta": "2027-12-31",
    "url": "https://www.bancofalabella.cl/descuentos/detalle/arena-maipu",
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/1vbGSi3W3Mt75OnXUP98ZC/ce572be848f764adc41b116a8a55693f/__arena_maipu-logo-web.webp",
    "regiones": [
@@ -7262,7 +5400,7 @@
    "medio": "CMR Mastercard, CMR Mastercard Premium, Tarjeta Débito Banco Falabella, CMR Mastercard Elite",
    "tope": "Sin tope",
    "desde": "2026-12-01",
-   "hasta": "2026-12-31",
+   "hasta": "2027-12-31",
    "url": "https://www.bancofalabella.cl/descuentos/detalle/padel-club-puerto-montt",
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/ALf9PWe8pMgexD93kYkby/90ec22493d7f807c84253bf4aa720fdf/__padel_club_pto_montt-logo-web.webp",
    "regiones": [
@@ -7287,7 +5425,7 @@
    "medio": "CMR Mastercard, CMR Mastercard Premium, Tarjeta Débito Banco Falabella, CMR Mastercard Elite",
    "tope": "Sin tope",
    "desde": "2026-12-01",
-   "hasta": "2026-12-31",
+   "hasta": "2027-12-31",
    "url": "https://www.bancofalabella.cl/descuentos/detalle/tenis-puerto-varas",
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/3X8SlsVWxI4bz47UgWU2sO/36fcc9f5dd0beb541c1e615dc82c2c79/__Tenis_Puerto_Varas-logo-web.webp",
    "regiones": [
@@ -7312,7 +5450,7 @@
    "medio": "CMR Mastercard, CMR Mastercard Premium, Tarjeta Débito Banco Falabella, CMR Mastercard Elite",
    "tope": "Sin tope",
    "desde": "2026-12-01",
-   "hasta": "2026-12-31",
+   "hasta": "2027-01-31",
    "url": "https://www.bancofalabella.cl/descuentos/detalle/arena-sport-iquique",
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/7sg3lzdeGFgssnGp7MxPz4/757a0e20415389862a2c20bc84d31173/__Arena_Sport_Iquique-logo-web.webp",
    "regiones": [
@@ -7337,7 +5475,7 @@
    "medio": "CMR Mastercard, CMR Mastercard Premium, Tarjeta Débito Banco Falabella, CMR Mastercard Elite",
    "tope": "Sin tope",
    "desde": "2026-12-01",
-   "hasta": "2026-12-31",
+   "hasta": "2027-01-31",
    "url": "https://www.bancofalabella.cl/descuentos/detalle/club-deportivo-uss",
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/77PwUeysNQMLx417K78Fld/5ee0f735a856a7f20ae8ff0e41f9ba06/Cards_Octubre_LOGO_Club_USS.webp",
    "regiones": [
@@ -7362,7 +5500,7 @@
    "medio": "CMR Mastercard, CMR Mastercard Premium, Tarjeta Débito Banco Falabella, CMR Mastercard Elite",
    "tope": "Sin tope",
    "desde": "2026-12-01",
-   "hasta": "2026-12-31",
+   "hasta": "2027-01-31",
    "url": "https://www.bancofalabella.cl/descuentos/detalle/centro-deportivo-austral",
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/3iWc2TNKFfru07mSySpyPw/73bbe9a5a58da523438fd9cda413c6eb/__centro_deportivo_austral-logo-web.webp",
    "regiones": [
@@ -7387,7 +5525,7 @@
    "medio": "CMR Mastercard, CMR Mastercard Premium, Tarjeta Débito Banco Falabella, CMR Mastercard Elite",
    "tope": "Sin tope",
    "desde": "2026-12-01",
-   "hasta": "2026-12-31",
+   "hasta": "2027-01-31",
    "url": "https://www.bancofalabella.cl/descuentos/detalle/club-el-semillero",
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/5VOfdvf05qj9MnL7lyWp6X/0fec6a67f24f2dc49e1c0c92b2ac3b94/__el_semillero-logo-web.webp",
    "regiones": [
@@ -7412,61 +5550,11 @@
    "medio": "CMR Mastercard, CMR Mastercard Premium, Tarjeta Débito Banco Falabella, CMR Mastercard Elite",
    "tope": "Sin tope",
    "desde": "2026-12-01",
-   "hasta": "2026-12-31",
+   "hasta": "2027-01-31",
    "url": "https://www.bancofalabella.cl/descuentos/detalle/club-de-padel-huayquique-iquique",
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/6sK1P6UEo5UIHbOVROrUsQ/56add618e9bff1b3aa8a588ac3c629cb/__Club_de_Padel_Huayquique-logo-web.webp",
    "regiones": [
     "Región de Tarapacá"
-   ],
-   "locales": []
-  },
-  {
-   "id": "match-padel-l-a",
-   "comercio": "Match Padel L.A",
-   "titulo": "Dcto en Match Padel L.A: 30% Sin Tope (Exclusivo App easycancha)",
-   "pct": 30,
-   "detalle": "¡Juega con 30% de descuento en Match Padel L.A! Haz tu reserva a través de easycancha para los días lunes en Match Padel L.A y obtén un 30% de descuento sin tope pagando con tu tarjeta CMR o Débito Banco Falabella. ¿Cómo obtener tu beneficio? Entra a la app easycancha y elige un club adherido. Reserva pagando con tu tarjeta CMR o Débito Banco Falabella. ¡Listo! El descuento se aplicará de forma automática al pagar. Condiciones: Válido exclusivamente para reservas realizadas a través de la app Easycancha. Aplica solo para jugar los días lunes. Válido pagando con tarjetas CMR o Débito Banco...",
-   "categoria": "belleza_salud",
-   "subcategoria": "Salud",
-   "dias": [
-    1
-   ],
-   "modalidad": [
-    "online"
-   ],
-   "medio": "CMR Mastercard, CMR Mastercard Premium, Tarjeta Débito Banco Falabella, CMR Mastercard Elite",
-   "tope": "Sin tope",
-   "desde": "2026-12-01",
-   "hasta": "2026-12-31",
-   "url": "https://www.bancofalabella.cl/descuentos/detalle/match-padel-l-a",
-   "imagen": "https://images.ctfassets.net/p6eyia4djstu/7Cc52oKT421N2fRdlmwNdX/524cf8fcb6d162dec45c9f63fcce05c2/__match_padel_LA-logo-web.webp",
-   "regiones": [
-    "Región de Biobío"
-   ],
-   "locales": []
-  },
-  {
-   "id": "club-de-tenis-concon",
-   "comercio": "Club de Tenis Concon",
-   "titulo": "Dcto en Club de Tenis Concon: 30% Sin Tope (Exclusivo App easycancha)",
-   "pct": 30,
-   "detalle": "¡Juega con 30% de descuento en Patagonia Padel Portal! Haz tu reserva a través de easycancha para los días lunes en Club de Tenis Concon y obtén un 30% de descuento sin tope pagando con tu tarjeta CMR o Débito Banco Falabella. ¿Cómo obtener tu beneficio? Entra a la app easycancha y elige un club adherido. Reserva pagando con tu tarjeta CMR o Débito Banco Falabella. ¡Listo! El descuento se aplicará de forma automática al pagar. Condiciones: Válido exclusivamente para reservas realizadas a través de la app easycancha. Aplica solo para jugar los días lunes. Válido pagando con tarjetas CMR o...",
-   "categoria": "belleza_salud",
-   "subcategoria": "Salud",
-   "dias": [
-    1
-   ],
-   "modalidad": [
-    "online"
-   ],
-   "medio": "CMR Mastercard, CMR Mastercard Premium, Tarjeta Débito Banco Falabella, CMR Mastercard Elite",
-   "tope": "Sin tope",
-   "desde": "2026-12-01",
-   "hasta": "2026-12-31",
-   "url": "https://www.bancofalabella.cl/descuentos/detalle/club-de-tenis-concon",
-   "imagen": "https://images.ctfassets.net/p6eyia4djstu/6LbN8sWc1OnDWT7DGhwwdC/c359da611862c249f39c7115260b2fee/__club_de_tenis_concon-logo-web.webp",
-   "regiones": [
-    "Región de Valparaíso"
    ],
    "locales": []
   },
@@ -7487,7 +5575,7 @@
    "medio": "CMR Mastercard, CMR Mastercard Premium, Tarjeta Débito Banco Falabella, CMR Mastercard Elite",
    "tope": "Sin tope",
    "desde": "2026-12-01",
-   "hasta": "2026-12-31",
+   "hasta": "2027-12-31",
    "url": "https://www.bancofalabella.cl/descuentos/detalle/patagonia-padel-portal",
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/1mUgIsBd3w8FDQi95llq1v/0a96d0e2b9bcf725b435f4b9deb22f9b/__Patagonia_Padel_Portal-logo-web.webp",
    "regiones": [
@@ -7512,7 +5600,7 @@
    "medio": "CMR Mastercard, CMR Mastercard Premium, Tarjeta Débito Banco Falabella, CMR Mastercard Elite",
    "tope": "Sin tope",
    "desde": "2026-12-01",
-   "hasta": "2026-12-31",
+   "hasta": "2027-01-31",
    "url": "https://www.bancofalabella.cl/descuentos/detalle/club-de-padel-recrear",
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/5LFsTmgGkD78AUXy7M21nf/897d28dd0d6f6d02b522ce8e67a5e8c5/__club_recrear-logo-web.webp",
    "regiones": [
@@ -7537,7 +5625,7 @@
    "medio": "CMR Mastercard, CMR Mastercard Premium, Tarjeta Débito Banco Falabella, CMR Mastercard Elite",
    "tope": "Sin tope",
    "desde": "2026-12-01",
-   "hasta": "2026-12-31",
+   "hasta": "2027-01-31",
    "url": "https://www.bancofalabella.cl/descuentos/detalle/campo-deportivo-recrear",
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/5LFsTmgGkD78AUXy7M21nf/897d28dd0d6f6d02b522ce8e67a5e8c5/__club_recrear-logo-web.webp",
    "regiones": [
@@ -7562,13 +5650,49 @@
    "medio": "CMR Mastercard, CMR Mastercard Premium, Tarjeta Débito Banco Falabella, CMR Mastercard Elite",
    "tope": "Sin tope",
    "desde": "2026-12-01",
-   "hasta": "2026-12-31",
+   "hasta": "2027-01-31",
    "url": "https://www.bancofalabella.cl/descuentos/detalle/premier-league-chicureo",
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/Wz2SdinUdcvbfIRbCjPMr/1f362e8bc5cd62f9b6e6dcbea5f31cfc/__premier_league_chicureo-logo-web.webp",
    "regiones": [
     "Región Metropolitana de Santiago"
    ],
    "locales": []
+  },
+  {
+   "id": "experiencia-futbol",
+   "comercio": "Experiencia Futbol",
+   "titulo": "Dcto en Experiencia Futbol: 40% Sin Tope (Presencial y online)",
+   "pct": 40,
+   "detalle": "Todos los martes, aprovecha el 40% con tu tarjeta CMR o débito Banco Falabella en Expriencia Futbol Mall Plaza Oeste, Nivel 2, Sector ProSport (Local 208), Cerrillos, Región Metropolitana. | Oferta válida hasta el 31 de Enero de 2027 pagando con tarjetas CMR Falabella Mastercard o Tarjeta de Débito Banco Falabella. Promoción no considera el valor de la tarjeta. Revisa los horarios y días abiertos en www.chuckecheese.cl. El pago con Tarjetas de Crédito puede tener costos asociados. Consultar al emisor para Diciembrer información. Infórmese sobre la garantía estatal de los depósitos en su...",
+   "categoria": "entretencion",
+   "subcategoria": "Entretención",
+   "dias": [
+    2
+   ],
+   "modalidad": [
+    "presencial",
+    "online"
+   ],
+   "medio": "CMR Mastercard, CMR Mastercard Premium, CMR Mastercard Elite, Tarjeta Débito Banco Falabella",
+   "tope": "Sin tope",
+   "desde": "2026-01-01",
+   "hasta": "2027-01-30",
+   "url": "https://www.bancofalabella.cl/descuentos/detalle/experiencia-futbol",
+   "imagen": "https://images.ctfassets.net/p6eyia4djstu/7GBSDeWt2JzX6dRkpSjoFB/2685868b456d56d9a3ad59e066e99673/__experencia_futbol-logo-web.webp",
+   "regiones": [
+    "Región Metropolitana de Santiago"
+   ],
+   "locales": [
+    {
+     "n": "Mallplaza Oeste",
+     "d": "Av. Américo Vespucio 1501",
+     "c": "Cerrillos",
+     "ll": [
+      -33.5178,
+      -70.7173
+     ]
+    }
+   ]
   },
   {
    "id": "experiencia-king",
@@ -7659,7 +5783,7 @@
    "medio": "CMR Mastercard, CMR Mastercard Premium, Tarjeta Débito Banco Falabella, CMR Mastercard Elite",
    "tope": "Sin tope",
    "desde": "2026-04-01",
-   "hasta": "2027-01-31",
+   "hasta": "2027-01-30",
    "url": "https://www.bancofalabella.cl/descuentos/detalle/tera",
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/63ImxrGHLchwxCWDPrsQ8v/67687b0140d5a6d06635d6863b77dabd/__tera-logo-web.webp",
    "regiones": [
@@ -7672,56 +5796,6 @@
      "n": "Tera"
     }
    ]
-  },
-  {
-   "id": "canchas-euforia-lampa",
-   "comercio": "Canchas Euforia Lampa",
-   "titulo": "Dcto en Canchas Euforia Lampa: 30% Sin Tope (Exclusivo App easycancha)",
-   "pct": 30,
-   "detalle": "¡Juega con 30% de descuento en Canchas Euforia Lampa! Haz tu reserva a través de easycancha para los días lunes en Canchas Euforia Lampa y obtén un 30% de descuento sin tope pagando con tu tarjeta CMR o Débito Banco Falabella. ¿Cómo obtener tu beneficio? Entra a la app easycancha y elige un club adherido. Reserva pagando con tu tarjeta CMR o Débito Banco Falabella. ¡Listo! El descuento se aplicará de forma automática al pagar. Condiciones: Válido exclusivamente para reservas realizadas a través de la app easycancha. Aplica solo para jugar los días lunes. Válido pagando con tarjetas CMR o...",
-   "categoria": "belleza_salud",
-   "subcategoria": "Salud",
-   "dias": [
-    1
-   ],
-   "modalidad": [
-    "online"
-   ],
-   "medio": "CMR Mastercard, CMR Mastercard Premium, Tarjeta Débito Banco Falabella, CMR Mastercard Elite",
-   "tope": "Sin tope",
-   "desde": "2026-12-01",
-   "hasta": "2026-12-31",
-   "url": "https://www.bancofalabella.cl/descuentos/detalle/canchas-euforia-lampa",
-   "imagen": "https://images.ctfassets.net/p6eyia4djstu/6QjpVo7p6UJPt6xsM5fqx7/8599b359c46b883bc17ae8146e76d938/Cards_-_Ene_euforia_norte_lampa-logo-web.webp",
-   "regiones": [
-    "Región Metropolitana de Santiago"
-   ],
-   "locales": []
-  },
-  {
-   "id": "canchas-euforia-santiago",
-   "comercio": "Canchas Euforia Santiago",
-   "titulo": "Dcto en Canchas Euforia Santiago: 30% Sin Tope (Exclusivo App easycancha)",
-   "pct": 30,
-   "detalle": "¡Juega con 30% de descuento en Canchas Euforia Santiago! Haz tu reserva a través de easycancha para los días lunes en Canchas Euforia Santiago y obtén un 30% de descuento sin tope pagando con tu tarjeta CMR o Débito Banco Falabella. ¿Cómo obtener tu beneficio? Entra a la app easycancha y elige un club adherido. Reserva pagando con tu tarjeta CMR o Débito Banco Falabella. ¡Listo! El descuento se aplicará de forma automática al pagar. Condiciones: Válido exclusivamente para reservas realizadas a través de la app easycancha. Aplica solo para jugar los días lunes. Válido pagando con tarjetas...",
-   "categoria": "belleza_salud",
-   "subcategoria": "Salud",
-   "dias": [
-    1
-   ],
-   "modalidad": [
-    "online"
-   ],
-   "medio": "CMR Mastercard, CMR Mastercard Premium, Tarjeta Débito Banco Falabella, CMR Mastercard Elite",
-   "tope": "Sin tope",
-   "desde": "2026-12-01",
-   "hasta": "2026-12-31",
-   "url": "https://www.bancofalabella.cl/descuentos/detalle/canchas-euforia-santiago",
-   "imagen": "https://images.ctfassets.net/p6eyia4djstu/3kornmnswt7XmHHAi7Wnqs/eb26b7e956f129445ab98a11840cdd6e/Cards_-_Ene_euforia_santiago-logo-web.webp",
-   "regiones": [
-    "Región Metropolitana de Santiago"
-   ],
-   "locales": []
   },
   {
    "id": "club-asturias-maipu",
@@ -7740,7 +5814,7 @@
    "medio": "CMR Mastercard, CMR Mastercard Premium, Tarjeta Débito Banco Falabella, CMR Mastercard Elite",
    "tope": "Sin tope",
    "desde": "2026-12-01",
-   "hasta": "2026-12-31",
+   "hasta": "2027-01-31",
    "url": "https://www.bancofalabella.cl/descuentos/detalle/club-asturias-maipu",
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/Lc6xybAx2hLtxV9D1PmUJ/fd82f7691138c4808ce0ae92b551f7aa/Cards_-_Ene_club_asturias-logo-web.webp",
    "regiones": [
@@ -7765,7 +5839,7 @@
    "medio": "CMR Mastercard, CMR Mastercard Premium, Tarjeta Débito Banco Falabella, CMR Mastercard Elite",
    "tope": "Sin tope",
    "desde": "2026-12-01",
-   "hasta": "2026-12-31",
+   "hasta": "2027-01-31",
    "url": "https://www.bancofalabella.cl/descuentos/detalle/club-asturias-la-granja",
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/1jFaRegJj4OOhQ2nkjUERc/0746b0a4c62e7a14eb2e8395f9091b27/Cards_-_Ene_club_asturias_la_granja-logo-web.webp",
    "regiones": [
@@ -7790,11 +5864,72 @@
    "medio": "CMR Mastercard, CMR Mastercard Premium, Tarjeta Débito Banco Falabella, CMR Mastercard Elite",
    "tope": "Sin tope",
    "desde": "2026-12-01",
-   "hasta": "2026-12-31",
+   "hasta": "2027-01-31",
    "url": "https://www.bancofalabella.cl/descuentos/detalle/club-asturias-padel-maipu",
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/SdaB7KOJkO8DGxxOvXjMa/222fe016c6494d1f26e1e45073d757c9/Cards_-_Ene_club_asturias_padel-logo-web.webp",
    "regiones": [
     "Región Metropolitana de Santiago"
+   ],
+   "locales": []
+  },
+  {
+   "id": "otra-cozza-pizzeria",
+   "comercio": "Otra Cozza Pizzeria",
+   "titulo": "Dcto en Restaurante: Hasta 40% Sin Tope (Presencial en Viña y Reñaca)",
+   "pct": 40,
+   "detalle": "Usa tu tarjeta CMR o Débito Banco Falabella como medio de pago Y listo! Ya tienes tu 40% dcto con CMR y 30% con Débito Banco Falabella. Condiciones: *Solo Presencial Todos los Martes *Dirección: Calle Las Golondrinas 2024, Viña del Mar, Chile Calle 8 Norte 393, Viña del Mar, Chile | Oferta válida hasta el 31 de Enero de 2027, pagando con tarjetas CMR Falabella MasterCard o Débito Banco Falabella. Descuento se realizará al momento de pagar y es de exclusiva responsabilidad del comercio. Términos, condiciones y exclusiones en www. bancofalabella.cl/descuentos. Descuento no acumulable con...",
+   "categoria": "comida",
+   "subcategoria": "Restaurantes",
+   "dias": [
+    2
+   ],
+   "modalidad": [
+    "presencial"
+   ],
+   "medio": "Tarjeta Débito Banco Falabella, CMR Mastercard Elite, CMR Mastercard Premium, CMR Mastercard",
+   "tope": "Sin tope",
+   "desde": "2027-01-01",
+   "hasta": "2027-01-30",
+   "url": "https://www.bancofalabella.cl/descuentos/detalle/otra-cozza-pizzeria",
+   "imagen": "https://images.ctfassets.net/p6eyia4djstu/6flku7YUvrWmJZLYZ8DllI/668fa5a80caa7b310724f3076c7c8c2f/Cards_-_Ene_Otra_Cozza-logo-web.webp",
+   "regiones": [
+    "Región de Valparaíso"
+   ],
+   "locales": [
+    {
+     "d": "Calle Las Golondrinas 2024",
+     "c": "Viña del Mar",
+     "n": "Otra Cozza Pizzeria"
+    },
+    {
+     "d": "Calle 8 Norte 393",
+     "c": "Viña del Mar",
+     "n": "Otra Cozza Pizzeria"
+    }
+   ]
+  },
+  {
+   "id": "kura-nikkei",
+   "comercio": "Kura Nikkei",
+   "titulo": "Dcto en Restaurante: Hasta 40% Sin Tope (Presencial en Los Angeles)",
+   "pct": 40,
+   "detalle": "Usa tu tarjeta CMR o Débito Banco Falabella como medio de pago Y listo! Ya tienes tu 40% dcto con CMR y 30% con Débito Banco Falabella. Condiciones: *Solo Presencial Todos los Sábados *Dirección: Los Ángeles, Chile, Balmaceda 267 | Oferta válida hasta el 31 de Enero de 2027, pagando con tarjetas CMR Falabella MasterCard o Débito Banco Falabella. Descuento se realizará al momento de pagar y es de exclusiva responsabilidad del comercio. Términos, condiciones y exclusiones en www. bancofalabella.cl/descuentos. Descuento no acumulable con otras promociones u ofertas. El pago con Tarjetas de...",
+   "categoria": "comida",
+   "subcategoria": "Restaurantes",
+   "dias": [
+    6
+   ],
+   "modalidad": [
+    "presencial"
+   ],
+   "medio": "CMR Mastercard, CMR Mastercard Premium, Tarjeta Débito Banco Falabella, CMR Mastercard Elite",
+   "tope": "Sin tope",
+   "desde": "2027-01-01",
+   "hasta": "2027-01-30",
+   "url": "https://www.bancofalabella.cl/descuentos/detalle/kura-nikkei",
+   "imagen": "https://images.ctfassets.net/p6eyia4djstu/4uZYD4pzMvFdB08f6LPiAm/25a171319b406d199c925c44999d0552/Cards_-_Ene_Kura_Nikkei-logo-web.webp",
+   "regiones": [
+    "Región de Biobío"
    ],
    "locales": []
   },
@@ -7849,6 +5984,93 @@
      "d": "Enrique Foster 30",
      "c": "Las Condes",
      "n": "Amandine"
+    }
+   ]
+  },
+  {
+   "id": "doga-sushi",
+   "comercio": "Doga Sushi",
+   "titulo": "Dcto en Restaurante: Hasta 40% Sin tope (Exclusivo presencial)",
+   "pct": 40,
+   "detalle": "40% dcto pagando con CMR y 30% dcto pagando con débito sin tope. Condiciones: Excluye promociones, descuentos y facturas Exclusivamente presencial | Oferta válida hasta el 31 de Enero de 2027, pagando con tarjetas CMR Falabella MasterCard o Débito Banco Falabella. Descuento se realizará al momento de pagar y es de exclusiva responsabilidad del comercio. Términos, condiciones y exclusiones en www. bancofalabella.cl/descuentos. Descuento no acumulable con otras promociones u ofertas. El pago con Tarjetas de Crédito puede tener costos asociados. Consultar al emisor para más información....",
+   "categoria": "comida",
+   "subcategoria": "Restaurantes",
+   "dias": [
+    6
+   ],
+   "modalidad": [
+    "presencial"
+   ],
+   "medio": "CMR Mastercard, CMR Mastercard Premium, Tarjeta Débito Banco Falabella, CMR Mastercard Elite",
+   "tope": "Sin tope",
+   "desde": "2026-07-31",
+   "hasta": "2027-01-30",
+   "url": "https://www.bancofalabella.cl/descuentos/detalle/doga-sushi",
+   "imagen": "https://images.ctfassets.net/p6eyia4djstu/3eTK959OMae3vWq0Me89ry/24b1ea478af2991f9d5293800caaec72/Cards_Logo_Web_Doga.webp",
+   "regiones": [
+    "Región Metropolitana de Santiago"
+   ],
+   "locales": []
+  },
+  {
+   "id": "majka",
+   "comercio": "Majka",
+   "titulo": "Dcto en Restaurante: Hasta 40% Sin Tope (Exclusivo presencial)",
+   "pct": 40,
+   "detalle": "Has tu reserva en Majka Usa tu tarjeta CMR o Débito Banco Falabella como medio de pago Y listo! Ya tienes tu 40% dcto con CMR y 30% con Débito Banco Falabella. Condiciones: *Solo Presencial *Dirección: *Av. Príncipe de Gales 7102, 7850291 La Reina, Región Metropolitana | Oferta válida hasta el 31 de Enero de 2027, pagando con tarjetas CMR Falabella MasterCard o Débito Banco Falabella. Descuento se realizará al momento de pagar y es de exclusiva responsabilidad del comercio. Términos, condiciones y exclusiones en www. bancofalabella.cl/descuentos. Descuento no acumulable con otras...",
+   "categoria": "comida",
+   "subcategoria": "Restaurantes",
+   "dias": [
+    2
+   ],
+   "modalidad": [
+    "presencial"
+   ],
+   "medio": "CMR Mastercard, CMR Mastercard Premium, Tarjeta Débito Banco Falabella, CMR Mastercard Elite",
+   "tope": "Sin tope",
+   "desde": "2026-04-01",
+   "hasta": "2027-01-30",
+   "url": "https://www.bancofalabella.cl/descuentos/detalle/majka",
+   "imagen": "https://images.ctfassets.net/p6eyia4djstu/7i0ymYmwdQfXNElVfpj0dd/17048b879941f9fc8f2e8998b36caca5/Cards_4_LOGO_Majka.webp",
+   "regiones": [
+    "Región Metropolitana de Santiago"
+   ],
+   "locales": [
+    {
+     "d": "Av. Príncipe de Gales 7102",
+     "c": "La Reina",
+     "n": "Majka"
+    }
+   ]
+  },
+  {
+   "id": "tropicalia",
+   "comercio": "Tropicalia",
+   "titulo": "Dcto en Restaurante: Hasta 40% Sin Tope (Exclusivo presencial)",
+   "pct": 40,
+   "detalle": "Has tu reserva en Tropicalia Usa tu tarjeta CMR o Débito Banco Falabella como medio de pago Y listo! Ya tienes tu 40% dcto con CMR y 30% con Débito Banco Falabella. Condiciones: *Solo Presencial Todos los miércoles *Dirección: Alianza 1723, Vitacura, Región Metropolitana. | Oferta válida hasta el 31 de Enero de 2027, pagando con tarjetas CMR Falabella MasterCard o Débito Banco Falabella. Descuento se realizará al momento de pagar y es de exclusiva responsabilidad del comercio. Términos, condiciones y exclusiones en www. bancofalabella.cl/descuentos. Descuento no acumulable con otras...",
+   "categoria": "comida",
+   "subcategoria": "Restaurantes",
+   "dias": [
+    3
+   ],
+   "modalidad": [
+    "presencial"
+   ],
+   "medio": "CMR Mastercard, CMR Mastercard Premium, Tarjeta Débito Banco Falabella, CMR Mastercard Elite",
+   "tope": "Sin tope",
+   "desde": "2026-07-31",
+   "hasta": "2027-01-30",
+   "url": "https://www.bancofalabella.cl/descuentos/detalle/tropicalia",
+   "imagen": "https://images.ctfassets.net/p6eyia4djstu/1i9YFu2WUk2UAWxUostMoq/d8b05d63ddb8431d7ff9b0089813a8c4/Tropicalia_Tropicalia.webp",
+   "regiones": [
+    "Región Metropolitana de Santiago"
+   ],
+   "locales": [
+    {
+     "d": "Alianza 1723",
+     "c": "Vitacura",
+     "n": "Tropicalia"
     }
    ]
   }
